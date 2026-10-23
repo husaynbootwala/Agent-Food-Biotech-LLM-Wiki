@@ -1,0 +1,12 @@
+ML,representative algorithm,functions,application in omics data analysis,references
+classical ML algorithms,dimensionality reduction,reduce data dimension; retain key information; assist in visualization and feature extraction,PCA of the texture differences in abalone muscle; PLS-DA correlation of obesity genes with metabolites,73−75
+classical ML algorithms,PCA,"linear dimensionality reduction, maximizing variance retention",analysis of the effect of plant protein sources on the chewing properties of abalone,77
+classical ML algorithms,PLS-DA,"supervised dimensionality reduction, enhancing intergroup differences",metabolomics—transcriptomics combined analysis of obesity risk,79
+classical ML algorithms,clustering,unsupervised sample grouping; discovering potential data patterns,K-means algorithm identifies dietary patterns and their correlation with health; HCA combined with electronic nose distinguishes odor characteristics of different pig breeds,81−84
+classical ML algorithms,K-means,fast clustering based on distance,"user dietary demand segmentation, such as athletes and pregnant women",82
+classical ML algorithms,HCA,tree-based hierarchical clustering,using the electronic nose combined with PCA and HCA algorithms to identify the odor differences between Chinese and Western pig breeds,84
+classical ML algorithms,RF,integrating learning to combat overfitting; ranking of feature importance,GC−MS combined with RF algorithm for identifying the origin of Donghua Xiang rice; development of personalized dietary recommendation system,"86,87"
+DL,DNNs,automatic feature extraction; processing heterogeneous data fusion,Identification of tianmacin glycosides and its association with antioxidant activity; prediction of texture by fish ball starch/salt concentration,94−99
+DL,CNNs,local feature capture; advantages in image/spectrum processing,food RGB image classification; prediction of multisource data on fruit and vegetable sugar and acid content,103−105
+DL,RNNs,temporal dynamic modeling; nonlinear relationship mining,prediction of lipid metabolism pathways in peanut processing; dynamic analysis of sugar-acid ratio during apple storage period,"106−108,110"
+DL,LSTM/GRU,solve the problem of long-term sequence dependence,modeling the association between the APOE4 gene and the temporal sequence of fatty acid metabolism,68

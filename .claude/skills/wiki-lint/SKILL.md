@@ -1,0 +1,100 @@
+---
+name: wiki-lint
+description: "Run and act on the LLM wiki lint (§8.4): python tools/lint.py, what each check means, the judgment checks the script can't make, fixing and logging findings, and maintaining tools/lint.py. Use when asked to lint or check the wiki, after any ingest or structural change, or before editing tools/lint.py."
+---
+
+# Lint: checking the wiki
+
+Fixing findings edits pages, so also load `wiki-page-format` before fixing anything.
+
+Section numbers (§) are shared by `CLAUDE.md` and all `wiki-*` skills. The table "Where each section
+lives" in CLAUDE.md §8 says which file holds a section. The hard rules in CLAUDE.md §2 always apply.
+
+---
+
+### 8.4 Lint
+Run `python tools/lint.py` from the project folder. Fix what it reports, re-run, and log a `lint` entry
+with the results and anything left unfixed (with reasons).
+- `--summary` prints counts only. `--only raw,broken-link` runs selected checks. `--strict` treats
+  warnings as failures.
+- Exit codes: `0` = no errors, `1` = errors, `2` = setup problem.
+- `uncited` and `units` are heuristic, and the warnings need judgment: review those findings rather
+  than "fixing" them mechanically. Some checks can't be scripted at all; see the judgment checks below.
+
+**Maintaining the script:**
+- When this section's checks change, update `tools/lint.py` to match. Each check is one `check_<name>`
+  function registered in its `CHECKS` table.
+- Settings come from the §0 tables (settings, categories, category fields, controlled vocabularies).
+  Never hardcode a category, field or vocabulary value in the script.
+- Test a changed check against a scratchpad copy of the project with a deliberately injected fault
+  (`--root <copy>`). Never inject faults into the real project.
+- Log script changes as `update` entries.
+- With version control on, `tools/pre-commit` (§10.3) reads the raw-check
+  messages ("CHANGED since baseline", "missing from raw/", "no raw/ baseline", "not in the log
+  baseline"). Keep that wording stable, or update the hook to match.
+
+**Script checks** (names as printed by the script; details in the header of `tools/lint.py`):
+- **Errors:**
+  - `structure`: `wiki/` holds only the three meta pages, flat `sources/` and `entities/`, the
+    extraction folder `EXTRACTION_DIR`, and the viewer's `.obsidian` and `.trash` folders. No stray
+    files, no subfolders, no nested viewer vaults. Inside `EXTRACTION_DIR`: one folder per source slug,
+    holding only the listed files plus `tables/` and `figures/`, no deeper folders.
+  - `duplicate-filename`: a page name in two page folders (makes links ambiguous, and an empty duplicate
+    can hijack them). Files in `EXTRACTION_DIR` are not pages and are exempt.
+  - `empty-page`: empty or near-empty notes, usually made by a viewer when a link is clicked.
+  - `raw`: every file in `raw/` matches its baseline hash and size; no unrecorded files or subfolders;
+    system files ignored (§4, §8.2).
+  - `frontmatter`: required fields, allowed `type`/`category`/`source_type`, `sources` lists only
+    existing source slugs, `raw_file` exists, pages are in the right folder.
+  - `fields`: entity pages carry their category's required frontmatter fields with values from the
+    controlled vocabularies, any optional `approach` value is in its vocabulary, and the `## Profile`
+    table has every required row (§0 Category fields, §5.5).
+  - `extracted`: every source page has a complete extraction folder (`fulltext.md`, `equations.md`,
+    `audit.md`, `gaps.md`, `tables/`, `figures/`); the audit frontmatter has all counts and they balance
+    (pages processed = total; extracted ≥ mentioned; references and headings complete), or `open_gaps`
+    is > 0 and `gaps.md` lists entries; every `table-<n>.md` has its `.csv`, every `fig-<n>.md` has at
+    least one image; `read_via` values are in the vocabulary.
+  - `quant`: quantitative-data tables have the §7.7 columns; Unit, Organism / strain, Scale and
+    Conditions are never blank; Scale is in the `scale` vocabulary.
+  - `sources-mismatch`: on entity pages, `sources` equals the "Sources" section and covers every source
+    cited in the body.
+  - `broken-link`, `broken-anchor`: links to missing pages or headings (code spans ignored). Path links
+    and embeds into `EXTRACTION_DIR` must point to existing files; any other path link or embed is
+    reported.
+  - `orphan`: content pages need an inbound link from another content page; meta pages need only an
+    index link.
+  - `dup-alias`: a title or alias used by two pages, or an alias equal to another page's name.
+  - `index`: the index lists exactly the existing pages.
+  - `log`: every source page has an ingest log entry and an extract log entry.
+  - `people`: under `no-person-pages`, no person pages and no links to them.
+- **Warnings:**
+  - `stale`: pages named in a register entry must link to it (§8.1 step 8); every entry has a Status.
+  - `image-coverage`: every source has a `- image coverage` log line (§8.1.2). Missing means an
+    image-reading pass is due.
+  - `uncited`: "Key Details" bullet blocks with no locator and no §7.5 label (heuristic).
+  - `units`: numbers in the prose of Overview, Key Contributions, Results/Main Claims and Key Details
+    with no unit after them (heuristic; years, locators, citations, counts followed by a noun, mutations,
+    EC numbers and strain designations are skipped). Tables are covered by `quant`.
+  - `extracted-orphan`: an extraction folder with no source page yet (normal between the extract and
+    ingest steps; a problem if it persists).
+  - `profile-sources`: an entity page with a required Profile and two or more sources whose Profile
+    never cites one of them by `[[slug]]`. It means a later source was merged into Key Details without
+    updating the Profile rows and the classification (§8.1 step 4). Re-derive both from all sources.
+  - `locators`: a quotation followed directly by a `p. N` locator is not on that page of its source's
+    `fulltext.md`, judged by the page markers (heuristic; quotations from tables and figures, and those
+    not found in `fulltext.md`, are left to `tools/extraction_check.py`). Check the page marker and
+    correct the locator, including in the register.
+
+**Judgment checks the script can't make** (do these during every lint):
+- The same entity under two different names (including old species names and trade names): merge into
+  the canonical page and update inbound links, with approval if a page is deleted.
+- Newer sources that contradict or qualify a claim without a callout, and register entries that are no
+  longer accurate.
+- Cross-source comparisons of numbers that don't state differences in organism, scale or conditions
+  (§7.7).
+- Classification values that don't match the Profile evidence, and `Other` values without an
+  explanation.
+- Under `no-person-pages`, a page that in effect describes an individual.
+
+When lint finds duplicate or empty files, check their sizes and contents. Empty viewer-created stubs
+may be deleted with user approval (§8.6, `wiki-maintenance`). A non-empty duplicate needs a merge decision from the user.

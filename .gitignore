@@ -1,0 +1,19 @@
+# Python and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+tmp/
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+# Personal settings and viewer state (changes constantly, would clutter every diff)
+.claude/settings.local.json
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json
+# Never add wiki/extracted/ (the extraction layer is tracked) or *.png / *.csv patterns here.

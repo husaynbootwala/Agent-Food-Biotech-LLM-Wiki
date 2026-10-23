@@ -1,0 +1,96 @@
+---
+title: "Convolutional neural network"
+type: entity
+category: computational-model
+aliases: ["CNN", "CNNs"]
+sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, kim-2026-genai-synbio]
+model_class: [Deep Learning]
+validation: both
+code_or_weights_available: Not stated
+created: 2026-10-22
+updated: 2026-10-23
+---
+
+# Convolutional neural network
+
+**Definition:** A [[deep-learning|deep learning]] model that "excel[s] at processing grid-like data, such as spectral images
+and chromatograms, by utilizing convolutional layers that effectively capture local features"
+([[xiao-2025-ml-omics]] §4.2, p. 8).
+
+## Profile
+
+| Field | Value |
+|---|---|
+| Architecture | "convolutional layers, pooling layers, and fully connected layers", plus a residual variant (ResNet) for spectra ([[xiao-2025-ml-omics]] §3, p. 5; §4.2, p. 8). [[wu-2026-food-enzymes]] adds that CNNs use "1D convolution" on raw sequences and "excel at capturing local structural motifs" but not "global, long-range dependencies" (§2.3.2, pp. 5–6). [[kim-2026-genai-synbio]] states no architecture (pp. 5, 7) |
+| Task | image and spectrum classification: food type recognition, external and internal quality, ripening stage, defects, freshness, crop disease ([[xiao-2025-ml-omics]] §3, p. 5; §4.2, p. 8; §5.2, p. 11); sequence classification of enzymes ([[wu-2026-food-enzymes]] §2.3.2, pp. 5–6); activity or fitness prediction supplying the objective for a generative or optimizing framework ([[kim-2026-genai-synbio]] pp. 5, 7) |
+| Inputs | RGB food images, spectral data and multisource data; FT-NIR spectra (ResNet) ([[xiao-2025-ml-omics]] §3, p. 5; §4.2, p. 8); protein sequences for [[deepgh]] ([[wu-2026-food-enzymes]] §2.3.2, pp. 5–6); nucleotide sequences with massively parallel reporter assay activity data ([[kim-2026-genai-synbio]] pp. 5, 7) |
+| Outputs | class labels, predicted internal qualities (sugar content, acidity) and shelf-life estimates ([[xiao-2025-ml-omics]] §3, p. 5; §4.2, p. 8); glycoside hydrolase class with Grad-CAM motif attributions ([[wu-2026-food-enzymes]] §2.3.2, pp. 5–6); predicted activity or transcriptional efficiency scores used to rank or steer designs ([[kim-2026-genai-synbio]] pp. 5, 7) |
+| Training data | varies by study. Not stated in [[xiao-2025-ml-omics]] or [[wu-2026-food-enzymes]]; [[kim-2026-genai-synbio]] names "massively parallel reporter assay (MPRA) datasets" for the Castillo-Hair and [[coda]] predictors (pp. 5, 7) |
+| Performance | avocado maturity "88.8% accuracy" with shelf-life prediction error "just 0.92 days" ([[xiao-2025-ml-omics]] §3, p. 5). No CNN-specific figure is given in [[wu-2026-food-enzymes]] (§2.3.2, pp. 5–6) or [[kim-2026-genai-synbio]] (pp. 5, 7) |
+| Validation details | computational only as reported in [[xiao-2025-ml-omics]] (§3, p. 5; §4.2, p. 8; §5.2, p. 11). In [[wu-2026-food-enzymes]] the [[deepgh]] attributions guided mutant design with "significantly enhanced kcat/Km", but no value is given (§2.3.2, pp. 5–6). In [[kim-2026-genai-synbio]] the CNN-steered frameworks were experimentally validated: RBSs "achieved targeted experimental outputs" (p. 5), 5′ UTR fragments "enhanced translation of a gene-editing enzyme in human cells" (p. 5), and [[coda]] enhancers were "experimentally validated to drive transgene expression across multiple human cell lines" (p. 7) |
+| Code or weights | not stated in any of the three sources |
+| Source wording | "CNNs is one of the most popular DL models and has been widely applied in many fields ranging from image recognition to speech translation" ([[xiao-2025-ml-omics]] §4.2, p. 8). "DL architectures, such as convolutional neural networks (CNNs), represent a significant step forward in representation learning by automatically capturing local sequence patterns" ([[wu-2026-food-enzymes]] §2.3.2, p. 5). "a convolutional neural network (CNN)-based activity predictor" ([[kim-2026-genai-synbio]] p. 5) |
+| Classification rationale | `Deep Learning`: [[xiao-2025-ml-omics]] lists CNNs under DL in Table 2 (p. 9), [[wu-2026-food-enzymes]] calls them a "DL architecture" (§2.3.2, p. 5) and [[kim-2026-genai-synbio]] uses them only as predictors steering a separate generator (pp. 5, 7), so no source treats the CNN itself as generative (unambiguous). `validation: both` because the CNN-steered designs in [[kim-2026-genai-synbio]] were tested in cells (pp. 5, 7) while the [[xiao-2025-ml-omics]] CNN results are reported as model performance only (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
+
+## Key Details
+
+### In [[xiao-2025-ml-omics]]
+
+- **Food images:** CNNs on RGB images identify food types by extracting "texture, shape, and color"; they
+  assess vegetables, meat and seafood, and with spectral data predict internal qualities such as sugar
+  content and acidity (§4.2, p. 8; Table 2, p. 9).
+- **Shelf life:** CNNs classified avocado ripening stages across three storage conditions (88.8 % accuracy,
+  0.92-day shelf-life error) (§3, p. 5); FT-NIR spectroscopy with a residual network (ResNet) estimated
+  shelf life of edible mushrooms (§3, p. 5) ([[shelf-life]]).
+- **Quality control:** CNNs and ANNs "automate defect identification and freshness assessment" (§5.2,
+  p. 11); CNN-based computer vision quantifies lesion expansion for crop disease diagnosis (§5.2, p. 11).
+- **Metabolomics:** a combined SVM and CNN model graded Gastrodiae rhizoma by phenolic glycoside markers
+  (§4.2, p. 8) — but Table 1 calls it SVM and GNNs; see [[contradictions#gastrodia-grading-model-description]].
+
+### In [[wu-2026-food-enzymes]]
+
+- The enzyme classifier [[deepgh]] is "a CNN designed to classify glycoside hydrolases", whose Grad-CAM
+  attributions identify catalytically important motifs ([[wu-2026-food-enzymes]] §2.3.2, pp. 5–6; the
+  sentence introducing CNNs is on p. 5 and the Grad-CAM continuation on p. 6).
+
+
+### In [[kim-2026-genai-synbio]] (pp. 5, 7)
+
+- A third source, in which CNNs appear in one specific role: the *fitness predictor* that steers a
+  generative model, not the generator itself.
+  - "Riley et al. integrated a convolutional neural network (CNN)-based activity predictor with a
+    generative adversarial network (GAN)-based generator to design bacterial regulatory RNA sequences,
+    including RBSs that achieved targeted experimental outputs" (p. 5).
+  - "Castillo-Hair et al. used massively parallel reporter assay (MPRA) datasets with a CNN-based activity
+    predictor in a GAN-based iterative framework to produce short fragments (25 or 50 nt) within 5′ UTRs
+    that enhanced translation of a gene-editing enzyme in human cells" (p. 5).
+  - [[coda]] builds "on CNN-based sequence-to-transcriptional efficiency prediction derived from MPRA
+    datasets" before applying evolutionary, probabilistic and gradient-based optimization (p. 7).
+- This is a different division of labour from the earlier sources, where CNNs are used directly as
+  predictors of a property; here they supply the objective that a [[generative-adversarial-network]] or an
+  optimizer maximizes (synthesis of the citations above).
+
+## Quantitative Data
+
+| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
+|---|---|---|---|---|---|---|
+| Accuracy of maturity assessment (avocado) | 88.8 | % | n/a (avocado) | in silico | three storage conditions | [[xiao-2025-ml-omics]] §3, p. 5 |
+| Shelf-life prediction error (avocado) | 0.92 | days | n/a (avocado) | in silico | as above | [[xiao-2025-ml-omics]] §3, p. 5 |
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#gastrodia-grading-model-description]]: contradiction (within one source); status open
+
+## Relationships
+
+- **is-a** [[artificial-neural-network]] architecture (deep learning)
+- **used-by** [[deepgh]]
+- **used-in-process** [[shelf-life]] prediction, food quality inspection
+- **contrasts-with** [[recurrent-neural-network]] (local spatial features vs. temporal dependencies)
+
+## Sources
+
+- [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §3, p. 5; §4.2, p. 8; §5.2, p. 11; Table 2, p. 9
+- [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3.2, pp. 5–6
+- [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 5, 7

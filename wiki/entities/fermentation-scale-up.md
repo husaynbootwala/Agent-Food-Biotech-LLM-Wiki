@@ -1,0 +1,146 @@
+---
+title: "Fermentation scale-up"
+type: entity
+category: process
+aliases: ["scale-up"]
+sources: [guo-2026-milk-proteins]
+approach: [Mechanistic modelling, ML-guided, Other]
+created: 2026-10-22
+updated: 2026-10-23
+---
+
+# Fermentation scale-up
+
+**Definition:** "Fermentation scale-up describes the progression from laboratory through pilot to
+industrial production" ([[guo-2026-milk-proteins]] §3.3, p. 9). The review treats it as one of the
+four obstacles of [[precision-fermentation]], because productivity and protein quality must be
+preserved as the vessel grows (§3, p. 5).
+
+## Profile
+
+| Field | Value |
+|---|---|
+| Steps or unit operations | laboratory, then pilot, then industrial production ([[guo-2026-milk-proteins]] §3.3, p. 9); Fig. 2D presents the stage as bioreactor control integrated with feeding strategies and closed-loop secretion feedback for process stabilization (Fig. 2, p. 6) |
+| Key parameters | temperature, pH, substrate gradients and dissolved oxygen, which stay heterogeneous at industrial scale (§3.3, p. 9); feeding rates, aeration and agitation speed are the handles adjusted by process sensors (§3.3, p. 10) |
+| Scale | the full progression `bench` to `pilot` to `industrial` is the subject of the section (§3.3, p. 9); the review states that validation beyond the hundred-litre scale is largely missing (§4.2, p. 13) and that reported titers are "largely achieved under optimized laboratory or pilot-scale conditions" (§7, p. 19) |
+| Approach combination | robustness first (membrane and transporter engineering of the chassis, §3.3, pp. 9-10), then dynamic regulation during the run by two routes: biosensor-based genetic feedback circuits, and physical process sensors driving feeding, aeration and agitation (§3.3, p. 10); §6.4 adds machine-learning process control and CFD-metabolic modelling of the vessel (§6.4, p. 19) |
+| Source wording | "While laboratory-stage chassis strains are cultivated under tightly controlled conditions, industrial-scale bioreactors exhibit persistent heterogeneities in temperature, pH, substrate gradients, and dissolved oxygen (DO), compelling microorganisms to continuously reprogram their metabolic pathways and triggering metabolic drift" (§3.3, p. 9) |
+| Classification rationale | `Mechanistic modelling` for the CFD-metabolic modelling of impeller configuration, `ML-guided` for machine-learning process control and interpretable soft sensors (both §6.4, p. 19), and `Other` for the biosensor-based genetic feedback circuits and physical process-sensor control of §3.3 (p. 10), which the `approach` vocabulary does not name (ingest inference on the vocabulary mapping) |
+
+## Key Details
+
+### What changes at industrial scale ([[guo-2026-milk-proteins]] §3.3, p. 9)
+
+- Industrial-scale bioreactors show persistent heterogeneity in temperature, pH, substrate gradients
+  and dissolved oxygen, forcing cells to continuously reprogram their metabolic pathways and
+  triggering metabolic drift.
+- The consequences can be severe: "Amyris's early farnesene scale-up demonstrated that
+  physicochemical complexity at large bioreactor scale caused widespread yeast cell death and
+  critically low product titers", which the review reads as underscoring "the indispensability of
+  dedicated scale-up studies to large-scale fermentation success" (§3.3, p. 9). The review names the
+  organism only as yeast.
+- In the large vessel cells face a further tension: irregular substrate gradients simultaneously
+  impose metabolic burden and suppress growth (§3.3, p. 10).
+
+### Robustness engineering of the chassis (§3.3, pp. 9-10)
+
+- "[S]ustaining high metabolic flux under fluctuating conditions represents the central challenge of
+  robustness engineering"; membrane and transporter engineering have emerged as the key strategies,
+  modulating lipid composition, membrane proteins and biophysical properties (§3.3, p. 9).
+- Remodelling the phospholipid composition of the yeast cell membrane by mutagenesis raised membrane
+  potential and improved membrane integrity, which "markedly enhanced halotolerance and enabled the
+  engineered strain to withstand NaCl concentrations of up to 1.2 M" (§3.3, pp. 9-10).
+- Engineering yeast to overexpress acetyl-CoA drove a marked increase in total fatty acid content and
+  conferred significantly improved biomass retention and cell viability under combined salt, acid and
+  heat stress (§3.3, p. 10).
+- More recent work manipulates membrane lipid composition and transmembrane transport together rather
+  than amplifying any single component, which has proven more effective for both productivity and
+  stress tolerance (§3.3, p. 10).
+
+### Dynamic regulation during the run (§3.3, p. 10)
+
+- **Biosensor-based genetic feedback.** In scaling up L-threonine fermentation, L-threonine itself was
+  used as the signalling molecule, coupling CRISPR interference with promoter and transporter
+  expression modules into self-regulating circuits for the rhtB and rhtC transporters; this yielded
+  substantial improvements in both GlcNAc and L-threonine titers (no figures given).
+- A complementary route deployed near-infrared and Raman spectroscopy for real-time online monitoring
+  of glucosamine-6-phosphate, holding substrate concentrations in the optimal range through
+  closed-loop [[fed-batch-fermentation]] feeding and boosting product yield
+  ([[near-infrared-spectroscopy]]).
+- **Physical process sensors** embedded in the [[bioreactor]] monitor temperature, pH and dissolved
+  oxygen in real time and dynamically adjust feeding rates, aeration and agitation speed.
+- The review states both strategies "carry direct and practical implications for precision
+  fermentation of dairy proteins".
+
+### How little has been done for milk proteins (§3.3, p. 10)
+
+> [!uncertain] Scale-up evidence for milk proteins is thin
+> "So far, scale-up has been reported for milk proteins in only a few cases, mainly the
+> bioreactor-scale β-lactoglobulin and lactoferrin processes described in Section 4, and dedicated
+> scale-up studies for these targets are still scarce" (§3.3, p. 10). See also
+> [[beta-lactoglobulin]], [[lactoferrin]] and [[titer]].
+
+- Conditions that work in the laboratory are hard to reproduce in an industrial reactor, where changes
+  in mixing and mass-transfer efficiency cause quality losses, and validation beyond the hundred-litre
+  scale is largely missing (§4.2, p. 13).
+- The review's own candid assessment repeats the point: reported titers are largely achieved under
+  optimized laboratory or pilot-scale conditions, and translation to industrial bioreactors with
+  their inherent gradients in substrate, oxygen and temperature "remains an underappreciated
+  challenge" (§7, p. 19).
+- Its forward priority is that biosensor-coupled model-predictive control be extended to monitor
+  protein quality alongside substrate dynamics during scale-up (§7, p. 19).
+
+### Computational entry points (§6.4, p. 19)
+
+- Interpretable soft sensors can estimate hard-to-measure states in industrial fed-batch fermentation
+  without extra sampling ([[machine-learning]]).
+- CFD-metabolic modelling has shown how impeller design relieves the oxygen and glucose gradients
+  that limit a 156 m3 tank.
+- Machine-learning process control has raised plasmid yield by 71% at 50 L and product titer by 68%
+  over two [[design-build-test-learn-cycle]]s; the text attaches no organism to either number, and the
+  two citations appear swapped against their reference titles (see the callout below).
+- The review's caveat: almost all of these results were obtained on biomass, metabolites or plasmid
+  DNA rather than secreted milk proteins, and depend on product-specific calibration data that such
+  processes have not yet generated, so "[t]hey are best read as a transferable methodology rather than
+  as demonstrated solutions" (§6.4, p. 19).
+
+## Quantitative Data
+
+Every value below is reported second-hand by this review from a cited primary study; the review states
+no further conditions, so `Conditions` is `not stated` except where the review gives one.
+
+| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
+|---|---|---|---|---|---|---|
+| NaCl tolerance of the membrane-engineered strain | up to 1.2 | M | yeast (species not stated) | not stated | phospholipid composition remodelled by mutagenesis; elevated membrane potential | [[guo-2026-milk-proteins]] §3.3, pp. 9-10 |
+| Scale above which validation is largely missing | hundred-litre | L (as printed, "hundred-liter") | not stated | industrial | not stated | [[guo-2026-milk-proteins]] §4.2, p. 13 |
+| Tank volume in the CFD-metabolic impeller study | 156 | m3 | not stated | industrial | oxygen and glucose gradients; hybrid impeller configurations | [[guo-2026-milk-proteins]] §6.4, p. 19 |
+| Increase in plasmid yield under machine-learning process control | 71 | % | not stated (the text names no organism; see the callout below) | not stated | at 50 L; no medium, feeding or baseline detail given | [[guo-2026-milk-proteins]] §6.4, p. 19 |
+| Vessel volume of that plasmid-yield result | 50 | L | not stated | not stated | not stated | [[guo-2026-milk-proteins]] §6.4, p. 19 |
+| Increase in product titer over two design-build-test-learn cycles | 68 | % | not stated (the text names no organism; see the callout below) | not stated | two DBTL cycles; vessel volume not stated | [[guo-2026-milk-proteins]] §6.4, p. 19 |
+
+> [!contradiction] Which study gave which number
+> The text credits the 71% plasmid-yield gain to Moreno-Paz et al. 2024 and the 68% DBTL titer gain to
+> Z. Xu et al. 2024 (§6.4, p. 19), but by their titles the references appear swapped: Xu et al. is the
+> plasmid-DNA study in *E. coli* fed-batch fermentation and Moreno-Paz et al. the p-coumaric-acid study
+> in yeast (reference list, pp. 22–23). Both numbers are kept as printed, with no organism attached to
+> either.
+> See [[contradictions#guo-plasmid-yield-cited-to-p-coumaric-study]].
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+
+- [[contradictions#guo-plasmid-yield-cited-to-p-coumaric-study]]: contradiction (within one source); status open
+
+## Relationships
+
+- **part-of** [[precision-fermentation]]
+- **uses** [[bioreactor]], [[fed-batch-fermentation]]
+- **uses** [[near-infrared-spectroscopy]], [[machine-learning]]
+- **improves** [[titer]]
+- **predecessor-of** [[downstream-processing]] (the next node of the workflow)
+
+## Sources
+
+- [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3, p. 5; Fig. 2, p. 6;
+  §3.3, pp. 9-10; §4.2, p. 13; §6.4, p. 19; §7, p. 19; reference list, pp. 22-23

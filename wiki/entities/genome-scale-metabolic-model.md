@@ -1,0 +1,68 @@
+---
+title: "Genome-scale metabolic model"
+type: entity
+category: computational-model
+aliases: ["GEM", "GEMs", "GEMS"]
+sources: [xiao-2025-ml-omics]
+model_class: [Constraint-based/Systems Biology, Hybrid]
+validation: Not stated
+code_or_weights_available: Not stated
+created: 2026-10-22
+updated: 2026-10-22
+---
+
+# Genome-scale metabolic model
+
+**Definition:** Not defined in the source; the review presents genome-scale metabolic models (written
+"GEMS" and "GEMs") as a mechanistic model that can be combined with reinforcement learning or used as
+constraints on a neural network ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 18).
+
+## Profile
+
+| Field | Value |
+|---|---|
+| Architecture | not described in the source; combined with reinforcement learning algorithms, and as constraints inside the Metabolic-Informed Neural Network (MINN) ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 18) |
+| Task | adaptive bioprocess optimisation (determining polysaccharide supplementation in kefir fermentation); biologically plausible predictions in systems biology and nutrigenomics ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 18) |
+| Inputs | not stated |
+| Outputs | not stated beyond "optimal polysaccharide supplementation strategies" (§2.2, p. 4) |
+| Training data | n/a (a mechanistic model; the data used by the hybrid systems are not stated) |
+| Performance | "notable improvements in the antioxidant activity and stability of probiotic consortia" in kefir, with no numbers (§2.2, p. 4) |
+| Validation details | not stated |
+| Code or weights | not stated |
+| Source wording | "the integration of genome-scale metabolic models (GEMS) with reinforcement learning algorithms represents a shift from descriptive modeling to adaptive bioprocess optimization" (§2.2, p. 4) |
+| Classification rationale | `Constraint-based/Systems Biology` for the model itself; `Hybrid` because both uses in the source couple it to learning (reinforcement learning; the neural network in MINN) (ingest inference) |
+
+## Key Details
+
+### In [[xiao-2025-ml-omics]]
+
+- **Kefir fermentation:** GEMs with reinforcement learning were "used to efficiently determine optimal
+  polysaccharide supplementation strategies in kefir fermentation, leading to notable improvements in the
+  antioxidant activity and stability of probiotic consortia" (§2.2, p. 4).
+
+> [!uncertain] The kefir claim's citation
+> The kefir sentence cites reference 47, whose title describes a different study (a synbiotic fermented
+> whey beverage and hypobaric hypoxia), which the same paragraph also cites as reference 47. The primary
+> source of the kefir claim cannot be identified from the review.
+> See [[contradictions#reference-47-cited-for-two-studies]].
+
+- **Interpretable hybrids:** "the Metabolic-Informed Neural Network (MINN), which combines data-driven
+  learning with constraints from GEMs, also offers a path toward more interpretable and biologically
+  plausible predictions in systems biology applications, including nutrigenomics" (§7.2, p. 18)
+  ([[explainable-ai]]).
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#reference-47-cited-for-two-studies]]: tension (within one source, uncertain); status open
+
+## Relationships
+
+- **used-in-process** kefir fermentation optimisation (with reinforcement learning)
+- **used-by** Metabolic-Informed Neural Network (with an [[artificial-neural-network]])
+- **contrasts-with** purely data-driven [[machine-learning]] models (mechanistic constraints vs. learned
+  patterns)
+
+## Sources
+
+- [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §2.2, p. 4; §7.2, p. 18

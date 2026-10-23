@@ -1,0 +1,118 @@
+---
+title: "Protein language model"
+type: entity
+category: computational-model
+aliases: ["PLM", "PLMs"]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, kim-2026-genai-synbio]
+model_class: [Deep Learning, GenAI]
+validation: both
+code_or_weights_available: Not stated
+created: 2026-10-16
+updated: 2026-10-23
+---
+
+# Protein language model
+
+**Definition:** A class of transformer-based models that learn implicit evolutionary constraints and
+physicochemical patterns from large sequence databases by self-supervised learning, without manual labelling
+([[wu-2026-food-enzymes]] §2.3.2, pp. 5–6).
+
+## Profile
+
+| Field | Value |
+|---|---|
+| Architecture | [[transformer]], built on multi-head self-attention, which [[wu-2026-food-enzymes]] calls "the core of this architecture" (§2.3.2, p. 6). [[kim-2026-genai-synbio]] distinguishes three pretraining architectures: bidirectional transformer encoders with masked language modelling, autoregressive GPT-style decoders, and discrete diffusion-based PLMs (pp. 3–4). [[steuer-2026-bitter-peptides]] describes [[zymctrl]]'s "internal transformer architecture, specifically its attention mechanism" (§Results and discussion, p. 2) |
+| Task | represent sequences as embeddings for downstream classification, regression and discovery, and supply generation and inverse folding in later sections ([[wu-2026-food-enzymes]] §2.3.2, p. 6; §3.3.3, p. 11); conditional generation of short taste-active peptides ([[steuer-2026-bitter-peptides]] §Methods, p. 5); sequence-based de novo protein design, zero-shot scoring and in silico directed evolution ([[kim-2026-genai-synbio]] pp. 3–4) |
+| Inputs | raw amino acid sequences, without manual labelling ([[wu-2026-food-enzymes]] §2.3.2, p. 6); "massive unlabeled datasets", and for [[esm]]-3 integrated sequence, structure and function representations ([[kim-2026-genai-synbio]] pp. 3–4); a dataset label as the generation condition ([[steuer-2026-bitter-peptides]] §Methods, p. 5) |
+| Outputs | high-dimensional embedding vectors encoding latent structural and functional information ([[wu-2026-food-enzymes]] §2.3.2, p. 6); generated amino acid sequences — "coherent, functional sequences" from autoregressive PLMs ([[kim-2026-genai-synbio]] p. 4) and 161 unique peptides from [[zymctrl]] ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2) |
+| Training data | "large-scale databases such as UniRef50" ([[wu-2026-food-enzymes]] §2.3.2, p. 6); "massive unlabeled datasets", not named ([[kim-2026-genai-synbio]] p. 3); BRENDA enzyme sequences for pre-training, then a curated bitter-peptide dataset for fine-tuning ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2) |
+| Performance | reported through applications, not for the class. [[wu-2026-food-enzymes]]: the ACE model reached 91% accuracy and an F1-score of 93% on acidophilic proteins (§2.3.2, p. 6). [[steuer-2026-bitter-peptides]]: the classifier-plus-sensory pipeline reached 80 % accuracy (§Results and discussion, pp. 2, 5). [[kim-2026-genai-synbio]] gives no number for any PLM (pp. 3–4) |
+| Validation details | both. [[wu-2026-food-enzymes]]: classifier metrics are computational, while [[maltogenic-amylase]] V296F/K418I ([[pro-prime]]) and [[esm-ezy]]-discovered asparaginases were tested experimentally (Table 1, p. 2; Table 2, p. 5). [[steuer-2026-bitter-peptides]]: generated peptides were synthesized and assessed by an expert human sensory panel (§Results and discussion, p. 2). [[kim-2026-genai-synbio]]: [[progen2]] fine-tuned on CRISPR operons generated Cas9-like effectors that "functioned effectively in human cells" (p. 8), while it also states that PLM "application to synthetic biological systems remains limited" (p. 4) |
+| Code or weights | not stated in any of the three sources |
+| Source wording | "the field has increasingly adopted PLMs based on transformer architecture … PLMs capture implicit evolutionary constraints and physicochemical patterns through self-supervised learning on large-scale databases such as UniRef50" ([[wu-2026-food-enzymes]] §2.3.2, p. 6). "Through pretraining on massive unlabeled datasets, PLMs capture physicochemical, structural, functional, and evolutionary information encoded in amino acid sequences" ([[kim-2026-genai-synbio]] p. 3). "ZymCTRL enables the generation of peptides that follow a learned probability distribution that reflects the desired properties present in a given dataset" ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2) |
+| Classification rationale | `Deep Learning` for the representation-learning role that dominates [[wu-2026-food-enzymes]] §2.3 (pp. 5–6), and `GenAI` because [[wu-2026-food-enzymes]] counts PLMs among the generative tools of de novo design (§1, p. 2; Fig. 1, p. 3), [[steuer-2026-bitter-peptides]] uses one to sample de novo sequences (§Methods, p. 5) and [[kim-2026-genai-synbio]] devotes its PLM section to generation (pp. 3–4) (ingest inference). `validation: both` because sensory, expression and human-cell results exist alongside purely computational classifier metrics (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
+
+## Key Details
+
+### In [[wu-2026-food-enzymes]] (§2.3.2, pp. 5–6)
+
+- The stated advantage over earlier models: multi-head attention identifies co-evolutionary signals between
+  residues that are close in 3D but distant in the primary sequence, which CNNs cannot capture
+  (§2.3.2, p. 6).
+- The review places PLMs at the end of a progression — manual feature engineering, then CNNs for local
+  motifs, then transformers for global context (§2.3.1–§2.3.2, pp. 5–6; Fig. 3, p. 5).
+- Named instances in the review: ESM-1b (via [[esm-ezy]]), Pro-PRIME (via [[pro-prime]]), ESM-IF for inverse
+  folding, the ACE model combining PLM embeddings with logistic regression, and SignalP 6.0 for signal
+  peptide design (§2.3.2, p. 6; §3.3.3, p. 11; §4.1, p. 12).
+- In Fig. 1 the caption names PLMs, with diffusion models, as the generative tools enabling custom backbone
+  generation and motif embedding (Fig. 1, p. 3).
+
+### In [[steuer-2026-bitter-peptides]] (§Results and discussion, p. 2; §Methods, p. 5)
+
+- A second, independent source for the class, and the first that uses a PLM **generatively** in this wiki:
+  [[zymctrl]], a conditional language model, generates sequences conditioned on a label rather than
+  embedding them for a downstream predictor (§Methods, p. 5).
+- It confirms the review's emphasis on attention: ZymCTRL's "internal transformer architecture,
+  specifically its attention mechanism, is highly effective at capturing sequence motifs, which are often
+  responsible for high potency" (§Results and discussion, p. 2). [[wu-2026-food-enzymes]] makes the same
+  architectural claim for representation learning (§2.3.2, p. 6 there), so the two sources agree on the
+  mechanism while applying it to different ends (synthesis of the citations above).
+- It extends the class beyond proteins and catalysis: the generated dataset "primarily includes peptides
+  of up to nine amino acids, with a pronounced enrichment of tripeptides", and the target property is
+  sensory — bitter taste (§Results and discussion, p. 4).
+- It shows the pre-training corpus need not match the task: a model pre-trained on BRENDA enzymes was
+  fine-tuned on bitter peptides by [[transfer-learning]], with the enzyme prior argued to favour stable,
+  naturally occurring sequences (§Results and discussion, p. 2).
+- Performance here is reported for the pipeline, not the language model alone: the generated peptides fall
+  inside the known bitter chemical space, and the classifier-plus-sensory pipeline reached 80 % accuracy
+  (§Results and discussion, pp. 2, 5; Fig. 2A, p. 3; Fig. 3, p. 5).
+
+
+### In [[kim-2026-genai-synbio]] (pp. 3–4)
+
+- A third source, and the most detailed on how PLMs are pre-trained: "Through pretraining on massive
+  unlabeled datasets, PLMs capture physicochemical, structural, functional, and evolutionary information
+  encoded in amino acid sequences" (p. 3).
+- It separates the two pretraining strategies explicitly — bidirectional encoders with masked language
+  modelling ("Representative examples include Meta's Evolutionary Scale Modeling (ESM) series, with ESM-3
+  supporting generative modeling through integrated sequence, structure, and function representations")
+  and autoregressive models, "such as those based on generative pre-trained transformer (GPT)
+  architectures", which "sequentially predict amino acids to produce coherent, functional sequences,
+  exemplified by the ProGen family" (pp. 3–4). See [[esm]], [[progen2]],
+  [[generative-pre-trained-transformer]].
+- A third route is added: "Discrete diffusion-based PLMs such as EvoDiff and DPLM extend generative
+  capabilities beyond autoregressive approaches" (p. 4). Both are named only here and have no page.
+- On how PLMs are adapted, it lists the same mechanism this wiki already records plus several targets:
+  "transfer learning approaches that couple PLM-derived embeddings with specialized modules, perturb
+  targeted representations, or fine-tune models for specific biological contexts, including
+  post-translational modifications, fusion oncoproteins, DNA-binding proteins, antimicrobial peptides, and
+  therapeutic peptide binders" (p. 4). See [[transfer-learning]].
+- It supplies the clearest validated case of a fine-tuned PLM in this wiki: [[progen2]] fine-tuned on
+  CRISPR operons generated Cas9-like effectors that "functioned effectively in human cells", the best
+  being [[opencrispr-1]] (p. 8).
+- Its caveat is one the earlier sources do not make: "Although their application to synthetic biological
+  systems remains limited, PLMs are becoming increasingly important for biologically grounded and
+  functionally integrated protein design" (p. 4).
+
+## Quantitative Data
+
+| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
+|---|---|---|---|---|---|---|
+| Accuracy of the ACE model (PLM + logistic regression) | 91 | % | n/a (computational) | in silico | classification of acidophilic proteins | [[wu-2026-food-enzymes]] §2.3.2, p. 6 |
+| F1-score of the ACE model | 93 | % | n/a (computational) | in silico | classification of acidophilic proteins | [[wu-2026-food-enzymes]] §2.3.2, p. 6 |
+
+## Relationships
+
+- **trained-on** large sequence databases (UniRef50)
+- **used-by** [[esm-ezy]], [[pro-prime]], [[zymctrl]]
+- **uses** [[transfer-learning]] to reach small, task-specific datasets
+- **extends** classical machine learning — contrasts-with [[deepgh]] (CNN, local motifs only)
+- **part-of** [[de-novo-protein-design]] and [[inverse-folding]] pipelines
+
+## Sources
+
+- [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §1, p. 2; §2.3.1–§2.3.2, pp. 5–6;
+  §3.3.3, p. 11; §4.1, p. 12; Table 1, p. 2; Table 2, p. 5; Fig. 1, p. 3; Fig. 3, p. 5
+- [[steuer-2026-bitter-peptides]] (`de novo bitter peptides.pdf`): §Results and discussion, pp. 2, 4, 5;
+  §Methods, p. 5; Figs. 2–3, pp. 3, 5
+- [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 3–4

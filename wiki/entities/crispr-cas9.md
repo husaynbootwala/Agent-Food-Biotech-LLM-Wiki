@@ -1,0 +1,99 @@
+---
+title: "CRISPR-Cas9"
+type: entity
+category: engineering-method
+aliases: ["CRISPR", "CRISPR/Cas9", "Cas9"]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins]
+created: 2026-10-22
+updated: 2026-10-23
+---
+
+# CRISPR-Cas9
+
+**Definition:** A gene-editing system, treated by the article as one of the "gene-editing modules" of
+synthetic biology whose AI-guided development spans "activity prediction, optimization of guide RNA
+(gRNA) and CRISPR systems, and, more recently, de novo generation of gRNAs and CRISPR systems"
+([[kim-2026-genai-synbio]] p. 8). Fig. 4A draws it as a grey effector blob labelled "Cas" holding a
+yellow strand labelled "gRNA" base-paired within a DNA duplex, with two solid triangles marking the
+cut sites on the two strands (Fig. 4A, p. 8; image).
+
+## Key Details
+
+### In [[kim-2026-genai-synbio]] (pp. 3–4, 8)
+
+The article does not describe the mechanism of CRISPR-Cas9; it appears only as a target or product of
+generative design, in four places.
+
+- **As a binder target.** An automated one-shot protein binder design framework yielded, among its
+  examples, "a CRISPR-Cas9 binder that modulates gene-editing efficiency", with the framework's
+  designs "validated in vitro and in vivo" (p. 3). The direction and size of the modulation are not
+  stated. See [[protein-binder]].
+- **As a protein to be optimized.** "EVOLVEpro demonstrated functional optimization across diverse
+  protein classes, including miniature CRISPR nucleases, antibodies, and RNA polymerases validated in
+  human cells and mice" (p. 4); within that framework, "active learning … identifies experiments
+  expected to yield maximal information gain and enables the generation of highly active mutants with
+  minimal evolutionary cycles" (p. 4). See [[evolvepro]], [[protein-language-model]]. The number of
+  cycles and the activity gains are not stated.
+- **As a system whose guide RNA is designed.** "A diffusion-based RFM enabled the de novo design of
+  structurally constrained single gRNAs with improved performance across CRISPR-Cas9, base editing,
+  and prime editing systems, validated in human cells" (p. 8). The improvement is not quantified, and
+  guide RNA, base editing and prime editing are mentioned without pages here. See
+  [[rna-foundation-model]], [[diffusion-model]].
+- **As a system generated de novo.** "Extending this direction, de novo CRISPR system design has been
+  achieved using a PLM", by fine-tuning [[progen2]] on CRISPR operons mined from assembled genomes and
+  metagenomes to generate Cas9-like effectors that "functioned effectively in human cells"; the best
+  of them is [[opencrispr-1]] (p. 8).
+- **Where this leaves circuit design.** Gene-editing modules are one of the two module classes the
+  article says generative AI has reached, the other being sensors; "circuit-level design remains
+  largely unexplored" (p. 7).
+- The article gives no editing efficiencies, off-target rates, nuclease sizes or target loci anywhere,
+  so this page carries no `## Quantitative Data` table `(ingest observation)`.
+
+
+### In [[guo-2026-milk-proteins]] (§3.1, pp. 6–8)
+
+- A second source, which reports the system as routine chassis-engineering infrastructure for food
+  production hosts rather than as a design target:
+  - in [[trichoderma-reesei]], knocking out *agsA*, *agsB*, *sph3* and *uge3* promotes mycelial
+    dispersion and so lowers broth viscosity (§3.1, p. 6);
+  - in [[komagataella-phaffii]] it "has brought a revolutionary breakthrough compared to traditional
+    homologous recombination editing", with efficient seamless knockout and multigene integration after
+    optimizing Cas9 expression, promoter choice and ribozyme design (§3.1, pp. 6–7);
+  - in [[saccharomyces-cerevisiae]] it is "the most widely used genome editing tool" for overexpression,
+    knockout, pathway integration and single-step integration of long synthetic pathways (§3.1, p. 7);
+  - in [[bacillus-subtilis]] it allows multisite integration or gene-dose amplification at single loci
+    (§3.1, p. 8).
+
+> [!contradiction] Host of the mycelial-dispersion knockout study
+> The *agsA*, *agsB*, *sph3* and *uge3* knockouts are placed in [[trichoderma-reesei]] by the text
+> (§3.1, p. 6), while the cited reference (Zhou et al. 2025, reference list, p. 24) is titled
+> "Engineering Dispersed Mycelium Morphology in *Aspergillus niger* … via CRISPR/Cas9-Mediated Genome
+> Editing". The editing method is the same either way; only the host organism is in doubt.
+> See [[contradictions#guo-crispr-knockouts-cited-to-aspergillus-niger]].
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+
+- [[contradictions#guo-crispr-knockouts-cited-to-aspergillus-niger]]: contradiction (within one source); status open
+
+## Relationships
+
+- **part-of** the gene-editing modules of [[synthetic-gene-circuit]] design (pp. 7–8)
+- **used-by** [[evolvepro]], which optimized miniature CRISPR nucleases (p. 4), and [[progen2]], which
+  generated Cas9-like effectors (p. 8)
+- **used-by** [[protein-binder]] design as a target: a designed binder "modulates gene-editing
+  efficiency" (p. 3)
+- **contrasts-with** [[opencrispr-1]], the AI-generated effector reported to exceed native
+  *Streptococcus pyogenes* Cas9 in activity and specificity (p. 8)
+- **uses** guide RNAs, designed de novo by a diffusion-based RNA foundation model (p. 8); guide RNA
+  has no page here
+- **used-in-process** gene editing in human cells; also validated in mice via [[evolvepro]]
+  (pp. 4, 8)
+- **validated-by** experiments in human cells and mice, none of them quantified in this source
+  (pp. 4, 8)
+
+## Sources
+
+- [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 3–4; pp. 7–8; Fig. 4A, p. 8
+- [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1, pp. 6–8; reference list, p. 24

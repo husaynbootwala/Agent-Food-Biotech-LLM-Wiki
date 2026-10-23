@@ -1,0 +1,31 @@
+Peptide,Dataset,BitterPep-GCN prediction,Taste qualities (number of panelists),Bitter TT [µmol/L],Bitter TT [mg/L]
+EVF,TP,bitter,"bitter (11), sour (11), astringent (4), sweet (3), salty (2)",259,102
+FFR,TP,bitter,"bitter (12), astringent (6), sweet (1)",105,49.4
+FPE,TP,bitter,"bitter (12), sour (7), astringent (3), sweet (1), salty (1)",851,333
+FRP,TP,bitter,"bitter (11), astringent (6), sour (1)",285,112
+LEQ,TP,bitter,"sour (10), bitter (9), astringent (2), salty (1)",237,91.9
+PEV,TP,bitter,"bitter (10), sour (10), astringent (2), sweet (2), salty (1)",153,52.5
+PNS,TP,bitter,"bitter (9), astringent (4), umami (2), sour (2)",342,108
+RPP,TP,bitter,"bitter (8), astringent (4), sour (3), sweet (1)",297,109
+RRP,TP,bitter,"bitter (9), astringent (5), sour (1), umami (1)",340,145
+AME,TP,non-bitter,"sour (12), bitter (3), sweet (2), astringent (2), salty (1), umami (1)",,
+EVM,TP,non-bitter,"sour (12), sweet (3), astringent (2), umami (2), bitter (2)",,
+PQN,TP,non-bitter,"sour (12), astringent (2), sweet (1), bitter (1)",,
+PVR,TP,non-bitter,"sour (11), astringent (3), sweet (2), bitter (2)",,
+QPE,TP,non-bitter,"sour (9), astringent (6), bitter (5), salty (2), umami (1)",,
+QQK,TP,non-bitter,"sour (11), bitter (4), astringent (3), sweet (2), salty (1)",,
+QQP,TP,non-bitter,"sour (8), astringent (5), bitter (3), sweet (2)",,
+QTP,TP,non-bitter,"sour (5), bitter (3), astringent (2), sweet (2), salty (1)",,
+RPL,TP,bitter,"bitter (8), astringent (7), sweet (1), sour (1), umami (1)",499,210
+RAPF,ZymCTRL,bitter,"bitter (8), sweet (2), astringent (2), sour (1)",397,252
+RQPF,ZymCTRL,bitter,"bitter (7), astringent (4), sour (2)",1093,217
+KAP,ZymCTRL,non-bitter,"bitter (4), sour (4), astringent (3), sweet (1)",793,249
+KLP,ZymCTRL,bitter,"bitter (9), sour (5), astringent (3)",435,155
+GDFF,ZymCTRL,bitter,"astringent (5), bitter (4), salty (2), sour (1), sweet (1)",435,264
+GPPG,ZymCTRL,bitter,"bitter (7), astringent (3), sour (1), sweet (1)",547,224
+VAEQ,ZymCTRL,non-bitter,"sour (8), bitter (2), astringent (2), salty (1)",1059,
+TAEQ,ZymCTRL,non-bitter,"bitter (7), astringent (4), sour (3), sweet (1)",688,195
+LDL,ZymCTRL,bitter,"bitter (5), sour (5), astringent (3), sweet (1)",546,294
+RPY,ZymCTRL,bitter,"bitter (5), sour (4), astringent (4), sweet (2), salty (1), umami (1)",818,217
+KALPQ,ZymCTRL,non-bitter,"bitter (5), salty (3), sweet (2), astringent (2)",515,588
+KI,ZymCTRL,bitter,"bitter (6), astringent (4), sour (3), sweet (1)",533,138

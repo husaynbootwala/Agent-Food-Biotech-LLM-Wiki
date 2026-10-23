@@ -1,0 +1,6 @@
+problem,symptoms,remedies,references
+small sample size,"overfitting, high variance",data augmentation; transfer learning; ensemble methods,213−215
+class imbalance,bias toward majority class,oversampling the minority class; undersampling the majority class; cost-sensitive learning,"216,217"
+batch/instrument effects,batch clustering in PCA plots,batch correction algorithms; standardization and normalization,"218,219"
+noisy/missing data,"unreliable features, model instability",data interpolation,220
+recall bias,discrepancy with objective measures,use objective preexisting records; reduce the time interval between the event under study and its assessment,221

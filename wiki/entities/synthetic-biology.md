@@ -1,0 +1,66 @@
+---
+title: "Synthetic biology"
+type: entity
+category: concept
+aliases: ["synbio"]
+sources: [kim-2026-genai-synbio]
+created: 2026-10-22
+updated: 2026-10-22
+---
+
+# Synthetic biology
+
+**Definition:** The field founded "on the bold proposition that biological systems could be deciphered,
+reprogrammed, and designed using mathematical and engineering principles", aiming "to achieve predictable,
+programmable control over living systems by designing and engineering biological components and functions"
+([[kim-2026-genai-synbio]] §Summary and §Introduction, p. 1).
+
+## Key Details
+
+### In [[kim-2026-genai-synbio]] (pp. 1–10)
+
+- Its founding phase is dated by two circuits: the genetic toggle switch and the repressilator, which
+  "defined this foundational phase and demonstrated the feasibility of engineering cellular behavior with
+  controllable genetic components" (p. 1). Both are named only in passing here and have no page.
+- Timeline as the article gives it: "Over the past 25 years, the field has advanced from foundational
+  molecular tools to increasingly complex systems-level architectures", and it now "enters its second
+  quarter-century as a formalized discipline" (§Summary and §Introduction, p. 1).
+- Its material: [[synthetic-gene-circuit]]s built from modular parts — proteins, RNA elements and DNA
+  elements — assembled into modules such as "sensors, processors, and actuators" that "execute logical,
+  dynamic, and feedback-controlled functions" (p. 7).
+- The infrastructure the article credits for progress: repositories such as Addgene and associated
+  parameter and model databases, which "enabled interoperable data storage and exchange, forming the basis
+  for modular and reproducible biological circuit engineering" (p. 7), and the automation platforms
+  [[cello]], GenoCAD and iBioSim (p. 7).
+- The article's central argument about the relationship with [[generative-ai]] is two-directional:
+  generative AI expands the design space, while synthetic biology supplies what generative AI lacks —
+  "synthetic biology now provides molecular tools and design principles to build large-scale programmable
+  libraries and systematically characterize their function, expanding the functionally annotated space
+  beyond naturally evolved biomolecular elements" (p. 10), and it "can lead in developing scalable and
+  programmable validation frameworks" (p. 10). It calls this "a bidirectional opportunity".
+- Where the field stands, in its own words: progress "remains at the part or module level", and
+  "most circuit-level advances have focused on transcriptional circuits validated in bacterial and yeast
+  systems, while expansion into mammalian synthetic biology and post-transcriptional networks represents
+  the next frontier" (p. 9).
+- Scope note for this wiki: the article contains no food, fermentation or food-safety material, and
+  explicitly excludes metabolic engineering and pathway design, which are the parts of synthetic biology
+  closest to food production (§Introduction, p. 1) `(ingest observation)`.
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+
+- [[contradictions#scope-of-generative-design-parts-versus-pathways]]: tension; status open
+
+## Relationships
+
+- **uses** [[generative-ai]], [[machine-learning]], [[design-build-test-learn-cycle]]
+- **part-of** the design of [[synthetic-gene-circuit]]s and [[synthetic-genome]]s
+- **produces** [[cis-regulatory-element]]s, [[protein-binder]]s, [[rna-toehold-switch]]es and other
+  designed parts
+- **validated-by** [[massively-parallel-reporter-assay]] and other high-throughput functional assays
+- **contrasts-with** metabolic engineering and pathway design, which this source excludes from its scope
+
+## Sources
+
+- [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): §Summary and §Introduction, p. 1; pp. 7, 9, 10

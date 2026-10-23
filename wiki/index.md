@@ -1,0 +1,316 @@
+---
+title: "Wiki Index"
+type: meta
+aliases: ["catalog"]
+sources: []
+created: 2026-10-16
+updated: 2026-10-23
+---
+
+# Wiki Index
+
+A catalog of every page in the wiki. The schema is in `CLAUDE.md` and `.claude/skills/wiki-*`.
+Extraction folders (`extracted/`) are not pages and are not listed; each source page links its own.
+
+## Meta
+- [[log]]: Append-only record of operations.
+- [[contradictions]]: Register of contradictions, tensions and open questions between sources.
+
+## Sources
+- [[xiao-2025-ml-omics]]: *Recent Advances in Integrating Machine Learning with Omics Approaches in Food
+  Science and Nutrition Research* (2025). Review of classical and deep ML on omics data for food composition,
+  quality, safety, flavour and personalised nutrition, with a guide to data-quality and interpretability problems.
+- [[wu-2026-food-enzymes]]: *From evolution to rational design: AI-driven engineering of safe and highly
+  efficient food enzymes* (2026). Review joining sequence-based, structure-based and de novo computational
+  design of food enzymes with safety and regulatory assessment.
+- [[steuer-2026-bitter-peptides]]: *De novo design and experimental characterization of bitter peptides*
+  (2026). A language model generates peptides, a graph network classifies them bitter or not, and a human
+  panel tests 31 of them; 25 were classified correctly.
+- [[kim-2026-genai-synbio]]: *Generative AI for synthetic biology: Designing biological parts, circuits,
+  and genomes* (2026). Perspective on generative design level by level — proteins, RNA and DNA elements,
+  circuits, genomes — arguing that data, biological context and experimental validation, not model
+  architecture, are the binding constraints. The methods source behind this wiki's food-facing papers;
+  it contains no food content itself.
+- [[guo-2026-milk-proteins]]: *Toward Rational Design of Precision-Fermented Milk Proteins: Integrating
+  Cross-Species Selection, Post-Translational Modification, and AI Optimization* (2026). Review of
+  precision fermentation for caseins, α-lactalbumin, β-lactoglobulin and lactoferrin: which species'
+  sequence to choose, which post-translational modifications a microbial host cannot supply, and where
+  AI actually helps. Argues that titer is no longer the limiting step — fidelity, downstream processing
+  and scale-up are.
+
+## Entities
+
+### Enzymes
+
+- [[alpha-galactosidase]]: Degrades soybean oligosaccharides; mutants screened from an AlphaFold model plus MD.
+- [[amidase]]: Loop-flexibility case: the I97L/G195A variant gained 6.2-fold catalytic activity.
+- [[asparaginase]]: Discovery target of the ESM-1b pipeline ESM-Ezy; also a docking and MD application.
+- [[beta-glucosidase]]: Bgl3A, redesigned for substrate affinity; catalytic efficiency up 1.4-2.3-fold.
+- [[cellobiose-2-epimerase]]: Flexible loop exchange widened the active-site entrance (variants RmC and StC).
+- [[cellulase]]: Target of ML discovery (MCIC) and of optimal pH and temperature prediction.
+- [[deoxynivalenol-degrading-enzyme]]: Ancestral Anc216 and its mutant Anc216_M5, 16.3 degrees C gain in T50.
+- [[formate-dehydrogenase]]: Steric-hindrance case: P68G eased substrate entry for 11% more activity.
+- [[glutamic-acid-decarboxylase]]: CpHMD found its salt-bridge switch; the designed mutant gained 43.5-fold efficiency.
+- [[glutaminase]]: Consensus design plus stability prediction gave mPG-5M, 55.1-fold half-life at 60 degrees C.
+- [[glycoside-hydrolase]]: Classified by the CNN DeepGH, whose motif attributions then guided mutant design.
+- [[glycosyltransferase]]: Ancestral UGTAn85 for green biocatalysis; GT1 enzymes as ML discovery targets.
+- [[lipase]]: Deep-learning annotation target, disulfide-engineering case, and MD test case.
+- [[malate-dehydrogenase]]: ProteinGAN's demonstration enzyme: 24% of generated variants were active.
+- [[maltogenic-amylase]]: Pro-PRIME variant V296F/K418I; anti-staling at a lower dose than wild type.
+- [[mannanase]]: From A. niger CBS513.8; virtual saturation mutagenesis gave mut5, 70% more thermostable.
+- [[nattokinase]]: Two disulfide variants gained both half-life and specific activity.
+- [[pectin-lyase]]: S514D/S538E for acidic juice; 8.39-fold orange juice transmittance.
+- [[phytase]]: LpPH from L. plantarum; disulfide engineering raised the optimum by 15 degrees C.
+- [[protease]]: Structure-guided variant M84 for high-acid fruit systems; 85 to 92 degrees C.
+- [[pullulanase]]: G692M from three stability predictors; Tm up 3.8 degrees C, half-life 2.1-fold.
+- [[transglutaminase]]: TGm1 from S. mobaraensis; the E28T variant gained 23.7% activity.
+- [[xylanase]]: Ancestral TmxN3 (half-life 55 to 330 min at 100 degrees C) and disulfide-engineered rMxylcd.
+- [[zearalenone-degrading-enzyme]]: ZD7, mined by the graph network CACLENS; over 80% ZEN degraded in wheat flour.
+
+### Organisms & strains
+
+- [[aspergillus-niger]]: Filamentous fungus: donor of the engineered mannanase (strain CBS513.8) and a 1.02 g/L human-lactoferrin expression platform.
+- [[bacillus-subtilis]]: Bacterial production host for food enzymes and milk proteins; secretion and glycosylation constraints, a genome-reduced strain.
+- [[corynebacterium-glutamicum]]: Food-grade, endotoxin-free secretory host; has made β-lactoglobulin, but at low titer.
+- [[escherichia-coli]]: Bacterial production host for enzymes, designed DNA parts and milk proteins (αs1-casein up to 1.45 g/L); codon usage constrains inverse folding.
+- [[komagataella-phaffii]]: Yeast production host (Pichia pastoris in one source); the review's highest lactoferrin and α-lactalbumin titres.
+- [[lacticaseibacillus-paracasei]]: Cheese-fermentation strain SMN-LBK; integrated metabolomics and transcriptomics of its flavour metabolism.
+- [[lactobacillus-plantarum]]: Source of the phytase gene LpPH.
+- [[listeria-monocytogenes]]: Foodborne pathogen; transcriptomics under lactic acid stress found plasmid genes upregulated.
+- [[nicotiana-benthamiana]]: Plant host used as a green bioreactor; lactoferrin at 40 µg/g with antibacterial activity confirmed.
+- [[nicotiana-tabacum]]: Tobacco chloroplast expression of α-lactalbumin, including from freeze-dried chloroplasts.
+- [[saccharomyces-cerevisiae]]: Yeast host for milk proteins and for testing DL-designed promoters; the baker's-yeast fed-batch example is linked here as background.
+- [[streptomyces-mobaraensis]]: Source of the glutamine transaminase TGm1.
+- [[trichoderma-reesei]]: GRAS filamentous fungus with direct secretion; a leading high-titer chassis for β-lactoglobulin and lactoferrin.
+- [[yarrowia-lipolytica]]: Yeast host of the 447-variant XPR2-presignal library whose ML-decoded signal peptides raised extracellular NanoLuc activity up to 2.91-fold.
+
+### Genes & proteins
+
+- [[alpha-lactalbumin]]: Small calcium-binding whey protein; with β-lactoglobulin, the most tractable precision-fermentation target.
+- [[alpha-s1-casein]]: The calcium-sensitive casein scaffold; human and bovine forms differ in length, cysteines and phosphorylation.
+- [[aptamer]]: Short structured RNA that binds a ligand; an early target of generative RNA design.
+- [[beta-casein]]: The most abundant casein; cheap to extract, so a weak fermentation target, yet the best-compared recombinant casein.
+- [[beta-lactoglobulin]]: Lipocalin β-barrel of ruminant whey, absent from human milk; a major dairy allergen and an easy expression target.
+- [[casein]]: The micellar scaffold protein family; low folding burden, but function depends on multisite phosphorylation.
+- [[cis-regulatory-element]]: Promoters, enhancers, silencers and insulators; the DNA design target class.
+- [[enhancer]]: Distal regulatory element acting over up to 100 kb; designed cell-type-specifically by CODA.
+- [[lactoferrin]]: Iron-binding glycoprotein needing 17–19 disulfide bonds and N-glycosylation; the hardest target and the best business case.
+- [[messenger-rna]]: Coding RNA with 5' UTR, CDS and 3' UTR; designed end to end by GEMORNA.
+- [[opencrispr-1]]: The best-performing Cas9-like effector generated by a fine-tuned protein language model.
+- [[promoter]]: Core regulatory element for transcription; the most-designed DNA part in the literature surveyed here.
+- [[ribosome-binding-site]]: Bacterial translation-initiation element designed by CNN-guided GANs.
+- [[ribozyme]]: Catalytic RNA; de novo designs have shown validated catalytic and aminoacylation activity.
+- [[rna-toehold-switch]]: RNA sensor that exposes a ribosome binding site on target hybridization; designed de novo by a WGAN.
+- [[signal-peptide]]: The sequence that decides secretion; screened from libraries and now designed generatively.
+- [[tas2r]]: The bitter taste receptor family whose constrained pockets motivate the short-motif hypothesis.
+- [[untranslated-region]]: Untranslated mRNA flank; 5' UTR design is one of the few well-characterized generative RNA contexts.
+
+### Compounds & metabolites
+
+- [[deoxynivalenol]]: Mycotoxin degraded by ancestral-reconstructed enzymes.
+- [[short-chain-fatty-acid]]: Acetic, propionic and butyric acids from microbial fibre fermentation; low in diabetes.
+- [[zearalenone]]: Mycotoxin degraded by ZD7, with its metabolite alpha-ZOL.
+
+### Substrates & ingredients
+
+- [[dietary-fiber]]: The main dietary lever on the gut microbiota; effects depend on the individual's microbes.
+- [[whey-protein]]: The whey fraction as an ingredient: α-lactalbumin and β-lactoglobulin, hard to separate from each other.
+
+### Food products
+
+- [[beer]]: Subject of a 250-beer flavour model; reformulated beers scored 12.7% higher in blind tests.
+- [[milk]]: The review's most worked example of ML for spoilage, adulteration, grading and composition.
+- [[olive-oil]]: Standard authentication case: SVM for adulteration, NMR with PCA and RF for varieties.
+- [[wine]]: Aroma (ANN), origin (GC-MS with PCA) and sensory-score (XGBoost) prediction.
+
+### Processes
+
+- [[cell-free-protein-synthesis]]: Lysate-based coupled transcription–translation for rapid prototyping, AI-guided DBTL yield gains, and validation of designed parts.
+- [[downstream-processing]]: Recovery from a crowded broth; 45%–92% of production cost, and mostly documented only in patents.
+- [[fed-batch-fermentation]]: Fermentation with substrate feeding; ML- and Bayesian-optimised feeding; one Table 1 milk-protein row (12 L) names the mode.
+- [[fermentation-scale-up]]: Laboratory to industrial, where gradients in oxygen, substrate, pH and temperature drive metabolic drift.
+- [[ion-exchange-chromatography]]: Charge-based capture; high purity for lactoferrin, poor recovery for the rest.
+- [[isoelectric-precipitation]]: Cheap casein-selective recovery near pH 4.5, trading purity for cost.
+- [[precision-fermentation]]: Expressing a milk protein in a microbial or fungal host to get a molecularly identical product.
+- [[ultrafiltration]]: Size-based separation that mannan defeats, used to fractionate the two whey proteins.
+
+### Analytical methods
+
+- [[16s-rrna-gene-sequencing]]: Marker-gene profiling of gut microbes; sparse, limited taxonomic resolution.
+- [[duo-trio-test]]: Discrimination test against a reference; the procedure behind every taste threshold.
+- [[electronic-nose]]: Odour sensor array; with PCA and HCA it separated pig breeds; fused with e-tongue for flavour.
+- [[gc-ms]]: Volatile profiling feeding ML for wine aroma and rice origin; instrument biases noted.
+- [[genomics]]: Host genotype, raw-material authentication and microbial tracking in the omics stack.
+- [[lc-ms]]: Metabolomics platform; matrix effects in LC-MS/MS can teach models spurious associations.
+- [[mass-spectrometry]]: LRMS for targeted profiling vs. HRMS fingerprinting about 1,000 volatiles at once.
+- [[massively-parallel-reporter-assay]]: High-throughput reporter assay; the data source behind AI-designed 5' UTRs and enhancers.
+- [[metabolomics]]: The most used omics layer in the review, on LC-MS, GC-MS, HRMS and NMR platforms.
+- [[metagenomics]]: Whole-community sequencing of the gut microbiota; shows potential, not activity.
+- [[near-infrared-spectroscopy]]: Rapid, nondestructive component analysis; with SVM, R2 0.996 for pork fat.
+- [[nmr-spectroscopy]]: NMR metabolomics for olive-oil varieties and apple nutritional quality.
+- [[proteomics]]: Microbial protein expression under different diets; MS-based nutrient profiling.
+- [[sensory-panel]]: Twelve trained assessors; the ground truth the bitter-peptide pipeline is judged against.
+- [[transcriptomics]]: Gene expression under diet or stress; revealed plasmid genes in acid-stressed Listeria.
+
+### Metrics
+
+- [[area-under-the-curve]]: AUC; the review's two AUC values are both 0.91, possibly one result reported twice.
+- [[catalytic-efficiency]]: kcat/Km and related activity measures; gains from 11% to 43.5-fold.
+- [[coefficient-of-determination]]: R2 for regression models; values from 0.5 (wine) to 0.996 (pork fat), not comparable.
+- [[half-life]]: The review's most-reported stability measure, always with a temperature.
+- [[isoelectric-point]]: A fidelity readout: recombinant caseins and whey proteins shift pI relative to native.
+- [[logp]]: Computed octanol–water partition coefficient; central for bitter peptides, yet it fails to separate tripeptides.
+- [[melting-temperature]]: Tm and a thermal denaturation limit as thermostability measures; the undefined T50^10 is kept apart.
+- [[molecular-weight]]: Size axis of peptide chemical space; also the link between the two threshold units.
+- [[optimal-temperature]]: Activity optimum; both a design target and an ML prediction target.
+- [[postprandial-glucose-response]]: PPGR; identical meals vary up to 3-fold between people; gradient boosting predicts it.
+- [[shelf-life]]: Predicted by neural networks; avocado CNN error 0.92 days.
+- [[taste-recognition-threshold]]: Panel geometric mean; lower means more potent. WWW is the lowest at 4.13 micromol/L.
+- [[titer]]: Grams per litre — and the review's warning that it is an unreliable proxy for a market-ready product.
+
+### Regulatory & safety
+
+- [[allergenicity-assessment]]: 80-residue sliding window above 35% identity, plus structure-based predictors.
+- [[eu-novel-food-regulation]]: The EU route for precision-fermented ingredients, under which none has yet been authorized.
+- [[gras]]: The US 'Generally Recognized As Safe' standard food enzymes must meet.
+- [[production-strain-safety]]: Whole-genome sequencing against resistance genes and toxic gene clusters.
+- [[substantial-equivalence]]: The similarity-based principle the review says fails for AI-designed enzymes.
+- [[toxicity-assessment]]: Toxin-database homology screening plus the 90-day rodent oral toxicity study.
+
+### Organizations
+
+- [[efsa]]: European authority behind the production-strain guidelines; admits allergenicity prediction limits.
+- [[fda]]: US regulator behind GRAS; no protein-specific allergenicity guidance.
+
+### Concepts
+
+- [[biological-foundation-model]]: Self-supervised model pre-trained on biological corpora, supplying priors for generative design.
+- [[bitter-peptide]]: Peptides from protein breakdown that taste bitter; the off-flavour problem of hydrolysates.
+- [[casein-micelle]]: Phosphorylation-driven calcium phosphate assembly that recombinant caseins cannot organize unaided.
+- [[deep-learning]]: Multilayer-neural-network branch of machine learning; automated feature extraction and its food, enzyme and synbio applications across four sources.
+- [[design-build-test-learn-cycle]]: Synthetic biology's iterative framework, said to be reordering into learn-design-build-test.
+- [[explainable-ai]]: XAI: SHAP, LIME, attention and hybrid models against black-box predictions.
+- [[flavor-prediction]]: ML from composition to perceived taste and aroma; two bitter-peptide classifiers compared.
+- [[food-authentication]]: Origin and adulteration checks; the most frequent foodomics use of ML.
+- [[food-matrix-effects]]: Viscosity, inhibitors and heterogeneity that degrade performance outside buffer.
+- [[foodomics]]: Omics applied to the food production system; defined 2009.
+- [[generative-ai]]: Models that create new designs rather than only predict; the subject of the 2026 Cell Systems perspective.
+- [[genomic-foundation-model]]: Genomic language model for long-range, single-nucleotide-resolution sequence modelling.
+- [[glycosylation]]: Lactoferrin's shielding, protease resistance and immune signalling; where yeast hosts diverge most from native.
+- [[gut-microbiota]]: The diet-host mediator; fibre, SCFAs and individual responses.
+- [[machine-learning]]: Classical ML and its deep-learning subset, the workflow, and its data and interpretability limits.
+- [[model-based-optimization]]: Optimising against a proxy model offline, with guardrails against OOD failure.
+- [[molecular-farming]]: Producing milk proteins in plant tissue, seed or chloroplast; cheap biomass, low titer, plant-specific glycans.
+- [[multiomics-integration]]: Early, intermediate and late fusion; feature-level most accurate, decision-level most interpretable.
+- [[nutriomics]]: Omics in in vitro and in vivo nutrition studies; host and microbiome pathways.
+- [[out-of-distribution]]: Confident but wrong predictions for sequences unlike the training data.
+- [[personalized-nutrition]]: No one-size-fits-all diet; ML predicts individual responses from microbiome and genotype.
+- [[phosphorylation]]: The Ser/Thr modification behind casein's calcium binding, absent in microbial hosts until kinases are coexpressed.
+- [[post-translational-modification]]: The review's organizing idea: sequence fidelity is necessary but not sufficient for function.
+- [[protein-binder]]: Designed proteins and minibinders that engage a chosen target; the most experimentally validated class of de novo design.
+- [[rna-foundation-model]]: Transcriptome-pre-trained model for RNA, split by this wiki's sources into predictive and generative kinds.
+- [[safe-by-design]]: Embedding safety constraints in the generative objective rather than screening after.
+- [[stability-activity-tradeoff]]: Active-site gains often cost stability; the reason for distal-site work.
+- [[synthetic-biology]]: Engineering discipline aiming at predictable, programmable control of living systems.
+- [[synthetic-gene-circuit]]: Engineered networks of sensors, processors and actuators; the level where generative AI has made least progress.
+- [[synthetic-genome]]: Genome-length designed DNA; generated in silico up to megabase scale, built and validated only at phage scale.
+- [[transfer-learning]]: Pre-train large, fine-tune small; how a tiny taste dataset was made usable.
+- [[unfolded-protein-response]]: The ER stress cascade that limits secretion, and the engineering target that relieves it.
+
+### Engineering methods
+
+- [[active-site-engineering]]: Remodelling first-shell residues for affinity, steric relief or flexibility.
+- [[ancestral-sequence-reconstruction]]: Inferring ancestral sequences for stable, plastic scaffolds.
+- [[codon-optimization]]: Rewriting a gene in synonymous codons; a multiobjective problem that deep learning now handles.
+- [[consensus-sequence-design]]: Using the most frequent residue at each aligned position to raise stability.
+- [[crispr-cas9]]: Gene-editing system that AI is used to optimize, guide and now generate de novo.
+- [[de-novo-protein-design]]: Building novel enzymes from theozyme matching or generative models.
+- [[directed-evolution]]: Iterative mutagenesis and screening; the baseline the review moves away from.
+- [[distal-site-engineering]]: Stabilising through residues far from the catalytic centre.
+- [[disulfide-bond-engineering]]: Adding covalent bridges to reduce unfolded-state entropy.
+- [[glycoengineering]]: Rebuilding a yeast host's glycosylation toward the human pattern, by knockout and by added glycosyltransferases.
+- [[protein-hallucination]]: Holistic design coupling structure and sequence to invent new proteins.
+- [[protein-inpainting]]: Rebuilding masked backbone regions around predefined motifs to create functional scaffolds.
+- [[rational-design]]: Design from sequence and structural analysis; the review's organising method.
+
+### Computational models
+
+- [[active-learning]]: Chooses the experiments expected to be most informative, cutting wet-lab rounds in model-guided design.
+- [[adaptive-protein-tokenizer]]: Discretises 3D structure into tokens; trades local fidelity for efficiency.
+- [[alphafold2]]: Structure prediction; the starting point for two of the five Table 1 cases.
+- [[alphafold3]]: Diffusion-based prediction extended to ligands, ions and modifications.
+- [[artificial-neural-network]]: ANNs, DNNs and MLPs; flavour, texture, shelf life and biomarkers; black-box limits.
+- [[autoencoder]]: Compresses and integrates multiomics data; flags dairy anomalies by reconstruction error.
+- [[bayesian-optimization]]: Experiment-efficient search over fermentation media and feeding (90 runs where DoE needs 3–30 times more); also used to fine-tune food formulas.
+- [[bitterpep-gcn]]: Graph network classifying peptides bitter or not; 80% accurate against a human panel.
+- [[caclens]]: Deep multi-task graph network that mined the enzyme ZD7.
+- [[cello]]: Rule-based circuit design automation that compiles Verilog specifications into genetic constructs; the pre-AI baseline.
+- [[chroma]]: Generative protein design framework with user control through structural, semantic and natural-language constraints.
+- [[classifier-free-guidance]]: Implicit conditioning (CFG) for generative protein design without an external classifier; a gradient-free route to safety constraints.
+- [[coda]]: CNN-guided optimization platform that engineers cell-type-specific enhancers validated in human cell lines.
+- [[codonbert]]: BERT-based codon-optimization model with cross-attention; accuracy reported only in words, validation not stated.
+- [[codontransformer]]: Transformer trained across 164 species for host-specific coding-sequence generation.
+- [[convolutional-neural-network]]: Image and spectral models for food quality and shelf life; DeepGH is one.
+- [[deepcodon]]: Deep-learning codon designer trained on 1.5 million sequences that preserves rare-codon clusters.
+- [[deepgh]]: CNN classifying glycoside hydrolases; its Grad-CAM motifs guide design.
+- [[deepseed]]: Conditional GAN that designs inducible promoters around transcription-factor binding sites.
+- [[diffusion-model]]: Deep generative family that denoises noise into designs; behind RFdiffusion, RiboDiffusion and much current structure design.
+- [[discovery-studio]]: Modelling suite behind two experimentally confirmed variants.
+- [[emocpd]]: Physics-informed AI modelling per-residue microenvironments.
+- [[esm]]: Meta's Evolutionary Scale Modeling protein language models; ESM-3 adds generative sequence-structure-function modelling.
+- [[esm-ezy]]: ESM-1b pipeline that discovers novel asparaginases.
+- [[evo]]: Generative genomic foundation model (131 kb context) that generated megabase-scale bacterial genomes in silico; with Evo 2, fine-tuned to design experimentally validated phage genomes.
+- [[evo-2]]: Successor to Evo with a one-million-base context, extending genome generation to eukaryotic chromosomes.
+- [[evolvepro]]: In silico directed evolution platform that uses active learning to reach active variants in few cycles.
+- [[flow-matching]]: Generative framework paired with diffusion throughout the literature on protein and DNA design.
+- [[foldx]]: Empirical energy function for the stability effect of mutations.
+- [[gemorna]]: Multimodal transformer that designs mRNA coding sequences and UTRs, validated in vaccinated mice.
+- [[generative-adversarial-network]]: Generator-discriminator pair; the architecture behind most experimentally validated AI-designed regulatory DNA and RNA.
+- [[generative-pre-trained-transformer]]: The autoregressive, decoder-only transformer; one kind of autoregressive language model, used for protein and RNA sequence generation.
+- [[genome-scale-metabolic-model]]: Mechanistic model paired with reinforcement learning and in MINN; kefir claim uncited.
+- [[gradient-boosting]]: XGBoost and the PPGR predictor that cut prediction error by 28%.
+- [[graph-convolutional-network]]: Residues as nodes, peptide bonds as edges; the architecture of BitterPep-GCN.
+- [[graph-neural-network]]: Networks on biological graphs for cross-omics integration; CACLENS is one.
+- [[hierarchical-cluster-analysis]]: Tree-based clustering; separated pig breeds by odour after PCA.
+- [[inverse-folding]]: Mapping structures to sequences; where industrial robustness is decided.
+- [[k-means-clustering]]: Partition clustering of dietary patterns and users for diet recommendation.
+- [[molecular-docking]]: Structure-based simulation of enzyme–substrate binding modes and mutation effects; first step of the rational-design pipeline.
+- [[molecular-dynamics]]: Atomic-level simulation; the dynamic check that static structures lack.
+- [[nevermore]]: Multi-objective safety optimisation blueprint borrowed from ligand design.
+- [[partial-least-squares]]: PLS-DA for supervised group separation, PLSR for spectral content prediction.
+- [[principal-component-analysis]]: Linear dimensionality reduction; foundational but descriptive.
+- [[pro-prime]]: Language model credited with the maltogenic amylase variant.
+- [[progen2]]: Autoregressive protein language model; fine-tuned on CRISPR operons it generated the Cas9-like effector OpenCRISPR-1, functional in human cells.
+- [[promodgde]]: Diffusion-GAN promoter design with reinforcement learning, reporting over 60% experimental success.
+- [[protein-language-model]]: Transformer models learning evolutionary constraints from sequence databases.
+- [[proteingan]]: GAN whose malate dehydrogenase variants were 24% active.
+- [[proteinguide]]: Exact continuous-time Markov chain guidance for generative models.
+- [[proteinmpnn]]: Inverse folding model whose sequences express better than natural ones.
+- [[qm-mm]]: Quantum and classical hybrid for transition states and bond breaking.
+- [[random-forest]]: Tree ensemble; the review's workhorse for authentication, spoilage and microbiome markers.
+- [[raptgen]]: Generates aptamers by interpolating across SELEX-enriched sequence space.
+- [[recurrent-neural-network]]: RNNs, LSTM and GRU for time series in processing, storage and metabolism.
+- [[residpo]]: Residue-level preference optimisation against misfolding, using AlphaFold confidence.
+- [[rfdiffusion]]: Diffusion model that builds protein backbones from randomized residue frames, steerable to motifs and binding sites.
+- [[rhodesign]]: Tertiary-structure-aware RNA design that produced experimentally active fluorescent aptamers.
+- [[ribodiffusion]]: Structure-conditioned discrete diffusion for regulatory RNA; validated in silico only.
+- [[rnagenesis]]: Generative RNA foundation model (named only in the reference list) behind de novo structurally constrained sgRNAs validated in human cells.
+- [[rosetta]]: Physics-based suite for energy scoring, inverse folding and theozyme matching.
+- [[rosettafold]]: Structure prediction for large, multi-domain proteins.
+- [[spgo]]: Generative designer of Sec-type signal peptides that beat natural ones, by region-partitioned modelling.
+- [[support-vector-machine]]: Kernel classifier and regressor; adulteration, origin and nutrient content.
+- [[thermorl]]: Hierarchical reinforcement learning for global stabilising mutations.
+- [[transformer]]: The attention architecture under every protein, RNA and genomic foundation model in this wiki.
+- [[utr-lm]]: 5' UTR language model predicting ribosome loading; design-guiding rather than generative.
+- [[variational-autoencoder]]: Encoder-latent-decoder generative model; named in the taxonomy but with no worked biological example.
+- [[zymctrl]]: Conditional language model for enzymes, fine-tuned to generate bitter peptides.
+
+### Datasets
+
+- [[bps-1000]]: Database of 570 bitter and 423 non-bitter peptides; the source of both designed libraries.
+- [[protein-data-bank]]: Public protein structure archive; a data foundation for AI protein design and the source of static crystal structures used as docking input.
+- [[uniprot]]: Public protein sequence repository credited as a data foundation for AI protein design, and the source of the milk-protein sequences in a figure.
+
+### Equipment
+
+- [[bioreactor]]: The vessel and its scale-up problem: industrial gradients that bench titers never see.

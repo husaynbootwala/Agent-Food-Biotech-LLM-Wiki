@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status *)", "Bash(git diff *)", "Bash(git log *)", "Bash(git show *)",
+      "Bash(git branch)", "Bash(git branch --list *)", "Bash(git branch -a)", "Bash(git branch -v)",
+      "Bash(git add wiki/*)", "Bash(python tools/lint.py *)",
+      "PowerShell(git status *)", "PowerShell(git diff *)", "PowerShell(git log *)", "PowerShell(git show *)",
+      "PowerShell(git branch)", "PowerShell(git branch --list *)", "PowerShell(git branch -a)", "PowerShell(git branch -v)",
+      "PowerShell(git add wiki/*)", "PowerShell(python tools/lint.py *)"
+    ],
+    "ask": [
+      "Bash(git commit *)", "Bash(git merge *)", "Bash(git push *)", "Bash(git switch *)",
+      "Bash(git checkout *)", "Bash(git revert *)", "Bash(git stash *)", "Bash(git restore *)",
+      "Bash(git remote *)", "Bash(git tag *)", "Bash(git branch -d *)", "Bash(git branch -D *)",
+      "Bash(git add *raw/*)", "Bash(git add .)", "Bash(git add -A*)",
+      "PowerShell(git commit *)", "PowerShell(git merge *)", "PowerShell(git push *)", "PowerShell(git switch *)",
+      "PowerShell(git checkout *)", "PowerShell(git revert *)", "PowerShell(git stash *)", "PowerShell(git restore *)",
+      "PowerShell(git remote *)", "PowerShell(git tag *)", "PowerShell(git branch -d *)", "PowerShell(git branch -D *)",
+      "PowerShell(git add *raw/*)", "PowerShell(git add .)", "PowerShell(git add -A*)"
+    ],
+    "deny": [
+      "Edit(/raw/**)",
+      "Bash(rm *raw/*)", "Bash(mv *raw/*)", "Bash(cp * raw/*)", "Bash(* > raw/*)", "Bash(* >> raw/*)",
+      "Bash(touch raw/*)", "Bash(sed -i* raw/*)",
+      "PowerShell(Remove-Item *raw*)", "PowerShell(Move-Item *raw*)", "PowerShell(Rename-Item *raw*)",
+      "PowerShell(Copy-Item * *raw*)", "PowerShell(Set-Content *raw*)", "PowerShell(Add-Content *raw*)",
+      "PowerShell(Out-File *raw*)", "PowerShell(Clear-Content *raw*)", "PowerShell(New-Item *raw*)",
+      "Bash(git reset --hard*)", "Bash(git rebase *)", "Bash(git filter-branch *)", "Bash(git filter-repo *)",
+      "Bash(git push --force*)", "Bash(git push *--force*)", "Bash(git push -f*)", "Bash(git push * -f*)",
+      "Bash(git commit *--no-verify*)", "Bash(git commit -n*)", "Bash(git commit * -n*)",
+      "Bash(git commit *--amend*)",
+      "Bash(git clean *)", "Bash(git checkout -- .)", "Bash(git restore .)",
+      "Bash(git checkout *raw/*)", "Bash(git restore *raw/*)",
+      "Bash(git -c *)",
+      "PowerShell(git reset --hard*)", "PowerShell(git rebase *)", "PowerShell(git filter-branch *)", "PowerShell(git filter-repo *)",
+      "PowerShell(git push --force*)", "PowerShell(git push *--force*)", "PowerShell(git push -f*)", "PowerShell(git push * -f*)",
+      "PowerShell(git commit *--no-verify*)", "PowerShell(git commit -n*)", "PowerShell(git commit * -n*)",
+      "PowerShell(git commit *--amend*)",
+      "PowerShell(git clean *)", "PowerShell(git checkout -- .)", "PowerShell(git restore .)",
+      "PowerShell(git checkout *raw/*)", "PowerShell(git restore *raw/*)",
+      "PowerShell(git -c *)"
+    ]
+  }
+}

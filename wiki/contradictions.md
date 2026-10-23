@@ -1,0 +1,640 @@
+---
+title: "Contradictions, Tensions & Open Questions"
+type: meta
+aliases: []
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins]
+created: 2026-10-16
+updated: 2026-10-23
+---
+
+# Contradictions, Tensions & Open Questions
+
+Register of places where sources disagree or leave questions open. Each entry below is a level-2 heading
+whose text is its anchor (`[[contradictions#<anchor>]]`). Types:
+- **contradiction:** incompatible claims about the same thing under comparable conditions (also within one
+  source, e.g. text vs. table).
+- **tension:** different framings, emphases or conclusions that aren't strictly incompatible, including
+  different numbers obtained under different conditions or scales.
+- **open question:** something the sources explicitly leave unresolved.
+
+With five sources ingested, six entries span sources, all tensions rather than contradictions
+(gan-limitations-versus-proteingan-success, alphafold2-docking-and-affinity-claim,
+bitter-peptide-classifier-accuracy, scope-of-generative-design-parts-versus-pathways,
+maturity-of-de-novo-protein-design, inverse-folding-redesign-versus-molecular-identity); every other
+entry is within one source or an open question a source states. No cross-source contradiction has been
+found yet.
+
+## gan-limitations-versus-proteingan-success
+
+- **Type:** tension (within one source)
+- **Sources:** [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]] (update only)
+- **Claim A:** Early continuous-space generative models, "such as generative adversarial networks[,]
+  struggled with this dual requirement due to mode collapse and the inherent difficulty of modeling
+  high-dimensional physical constraints", a limitation "largely overcome by the advent of diffusion models"
+  ([[wu-2026-food-enzymes]] §3.3.2, p. 10).
+- **Claim B:** "ProteinGAN has been successfully used in the design of food enzymes", with 24% of generated
+  malate dehydrogenase variants soluble and catalytically active, including variants with up to 106
+  substitutions ([[wu-2026-food-enzymes]] §4, p. 12).
+- **Conditions:** Claim A concerns generation of 3D structures, where physical constraints are
+  high-dimensional; Claim B concerns generation of sequences, tested in vitro for solubility and activity.
+  Neither claim states a scale beyond in vitro testing.
+- **Notes:** The two claims are about different tasks, so they are not strictly incompatible: GANs may be
+  weak at structure generation and still work for sequence generation. The review never says this explicitly,
+  and reads as if GANs were superseded while its own strongest generative evidence comes from a GAN
+  (ingest observation). Recorded as a tension so that a later source reporting GAN failures or successes for
+  either task can be compared against it.
+- **Update ([[xiao-2025-ml-omics]]):** The third source mentions GANs only once, for a third task: "Generative
+  Adversarial Networks (GANs) for augmenting food image data sets and transfer learning for boosting model
+  generalizability have enabled the reliable detection of appearance-related quality issues across diverse food
+  categories" ([[xiao-2025-ml-omics]] §5.2, p. 11). This is a further GAN success claim, for image data, and
+  says nothing about structure or sequence generation; it neither resolves nor sharpens the tension (ingest
+  observation).
+- **Update ([[kim-2026-genai-synbio]]):** The fourth source adds a fourth task, with experimental
+  validation: GANs designed [[promoter]]s ("A pioneering study employed a Wasserstein GAN (WGAN) trained on
+  native E. coli promoters to generate synthetic variants with tunable expression strengths, which were
+  validated in E. coli"), [[enhancer]]s, [[ribosome-binding-site]]s, 5′ [[untranslated-region]] fragments
+  and [[rna-toehold-switch]]es that "outperformed training-set sequences when tested in E. coli"
+  ([[kim-2026-genai-synbio]] pp. 5, 6, 8). Like the earlier sources it says nothing about GANs for
+  *structure* generation, so the tension is still untested; but it strengthens the pattern that GANs
+  succeed on sequence-level tasks. It adds its own qualification, that early GAN work "remained confined to
+  functional plausibility within isolated elements without capturing long-range or combinatorial
+  dependencies" (p. 6) — a limitation of scope rather than of the architecture
+  `(ingest observation)`.
+- **Status:** open (no source yet tests GANs on structure generation directly)
+- **Pages affected:** [[proteingan]], [[de-novo-protein-design]], [[xiao-2025-ml-omics]],
+  [[generative-adversarial-network]], [[kim-2026-genai-synbio]], [[promoter]], [[enhancer]],
+  [[ribosome-binding-site]], [[untranslated-region]], [[rna-toehold-switch]]
+
+## allergenicity-prediction-for-de-novo-enzymes
+
+- **Type:** open question
+- **Sources:** [[wu-2026-food-enzymes]]
+- **Question:** Can the allergenicity of de novo designed enzymes be predicted reliably enough for
+  regulatory use?
+- **Positions:** [[efsa]] "has explicitly acknowledged that current methods are insufficient to reliably
+  predict the allergenicity of de novo designed enzymes", and "[t]he FDA framework does not provide
+  dedicated, protein-specific guidelines for allergenicity prediction"
+  ([[wu-2026-food-enzymes]] §5.4, p. 14). The review's own position is that static sequence- or
+  structure-based prediction is insufficient because processing alters conformation and IgE/IgG binding, so
+  assessment must extend to the final product matrix (§5.1, p. 13), and that future frameworks must combine
+  computational prediction, high-throughput experimental screening and probabilistic risk modelling
+  (§5.4, p. 14).
+- **Conditions:** The 80-amino-acid sliding window at ≥ 35% identity is the current bioinformatic criterion;
+  it is a sequence-similarity test, which is why it is said to fail for sequences with no natural homologue
+  (§5.1, p. 13; §5.4, p. 14).
+- **Notes:** This is the review's own framing of an unresolved regulatory gap, not a disagreement between
+  sources. It bears directly on whether [[safe-by-design]] can be relied on, since the review states that
+  SbD "must therefore operate as a supplementary strategy" (§5.3, p. 14).
+- **Update ([[steuer-2026-bitter-peptides]]):** The second source designs novel food-relevant sequences —
+  short peptides generated de novo and then eaten by a human panel — and reports no allergenicity, toxicity
+  or safety assessment of any kind; its only pre-tasting checks are identity and purity by UHPLC-ToF-MS and
+  qHNMR, plus ethics approval for the sensory study ([[steuer-2026-bitter-peptides]] §Results and
+  discussion, p. 4; §Methods, p. 6). This neither answers nor sharpens the regulatory question, but it is
+  evidence of the gap the review describes: a de novo design study that reaches human ingestion without
+  engaging the allergenicity framework at all (ingest observation). Whether short peptides fall outside that
+  framework is not discussed in either source.
+- **Status:** open
+- **Pages affected:** [[allergenicity-assessment]], [[efsa]], [[fda]], [[safe-by-design]],
+  [[de-novo-protein-design]], [[steuer-2026-bitter-peptides]]
+
+## t50-superscript-definition-unstated
+
+- **Type:** tension (minor) (uncertain)
+- **Sources:** [[wu-2026-food-enzymes]]
+- **Claim A:** The thermostability gain of the DON-degrading mutant Anc216_M5 is reported as "a 16.3 °C
+  increase in T50^10" ([[wu-2026-food-enzymes]] §2.2, p. 4), without defining the symbol.
+- **Claim B:** Elsewhere the same property is reported as melting temperature Tm ([[mannanase]] +2 °C,
+  [[pullulanase]] +3.8 °C; §3.1.1, p. 7) or as a thermal denaturation limit from a thermal shift assay
+  ([[protease]] M84, 85 → 92 °C; Table 1, p. 2).
+- **Conditions:** Each measure uses a different assay and a different definition of "stability"; none of the
+  three is reported with assay conditions beyond the temperature.
+- **Notes:** Not a factual conflict but a comparability problem: the review's thermostability numbers cannot
+  be placed on one scale. By convention T50^10 is the temperature leaving 50% residual activity after 10 min
+  (background, not from sources), but the review does not say so, so the wiki does not treat the three
+  measures as equivalent. The expression is also garbled by text extraction and was read visually at 300 dpi
+  (ingest observation).
+- **Status:** open (a later source defining the measure, or reporting the same enzyme with Tm, would resolve
+  it)
+- **Pages affected:** [[melting-temperature]], [[deoxynivalenol-degrading-enzyme]]
+
+## selection-lists-versus-table-2-predictions
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[steuer-2026-bitter-peptides]]
+- **Claim A:** The 30 selected peptides comprise "14 predicted bitter peptides (EVF, FFR, FPE, FRP, LEQ,
+  PEV, PNS, RPP, RRP, LDL, RPY, GDFF, WGG, GPPG) and 16 candidate non-bitter peptides (AME, EVM, PQN, PVR,
+  QPE, QQK, QQP, QTP, RPL, RAPF, RQPF, KALPQ, KAP, KLP, KI, VAEQ)"
+  ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 4).
+- **Claim B:** Table 2 lists 30 peptides whose "BitterPep-GCN prediction" column gives 18 bitter and 12
+  non-bitter. RPL, RAPF, RQPF, KLP and KI are labelled bitter there, not non-bitter; WGG does not appear in
+  the table at all; TAEQ appears in the table (predicted non-bitter) but in neither text list
+  ([[steuer-2026-bitter-peptides]] Table 2, p. 4).
+- **Conditions:** Both claims describe the same 30-peptide selection and the same model's output; no
+  difference in conditions, scale or assay can explain the difference.
+- **Notes:** The two statements cannot both be right. Which version the confusion matrix (Fig. 3, p. 5) used
+  cannot be determined from the article. Table 2's prediction column, applied to the 26 conclusive
+  peptides, gives 15 predicted bitter (14 true positives, 1 false positive: GDFF) and 11 predicted
+  non-bitter (10 true negatives, 1 false negative: TAEQ). The matrix's 15 / 5 / 1 / 10 then requires that
+  only one of the five Table 1 agonists was predicted bitter and the other four were false negatives. The
+  article states neither this nor the predictions for the Table 1 peptides, so whether Table 2 is the
+  operative version stays open (Table 2, p. 4; Fig. 3, p. 5) (ingest inference), and the text is never
+  corrected. The missing peptide WGG is the
+  sharper problem: it is named as a selected, predicted-bitter peptide and then has no result anywhere in
+  the article, so whether it was tested is unknown. Recorded in
+  [[extracted/steuer-2026-bitter-peptides/gaps.md|gaps]] item 5.
+- **Status:** open (resolvable only from the supplementary file or the authors' repository, neither of which
+  is in `raw/`)
+- **Pages affected:** [[bitterpep-gcn]], [[steuer-2026-bitter-peptides]]
+
+## non-bitter-count-versus-stated-criterion
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[steuer-2026-bitter-peptides]]
+- **Claim A:** The decision rule: "a peptide was classified as bitter if the bitter taste was detected by at
+  least 7 of the 12 panelists (n ≥ 7), and classified as non-bitter if the bitter taste was detected by no
+  more than 4 panelists (n ≤ 4)", with 5 or 6 panelists leaving a peptide inconclusive. On that basis the
+  paper reports "15 novel bitter peptides and 11 non-bitter peptides" and four inconclusive peptides (LDL,
+  RPY, KALPQ, KI) ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 4).
+- **Claim B:** Applying that rule to Table 2 gives 15 bitter (n ≥ 7) — which matches — but 10 non-bitter
+  (n ≤ 4) and five inconclusive, the fifth being QPE, for which bitterness was reported by 5 panelists
+  ([[steuer-2026-bitter-peptides]] Table 2, p. 4; ingest observation).
+- **Conditions:** Same panel, same 30 peptides, same criterion; the counts are of the same quantity.
+- **Notes:** Fig. 3 encodes 11 true non-bitter peptides (10 + 1), so the figure follows the reported count
+  rather than the stated rule. If QPE were moved to inconclusive, the matrix would cover 30 peptides, not
+  the 31 its caption states. So the discrepancy is not a typographical slip in one place; either QPE was
+  classified by a criterion other than the printed one, or the printed criterion is not the one used. The
+  arithmetic of the reported metrics (80 %, 93 %, 0.83) follows from the matrix as printed, so the headline
+  performance figures are internally consistent whichever way this is resolved. Recorded in
+  [[extracted/steuer-2026-bitter-peptides/gaps.md|gaps]] item 6.
+- **Status:** open
+- **Pages affected:** [[bitterpep-gcn]], [[sensory-panel]], [[bitter-peptide]],
+  [[steuer-2026-bitter-peptides]]
+
+## threshold-unit-mismatch-in-table-2
+
+- **Type:** tension (within one source) (uncertain)
+- **Sources:** [[steuer-2026-bitter-peptides]]
+- **Claim A:** Table 2 reports each bitter taste threshold twice, in µmol/L and in mg/L, as two
+  measurements of the same quantity ([[steuer-2026-bitter-peptides]] Table 2, p. 4).
+- **Claim B:** The two columns imply a molar mass per peptide (mg/L ÷ µmol/L × 1000). That implied mass
+  agrees with the peptide's actual molecular mass, within rounding, for 16 of the 26 peptides carrying both
+  values across Tables 1 and 2 (all 5 in Table 1; 11 of the 21 in Table 2 — VAEQ has a µmol/L value
+  but no mg/L value), but differs by more than 5 % for ten Table 2 peptides: FRP (−6 %), RPL (+9 %), RAPF (+30 %), RQPF (−64 %),
+  GDFF (+25 %), GPPG (+25 %), TAEQ (−37 %), LDL (+50 %), RPY (−39 %) and KALPQ (+105 %)
+  (ingest observation; Table 2, p. 4).
+- **Conditions:** All thresholds are geometric means over the panel, in water at pH 5.5 (GDFF: pH 6.1), at
+  22–25 °C, 12 panelists (11 for RQPF and VAEQ). The conditions are identical across the rows that agree and
+  the rows that do not, so conditions cannot explain the pattern.
+- **Notes:** The check uses standard amino-acid residue masses plus one water, which are general knowledge
+  and not stated in the article (background, not from sources); the comparison is an ingest observation. A
+  salt or counter-ion form of a purchased peptide would raise the mass-based value and could explain the
+  positive deviations, but not the negative ones (RQPF, TAEQ, RPY, FRP), so no single explanation covers the
+  set. Because it cannot be determined which of the two printed values is intended for these ten peptides,
+  the wiki records the µmol/L values as the primary ones and carries this caveat wherever a mass-based value
+  is used. Recorded in [[extracted/steuer-2026-bitter-peptides/gaps.md|gaps]] item 7.
+- **Status:** open
+- **Pages affected:** [[taste-recognition-threshold]], [[bitter-peptide]], [[molecular-weight]],
+  [[steuer-2026-bitter-peptides]]
+
+## alphafold2-docking-and-affinity-claim
+
+- **Type:** tension
+- **Sources:** [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]]
+- **Claim A:** AlphaFold2 is a structure prediction model: such models "accurately infer protein tertiary
+  structures from primary sequences", and "AlphaFold2 has been extensively used to predict the structures of
+  various food enzymes" ([[wu-2026-food-enzymes]] §3.3.1, p. 9). In the same review, the enzyme–substrate
+  complex "is established by molecular docking" (§3, p. 6), and "QM/MM models can further elevate the
+  prediction accuracy of enzyme-substrate binding affinity" beyond docking (§3.2.1, p. 9) — docking and
+  affinity are separate steps done by other tools.
+- **Claim B:** "DL-assisted molecular docking tools like AlphaFold2 offer predictions of nutrient-receptor
+  binding affinities, supporting the rational design of novel food formulations" ([[xiao-2025-ml-omics]] §2.2,
+  p. 4).
+- **Conditions:** no numbers are involved. Claim A concerns food enzymes; Claim B concerns nutrient–receptor
+  interactions and encapsulation of hydrophobic vitamins (reference 48). Neither source reports an AlphaFold2
+  affinity prediction.
+- **Notes:** Not strictly incompatible: the first source never says AlphaFold2 cannot be used in a docking
+  workflow, and a predicted structure can be the input to docking. But the two describe the model's function
+  differently, and the second assigns it a task (binding-affinity prediction) that the first assigns to
+  docking and QM/MM. AlphaFold2 as published predicts structures, not binding affinities (background, not from
+  sources); Claim B is best read as AlphaFold2 supplying structures to a docking pipeline (ingest inference).
+  A source describing that pipeline explicitly would resolve the entry.
+- **Status:** open
+- **Pages affected:** [[alphafold2]], [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]],
+  [[molecular-docking]]
+
+## bitter-peptide-classifier-accuracy
+
+- **Type:** tension
+- **Sources:** [[xiao-2025-ml-omics]], [[steuer-2026-bitter-peptides]]
+- **Claim A:** A bitter-peptide classification model for milk-derived peptides achieved "an impressive 90.3%
+  accuracy in independent tests" ([[xiao-2025-ml-omics]] §5.3, p. 13; reference 158).
+- **Claim B:** [[bitterpep-gcn]] classified 25 of 31 sensory-tested peptides correctly: accuracy 80 %,
+  precision 93 %, F1 0.83 ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 5; Fig. 3, p. 5).
+- **Conditions:** Claim A: unnamed model; milk-derived peptides identified by peptidomics; accuracy on an
+  "independent" test set, i.e. against existing labels (in silico); test-set size not stated. Claim B: a graph
+  convolutional network; the 26 newly tested peptides with a panel consensus (of 30 tested; four
+  inconclusive) plus five known agonists from Table 1; accuracy against a
+  prospective human panel of 12 assessors (human sensory).
+- **Notes:** Different numbers under different conditions, so a tension, not a contradiction (§7.4). The gap
+  between them is what one would expect from in silico test sets vs. prospective sensory validation, but
+  neither source compares the two, and the models and peptide populations also differ (ingest inference).
+  The review presents 90.3 % as evidence that ML reveals "the molecular basis of milk bitterness"; the second
+  source shows how a classifier fares when its predictions are actually tasted.
+- **Status:** open (a source testing one classifier both ways would resolve it)
+- **Pages affected:** [[bitter-peptide]], [[bitterpep-gcn]], [[flavor-prediction]], [[xiao-2025-ml-omics]],
+  [[steuer-2026-bitter-peptides]]
+
+## gastrodia-grading-model-description
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[xiao-2025-ml-omics]]
+- **Claim A:** "utilizing metabolomics data, a combined model of SVM and CNNs can distinguish different grades
+  of phenolic glycoside markers in Gastrodiae rhizoma, such as parishin B, parishin A, and parishin L"
+  ([[xiao-2025-ml-omics]] §4.2, p. 8; reference 97).
+- **Claim B:** Table 1 lists the same study (reference 97) as "the combination of traditional ML and DL" using
+  a "combined model of SVM and GNNs" ([[xiao-2025-ml-omics]] Table 1, p. 6).
+- **Claim C:** Table 2 credits DNNs (references 94−99) with "Identification of tianmacin glycosides and its
+  association with antioxidant activity" ([[xiao-2025-ml-omics]] Table 2, p. 9).
+- **Conditions:** same study, same data (metabolomics), same task (grading by phenolic glycoside markers).
+- **Notes:** CNN and GNN are different architectures, so A and B cannot both be right; C is compatible with
+  either only in the loose sense that both are deep networks. The title of reference 97 ("…Using Metabolomics
+  and Machine Learning") does not settle it. Recorded in
+  [[extracted/xiao-2025-ml-omics/gaps.md|gaps]] items 1 and 3.
+- **Status:** open (resolvable only from reference 97, which is not in `raw/`)
+- **Pages affected:** [[support-vector-machine]], [[convolutional-neural-network]], [[graph-neural-network]],
+  [[xiao-2025-ml-omics]]
+
+## two-auc-0-91-claims
+
+- **Type:** tension (within one source) (uncertain)
+- **Sources:** [[xiao-2025-ml-omics]]
+- **Claim A:** "in predicting metabolic syndrome intervention outcomes—such as changes in diastolic blood
+  pressure and body weight—extreme gradient boosting (XGBoost) model achieved an area under the curve (AUC) of
+  0.91 when applied to microbiome data" ([[xiao-2025-ml-omics]] §2.2, p. 4; reference 46).
+- **Claim B:** "models trained on gut microbial features can predict glycemic responses to high-fiber diets in
+  metabolic syndrome patients, with one reported model achieving an AUC of 0.91" ([[xiao-2025-ml-omics]] §3,
+  p. 5; reference 68).
+- **Conditions:** both on gut microbiome data from people with metabolic syndrome (risk); Claim A predicts
+  blood pressure and body weight changes, Claim B glycaemic responses; Claim A names the intervention study's
+  reference (a peanut intervention, by its title), Claim B cites a review.
+- **Notes:** The same value, population and data type with different outcomes and references suggests the
+  same result may be described twice, once with the wrong outcome (ingest inference). It cannot be settled
+  from the article. Until it is, the wiki records both values as printed and does not treat them as
+  independent evidence. Recorded in [[extracted/xiao-2025-ml-omics/gaps.md|gaps]] item 4.
+- **Status:** open
+- **Pages affected:** [[area-under-the-curve]], [[gradient-boosting]], [[xiao-2025-ml-omics]]
+
+## reference-47-cited-for-two-studies
+
+- **Type:** tension (within one source) (uncertain)
+- **Sources:** [[xiao-2025-ml-omics]]
+- **Claim A:** Genome-scale metabolic models with reinforcement learning were "used to efficiently determine
+  optimal polysaccharide supplementation strategies in kefir fermentation, leading to notable improvements in
+  the antioxidant activity and stability of probiotic consortia" (reference 47) ([[xiao-2025-ml-omics]] §2.2,
+  p. 4).
+- **Claim B:** "an ML-driven analysis of synbiotic fermented beverage interventions under hypobaric hypoxia
+  revealed a correlation between butyrate production and Intestinimonas abundance" (reference 47)
+  ([[xiao-2025-ml-omics]] §2.2, p. 4).
+- **Conditions:** reference 47 is "Brassica Rapa L. Crude Polysaccharide Meditated Synbiotic Fermented Whey
+  Beverage Ameliorates Hypobaric Hypoxia Induced Intestinal Damage" (Food Funct. 2024) (reference list, p. 21).
+- **Notes:** The title matches Claim B; nothing in it suggests genome-scale metabolic models, reinforcement
+  learning or kefir. Claim A — the review's only example of GEMs in food fermentation — therefore has no
+  identifiable source (ingest observation). Several other citations on p. 4 also do not match their claims
+  ([[extracted/xiao-2025-ml-omics/gaps.md|gaps]] items 5–6).
+- **Status:** open
+- **Pages affected:** [[genome-scale-metabolic-model]], [[xiao-2025-ml-omics]]
+
+## rice-cultivar-name-text-versus-table-2
+
+- **Type:** contradiction (within one source) (minor)
+- **Sources:** [[xiao-2025-ml-omics]]
+- **Claim A:** "GC−MS combined with RF successfully distinguished “Daohuaxiang” rice and its products by origin"
+  ([[xiao-2025-ml-omics]] §4.1, p. 7; reference 86).
+- **Claim B:** "GC−MS combined with RF algorithm for identifying the origin of Donghua Xiang rice"
+  ([[xiao-2025-ml-omics]] Table 2, p. 9; reference 86).
+- **Conditions:** same reference, same method, same task.
+- **Notes:** A naming inconsistency; which spelling is correct cannot be determined from the article (the
+  title of reference 86 names no cultivar). Recorded in [[extracted/xiao-2025-ml-omics/gaps.md|gaps]] item 2.
+- **Status:** open
+- **Pages affected:** [[random-forest]], [[xiao-2025-ml-omics]]
+
+## scope-of-generative-design-parts-versus-pathways
+
+- **Type:** tension
+- **Sources:** [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]]
+- **Claim A:** The subject of generative design is the de novo creation of biological *parts and systems*:
+  "we focus on this emerging frontier: the use of AI not merely to analyze or predict but to
+  forward-engineer and create de novo biological parts and systems", and "While metabolic engineering,
+  pathway design, and retrobiosynthesis remain critical areas of synthetic biology, they are not the focus
+  of this perspective" ([[kim-2026-genai-synbio]] §Introduction, p. 1).
+- **Claim B:** The same generative toolkit is presented as one stage of an engineering workflow whose
+  endpoint is a food process: the review proposes "an integrated computational framework to guide the
+  rational selection of appropriate tools for food enzyme performance optimization and de novo enzyme
+  generation", and carries it through expression host, downstream processing and safety assessment
+  ([[wu-2026-food-enzymes]] §1, p. 2; §4, pp. 11–12; §6, pp. 14–15).
+- **Conditions:** Not a numeric comparison. Both sources describe the same model families
+  ([[diffusion-model]]s, [[protein-language-model]]s, [[inverse-folding]]) and the same bottleneck
+  (experimental validation); they differ in where the design problem is said to end.
+- **Notes:** The two framings are not incompatible — a part designed under Claim A could be the enzyme of
+  Claim B — but they select different success criteria. Under Claim A a design succeeds if it folds, binds
+  or regulates as specified; under Claim B it succeeds only if it also expresses in a food-grade host,
+  survives processing conditions and passes safety assessment. For this wiki the consequence is concrete:
+  nothing in [[kim-2026-genai-synbio]] may be read as a claim about food applicability, because that
+  source excludes the pathway and process layer by design `(ingest observation)`.
+- **Status:** open (a source applying generative part design end-to-end in a food process would resolve
+  it)
+- **Pages affected:** [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]], [[generative-ai]],
+  [[de-novo-protein-design]], [[synthetic-biology]]
+
+## maturity-of-de-novo-protein-design
+
+- **Type:** tension
+- **Sources:** [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]]
+- **Claim A:** De novo design is still rarely successful: "much work remains focused on model
+  sophistication for a limited set of proteins, with substantial gaps in designing proteins that operate
+  in synthetic biological systems. High-performing de novo designs remain rare, and experimental
+  validation continues to be a bottleneck, often limited to computational or in vitro assessments of
+  protein folding, stability, or binding" ([[kim-2026-genai-synbio]] p. 4).
+- **Claim B:** Generative sequence design already yields functional enzymes at a usable rate: 24% of
+  [[proteingan]]-generated [[malate-dehydrogenase]] variants were soluble and catalytically active,
+  including variants with up to 106 substitutions, and the review builds a design framework around de novo
+  enzyme generation ([[wu-2026-food-enzymes]] §4, p. 12).
+- **Conditions:** The two claims are measured differently and on different objects. Claim B is a yield of
+  functional variants within one well-characterized enzyme family, assayed in vitro for solubility and
+  activity. Claim A is about proteins with new specified functions that must work inside a biological
+  system, where the assays reported are folding, stability and binding. Neither source states a scale
+  beyond in vitro work, and no shared metric exists, so the two numbers are not comparable (§7.7).
+- **Notes:** Both sources name experimental validation as the bottleneck, so they agree on the constraint
+  and differ on how far the field has got within it. The difference may be entirely one of target
+  difficulty — redesigning within a known family versus designing a new function — which neither source
+  states explicitly `(ingest inference)`.
+- **Status:** open
+- **Pages affected:** [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]], [[de-novo-protein-design]],
+  [[proteingan]], [[generative-ai]]
+
+## figure-4b-genome-design-scope-versus-text
+
+- **Type:** contradiction (within one source) (minor)
+- **Sources:** [[kim-2026-genai-synbio]]
+- **Claim A:** Figure 4B, titled "Synthetic genomes", lines up eight host types — bacteriophage, bacteria,
+  yeast, algae, mammalian cells, plants, animals, humans — under a "Genome-scale DNA" arrow, with no mark
+  distinguishing what has been designed from what has not ([[kim-2026-genai-synbio]] Fig. 4B, p. 8; image).
+- **Claim B:** The text states that experimental success is confined to short phage genomes: "While short
+  synthetic bacteriophage genomes have been successfully designed and validated, comparable success with
+  larger and more complex prokaryotic or eukaryotic genomes has yet to be achieved" (p. 10), and the
+  in silico bacterial genomes "remain to be experimentally validated" (p. 9).
+- **Conditions:** Not numeric. The figure is a scope illustration without a legend; the text is an explicit
+  statement of what has been achieved.
+- **Notes:** Minor, because the figure makes no written claim and the caption says only "(B) synthetic
+  genomes". It is registered because the panel read on its own — which is how figures are often read —
+  reverses the article's own conclusion about the state of genome-scale design `(ingest observation)`.
+  Recorded also in [[extracted/kim-2026-genai-synbio/gaps.md|gaps]] item 7.
+- **Status:** open (resolvable only by the authors)
+- **Pages affected:** [[kim-2026-genai-synbio]], [[synthetic-genome]], [[evo]], [[evo-2]]
+
+## lactoferrin-titre-text-versus-table-1
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[guo-2026-milk-proteins]]
+- **Claim A:** "In Komagataella phaffii … recombinant lactoferrin 2.8–3.5 g/L (L. Wang, Li, et al. 2024;
+  Yen et al. 2024)" ([[guo-2026-milk-proteins]] §4.1, p. 12).
+- **Claim B:** Table 1 gives those same two studies as 3.1 g/L in a 3-L bioreactor (L. Wang, Li, et al.
+  2024, **human** lactoferrin) and 2.8 g/L in a 5-L bioreactor (Yen et al. 2024, **porcine**
+  lactoferrin) (Table 1, pp. 11–12).
+- **Conditions:** Same host ([[komagataella-phaffii]]) in both, bench scale, a 3-L and a 5-L bioreactor
+  (Table 1 gives no working volume); no other conditions are stated. The two table rows differ in source species, which the
+  text's sentence does not mention.
+- **Notes:** The lower bound of the range matches Yen et al.; the upper bound of 3.5 g/L has no
+  counterpart anywhere in the article, and the highest lactoferrin titer in Table 1 is 3.1 g/L. Either
+  the text rounds up from a figure not tabulated, or it includes a study the table omits
+  `(ingest observation)`. The species mismatch matters separately: a porcine-lactoferrin titer is being
+  used in a sentence about recombinant lactoferrin in a review whose targets are human and bovine
+  proteins. Pages citing this number should cite the table rows rather than the range.
+- **Status:** open (resolvable only against the primary studies, which are not in `raw/`)
+- **Pages affected:** [[guo-2026-milk-proteins]], [[lactoferrin]], [[komagataella-phaffii]], [[titer]]
+
+## figure-4-dsbc-labelled-kinase
+
+- **Type:** contradiction (within one source) (minor)
+- **Sources:** [[guo-2026-milk-proteins]]
+- **Claim A:** Figure 4B captions its expression cassette "DsbC kinase", over a gene box reading
+  "Heterologous kinase", with "Heterologous kinase coexpression" beneath; panel C reuses the same
+  "Heterologous kinase" box under the label "Glycosyltransferase" (Fig. 4, p. 14; image).
+- **Claim B:** The body text describes DsbC as a disulfide bond isomerase — "Ponniah et al. (2010)
+  coexpressed disulfide bond isomerase DsbC in an oxidizing Escherichia coli strain" (§5.2, p. 15) — and
+  the same figure panel's other caption reads "Coexpression of disulfide bond isomerases".
+- **Conditions:** Not numeric. The figure is a schematic of engineering strategies; the text is the
+  account of the cited study.
+- **Notes:** The text is right and the figure's label is wrong; the figure appears to reuse one cassette
+  graphic across all three panels without relabelling the gene box `(ingest observation)`. Minor, because
+  no claim in the article depends on it, but registered because a reader taking the figure alone would
+  carry away the wrong mechanism for whey-protein folding. See also
+  [[extracted/guo-2026-milk-proteins/gaps.md|gaps]] item 9.
+- **Status:** open (resolvable only by the authors)
+- **Pages affected:** [[guo-2026-milk-proteins]], [[beta-lactoglobulin]],
+  [[disulfide-bond-engineering]], [[escherichia-coli]]
+
+## inverse-folding-redesign-versus-molecular-identity
+
+- **Type:** tension
+- **Sources:** [[guo-2026-milk-proteins]], [[kim-2026-genai-synbio]]
+- **Claim A:** Inverse-folding design is a general gain for protein engineering. The methods source
+  counts "structure-to-sequence inverse folding frameworks such as ProteinMPNN and LigandMPNN" among the
+  advances behind robust de novo proteins ([[kim-2026-genai-synbio]] p. 2), and the milk-protein review
+  itself grants that "Inverse-folding networks such as ProteinMPNN can recover expression, stability,
+  and function in poorly folding proteins" ([[guo-2026-milk-proteins]] §6.4, p. 19).
+- **Claim B:** For precision-fermented milk proteins the same technique is partly self-defeating:
+  "inverse-folding redesign alters the sequence, which conflicts with the goal of bovine-identical
+  products; their use here lies in variant selection rather than wholesale redesign"
+  ([[guo-2026-milk-proteins]] §6.4, p. 19).
+- **Conditions:** Not a numeric comparison. The difference is in the objective: Kim et al. judge a design
+  by whether it folds and functions; Guo et al. add the constraint that the product must be molecularly
+  identical to the animal-derived protein, which is what makes it a dairy substitute at all
+  (§1, p. 2 there).
+- **Notes:** Not incompatible — both can be true at once — but the pair is worth keeping because it
+  shows a food-specific constraint that the methods literature does not carry: in this domain, sequence
+  novelty is a cost rather than a benefit, and the same tool is therefore used only to rank natural
+  variants. The same logic applies to the review's note that designed hypoallergenic variants "would
+  themselves require rigorous safety validation" (§7, p. 20)
+  `(ingest inference)`.
+- **Status:** open
+- **Pages affected:** [[guo-2026-milk-proteins]], [[kim-2026-genai-synbio]], [[proteinmpnn]],
+  [[inverse-folding]], [[precision-fermentation]], [[de-novo-protein-design]]
+
+## human-alphas1-casein-deprioritized-then-featured
+
+- **Type:** tension (within one source)
+- **Sources:** [[guo-2026-milk-proteins]]
+- **Claim A:** Human αs1-casein is a poor target: in human milk "casein composition is dominated by
+  β-casein, while CSN1S1 is present only in trace amounts … This makes CSN1S1 a less suitable target for
+  precision fermentation systems intended to replicate human milk proteins"
+  ([[guo-2026-milk-proteins]] §2.1, p. 4).
+- **Claim B:** Table 1 nonetheless records two human αs1-casein programmes, and the human-sequence
+  *E. coli* work supplies the highest casein titer in the review, 1.45 g/L on lignocellulosic
+  hydrolysates; §4.1 cites that figure as "casein" without naming the source species
+  (Table 1, p. 11; §4.1, p. 12).
+- **Conditions:** Claim A is about which protein is worth making for a human-milk-replicating product;
+  Claim B is about what has been expressed and at what titer. Bench scale, 2-L bioreactor, no other
+  conditions stated.
+- **Notes:** Not incompatible — a target can be well expressed and still be the wrong choice — but the
+  review never reconciles them, and a reader taking Table 1 alone would rank human αs1-casein highly
+  `(ingest observation)`. The wiki records the titer on [[alpha-s1-casein]] together with the §2.1
+  judgment, so neither is read without the other.
+- **Status:** open
+- **Pages affected:** [[guo-2026-milk-proteins]], [[alpha-s1-casein]], [[casein]], [[escherichia-coli]]
+
+## beta-casein-excluded-then-analysed
+
+- **Type:** tension (within one source)
+- **Sources:** [[guo-2026-milk-proteins]]
+- **Claim A:** β-casein is out of scope: conventional extraction from bovine milk "remains substantially
+  more cost-effective than biosynthetic production … Precision fermentation therefore offers limited
+  competitive advantage for this particular target. For that reason, it will not be discussed further
+  here" ([[guo-2026-milk-proteins]] §2.1, p. 4).
+- **Claim B:** It is then discussed twice: the §2 summary groups β-casein with α-LA and lactoferrin as
+  proteins for which "human-derived sequences generally hold higher functional development value"
+  (§2, p. 5), and §5.1 gives a one-paragraph native-versus-recombinant comparison of β-casein, including the
+  isoelectric-point shift from ~4.5 to ~5.5 and the gelation behaviour (§5.1, p. 13).
+- **Conditions:** Claim A is an economic judgment about bovine β-casein; Claim B covers human-derived
+  β-casein (§2, p. 5) and recombinant β-casein as a structural comparison (§5.1, p. 13). The
+  species and the purpose differ, which may be the whole explanation `(ingest inference)`.
+- **Notes:** Recorded because the exclusion is stated absolutely ("will not be discussed further here")
+  and then not honoured, which affects how much weight the §5.1 comparison should carry.
+- **Status:** open
+- **Pages affected:** [[guo-2026-milk-proteins]], [[beta-casein]], [[casein]], [[isoelectric-point]]
+
+## native-lactoferrin-molecular-weight
+
+- **Type:** tension (within one source) (minor)
+- **Sources:** [[guo-2026-milk-proteins]]
+- **Claim A:** "lactoferrin has a relatively large molecular weight, approximately 80 kDa"
+  ([[guo-2026-milk-proteins]] §2.4, p. 5).
+- **Claim B:** Recombinant bovine lactoferrin "exhibits a slightly elevated molecular weight (84 kDa vs.
+  82–83 kDa for the native form)" (§5.3, p. 15).
+- **Conditions:** Both are for native lactoferrin; §2.4 speaks of lactoferrin generally across species,
+  §5.3 specifically of the bovine protein. Neither states a method, and glycosylation state — which is
+  exactly what §5.3 is about — changes the measured mass.
+- **Notes:** Minor: "approximately 80 kDa" and "82–83 kDa" are compatible as a round figure and a
+  measured one. Registered because the 84 vs 82–83 kDa difference is the article's evidence for
+  glycosylation divergence, so the reader needs to know which baseline is meant
+  `(ingest observation)`.
+- **Status:** open
+- **Pages affected:** [[guo-2026-milk-proteins]], [[lactoferrin]], [[glycosylation]]
+
+## beta-lactoglobulin-disulfide-count
+
+- **Type:** tension (within one source) (uncertain)
+- **Sources:** [[guo-2026-milk-proteins]]
+- **Claim A:** Bovine β-lactoglobulin "does not rely on complex PTMs, containing only two pairs of
+  critical disulfide bonds" ([[guo-2026-milk-proteins]] §2.3, p. 4).
+- **Claim B:** "Structural stability is maintained cooperatively by two internal disulfide bonds
+  (Cys66–Cys160 and Cys106–Cys119) and a free cysteine residue" (§5.2, p. 14).
+- **Conditions:** Not numeric in the measurement sense; both describe the same protein.
+- **Notes:** Read as "two pairs of cysteines", the statements agree and the protein has two disulfide
+  bonds. Read literally, "two pairs of disulfide bonds" would mean four. §5.2 is explicit and names the
+  pairings, so the wiki follows it: [[beta-lactoglobulin]] records two disulfide bonds plus a free
+  cysteine `(ingest inference)`. Registered as uncertain so the §2.3 wording is not mistaken for a
+  second claim.
+- **Status:** open
+- **Pages affected:** [[guo-2026-milk-proteins]], [[beta-lactoglobulin]],
+  [[disulfide-bond-engineering]]
+
+## guo-crispr-knockouts-cited-to-aspergillus-niger
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[guo-2026-milk-proteins]]
+- **Claim A:** In the paragraph on *Trichoderma reesei*, the review states that "it is possible to promote
+  mycelial dispersion by knocking out genes such as agsA, agsB, sph3, and uge3 via CRISPR/Cas9, thereby
+  optimizing the fermentation process (Zhou et al. 2025)" ([[guo-2026-milk-proteins]] §3.1, p. 6).
+- **Claim B:** The cited reference is "Engineering Dispersed Mycelium Morphology in Aspergillus niger for
+  Enhanced Mycoprotein Production via CRISPR/Cas9-Mediated Genome Editing" (Zhou et al. 2025, reference
+  list, p. 24).
+- **Conditions:** Not numeric. Same knockouts, same citation; the text places them in *T. reesei*, the
+  cited study's title in *A. niger*.
+- **Notes:** The paragraph opens with *T. reesei* and never names another fungus, so a reader takes the
+  knockouts as *T. reesei* work. The reference title says otherwise. Only the primary study (not in
+  `raw/`) can settle which organism was edited (ingest observation). The wiki keeps the review's statement
+  on [[trichoderma-reesei]], attributed to the review, with this caveat. Recorded in
+  [[extracted/guo-2026-milk-proteins/gaps.md|gaps]] item 12.
+- **Status:** open (resolvable only against the primary study)
+- **Pages affected:** [[guo-2026-milk-proteins]], [[trichoderma-reesei]], [[aspergillus-niger]],
+  [[crispr-cas9]]
+
+## guo-beta-lactoglobulin-row-cited-to-aspergillus-oryzae
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[guo-2026-milk-proteins]]
+- **Claim A:** Table 1 lists bovine β-lactoglobulin expressed in *Trichoderma reesei* with
+  "Fermentation-condition optimization (pH 6.9, 36°C, C-factor 1.23×)" and "Carbon-conversion efficiency
+  > 70%", citing M. B. Nielsen et al. (2025) ([[guo-2026-milk-proteins]] Table 1, pp. 11–12).
+- **Claim B:** That reference is "Enhanced Production of Bovine β-Lactoglobulin in an Industrial
+  Aspergillus oryzae Host: A Step Forward in Alternative Protein Biomanufacturing" (Nielsen et al. 2025,
+  reference list, p. 22).
+- **Conditions:** Same protein, same citation; the table names *T. reesei* as host, the cited study's
+  title names *A. oryzae*.
+- **Notes:** *A. oryzae* appears nowhere else in the review. The row's host cell is therefore uncertain,
+  and the conditions and efficiency are recorded on [[trichoderma-reesei]] and [[beta-lactoglobulin]]
+  as the table prints them, with this caveat (ingest observation). Recorded in
+  [[extracted/guo-2026-milk-proteins/gaps.md|gaps]] item 13.
+- **Status:** open (resolvable only against the primary study)
+- **Pages affected:** [[guo-2026-milk-proteins]], [[trichoderma-reesei]], [[beta-lactoglobulin]],
+  [[titer]]
+
+## guo-plasmid-yield-cited-to-p-coumaric-study
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[guo-2026-milk-proteins]]
+- **Claim A:** "machine-learning process control has also raised plasmid yield by 71% at 50 L
+  (Moreno-Paz et al. 2024) and product titer by 68% over two DBTL cycles (Z. Xu et al. 2024)"
+  ([[guo-2026-milk-proteins]] §6.4, p. 19).
+- **Claim B:** The two references are "Machine Learning-Guided Optimization of p-Coumaric Acid Production
+  in Yeast" (Moreno-Paz et al. 2024, reference list, p. 22) and "A Machine Learning-Based Approach for
+  Improving Plasmid DNA Production in Escherichia coli Fed-Batch Fermentations" (Z. Xu et al. 2024,
+  reference list, p. 23).
+- **Conditions:** 71 % at 50 L and 68 % over two DBTL cycles; no organism, medium or other condition is
+  given in the text.
+- **Notes:** By their titles the two citations look swapped: the plasmid result fits Xu et al.
+  (*E. coli*) and the DBTL titer result fits Moreno-Paz et al. (yeast, p-coumaric acid) (ingest
+  inference). The wiki keeps both numbers as printed but does not attach an organism to either. Recorded
+  in [[extracted/guo-2026-milk-proteins/gaps.md|gaps]] item 14.
+- **Status:** open (resolvable only against the primary studies)
+- **Pages affected:** [[guo-2026-milk-proteins]], [[fermentation-scale-up]], [[bioreactor]]
+
+## wu-wang-2021-glutaminase-versus-transglutaminase
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[wu-2026-food-enzymes]]
+- **Claim A:** Table 3 lists docking with Discovery Studio applied to "Glutaminase (Wang et al., 2021)"
+  ([[wu-2026-food-enzymes]] Table 3, p. 7).
+- **Claim B:** The text says the same reference engineered a different enzyme: "Wang et al. (Wang et al.,
+  2021) used Discovery Studio to perform virtual docking and mutation screening of glutamine
+  transaminase TGm1 from Streptomyces mobaraenesis" (§3.2.1, p. 9). The reference list has one Wang et
+  al. 2021 entry, on *S. mobaraenesis* transglutaminase.
+- **Conditions:** Not numeric. One citation, two enzymes.
+- **Notes:** Glutaminase and glutamine transaminase (transglutaminase) are different enzymes. The text
+  and the reference title agree on transglutaminase, so the Table 3 label is most likely an error
+  (ingest inference). The Discovery Studio application is therefore recorded on [[transglutaminase]],
+  and the Table 3 glutaminase entry is kept on [[glutaminase]] only with this caveat. Recorded in
+  [[extracted/wu-2026-food-enzymes/gaps.md|gaps]].
+- **Status:** open
+- **Pages affected:** [[wu-2026-food-enzymes]], [[glutaminase]], [[transglutaminase]],
+  [[discovery-studio]], [[molecular-docking]]
+
+## wu-glide-cited-to-autodock-paper
+
+- **Type:** contradiction (within one source) (minor)
+- **Sources:** [[wu-2026-food-enzymes]]
+- **Claim A:** "Common docking tools such as AutoDock (Goodsell et al., 1996), Schrödinger Glide
+  (Goodsell et al., 1996), and SwissDock (Bitencourt-Ferreira and de Azevedo Jr., 2019) can simulate the
+  binding modes" ([[wu-2026-food-enzymes]] §3.2, p. 8).
+- **Claim B:** Table 3 cites Glide to "Friesner et al., 2004" (Table 3, p. 7), and the reference list has
+  both "Goodsell, D.S., Morris, G.M., Olson, A.J., 1996. Automated docking of flexible ligands:
+  applications of AutoDock" and "Friesner, R.A., … 2004. Glide: a new approach for rapid, accurate docking
+  and scoring" (reference list, p. 16).
+- **Conditions:** Not numeric. One tool, two citations.
+- **Notes:** A citation slip in the text: the AutoDock paper is cited for Glide, and Table 3 and the
+  reference list give Glide's own paper (ingest observation). No claim in the wiki depends on it; it is
+  registered so that a reader following the §3.2 citation is not misled. Recorded in
+  [[extracted/wu-2026-food-enzymes/gaps.md|gaps]].
+- **Status:** open
+- **Pages affected:** [[wu-2026-food-enzymes]], [[molecular-docking]]

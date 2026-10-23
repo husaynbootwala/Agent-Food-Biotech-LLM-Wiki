@@ -1,0 +1,13 @@
+Method,Application,Tools,Website
+Docking,"Glutaminase (Wang et al., 2021), Amidase (Yao et al., 2022)","Discovery Studio (Spassov and Yan, 2008)",Local installation
+Docking,"Serine protease (Wang et al., 2023a), Asparaginase (Zhou et al., 2022)","AutoDock (Morris et al., 2009)",http://autodock.scripps.edu/
+Docking,"Fructosyltransferase (Xia et al., 2022), Esterase (Roda et al., 2021)","Glide (Friesner et al., 2004)",Local installation
+MD,"Protease (Wang et al., 2023a), Asparaginase (Zhou et al., 2022), Mannanase (Tan et al., 2023)","Amber (Case et al., 2005)",https://ambermd.org/tutorials/
+MD,"Inulosucrase (Ni et al., 2021), Lipase (Xu et al., 2023)","Gromacs (Pronk et al., 2013)",http://www.gromacs.org
+MD,"Fructosyltransferase (Xia et al., 2022)","CHARMM (Brooks et al., 1983)",https://academiccharmm.org/
+MD,"Sucrose Phosphorylase (Xia et al., 2021b)","NAMD (Phillips et al., 2005)",https://www.ks.uiuc.edu/Research/namd/
+Folding free energy,"Pullulanase (Bi et al., 2020)","I-Mutant (Capriotti et al., 2005)",https://folding.biofold.org/i-mutant/i-mutant2.0.html
+Folding free energy,"Alginate lyase (Zhang et al., 2022), Lytic polysaccharide monooxygenase (Guo et al., 2020)","Dezyme (Dehouck et al., 2011)",https://soft.dezyme.com/
+Folding free energy,"Pullulanase (Chen et al., 2015), Lipase (Chen et al., 2015),","FoldX (Schymkowitz et al., 2005)",Local installation
+Folding free energy,"Alginate lyase (Zhang et al., 2022)","DDG (Liu and Kuhlman, 2006)",https://protein.org.cn/ddg.html
+Folding free energy,"Glycosyltransferase (Chen et al., 2022)","FireProt (Musil et al., 2023)",http://loschmidt.chemi.muni.cz/fireprotweb

@@ -1,0 +1,103 @@
+---
+title: "Random forest"
+type: entity
+category: computational-model
+aliases: ["RF", "random forests"]
+sources: [xiao-2025-ml-omics, wu-2026-food-enzymes]
+model_class: [Machine Learning]
+validation: computational only
+code_or_weights_available: Not stated
+created: 2026-10-22
+updated: 2026-10-23
+---
+
+# Random forest
+
+**Definition:** "RF, an ensemble learning method, construct multiple decision trees and aggregate their
+predictions to enhance model accuracy and stability" ([[xiao-2025-ml-omics]] §4.1, p. 7); it "integrates
+multiple decision trees via bootstrap aggregation, effectively mitigating overfitting risks" (§5.3, p. 12).
+
+## Profile
+
+| Field | Value |
+|---|---|
+| Architecture | ensemble of decision trees combined by bootstrap aggregation ([[xiao-2025-ml-omics]] §4.1, p. 7; §5.3, p. 12); in enzyme work a "traditional algorithm" working on "manually engineered features" ([[wu-2026-food-enzymes]] §2.3.1, p. 5) |
+| Task | classification, regression and feature selection: food origin, freshness, spoilage, quality grade, bacterial identification, disease markers, microbiota changes ([[xiao-2025-ml-omics]] §4.1, p. 7; §5.2, p. 12; §6.2, pp. 15–16); identification of GT1 [[glycosyltransferase|glycosyltransferases]] acting on novel substrates, and of reactive GT1:acceptor pairs ([[wu-2026-food-enzymes]] §2.3.1, p. 5; Table 2, p. 5) |
+| Inputs | omics and instrument data: GC−MS volatiles, NMR metabolomics, physicochemical parameters, sensor colour changes, DNA sensor arrays, temporal metabolomic profiles, 16S rRNA and dietary intake data ([[xiao-2025-ml-omics]] §4.1, p. 7; §5.2, p. 12; §6.2, p. 16); enzyme sequence features such as amino acid composition or physico-chemical descriptors, and metagenomic data ([[wu-2026-food-enzymes]] §2.3.1, p. 5; Table 2, p. 5) |
+| Outputs | class labels (origin, grade, spoiled or not), predicted contents, and a feature-importance ranking ([[xiao-2025-ml-omics]] Table 2, p. 9; Table 3, p. 11); enzyme family or substrate-reactivity predictions, and predicted activity, optimal temperature and pH ([[wu-2026-food-enzymes]] Table 2, p. 5) |
+| Training data | varies by study; not stated in the review beyond the data type ([[xiao-2025-ml-omics]] §5.1, p. 10); not stated ([[wu-2026-food-enzymes]] §2.3.1, p. 5) |
+| Performance | prediction accuracy for myristic acid in milk "exceeding 93%" ([[xiao-2025-ml-omics]] §5.1, p. 10); other uses reported without numbers; no numbers for the GT-Predict and GASP enzyme tools ([[wu-2026-food-enzymes]] §2.3.1, p. 5; Table 2, p. 5) |
+| Validation details | computational only as reported; neither source states a validation scheme (no train/test split, cross-validation or held-out set is described) for any RF result ([[xiao-2025-ml-omics]] §5.1, p. 10; [[wu-2026-food-enzymes]] §2.3.1, p. 5; ingest observation) |
+| Code or weights | not stated (a general algorithm; no specific implementation named) ([[xiao-2025-ml-omics]] §4.1, p. 7); the named enzyme tools GT-Predict and GASP are cited but no availability is given ([[wu-2026-food-enzymes]] Table 2, p. 5) |
+| Source wording | "RF are particularly effective in data mining and feature selection for authenticity testing" ([[xiao-2025-ml-omics]] §4.1, p. 7); in Table 2, "integrating learning to combat overfitting; ranking of feature importance" ([[xiao-2025-ml-omics]] p. 9); "models such as GT-Predict and GASP employ decision trees and random forests, respectively, to effectively identify GT1 glycosyltransferases capable of acting on novel substrates" ([[wu-2026-food-enzymes]] §2.3.1, p. 5) |
+| Classification rationale | `Machine Learning`: [[xiao-2025-ml-omics]] groups RF with "classical ML algorithms" (Table 2, p. 9) and [[wu-2026-food-enzymes]] calls it a "traditional algorithm" alongside SVMs and decision trees (§2.3.1, p. 5) (unambiguous) |
+
+## Key Details
+
+### In [[xiao-2025-ml-omics]]
+
+- **Authentication:** GC−MS combined with RF distinguished "Daohuaxiang" rice and its products by origin
+  (§4.1, p. 7; called "Donghua Xiang" in Table 2, p. 9 — see
+  [[contradictions#rice-cultivar-name-text-versus-table-2]]); NMR metabolomics with PCA and RF classified olive
+  oils of four varieties (Table 1, p. 6; §5.2, p. 12) ([[food-authentication]], [[olive-oil]]).
+- **Personalised nutrition:** a diet recommendation system combined [[k-means-clustering]] (to group users)
+  with RF (to recommend meals within each cluster) (§4.1, p. 7).
+- **Milk:** RF predicts spoilage from pH and fat content, classifies milk into low-, medium- and high-quality
+  grades, identifies bacteria from DNA sensor arrays and predicts myristic acid and conjugated linoleic acid
+  content (§5.1, p. 10; §5.2, p. 12) ([[milk]]).
+- **Food safety:** RF "accurately forecasted antibiotic tolerance development in Salmonella using temporal
+  metabolomic profiles" and identifies resistance-related metabolite biomarkers (§5.2, p. 12).
+- **Flavour:** RF predicts flavour categories of beer volatiles such as aroma and bitterness (§5.3,
+  pp. 12–13) ([[beer]]).
+- **Gut microbiota:** RF on microbiome structure data pinpoints microbial markers of chronic disease, and on
+  16S rRNA plus dietary intake data forecasts changes in microbiota richness and evenness (§6.2,
+  pp. 15–16) ([[gut-microbiota]]).
+- **Limits:** "traditional ML methods such as RF and SVM perform well, but their interpretability remains
+  constrained" (§7.2, p. 18); ensemble methods' memory and parallel-computing needs "increase
+  exponentially" at industrial scale (Table 3, p. 11).
+
+### In [[wu-2026-food-enzymes]] (§2.3.1, p. 5; Table 2, p. 5)
+
+- Random forests are grouped with SVMs and decision trees as the "traditional algorithms" that early enzyme
+  classification relied on, operating on "manually engineered features, such as amino acid composition or
+  physico-chemical descriptors" (§2.3.1, p. 5).
+- "models such as GT-Predict and GASP employ decision trees and random forests, respectively, to effectively
+  identify GT1 glycosyltransferases capable of acting on novel substrates" (§2.3.1, p. 5); Table 2 assigns
+  GT-Predict the "Decision tree algorithm" and GASP "Random forest", the latter identifying "reactive
+  GT1:acceptor pairs" (Table 2, p. 5). See [[glycosyltransferase]].
+- Table 2 also lists random forest inside two multi-algorithm tools: MCIC for cellulases from metagenomic
+  data, and a predictive regression model that estimates [[xylanase]] activity (Table 2, p. 5).
+- Stated limitation: these methods "inherently struggle to capture long-range dependencies, limiting their
+  ability to predict the effects of distal mutations", which drove the shift to [[deep-learning]]
+  (§2.3.1, p. 5). No performance numbers are given for the enzyme tools (ingest observation).
+
+## Quantitative Data
+
+| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
+|---|---|---|---|---|---|---|
+| Prediction accuracy for myristic acid (C14:0) in milk | exceeding 93 | % | n/a (milk) | in silico | RF; no validation scheme stated | [[xiao-2025-ml-omics]] §5.1, p. 10 |
+| Olive oil varieties classified (with PCA, NMR metabolomics) | 4 | varieties | n/a (olive oil) | not stated | California ultrahigh-density cultivation systems | [[xiao-2025-ml-omics]] Table 1, p. 6 |
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#rice-cultivar-name-text-versus-table-2]]: contradiction (within one source, minor); status open
+
+## Relationships
+
+- **is-a** ensemble learning method within [[machine-learning]]
+- **uses** decision trees
+- **used-in-process** [[food-authentication]], [[flavor-prediction]]
+- **contrasts-with** [[support-vector-machine]] (the other classical workhorse; both called hard to interpret)
+- **contrasts-with** [[gradient-boosting]] (another tree ensemble)
+- **contrasts-with** [[deep-learning]] (hand-engineered features and short-range signals versus learned
+  representations, [[wu-2026-food-enzymes]] §2.3.1, p. 5)
+- **used-by** [[glycosyltransferase]] discovery tools GT-Predict and GASP
+  ([[wu-2026-food-enzymes]] Table 2, p. 5)
+- **trained-on** data from [[gc-ms]], [[nmr-spectroscopy]], [[metabolomics]], [[16s-rrna-gene-sequencing]]
+
+## Sources
+
+- [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §4.1, p. 7; §5.1, p. 10; §5.2, p. 12; §5.3,
+  pp. 12–13; §6.2, pp. 15–16; §7.2, p. 18; Table 1, p. 6; Table 2, p. 9; Table 3, p. 11
+- [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3.1, p. 5; Table 2, p. 5

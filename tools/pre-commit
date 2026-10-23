@@ -1,0 +1,89 @@
+#!/bin/sh
+# Git pre-commit hook for an LLM wiki (wiki-version-control skill, §10). It is only active once version control is
+# set up with:  git config core.hooksPath tools
+#
+# Blocks the commit if:
+#   1. an existing file in raw/ is modified, renamed or deleted (adding new files is allowed);
+#   2. a raw/ file no longer matches its baseline in wiki/log.md, or a NEW raw/ file being
+#      committed has no baseline line in the log yet (checked with tools/lint.py --only raw);
+#   3. a staged file is larger than 50 MB (GitHub rejects files over 100 MB).
+# Also prints wiki lint errors and warnings, without blocking.
+# Emergency bypass (for the user only, rarely needed; the agent never uses it):
+#   git commit --no-verify, then run python tools/lint.py yourself.
+
+blocked=0
+say() { echo "pre-commit: $*" >&2; }
+
+# 1. raw/ is immutable: only additions (status A) may be staged.
+bad=$(git -c core.quotePath=false diff --cached --name-status --no-renames -- raw/ | grep -v '^A')
+if [ -n "$bad" ]; then
+  say "BLOCKED: existing files in raw/ are changed or deleted (raw/ is read-only):"
+  printf '%s\n' "$bad" | sed 's/^/    /' >&2
+  blocked=1
+fi
+
+# Find a Python that actually runs (skips Windows Store stubs).
+PY=""
+for c in python3 python py; do
+  if "$c" -c "import sys" >/dev/null 2>&1; then PY=$c; break; fi
+done
+
+if [ -z "$PY" ]; then
+  say "WARNING: Python not found, so the raw/ baseline check and wiki lint were skipped."
+else
+  # 2. raw/ files against the baseline recorded in wiki/log.md.
+  raw_out=$("$PY" tools/lint.py --only raw 2>&1)
+  if [ $? -eq 2 ]; then
+    say "BLOCKED: lint setup error:"; printf '%s\n' "$raw_out" | sed 's/^/    /' >&2
+    blocked=1
+  fi
+  changed=$(printf '%s\n' "$raw_out" | grep -E 'CHANGED since baseline|missing from raw/|no raw/ baseline')
+  if [ -n "$changed" ]; then
+    say "BLOCKED: raw/ does not match the baseline in wiki/log.md:"
+    printf '%s\n' "$changed" | sed 's/^ *- /    /' >&2
+    blocked=1
+  fi
+  staged_new=$(git -c core.quotePath=false diff --cached --name-only --diff-filter=A -- raw/ | sed 's|^raw/||')
+  unrecorded=$(printf '%s\n' "$raw_out" | grep 'not in the log baseline' | sed 's/^ *- //; s/: in raw\/ but not in the log baseline.*$//')
+  while IFS= read -r name; do
+    [ -z "$name" ] && continue
+    if printf '%s\n' "$staged_new" | grep -Fxq "$name"; then
+      say "BLOCKED: new raw/ file '$name' has no baseline line in wiki/log.md (record it in the ingest entry)."
+      blocked=1
+    else
+      say "note: raw/$name is new and not yet ingested (not part of this commit)."
+    fi
+  done <<EOF
+$unrecorded
+EOF
+fi
+
+# 3. No staged file over 50 MB (files tracked by Git LFS are staged as small pointers and pass).
+limit=52428800
+staged=$(git -c core.quotePath=false diff --cached --name-only --diff-filter=AM)
+while IFS= read -r f; do
+  [ -z "$f" ] && continue
+  size=$(git cat-file -s ":$f" 2>/dev/null)
+  if [ "${size:-0}" -gt "$limit" ]; then
+    say "BLOCKED: '$f' is $size bytes (over 50 MB). Use Git LFS for it or leave it out."
+    blocked=1
+  fi
+done <<EOF
+$staged
+EOF
+
+# 4. Wiki lint, for information only.
+if [ -n "$PY" ]; then
+  lint_out=$("$PY" tools/lint.py --summary 2>&1)
+  issues=$(printf '%s\n' "$lint_out" | grep -E '^\[(FAIL|WARN)\]')
+  if [ -n "$issues" ]; then
+    say "wiki lint (not blocking; run python tools/lint.py for details):"
+    printf '%s\n' "$issues" | sed 's/^/    /' >&2
+  fi
+fi
+
+if [ "$blocked" -ne 0 ]; then
+  say "commit blocked. Nothing was committed."
+  exit 1
+fi
+exit 0

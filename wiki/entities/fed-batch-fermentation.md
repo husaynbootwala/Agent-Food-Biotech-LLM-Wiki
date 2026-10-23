@@ -1,0 +1,77 @@
+---
+title: "Fed-batch fermentation"
+type: entity
+category: process
+aliases: ["fed-batch", "fed-batch culture"]
+sources: [xiao-2025-ml-omics, guo-2026-milk-proteins]
+approach: [ML-guided, DoE/RSM]
+created: 2026-10-22
+updated: 2026-10-23
+---
+
+# Fed-batch fermentation
+
+**Definition:** A fermentation process in which substrate is fed during the run; the review's example is
+baker's yeast production, where [[deep-learning|deep learning]] adjusted "feeding strategies in response to real-time metabolic
+cues" ([[xiao-2025-ml-omics]] §3, p. 5).
+
+## Profile
+
+| Field | Value |
+|---|---|
+| Steps or unit operations | not described beyond feeding during fermentation ([[xiao-2025-ml-omics]] §3, p. 5); in [[guo-2026-milk-proteins]], closed-loop feeding driven by on-line monitoring of a substrate, and feeding strategies optimized alongside carbon-source concentrations (§3.3, p. 10; §6.3, p. 19) |
+| Key parameters | feeding strategy, adjusted dynamically to real-time metabolic cues; outputs yeast yield and ethanol byproduct ([[xiao-2025-ml-omics]] §3, p. 5); substrate concentration held in an optimal range, plus temperature, pH and dissolved oxygen as the industrial-scale heterogeneities, and glutathione concentration and pH as the transfer-learning extension ([[guo-2026-milk-proteins]] §3.3, pp. 9–10; §6.3, p. 19) |
+| Scale | not stated in [[xiao-2025-ml-omics]] (§3, p. 5); `bench` for the one Table 1 row that names the mode, a 12-L fed-batch fermentation ([[guo-2026-milk-proteins]] Table 1, p. 11); `industrial` for the fed-batch soft-sensor work (§6.4, p. 19) |
+| Approach combination | deep learning controlled the feeding, by deep reinforcement learning per the cited study's title ([[xiao-2025-ml-omics]] §3, p. 5; reference 56, p. 22). In [[guo-2026-milk-proteins]] two further routes are given: biosensor- or spectroscopy-based closed-loop control (§3.3, p. 10), and Bayesian optimization of carbon source and feeding in [[komagataella-phaffii]], extended by transfer learning (§6.3, p. 19) |
+| Source wording | "DL has been applied to optimize fed-batch fermentation processes for baker's yeast" ([[xiao-2025-ml-omics]] §3, p. 5); "12-L fed-batch fermentation 56.9 mg/L" ([[guo-2026-milk-proteins]] Table 1, p. 11); "maintaining substrate concentrations within the optimal range through closed-loop fed-batch feeding" ([[guo-2026-milk-proteins]] §3.3, p. 10) |
+| Classification rationale | `ML-guided` for the learned feeding policy in [[xiao-2025-ml-omics]] (§3, p. 5) and the Bayesian-optimization and model-predictive-control work in [[guo-2026-milk-proteins]] (§6.3, p. 19). `DoE/RSM` is added because the same source reports Bayesian optimization replacing and extending conventional design of experiments for the feeding design space, with DoE as the stated baseline (§6.3, p. 19) (ingest inference) |
+
+## Key Details
+
+### In [[xiao-2025-ml-omics]] (§3, p. 5)
+
+- Result: "a 25.66% increase in yeast yield and significantly reduced ethanol byproduct formation,
+  significantly enhancing process efficiency and product quality" ([[saccharomyces-cerevisiae]]).
+- The review gives no baseline, scale, medium or run conditions.
+- Related process work in the review: [[genome-scale-metabolic-model]]s with reinforcement learning for
+  polysaccharide supplementation in kefir fermentation (§2.2, p. 4), and RNNs predicting how pH and
+  temperature affect product quality during fermentation (§4.2, p. 8).
+
+
+### In [[guo-2026-milk-proteins]] (§3.3, pp. 9–10; §6.3, p. 19; §6.4, p. 19; Table 1, pp. 11–12)
+
+- A second source, in which exactly one Table 1 row names the mode: the 12-L fed-batch run of
+  genome-reduced [[bacillus-subtilis]] producing bovine αs1-casein at 56.9 mg/L. The other rows give a
+  bioreactor or fermenter size without a fermentation mode (Table 1, pp. 11–12).
+- It is also where this source locates the scale-up problem: industrial vessels show "persistent
+  heterogeneities in temperature, pH, substrate gradients, and dissolved oxygen (DO), compelling
+  microorganisms to continuously reprogram their metabolic pathways and triggering metabolic drift"
+  (§3.3, p. 9). See [[fermentation-scale-up]].
+- Feeding is one of the control handles AI is applied to: closed-loop fed-batch feeding held
+  glucosamine-6-phosphate in range using near-infrared and Raman monitoring (§3.3, p. 10), and Bayesian
+  optimization tuned carbon-source concentrations and feeding strategies for [[komagataella-phaffii]] in
+  90 experiments, 3- to 30-fold fewer than conventional DoE (§6.3, p. 19). See
+  [[bayesian-optimization]]. See also [[near-infrared-spectroscopy]].
+- Interpretable soft sensors (printed "socaiwuft sensors") "can estimate hard-to-measure states in
+  industrial fed-batch fermentation without extra sampling" (§6.4, p. 19), the only `industrial`-scale
+  statement this source makes about the mode.
+
+## Quantitative Data
+
+| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
+|---|---|---|---|---|---|---|
+| Increase in yeast yield | 25.66 | % | [[saccharomyces-cerevisiae]] (baker's yeast) | not stated | DL-adjusted feeding; baseline not stated | [[xiao-2025-ml-omics]] §3, p. 5 |
+| Titer of bovine αs1-casein in fed-batch | 56.9 | mg/L | [[bacillus-subtilis]], genome-reduced strain | bench | 12-L fed-batch fermentation; no temperature, pH, medium or time stated | [[guo-2026-milk-proteins]] Table 1, p. 11 |
+| Experiments needed for Bayesian optimization of carbon source and feeding | 90 | experiments | [[komagataella-phaffii]] | not stated | 3- to 30-fold fewer than conventional DoE; vessel not stated | [[guo-2026-milk-proteins]] §6.3, p. 19 |
+
+## Relationships
+
+- **uses** [[saccharomyces-cerevisiae]]
+- **uses** [[machine-learning]] (deep reinforcement learning, per the reference)
+- **produces** yeast biomass
+
+## Sources
+
+- [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §2.2, p. 4; §3, p. 5; §4.2, p. 8; reference 56, p. 22
+- [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.3, pp. 9–10; §6.3, p. 19;
+  §6.4, p. 19; Table 1, pp. 11–12
