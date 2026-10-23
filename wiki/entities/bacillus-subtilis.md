@@ -27,6 +27,7 @@ cell factory and as one of the well-characterised heterologous hosts used for fo
 | Approach combination | design-side in [[wu-2026-food-enzymes]]: inverse folding models conditioned on the host's translational machinery and codon usage bias, with signal peptides designed for Sec or Tat translocation (§4.1, p. 12). Host-side in [[guo-2026-milk-proteins]]: promoter and secretion-system choice, genomic integration or dose amplification, and in one case a genome-reduced background, with fed-batch fermentation supplying the scale (§3.1, p. 8; Table 1, p. 11) |
 | Source wording | "most food-engineering enzymes are expressed in well-characterized heterologous hosts, such as *Bacillus subtilis* and *Pichia pastoris*" ([[wu-2026-food-enzymes]] §5.2, p. 13); "Genome-reduced Bacillus strains enable recombinant-protein production"; "Bacterial titers trail yeast systems substantially" ([[guo-2026-milk-proteins]] Table 1, p. 11) |
 | Classification rationale | `Heterologous expression` covers both sources: the organism is a host for foreign enzymes ([[wu-2026-food-enzymes]] §5.2, p. 13) and foreign milk proteins ([[guo-2026-milk-proteins]] Table 1, p. 11). `CRISPR/genome editing` is added because [[guo-2026-milk-proteins]] gives CRISPR/Cas9 multisite integration and gene-dose amplification as part of this host's standard toolkit (§3.1, p. 8), though no Table 1 titer is attributed to a specific edit (ingest inference) |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[guo-2026-milk-proteins]] |
 
 ## Key Details
 

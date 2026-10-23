@@ -32,6 +32,7 @@ or functional motifs" ([[kim-2026-genai-synbio]] p. 3).
 | Code or weights | not stated in either source |
 | Source wording | "A major technical leap has emerged with generative diffusion … and flow matching … frameworks such as RFdiffusion, … ProteinSGM, … and Chroma."; "RFdiffusion fine-tunes RoseTTAFold as a denoising network to iteratively reconstruct protein backbones from randomized residue frames, either unconditionally or steered toward desired symmetries, binding sites, or functional motifs." ([[kim-2026-genai-synbio]] p. 3). "AI-driven generative models, such as ProteinGAN …, ProtGPT2 …, and diffusion models (e.g., RFdiffusion) …, have further expanded the design space by learning from natural sequence–structure relationships" ([[wu-2026-food-enzymes]] §4, p. 12) |
 | Classification rationale | `GenAI`: an iterative denoising generator that samples new backbones rather than scoring given ones; `Deep Learning`: the denoiser is a fine-tuned deep network ([[rosettafold]]) ([[kim-2026-genai-synbio]] p. 3). [[wu-2026-food-enzymes]] agrees on the class, listing it among "AI-driven generative models" and naming it as a diffusion model (§4, p. 12) (ingest inference). `validation: experimentally validated` rests on [[kim-2026-genai-synbio]] alone (p. 3); [[wu-2026-food-enzymes]] reports no result for it (§4, p. 12). `code_or_weights_available: Not stated` because neither source mentions code, weights or a server (synthesis of the citations above) |
+| Sources reviewed | [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]] |
 
 ## Key Details
 

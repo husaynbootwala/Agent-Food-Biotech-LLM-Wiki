@@ -31,6 +31,7 @@ multiple decision trees via bootstrap aggregation, effectively mitigating overfi
 | Code or weights | not stated (a general algorithm; no specific implementation named) ([[xiao-2025-ml-omics]] §4.1, p. 7); the named enzyme tools GT-Predict and GASP are cited but no availability is given ([[wu-2026-food-enzymes]] Table 2, p. 5) |
 | Source wording | "RF are particularly effective in data mining and feature selection for authenticity testing" ([[xiao-2025-ml-omics]] §4.1, p. 7); in Table 2, "integrating learning to combat overfitting; ranking of feature importance" ([[xiao-2025-ml-omics]] p. 9); "models such as GT-Predict and GASP employ decision trees and random forests, respectively, to effectively identify GT1 glycosyltransferases capable of acting on novel substrates" ([[wu-2026-food-enzymes]] §2.3.1, p. 5) |
 | Classification rationale | `Machine Learning`: [[xiao-2025-ml-omics]] groups RF with "classical ML algorithms" (Table 2, p. 9) and [[wu-2026-food-enzymes]] calls it a "traditional algorithm" alongside SVMs and decision trees (§2.3.1, p. 5) (unambiguous) |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]] |
 
 ## Key Details
 

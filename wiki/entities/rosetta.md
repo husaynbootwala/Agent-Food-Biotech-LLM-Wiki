@@ -32,6 +32,7 @@ point that learned models are compared against
 | Code or weights | not stated in either source; [[wu-2026-food-enzymes]] Table 3 lists other tools' websites but not Rosetta's (Table 3, p. 7) |
 | Source wording | "The contribution of non-covalent interactions to protein stability can be quantified by energy functions in tools such as Rosetta … and FoldX …"; "Rosetta Match was used to embed catalytic dyads and oxyanion holes into catalytically inert protein scaffolds" ([[wu-2026-food-enzymes]] §3.1.1, p. 7; §4, p. 11). "Glasscock et al. combined physics-based Rosetta modeling with diverse DL design modules to create transcriptional repressors and activators, experimentally validated in Escherichia coli" ([[kim-2026-genai-synbio]] p. 3) |
 | Classification rationale | `Physics-based/Molecular Simulation`: energy functions and minimisation rather than learned parameters. [[wu-2026-food-enzymes]] explicitly contrasts it with deep-learning inverse folding (§3.3.3, pp. 10–11) and [[kim-2026-genai-synbio]] calls it "physics-based" in contrast to the "DL design modules" it is combined with (p. 3) (unambiguous). `validation: both` because designs using it were tested experimentally in both sources while its energy accuracy is only computational (ingest inference) |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[kim-2026-genai-synbio]] |
 
 ## Key Details
 

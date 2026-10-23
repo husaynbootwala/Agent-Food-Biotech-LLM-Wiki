@@ -30,6 +30,7 @@ complexes ([[wu-2026-food-enzymes]] §3.3.1, p. 9).
 | Code or weights | not stated in either source |
 | Source wording | "Similarly, RoseTTAFold excels in modeling large proteins and multi-domain complexes … It successfully provided a structural framework for a wine-making protease, identifying a sandwich fold critical for thermal stability" ([[wu-2026-food-enzymes]] §3.3.1, p. 9). "RFdiffusion fine-tunes RoseTTAFold as a denoising network to iteratively reconstruct protein backbones from randomized residue frames" ([[kim-2026-genai-synbio]] p. 3) |
 | Classification rationale | `Deep Learning`: a trained predictive network, grouped by [[wu-2026-food-enzymes]] with AlphaFold2, ESMFold and OmegaFold (§3.3.1, p. 9) and listed by [[kim-2026-genai-synbio]] among the structure prediction algorithms that enable generative design (p. 2). Its reuse as a diffusion denoiser is [[rfdiffusion]]'s `GenAI` classification, not RoseTTAFold's own (ingest inference). `validation: computational only` because neither source reports an experiment testing RoseTTAFold's own predictions: the wine-making protease case is a structural interpretation with no measured values and the in vitro results belong to [[rfdiffusion]] (ingest inference) |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[kim-2026-genai-synbio]] |
 
 ## Key Details
 

@@ -134,6 +134,9 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[precision-fermentation]]: Expressing a milk protein in a microbial or fungal host to get a molecularly identical product.
 - [[ultrafiltration]]: Size-based separation that mannan defeats, used to fractionate the two whey proteins.
 
+### Pathways
+- [[unfolded-protein-response]]: The ER stress-signalling pathway that limits secretion, and the engineering target that relieves it.
+
 ### Analytical methods
 
 - [[16s-rrna-gene-sequencing]]: Marker-gene profiling of gut microbes; sparse, limited taxonomic resolution.
@@ -215,7 +218,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[synthetic-gene-circuit]]: Engineered networks of sensors, processors and actuators; the level where generative AI has made least progress.
 - [[synthetic-genome]]: Genome-length designed DNA; generated in silico up to megabase scale, built and validated only at phage scale.
 - [[transfer-learning]]: Pre-train large, fine-tune small; how a tiny taste dataset was made usable.
-- [[unfolded-protein-response]]: The ER stress cascade that limits secretion, and the engineering target that relieves it.
 
 ### Engineering methods
 

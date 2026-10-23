@@ -31,6 +31,7 @@ improved feature aggregation and generalization" ([[xiao-2025-ml-omics]] §4.2, 
 | Code or weights | not stated in either source |
 | Source wording | "graph neural networks for mapping cross-omics interactions" ([[xiao-2025-ml-omics]] §1, p. 1); "graph-based approaches—such as Graph Neural Networks (GNNs)—can directly operate on biological networks" (§4.2, p. 8). "Deep multi-task graph neural network" ([[wu-2026-food-enzymes]] Table 1, p. 2) |
 | Classification rationale | `Deep Learning`: [[xiao-2025-ml-omics]] lists GNNs under DL (Table 1, p. 6) and [[wu-2026-food-enzymes]] calls [[caclens]] a "Deep multi-task graph neural network" (Table 1, p. 2) (unambiguous). `validation: both` because the GNN-mined enzyme in [[wu-2026-food-enzymes]] was tested experimentally (Table 1, p. 2) while [[xiao-2025-ml-omics]] reports model results only (ingest inference) |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]] |
 
 ## Key Details
 

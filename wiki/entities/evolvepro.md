@@ -31,6 +31,7 @@ generative models with [[active-learning]], generating highly active mutants in 
 | Code or weights | not stated in either source |
 | Source wording | "Integration of PLM-based generative models into in silico directed evolution platforms such as EVOLVEpro … is further accelerating context-specific protein engineering through model-guided exploration and iterative optimization. Active learning within this framework identifies experiments expected to yield maximal information gain and enables the generation of highly active mutants with minimal evolutionary cycles. EVOLVEpro demonstrated functional optimization across diverse protein classes, including miniature CRISPR nucleases, antibodies, and RNA polymerases validated in human cells and mice" (p. 4) |
 | Classification rationale | `GenAI`: the mutant-proposing component is a PLM-based generative model ([[kim-2026-genai-synbio]] p. 4). `Machine Learning`: the loop that chooses experiments is active learning, a learning strategy rather than a generator — [[guo-2026-milk-proteins]] describes it as "few-shot active learning" combined with "activity predictors" (§6.4, p. 19; Table 2, pp. 17–18) (ingest inference). `validation: experimentally validated` because both sources report experimental outcomes and neither reports a purely computational claim for the platform (synthesis of the citations above). `code_or_weights_available: Not stated` because neither source mentions code, weights or a server |
+| Sources reviewed | [[kim-2026-genai-synbio]], [[guo-2026-milk-proteins]] |
 
 ## Key Details
 

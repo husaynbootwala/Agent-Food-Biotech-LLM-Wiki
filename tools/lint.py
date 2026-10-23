@@ -881,8 +881,8 @@ def check_profile_sources(w):
             continue
         prof = section(w.text[k][f["_end"]:], "Profile") or ""
         cited = {t for t, _ in links(prof)}
-        out += [f"{k}: Profile never cites [[{s}]], one of the page's sources (update the Profile rows "
-                f"and classification for it)" for s in srcs if s not in cited]
+        out += [f"{k}: Profile never cites [[{s}]], one of the page's sources (re-derive the Profile rows "
+                f"and classification with it, then list it in the 'Sources reviewed' row)" for s in srcs if s not in cited]
     return out
 
 

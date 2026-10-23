@@ -1,11 +1,11 @@
 ---
 title: "Unfolded protein response"
 type: entity
-category: concept
+category: pathway
 aliases: ["UPR"]
 sources: [guo-2026-milk-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Unfolded protein response

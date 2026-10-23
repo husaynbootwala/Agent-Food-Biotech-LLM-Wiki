@@ -28,6 +28,7 @@ a filamentous-fungal expression platform for recombinant human [[lactoferrin]]
 | Approach combination | the two sources use the organism at different levels: the enzyme source supplies a wild-type sequence for protein-level engineering ([[wu-2026-food-enzymes]] §3.1.1, p. 7), while the lactoferrin work expresses a heterologous milk protein in it ([[guo-2026-milk-proteins]] Table 1, p. 12). Neither reports combining host- and protein-level engineering |
 | Source wording | "virtual saturation mutagenesis on mannanase from *Aspergillus niger* CBS513.8" ([[wu-2026-food-enzymes]] §3.1.1, p. 7); "Filamentous-fungal expression"; "*A. niger* as an LF expression platform" ([[guo-2026-milk-proteins]] Table 1, p. 12) |
 | Classification rationale | `Heterologous expression` for [[guo-2026-milk-proteins]], where the fungus expresses human lactoferrin as a heterologous product (Table 1, p. 12); `Natural isolate` for [[wu-2026-food-enzymes]], which uses the strain only as the origin of the mannanase gene and engineers the protein, not the organism (§3.1.1, p. 7) (ingest inference) |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[guo-2026-milk-proteins]] |
 
 ## Key Details
 

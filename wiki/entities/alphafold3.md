@@ -31,6 +31,7 @@ prediction to complexes of proteins with non-protein components
 | Code or weights | not stated in either source |
 | Source wording | "the recently released AlphaFold3 substantially extends these capabilities by adopting a diffusion-based architecture, showing great potential to accurately model interactions between enzymes and non-protein components" ([[wu-2026-food-enzymes]] §3.3.1, p. 9). "Landmark developments in structure prediction algorithms, such as AlphaFold, trRosetta, and RoseTTAFold, now enable reliable prediction of three-dimensional (3D) structures and broader biomolecular interactions" ([[kim-2026-genai-synbio]] p. 2; AlphaFold3 is one of the three references behind "AlphaFold") |
 | Classification rationale | `GenAI` because [[wu-2026-food-enzymes]] states the architecture is diffusion-based (§3.3.1, p. 9), and `Deep Learning` because in both sources its task is prediction rather than open-ended generation; [[wu-2026-food-enzymes]] lists it among structure prediction models while noting its generative architecture, and [[kim-2026-genai-synbio]] groups it with structure prediction algorithms that enable generative design (p. 2) (ingest inference). `validation: computational only` because neither source reports an experiment using AlphaFold3 (synthesis of the citations above) |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[kim-2026-genai-synbio]] |
 
 ## Key Details
 

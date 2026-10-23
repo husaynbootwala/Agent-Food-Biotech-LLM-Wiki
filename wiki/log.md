@@ -349,3 +349,34 @@ updated: 2026-10-23
 - line endings: 110 text files (pages, extraction text and tables, CLAUDE.md and one skill) had Windows CRLF line endings, mixed with LF elsewhere. All were converted to LF to match the repository's `eol=lf` rule. Only line endings changed; `raw/` was not touched.
 - hook tests (§10.6) on a scratchpad copy with stand-in `raw/` files and a baseline rewritten to match them (the real `raw/` was never copied or touched). All ten cases behaved as specified: first commit passes; staged or unstaged raw edits, `git rm` and `git mv` of raw files, and an unrecorded new raw file are blocked; an unstaged new raw file passes with a note; a new raw file with its baseline line passes and goes to LFS; a 50 MB file is blocked; a new extraction folder passes, with its figure in LFS; extraction figures are not ignored. Found while testing: lint's baseline pattern reads a byte count only if it has at least two digits, which matters only for test files, not real PDFs.
 - next: first commit of the current state, then connection of the user's private GitHub repository (§10.5).
+
+## [2026-10-23] update | Schema change: `pathway` category, hub-page Profile rule, register policy, and `tools/extract.py`
+- approved by the user on 2026-10-23, as preparation for adding many more sources (strain engineering, computational models, AI and synthetic biology). Made after version control was set up; committed separately from the initial commit.
+- **`pathway` category** (CLAUDE.md §0):
+  - added to `ENTITY_CATEGORIES`, after `process`, with a category-table row: metabolic, biosynthetic, degradation, secretion or signalling pathways and regulatory networks; their enzymes, genes and compounds keep their own pages and link with `part-of`.
+  - no required fields; they can be added later if pathway pages need them.
+  - `TOPIC` now names "strain and metabolic engineering".
+  - existing pages brought into line (§8.6 step 4): [[unfolded-protein-response]] recategorised from `concept` to `pathway` (its own text calls it a "signaling cascade"); the index has a new "Pathways" section.
+  - also corrected: the `VERSION_CONTROL` row's description, which named `git-github` as its own alternative after the change from `off`.
+- **Hub-page Profile rule** (`wiki-page-format` §5.5 and §6.3, `wiki-ingest` §8.1 step 4):
+  - Profile rows are a short summary across all sources (aim for 300 characters or less), citing the sources that determine each value; long enumerations move to the Variants and Quantitative Data tables or Key Details.
+  - a final `Sources reviewed` row lists every source weighed when the Profile was last re-derived, which `profile-sources` accepts as coverage.
+  - pages with more than 5 sources organise Key Details by theme instead of by source.
+  - the `Sources reviewed` row was added to the 28 existing multi-source Profile pages, all of which were re-derived from all their sources in today's fix pass. Existing rows longer than the new guideline (e.g. on [[escherichia-coli]]) are left as they are; they are condensed when the page is next touched.
+  - `tools/lint.py`: the `profile-sources` message now points to the row. Test: a scratchpad copy with the guo-2026 citation removed from the E. coli Profile reported exactly that page.
+- **Register policy** (`wiki-page-format` §6.2 and §7.4, `wiki-ingest` §8.1.2 step 6 and §9; note in the [[contradictions]] header):
+  - the register takes contradictions and tensions between sources, open questions, and within-source problems that change or leave undecidable what the wiki states.
+  - minor within-source slips (wrong reference for an undisputed fact, typos, label misspellings, outline mismatches) go to `gaps.md` and the source page's Limitations only.
+  - existing entries are kept unchanged.
+- **`tools/extract.py`** (new; `wiki-ingest` §8.1.3, CLAUDE.md §0 and §4):
+  - a draft builder for PDF sources, run with the `TOOLS_ENV` Python. It reads `raw/` and writes only to `--out`, refusing any path inside `raw/` or `wiki/` (tested).
+  - it builds a complete draft folder the same way for every source: page profile, `fulltext.md` from the text layer (multi-column order, running headers and margin stamps removed, ligatures and soft hyphens handled, lost inter-word spaces recovered from glyph positions, the "word ," / "( x )" artefacts closed up, line-break hyphens decided by the document's own evidence, paragraphs joined across column and page breaks with continuation markers, headings from the PDF outline, sideways captions kept, references split into entries), RapidOCR for text-poor pages, lossless raster export and renders in `_work/`, Docling tables and a per-page Docling cross-check, figure and table stubs, and an audit with the frontmatter counts.
+  - all manual work is marked `TODO(extract)`.
+  - test on the five existing sources, drafts compared word by word with the curated `fulltext.md`:
+    - bag-of-words overlap 99.1–99.4 % for four sources and 93.6 % for steuer-2026, whose curated text restores characters the text layer lacks; in-order agreement 97.0–99.4 % (86.9 % for steuer-2026).
+    - headings found: 16/16, 34/34, 30/31 and 10/13; xiao-2025's run-in headings are not in its outline, so they are left as a TODO.
+    - references: exactly 27, 257 and 279 for the numbered lists; 191 of 201 and 139 of 140 for the author-year lists, which the audit always marks for a manual check.
+    - all figure and table captions found, including sideways tables; Docling tables matched the curated CSVs on the rows checked.
+  - bugs found and fixed while testing: soft hyphens, duplicated caption labels, reference entries running across page markers, heading lines merged with paragraphs, and a sideways table column header taken for the references heading.
+- **`tools/extraction_check.py`:** a new `drafts` check reports, as errors, every remaining `TODO(extract)` marker, every unmapped glyph (U+FFFD) in `fulltext.md`, and a `_work/` folder copied into the wiki. Test: a draft folder reported 33 markers and the `_work/` folder; the five real extractions report none.
+- lint after the change: 0 errors; 85 warnings, unchanged (heuristic `units`).

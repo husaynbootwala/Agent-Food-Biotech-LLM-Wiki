@@ -8,8 +8,8 @@ when that job starts (§8). Project-specific choices live only in **§0 Project 
 
 ## 0. Project configuration (the ONLY section to change for a new wiki)
 
-> **For a new wiki:** copy this file, `.claude/skills/` and `tools/` (`lint.py` and
-> `extraction_check.py`) into the new project root,
+> **For a new wiki:** copy this file, `.claude/skills/` and `tools/` (`lint.py`, `extraction_check.py` and
+> `extract.py`) into the new project root,
 > replace the values in this section (the settings table, the category table, the category-fields table
 > and the controlled vocabularies), and show the result to the user for approval before doing anything
 > else (§8.0). Nothing outside §0 should need editing. If something does, record it as a schema change
@@ -18,9 +18,9 @@ when that job starts (§8). Project-specific choices live only in **§0 Project 
 
 | Setting | Value for this project | What it controls |
 |---|---|---|
-| `TOPIC` | Food biotechnology: precision fermentation; microbial and cultivated protein; enzymes in food processing; fermented foods; synthetic biology for food; computational and AI-driven biodesign; novel-food safety and regulation | Purpose statement; what counts as relevant |
+| `TOPIC` | Food biotechnology: precision fermentation; microbial and cultivated protein; enzymes in food processing; fermented foods; strain and metabolic engineering; synthetic biology for food; computational and AI-driven biodesign; novel-food safety and regulation | Purpose statement; what counts as relevant |
 | `SOURCE_TYPES` | `paper` (PDF research articles and reviews) | Allowed `source_type` values (§6.2) and extraction methods (§8.1.3) |
-| `ENTITY_CATEGORIES` | `enzyme`, `organism-strain`, `gene-protein`, `compound-metabolite`, `substrate-ingredient`, `food-product`, `process`, `equipment`, `analytical-method`, `metric`, `regulatory-safety`, `organization`, `concept`, `engineering-method`, `computational-model`, `dataset` | Allowed `category` values (§5.1). Each one is defined in the category table below |
+| `ENTITY_CATEGORIES` | `enzyme`, `organism-strain`, `gene-protein`, `compound-metabolite`, `substrate-ingredient`, `food-product`, `process`, `pathway`, `equipment`, `analytical-method`, `metric`, `regulatory-safety`, `organization`, `concept`, `engineering-method`, `computational-model`, `dataset` | Allowed `category` values (§5.1). Each one is defined in the category table below |
 | `PEOPLE_POLICY` | `no-person-pages` | §5.3. The alternative is `person-pages` (allows `category: person`). Eponymous methods, models and organisms are ordinary entities |
 | `SOURCE_SLUG_PATTERN` | `<first-author-surname>-<year>-<short-title>` | Source filenames (§7.1) |
 | `LOCATOR_STYLE` | `§<section>, p. <PDF page index>` | Citation locators (§7.3) |
@@ -30,7 +30,7 @@ when that job starts (§8). Project-specific choices live only in **§0 Project 
 | `EXTRACTION_TOOLS` | `docling`, `marker`, `mineru`, `pdfplumber`, `camelot`, `pymupdf`, `pdftotext`, `ocr` | Order of preference for extraction (§8.1.3): layout-aware first, then text-layer fallback, OCR for scanned pages |
 | `RENDER_DPI` | `200` (figures and tables), `300` (small text, quoted text, labelled values) | Minimum resolution for rendered images (§8.1.2) |
 | `TOOLS_ENV` | `C:/Users/Tanglab/.wiki-tools/venv` | Persistent Python environment for heavy extraction tools, outside the project (§3) |
-| `VERSION_CONTROL` | `git-github` | §10 (`wiki-version-control` skill). The alternative is `git-github` (git, with a private GitHub repository as backup). If `off`, skip §10 entirely |
+| `VERSION_CONTROL` | `git-github` | §10 (`wiki-version-control` skill): git, with a private GitHub repository as backup. The alternative is `off`; if `off`, skip §10 entirely |
 
 **Category table.** One row per value in `ENTITY_CATEGORIES`, saying what belongs in it. Rewrite this
 table together with `ENTITY_CATEGORIES` for a new wiki.
@@ -44,6 +44,7 @@ table together with `ENTITY_CATEGORIES` for a new wiki.
 | `substrate-ingredient` | A feedstock, medium component or food ingredient that is a material, not one defined molecule | whey, molasses, corn steep liquor, soy protein isolate |
 | `food-product` | A finished or intermediate food, or a specific commercial product | mycoprotein, cultivated meat, yogurt, kimchi |
 | `process` | A production, processing or downstream procedure | precision fermentation, solid-state fermentation, enzymatic hydrolysis, spray drying |
+| `pathway` | A metabolic, biosynthetic, degradation, secretion or signalling pathway, or a regulatory network, taken as one series of reactions or interactions in an organism; its enzymes, genes and compounds have their own pages and link to it with `part-of`. A laboratory procedure is a `process` or `engineering-method`, not a pathway | mevalonate pathway, shikimate pathway, unfolded protein response, Leloir pathway |
 | `equipment` | Physical equipment and platforms | stirred-tank bioreactor, airlift bioreactor, extruder |
 | `analytical-method` | A laboratory or sensory method used to measure or characterize | HPLC, LC-MS/MS, differential scanning calorimetry, sensory panel |
 | `metric` | A measured or computed quantity | kcat/Km, melting temperature (Tm), titer, yield, half-life |
@@ -181,7 +182,9 @@ raw/                       # immutable source documents (read-only), added by th
 tools/
   lint.py                  # permanent lint script (§8.4); read-only checker, Python standard library only
   extraction_check.py      # extraction text-fidelity checker (§8.1.4); read-only, needs PyMuPDF for the hyphen check
+  extract.py               # draft extraction builder (§8.1.3); reads raw/, writes only to the scratchpad; TOOLS_ENV
   pre-commit               # only with version control: git hook (§10.3)
+  post-checkout, post-commit, post-merge, pre-push   # only with Git LFS: its own hooks (§10.2)
 wiki/
   index.md                 # catalog of every wiki page: link + one-line summary
   log.md                   # append-only chronological record of every operation
@@ -218,15 +221,20 @@ wiki/
     empty-page checks catch this).
   - Don't open the project folder as the vault either. The viewer would then put such notes in the
     project root, where lint doesn't look.
-- `tools/` holds maintained scripts that the user can also run. They must never write to `raw/`. Both
-  scripts there are read-only checkers and need no edits in a new project.
+- `tools/` holds maintained scripts that the user can also run. They must never write to `raw/`. None of
+  them needs edits in a new project. `lint.py` and `extraction_check.py` are read-only checkers;
+  `extract.py` builds a draft extraction folder and writes only to the directory given with `--out`, which
+  it refuses to place inside `raw/` or `wiki/`.
   - `tools/lint.py` reads its settings from the §0 tables and the raw baseline from `wiki/log.md`. If it
     is missing, copy it from the project this manual came from; only if that's impossible, rewrite it
     from the check list in §8.4 (`wiki-lint`).
   - `tools/extraction_check.py` checks an extraction against its PDF and against the pages that cite it —
     line-break hyphens, paragraphs broken by the layout, glyph artefacts and quote fidelity (§8.1.4,
-    `wiki-ingest`). It reads PDFs through PyMuPDF (`TOOLS_ENV`); without it the hyphen check is skipped
-    and the other three still run.
+    `wiki-ingest`), and that no unfinished draft marker is left. It reads PDFs through PyMuPDF
+    (`TOOLS_ENV`); without it the hyphen check is skipped and the others still run.
+  - `tools/extract.py` builds the first draft of an extraction folder the same way for every PDF
+    (§8.1.3). Everything it cannot do mechanically is marked `TODO(extract)`, and the checker refuses the
+    folder until every marker is resolved.
 
 ---
 

@@ -32,6 +32,7 @@ data", which "effectively compresses high-dimensional data while preserving biol
 | Code or weights | not stated in either source |
 | Source wording | "Autoencoder (AE) networks, using anomaly detection techniques, help identify unqualified products in the dairy supply chain through reconstruction error analysis" ([[xiao-2025-ml-omics]] §5.2, p. 12). "Deep generative models encompass variational autoencoders (VAEs), generative adversarial networks (GANs), autoregressive models … and diffusion models" ([[kim-2026-genai-synbio]] Fig. 2 caption, p. 3) |
 | Classification rationale | `Deep Learning`: [[xiao-2025-ml-omics]] files autoencoders under DL (Table 1, p. 6). [[kim-2026-genai-synbio]] would place the *variational* form under `GenAI` (Fig. 2, p. 3), but that page is [[variational-autoencoder]]; this page keeps the plain-autoencoder classification its sources give it (ingest inference). `validation: computational only` because neither source reports an experiment (synthesis of the citations above) |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[kim-2026-genai-synbio]] |
 
 ## Key Details
 

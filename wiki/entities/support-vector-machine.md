@@ -31,6 +31,7 @@ functions (e.g., the radial basis function)" ([[xiao-2025-ml-omics]] §5.3, p. 1
 | Code or weights | not stated (a general algorithm) ([[xiao-2025-ml-omics]] §5.3, p. 12; [[wu-2026-food-enzymes]] §2.3.1, p. 5) |
 | Source wording | "SVM, for example, excels at classification and regression tasks related to food components" ([[xiao-2025-ml-omics]] §5.1, p. 10); "Early approaches relied on traditional algorithms like support vector machines (SVM), random forests, and decision trees" ([[wu-2026-food-enzymes]] §2.3.1, p. 5) |
 | Classification rationale | `Machine Learning`: listed among classical ML methods by both sources ([[xiao-2025-ml-omics]] Table 1, p. 6; §4.2, p. 7; [[wu-2026-food-enzymes]] §2.3.1, p. 5) (unambiguous). `validation: computational only` covers both sources: neither reports wet-lab validation of an SVM prediction (ingest inference) |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]] |
 
 ## Key Details
 

@@ -25,6 +25,9 @@ diverges from the printed page:
              one of the sources that page cites (its `sources` list). A page citing several sources
              is reported once, under the first of its sources being checked, so a quotation drawn
              from another cited source is not a false alarm.
+  drafts     A folder built by tools/extract.py is a draft until every 'TODO(extract)' marker is
+             resolved and every unmapped glyph (U+FFFD) in fulltext.md is restored; each remaining one
+             is an error, as is a leftover _work/ folder.
 
 Findings are errors ([!]) or warnings ([?]). Warnings need a human decision and are listed in full so
 they can be inspected one by one; the audit should record what was decided. Exit status is 1 if any
@@ -50,7 +53,7 @@ RAW = ROOT / "raw"
 EXTRACTED = ROOT / "wiki" / "extracted"
 PAGE_DIRS = [ROOT / "wiki" / "entities", ROOT / "wiki" / "sources"]
 
-ALL_CHECKS = ("hyphens", "paragraphs", "quotes", "artifacts")
+ALL_CHECKS = ("hyphens", "paragraphs", "quotes", "artifacts", "drafts")
 
 # Lines that are not running prose, so they are not expected to end in a full stop.
 NON_PROSE_PREFIX = ("#", "|", ">", "\u2192", "(extracted", "*", "<", "- ", "[", "**", "!", "```")
@@ -289,6 +292,23 @@ def check_quotes(slug: str, selected: list[str]) -> tuple[list[str], list[str]]:
     return errors, warnings
 
 
+def check_drafts(slug: str, full: str) -> tuple[list[str], list[str]]:
+    """Unfinished work left by tools/extract.py: TODO(extract) markers, unmapped glyphs, _work/."""
+    errors = []
+    d = EXTRACTED / slug
+    for f in sorted(d.rglob("*.md")):
+        n = read(f).count("TODO(extract)")
+        if n:
+            errors.append(f"drafts: {f.relative_to(d).as_posix()} still has {n} TODO(extract) marker(s)")
+    n = full.count("�")
+    if n:
+        errors.append(f"drafts: fulltext.md has {n} unmapped glyph(s) (U+FFFD); identify each against a "
+                      f"400 dpi render and restore it")
+    if (d / "_work").exists():
+        errors.append("drafts: _work/ was copied into the extraction folder; it belongs in the scratchpad")
+    return errors, []
+
+
 # --------------------------------------------------------------------------- main
 
 def check_source(slug: str, only: set[str], selected: list[str]) -> tuple[int, int]:
@@ -319,6 +339,10 @@ def check_source(slug: str, only: set[str], selected: list[str]) -> tuple[int, i
         warnings += w
     if "quotes" in only:
         e, w = check_quotes(slug, selected)
+        errors += e
+        warnings += w
+    if "drafts" in only:
+        e, w = check_drafts(slug, full)
         errors += e
         warnings += w
 

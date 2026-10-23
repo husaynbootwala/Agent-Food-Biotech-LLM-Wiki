@@ -31,6 +31,7 @@ and chromatograms, by utilizing convolutional layers that effectively capture lo
 | Code or weights | not stated in any of the three sources |
 | Source wording | "CNNs is one of the most popular DL models and has been widely applied in many fields ranging from image recognition to speech translation" ([[xiao-2025-ml-omics]] §4.2, p. 8). "DL architectures, such as convolutional neural networks (CNNs), represent a significant step forward in representation learning by automatically capturing local sequence patterns" ([[wu-2026-food-enzymes]] §2.3.2, p. 5). "a convolutional neural network (CNN)-based activity predictor" ([[kim-2026-genai-synbio]] p. 5) |
 | Classification rationale | `Deep Learning`: [[xiao-2025-ml-omics]] lists CNNs under DL in Table 2 (p. 9), [[wu-2026-food-enzymes]] calls them a "DL architecture" (§2.3.2, p. 5) and [[kim-2026-genai-synbio]] uses them only as predictors steering a separate generator (pp. 5, 7), so no source treats the CNN itself as generative (unambiguous). `validation: both` because the CNN-steered designs in [[kim-2026-genai-synbio]] were tested in cells (pp. 5, 7) while the [[xiao-2025-ml-omics]] CNN results are reported as model performance only (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]], [[kim-2026-genai-synbio]] |
 
 ## Key Details
 

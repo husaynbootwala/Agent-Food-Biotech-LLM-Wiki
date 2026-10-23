@@ -25,6 +25,7 @@ cues" ([[xiao-2025-ml-omics]] §3, p. 5).
 | Approach combination | deep learning controlled the feeding, by deep reinforcement learning per the cited study's title ([[xiao-2025-ml-omics]] §3, p. 5; reference 56, p. 22). In [[guo-2026-milk-proteins]] two further routes are given: biosensor- or spectroscopy-based closed-loop control (§3.3, p. 10), and Bayesian optimization of carbon source and feeding in [[komagataella-phaffii]], extended by transfer learning (§6.3, p. 19) |
 | Source wording | "DL has been applied to optimize fed-batch fermentation processes for baker's yeast" ([[xiao-2025-ml-omics]] §3, p. 5); "12-L fed-batch fermentation 56.9 mg/L" ([[guo-2026-milk-proteins]] Table 1, p. 11); "maintaining substrate concentrations within the optimal range through closed-loop fed-batch feeding" ([[guo-2026-milk-proteins]] §3.3, p. 10) |
 | Classification rationale | `ML-guided` for the learned feeding policy in [[xiao-2025-ml-omics]] (§3, p. 5) and the Bayesian-optimization and model-predictive-control work in [[guo-2026-milk-proteins]] (§6.3, p. 19). `DoE/RSM` is added because the same source reports Bayesian optimization replacing and extending conventional design of experiments for the feeding design space, with DoE as the stated baseline (§6.3, p. 19) (ingest inference) |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[guo-2026-milk-proteins]] |
 
 ## Key Details
 

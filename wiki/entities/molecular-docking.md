@@ -32,6 +32,7 @@ in binding energy after mutations" ([[wu-2026-food-enzymes]] §3, p. 6; §3.2, p
 | Code or weights | not stated for the method; Table 3 lists Discovery Studio and Glide as "Local installation" and AutoDock with the website http://autodock.scripps.edu/ ([[wu-2026-food-enzymes]] Table 3, p. 7) |
 | Source wording | "First, the initial conformation of the food enzyme-substrate complex is established by molecular docking, and the key interaction modes are analyzed" ([[wu-2026-food-enzymes]] §3, p. 6). "Beyond correlation, DL-assisted molecular docking tools like AlphaFold2 offer predictions of nutrient-receptor binding affinities, supporting the rational design of novel food formulations" ([[xiao-2025-ml-omics]] §2.2, p. 4) |
 | Classification rationale | `Physics-based/Molecular Simulation` for [[wu-2026-food-enzymes]], which groups docking with MD and folding free energy as "Structure-based computational approaches" (§3, p. 6) and names conventional docking programs; `Deep Learning` only because [[xiao-2025-ml-omics]] calls the tools "DL-assisted" and names AlphaFold2 (§2.2, p. 4), a framing that is in tension with the first source (see Agreements & Contradictions) (ingest inference). `experimentally validated` rests on the measured variants in [[wu-2026-food-enzymes]] |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]] |
 
 ## Key Details
 

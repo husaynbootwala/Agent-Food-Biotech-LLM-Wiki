@@ -17,6 +17,12 @@ whose text is its anchor (`[[contradictions#<anchor>]]`). Types:
   different numbers obtained under different conditions or scales.
 - **open question:** something the sources explicitly leave unresolved.
 
+Since 2026-10-23, a problem inside one source is registered only if it changes, or leaves undecidable,
+what the wiki states (a number, unit, host, attribution, classification or count). Minor slips that
+change no wiki statement, such as a citation pointing at the wrong reference for an undisputed fact,
+are kept in the source's `gaps.md` and on its source page instead (`wiki-page-format` §7.4). Entries
+made before that date stay as they were.
+
 With five sources ingested, six entries span sources, all tensions rather than contradictions
 (gan-limitations-versus-proteingan-success, alphafold2-docking-and-affinity-claim,
 bitter-peptide-classifier-accuracy, scope-of-generative-design-parts-versus-pathways,

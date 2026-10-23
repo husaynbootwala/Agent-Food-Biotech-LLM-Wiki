@@ -31,6 +31,7 @@ are corrupted step by step into latent variables, and the model is trained to de
 | Code or weights | not stated in either source |
 | Source wording | "A major technical leap has emerged with generative diffusion and flow matching frameworks such as RFdiffusion, ProteinSGM, and Chroma"; "Discrete diffusion-based PLMs such as EvoDiff and DPLM extend generative capabilities beyond autoregressive approaches" ([[kim-2026-genai-synbio]] pp. 3, 4). "This limitation was largely overcome by the advent of diffusion models. By learning to systematically reverse a noise diffusion process over protein coordinates, diffusion models provide a more robust framework for generating physically plausible structures" (inline citation to Wu et al., 2024a omitted). ([[wu-2026-food-enzymes]] §3.3.2, p. 10) |
 | Classification rationale | `GenAI` because the model samples new designs, and `Deep Learning` because the denoiser is a trained neural network. [[kim-2026-genai-synbio]] lists diffusion among the four deep generative model families (Fig. 2, p. 3) and [[wu-2026-food-enzymes]] groups it with PLMs as the generative tools of de novo design (Fig. 1, p. 3; §3.3.2, p. 10) (unambiguous). `validation: both` rests on [[kim-2026-genai-synbio]] alone (pp. 3, 8); [[wu-2026-food-enzymes]] supports only the computational side (§3.3.2, p. 10) (ingest inference) |
+| Sources reviewed | [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]] |
 
 ## Key Details
 

@@ -39,11 +39,14 @@ lives" in CLAUDE.md §8 says which file holds a section. The hard rules in CLAUD
    - **If the page exists:** read it, then merge in the new information under a source-attributed
      subsection. Add the slug to `sources`, add new aliases, add the "Sources" line, extend the
      classification fields and Profile rows, add Variants and Quantitative Data rows, and bump
-     `updated`. Rewrite every Profile row so it covers all the page's sources, citing each by
-     `[[slug]]` on a multi-source page, and re-derive the classification fields from the combined
-     evidence; a merge that only adds a Key Details subsection leaves a stale Profile (lint
-     `profile-sources`). Check that each existing alias still names exactly this page's subject. Compare the new claims with the existing ones, taking conditions and scale into account
-     (§7.7). If they conflict, add a callout (§7.4) and a register entry (§6.4).
+     `updated`. Re-derive every Profile row and the classification fields from all the page's
+     sources, keeping each row a short cross-source summary (§5.5): cite the sources that determine a
+     value by `[[slug]]`, move long lists to the Variants and Quantitative Data tables, and add the new
+     slug to the `Sources reviewed` row. A merge that only adds a Key Details subsection leaves a stale
+     Profile (lint `profile-sources`). If the page now has more than 5 sources, regroup Key Details by
+     theme (§6.3, hub pages). Check that each existing alias still names exactly this page's subject.
+     Compare the new claims with the existing ones, taking conditions and scale into account (§7.7). If
+     they conflict, add a callout and, per the register rule in §7.4, a register entry (§6.4).
    - **If it is new:** create it from §6.3.
 5. **Compare with earlier sources:** fill in "Relation to Other Sources". Re-examine open register
    entries for which the new source provides evidence, and append an `Update ([[slug]])` line.
@@ -158,8 +161,9 @@ source:
    mutations and structures that add to or differ from the text.
 5. **Scanned pages:** OCR them, then check the OCR against the rendering visually (`read_via: ocr`; any
    correction from the visual check is noted in the audit).
-6. **Cross-check figures against the text** (numbers, signs, counts, claims). Treat mismatches as
-   within-source contradictions or `[!uncertain]` items (§7.4), and list them in the audit. Interpretations
+6. **Cross-check figures against the text** (numbers, signs, counts, claims). List every mismatch in
+   the audit and in `gaps.md`; it becomes a register entry and callout only if it changes or leaves
+   undecidable what the wiki states (§7.4), otherwise it is noted in the source page's Limitations. Interpretations
    a figure leaves open are labelled `(ingest observation)`.
 7. **Read non-body pages too:** reporting summaries, checklists, appendices, graphical abstracts and
    supplementary pages bundled in the file. If material is referenced but not in `raw/`, record it in
@@ -168,7 +172,22 @@ source:
    anything unreadable.
 
 #### 8.1.3 Tools by source type
-- **PDF (text layer present):** try the `EXTRACTION_TOOLS` in order (§0):
+- **PDF (text layer present):** start with the draft builder, run with the `TOOLS_ENV` Python:
+  ```
+  <TOOLS_ENV python> tools/extract.py "<raw filename>" <slug> --out <scratchpad>
+  ```
+  It writes `<scratchpad>/<slug>/` the same way for every PDF: the page profile, `fulltext.md` from the
+  text layer (multi-column reading order, running headers removed, hyphens decided by the document's own
+  evidence, paragraphs joined across breaks, headings from the outline, captions, references one per
+  line), OCR of text-poor pages, lossless image export and renders in `_work/`, Docling tables and a
+  Docling cross-check, figure stubs and an audit with the counts. Everything it cannot do is marked
+  `TODO(extract)`: reading figures, verifying tables against renders, undecidable hyphens, run-in
+  headings, equations, unmapped glyphs (left as U+FFFD), OCR verification, the reference split of
+  author-year lists. Resolve every marker with the image protocol (§8.1.2) and the tools below, then
+  copy the folder **without `_work/`** into `EXTRACTION_DIR`. The `drafts` check of
+  `tools/extraction_check.py` reports every marker, glyph or `_work/` left behind. If the draft is
+  wrong for a source (e.g. an unusual layout), say so in the audit and build the text another way.
+  The tool order for anything beyond the draft is `EXTRACTION_TOOLS` (§0):
   1. Layout-aware converters for reading order, headings, captions and tables: Docling, then Marker,
      then MinerU.
   2. Table extraction: the layout tool's tables, checked against pdfplumber (or camelot for ruled
@@ -273,7 +292,9 @@ An ingest is complete only when all of these hold:
   names exactly the page's subject (no alias for a narrower, broader or different thing).
 - Lint's `locators` check is clean for this source's quotations, and the quote check of
   `tools/extraction_check.py` reports no unexplained mismatch.
-- Conflicts with earlier sources, and within the source, are in the register and called out on pages,
+- Conflicts with earlier sources, and within-source problems that change a wiki statement (§7.4), are
+  in the register and called out on pages; minor within-source slips are in `gaps.md` and the source
+  page's Limitations,
   with conditions noted for numeric claims.
 - The index, the Agreements & Contradictions sections and the log (`extract` and `ingest` entries) are
   updated.

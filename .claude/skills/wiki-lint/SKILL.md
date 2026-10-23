@@ -78,8 +78,9 @@ with the results and anything left unfixed (with reasons).
   - `extracted-orphan`: an extraction folder with no source page yet (normal between the extract and
     ingest steps; a problem if it persists).
   - `profile-sources`: an entity page with a required Profile and two or more sources whose Profile
-    never cites one of them by `[[slug]]`. It means a later source was merged into Key Details without
-    updating the Profile rows and the classification (§8.1 step 4). Re-derive both from all sources.
+    never cites one of them by `[[slug]]`, not even in the `Sources reviewed` row (§5.5). It means a
+    later source was merged into Key Details without updating the Profile rows and the classification
+    (§8.1 step 4). Re-derive both from all sources, then add the slug to `Sources reviewed`.
   - `locators`: a quotation followed directly by a `p. N` locator is not on that page of its source's
     `fulltext.md`, judged by the page markers (heuristic; quotations from tables and figures, and those
     not found in `fulltext.md`, are left to `tools/extraction_check.py`). Check the page marker and

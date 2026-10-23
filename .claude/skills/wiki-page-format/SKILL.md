@@ -79,6 +79,18 @@ Some categories carry required fields, set in the §0 **Category fields** table,
 - **Profile rows** hold the descriptive fields (architecture, task, inputs, mutations, library size and
   so on) in the page's `## Profile` table. Every required row is present; write `not stated` or
   `n/a (<reason>)` rather than leaving a row out. Each value carries a citation.
+- **The Profile is a summary across all the page's sources, not a list of them.** Each row states the
+  combined picture in a sentence or two and cites the sources that determine it by `[[slug]]`. Where
+  sources agree, one statement cites them together; where they differ, say how in a clause. Long
+  enumerations (every product, every mutation, every titer) go to the Variants and Quantitative Data
+  tables or to Key Details, and the row points there ("milk proteins and food enzymes; titres in
+  Quantitative Data"). Aim for rows of roughly 300 characters or less.
+- **`Sources reviewed` row (pages with two or more sources):** the last Profile row lists every source
+  whose content was weighed when the Profile and the classification were last re-derived, e.g.
+  `| Sources reviewed | [[wu-2026-food-enzymes]], [[guo-2026-milk-proteins]] |`. A source that adds
+  nothing to the Profile still goes here, so the row shows the Profile is current. Lint's
+  `profile-sources` check counts a source as covered when it is cited anywhere in the Profile, this row
+  included.
 - **Source wording:** if the source uses its own term (e.g. "AI-assisted semi-rational design"), quote it
   in the `Source wording` row.
 - **Classification rationale:** when the class is not obvious (e.g. a transformer used as a feature
@@ -180,7 +192,9 @@ Embed a figure where it helps: `![[extracted/<slug>/figures/fig-1.png]]`.
 
 ## Limitations & Open Questions
 What the source says about its own limits, plus caveats found during ingest (labelled per §7.5).
-Within-source inconsistencies go here and in the register (§7.4).
+Every within-source inconsistency goes here, labelled `(ingest observation)`, and in the extraction's
+`gaps.md`; it also goes in the register only if it changes or leaves undecidable what the wiki states
+(§7.4).
 
 ## Entities
 - [[entity-a]]: <category>, <role in this source, e.g. "engineered here">
@@ -220,6 +234,11 @@ updated: YYYY-MM-DD
 Facts organized by source or subtopic, e.g. "### In <source> ([[slug]])". Every top-level bullet (or its
 sub-bullets) carries a citation. When sources describe the entity differently, attribute each
 description to its source and add a callout (§7.4).
+**Hub pages** (more than 5 sources, typically hosts, general methods and broad concepts): organize Key
+Details by theme instead of by source (e.g. "### As a production host", "### Genome editing tools",
+"### Reported titres"), with every bullet citing its source by `[[slug]]`. When a page passes 5 sources,
+regroup its per-source subsections into themes in the same edit; keep every sourced fact (merge, don't
+overwrite) and record the restructuring in the log.
 
 ## Variants                              (enzymes and strains with mutants or derivatives, §5.4)
 | Variant | Mutations or genotype | Parent | Approach | Measured change | Conditions & scale | Source |
@@ -435,8 +454,20 @@ Callouts on the affected page:
 - **tension:** different perspectives, emphases or conclusions that aren't strictly incompatible —
   including different numbers for the same quantity obtained under different conditions or scales.
 - **open question:** something the sources explicitly leave unresolved.
-- Every contradiction or tension, and any significant uncertainty, gets a register entry (§6.4) and a
-  callout on at least the most relevant page.
+- **What goes in the register** (§6.4), each with a callout on at least the most relevant page:
+  - every contradiction or tension **between sources**;
+  - every open question a source states;
+  - a **within-source** contradiction or uncertainty only if it **changes, or leaves undecidable, what
+    the wiki states**: a number, a unit, the organism or host a result belongs to, an attribution, a
+    classification value, or a count the wiki reports (e.g. text and table give different titres; a
+    cited study's host differs from the host the text names).
+- **What stays out of the register:** minor within-source slips that change no wiki statement, such as
+  a citation pointing at the wrong reference for an undisputed fact, typos, figure-label misspellings,
+  inconsistent spellings of a name, or an outline that differs from the printed headings. Record each
+  in the extraction's `gaps.md` and in the source page's Limitations & Open Questions, labelled
+  `(ingest observation)`; a callout on an entity page is optional. If a later source makes the slip
+  matter, promote it to a register entry then.
+- Register entries made before this rule (2026-10-23) stay as they are.
 - Never delete a claim that a later source refines or supersedes. Annotate it:
   `(superseded/qualified by [[newer-source]] <locator>)`.
 

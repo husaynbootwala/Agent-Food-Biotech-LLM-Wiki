@@ -32,6 +32,7 @@ high-dimensional data sets through hierarchical feature abstraction" (§5.3, p. 
 | Code or weights | not stated ([[xiao-2025-ml-omics]] Table 2, p. 9; [[kim-2026-genai-synbio]] p. 8) |
 | Source wording | DNNs offer "automatic feature extraction; processing heterogeneous data fusion" ([[xiao-2025-ml-omics]] Table 2, p. 9); "a recent study trained a feed-forward neural network (FNN) on a high-throughput library of genetic circuit variants in human cells" ([[kim-2026-genai-synbio]] p. 8) |
 | Classification rationale | `Deep Learning`: [[xiao-2025-ml-omics]] lists DNNs under DL (Table 2, p. 9) and calls ANNs a DL tool in Table 1 (p. 6), and [[kim-2026-genai-synbio]] places the FNN work under supervised deep learning for circuits (p. 8). [[xiao-2025-ml-omics]] sometimes treats "ANNs" as a third category beside classical ML and DL (Abstract, p. 1); this page groups ANNs, DNNs, MLPs and FNNs because the sources use the terms for the same layered feed-forward architecture (ingest inference). `validation: computational only` still covers both sources: no source reports a wet-lab test of an ANN prediction ([[kim-2026-genai-synbio]] p. 8 explicitly notes "no experimental validation" for the simulator) |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[kim-2026-genai-synbio]] |
 
 ## Key Details
 

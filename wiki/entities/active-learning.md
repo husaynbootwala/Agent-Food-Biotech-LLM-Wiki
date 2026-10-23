@@ -31,6 +31,7 @@ of laboratory work ([[kim-2026-genai-synbio]] p. 4).
 | Code or weights | not stated in either source |
 | Source wording | "Active learning within this framework identifies experiments expected to yield maximal information gain and enables the generation of highly active mutants with minimal evolutionary cycles" ([[kim-2026-genai-synbio]] p. 4). "Walsh et al. used an active-learning loop with a Gaussian-process surrogate over a 76-dimensional CHO medium space to improve titer and glycosylation jointly"; "few-shot active learning such as EVOLVEpro improves a target property in about four rounds of in silico evolution" ([[guo-2026-milk-proteins]] §6.3–§6.4, p. 19) |
 | Classification rationale | `Machine Learning`: a selection and experiment-design strategy wrapped around a predictor, not itself a generative or deep model. [[kim-2026-genai-synbio]] presents it as a component of [[evolvepro]] rather than an architecture (p. 4), and [[guo-2026-milk-proteins]] pairs it with a Gaussian-process surrogate and activity predictors (§6.3–§6.4, p. 19) `(ingest inference)`. `validation: experimentally validated` because both sources report wet-lab outcomes from active-learning campaigns (synthesis of the citations above). `code_or_weights_available: Not stated` because neither source mentions code, weights or a server |
+| Sources reviewed | [[kim-2026-genai-synbio]], [[guo-2026-milk-proteins]] |
 
 ## Key Details
 
