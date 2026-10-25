@@ -3,10 +3,10 @@ title: "Ion-exchange chromatography"
 type: entity
 category: process
 aliases: ["anion-exchange chromatography", "cation-exchange chromatography"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: Not stated
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Ion-exchange chromatography
@@ -26,6 +26,7 @@ it poorly, so charge-based methods work better, although each trades purity agai
 | Approach combination | n/a: the review reports outcomes from cited purification studies and does not describe how the chromatography was designed or optimized (§3.4, p. 10) |
 | Source wording | "Anion-exchange chromatography raises protein purity from 20%–41% to 64%–81% but recovers only 32%–37% of the protein, which limits its use for food" (§3.4, p. 10) |
 | Classification rationale | `Not stated`: no optimization approach is attributed to any of the chromatographic results. §6 maps downstream impurities to predictive chromatography and impurity-risk models (§6, p. 16), but not to these processes (ingest inference) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -72,6 +73,20 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 | Protein recovery by anion-exchange chromatography | 32%–37% | % recovery | not stated | not stated | not stated | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 | Lactoferrin purity by cation-exchange chromatography | 91.0%-95.8% | % purity | not stated | pilot | monolithic ion-exchange process | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 
+### In [[lu-2026-microbial-proteins]] (§3.5, p. 17)
+
+- Placed in the fine-purification stage, as one of four chromatographic modes the review lists with
+  their separating principle: "Ion exchange chromatography utilizes charged resins to separate
+  proteins based on electrostatic interactions, offering high resolution and scalability", beside
+  gel filtration (size), affinity (biological specificity, "with His-tags being widely used") and
+  hydrophobic interaction (surface hydrophobicity, salt-regulated). "These methods are often
+  combined for optimal purification" (§3.5, p. 17).
+- **Its named industrial use here** is impurity removal: "ion exchange chromatography effectively
+  removes host cell impurities during therapeutic protein production" (§3.5, p. 17).
+- **Its cost is the review's argument for using it last:** "chromatography achieves high purity but
+  sacrifices yield and requires costly resins", so it should be reserved "for final polishing"
+  (§3.5, p. 17). See [[downstream-processing]], [[tangential-flow-filtration]].
+
 ## Relationships
 
 - **part-of** [[downstream-processing]]
@@ -83,3 +98,4 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): Fig. 2, p. 6; §3.4, p. 10;
   §4.2, p. 13; §6, p. 16
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.5, p. 17; Fig. 3, p. 14

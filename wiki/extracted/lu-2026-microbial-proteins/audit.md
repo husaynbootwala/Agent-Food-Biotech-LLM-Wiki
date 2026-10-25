@@ -15,7 +15,7 @@ references_extracted: 213
 headings_total: 50
 headings_in_fulltext: 50
 text_poor_pages: []
-open_gaps: 13
+open_gaps: 14
 ---
 
 # Completeness audit — Lu et al., *Microbial Production of Alternative Proteins for Food Applications* (CRFSFS, 2026)
@@ -181,8 +181,18 @@ had split ("…labeling requirements and, where relevant, postmarket monitoring 
 **Glyph artefacts.** No U+FFFD remained. The draft closed up 475 spacing artefacts (`word ,`,
 `( x`, spaced primes). Four `U+2011` non-breaking hyphens had a stray space before them
 (`Plant ‑Based`, `Cell ‑Cultured`, `Self ‑Assessment`); the space was removed after checking the
-300 dpi renders of pages 24-28, where the words are set solid. `60 °C`-style spacing was left as
-printed (SI).
+300 dpi renders of pages 24-28, where the words are set solid.
+
+Two further artefacts were found by the quote check after the wiki pages were written, and both are
+fixed in `fulltext.md`:
+
+- **The degree sign is mis-mapped in the text layer.** All five temperatures came out as
+  `U+25E6` WHITE BULLET (`35◦C`, `37◦C`, `90◦C`, `8◦C`, `20◦C`). A 400 dpi crop of page 4 shows the
+  page printing "biomass at 35°C", a true degree sign, so each was replaced with `U+00B0`. The
+  spacing is kept as printed (`35°C`, not `35 °C`), since the article sets them solid.
+- **A numeric range broken at a line end.** The PDF text layer holds `2–\n10 amino acids` on page 9;
+  the draft left it as `2– 10`, and it is now closed to `2–10`. This is the same class of defect as
+  a line-break hyphen, in a range rather than a word.
 
 ## Cross-checks and how they were resolved
 
@@ -203,10 +213,17 @@ printed (SI).
 - **Table 1 numbers against the text.** Every one of its titers except 201 mg/L (silk protein,
   Connor et al. 2023) occurs in the body text with the same value; the text gives that study only
   in relative terms. No numeric disagreement was found between the table and the text.
-- **Figures against the text.** All five figures were read panel by panel. Two mismatches matter
-  and are in the register (the thaumatin host, Table 1 vs §2.2.1; the EU approval status, Figure 5
-  vs Table 2 and §4.5.2.1); the rest — figure-only proteins and hosts, caption wording — are in
-  `gaps.md` and on the source page.
+- **Figures against the text.** All five figures were read panel by panel. Three mismatches matter
+  and are in the register: the thaumatin host (Table 1 vs §2.2.1), the EU approval status (Figure 5
+  vs Table 2 and §4.5.2.1) and the US casein approval status (§2.3.1 and Table 2 vs §4.5.2.2 and
+  Figure 5). The rest — figure-only proteins and hosts, caption wording — are in `gaps.md` and on
+  the source page.
+- **Quotations on the wiki pages, after they were written** (§8.1 step 10). The quote check compared
+  275 quotations against this extraction and found six that were not verbatim. Four were quotations
+  of mine that had silently dropped an author-year citation printed inside the quoted parenthesis
+  (for example "(2 mg/L; Ito et al. 2007)" quoted as "(2 mg/L)"); each now carries an ellipsis. Two
+  were the extraction defects described above, found this way and fixed here. Nothing else diverged,
+  and the check is now clean for this source.
 - **Page count.** 29 pages in the file; the footers number them "N of 30". Nothing readable is
   missing (the reference list ends at its last alphabetical entry), but the 30th page of the
   published article is not in `raw/`. Recorded in `gaps.md`.

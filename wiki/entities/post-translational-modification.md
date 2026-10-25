@@ -3,9 +3,9 @@ title: "Post-translational modification"
 type: entity
 category: concept
 aliases: ["PTM", "PTMs"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Post-translational modification
@@ -103,6 +103,24 @@ patterns, although its stability and scalability under industrial conditions rem
   acceptable glycoform heterogeneity, because the modification pattern differs from that of the native
   protein" ([[efsa]], §4.2, p. 13; §7, p. 19).
 
+### In [[lu-2026-microbial-proteins]]: the axis host selection turns on (§2.1.3, p. 4; §2.3.3, p. 10; §3.2, pp. 13–15)
+
+- PTM capacity is one of the four things the review says a host must be chosen for, with yield,
+  downstream complexity and regulatory standing: "the choice of host system depends on balancing
+  yield, downstream processing complexity, PTM requirements, and regulatory considerations"
+  (§2.1.3, p. 4), and "host selection must strategically balance productivity, PTM requirements,
+  processing complexity, and regulatory suitability" (§3.2, p. 15).
+- **The resulting rule of thumb:** "*E. coli* offers superior titers and scalability for
+  nonglycosylated structural proteins, while *P. pastoris* is preferred when PTMs are required"
+  (§2.3.3, p. 10). Prokaryotes are faulted for "their inability to perform eukaryotic PTMs", and
+  "[e]ukaryotic expression systems address many of the limitations of prokaryotic hosts" (§3.2,
+  p. 13).
+- **But simpler is sometimes better:** [[corynebacterium-glutamicum]] "achieved promising Hb titers
+  with simplified PTMs" (§2.1.3, p. 4) — for a globin, what matters is heme, not glycan. See
+  [[heme-biosynthesis-pathway]].
+- The modifications the review names for these products are [[glycosylation]],
+  [[phosphorylation]] and disulfide bond formation (§2.3.1, p. 9; §2.5.3, p. 12).
+
 ## Relationships
 
 - **part-of** [[precision-fermentation]]
@@ -119,3 +137,5 @@ patterns, although its stability and scalability under industrial conditions rem
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): ABSTRACT, p. 1; §1, p. 2;
   §2, p. 2; §3, p. 5; §3.1, pp. 5-8; §3.1.1, pp. 8-9; §4.1, p. 12; §4.2, p. 13; §5, p. 13;
   §5.1, pp. 13-14; §5.2, pp. 14-15; §5.3, p. 15; §6, p. 16; §7, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.3, p. 4; §2.3.1, p. 9; §2.3.3,
+  p. 10; §2.5.3, p. 12; §3.2, pp. 13–15

@@ -37,17 +37,24 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   sequence to choose, which post-translational modifications a microbial host cannot supply, and where
   AI actually helps. Argues that titer is no longer the limiting step — fidelity, downstream processing
   and scale-up are.
+- [[lu-2026-microbial-proteins]]: *Microbial Production of Alternative Proteins for Food
+  Applications: Advances, Industrial Challenges, and Regulatory Status* (2026). Review of precision
+  fermentation across six protein classes, from soy leghemoglobin and sweet proteins to collagen,
+  enzymes and silk, with the enabling technologies, the safety and nutrition challenges, and a
+  jurisdiction-by-jurisdiction account of novel-food authorization.
 
 ## Entities
 
 ### Enzymes
 
+- [[alpha-amylase]]: Second most produced enzyme class globally; made at 3806.7 U/mL in *B. subtilis* and 25,000 U/mL in *P. pastoris*.
 - [[alpha-galactosidase]]: Degrades soybean oligosaccharides; mutants screened from an AlphaFold model plus MD.
 - [[amidase]]: Loop-flexibility case: the I97L/G195A variant gained 6.2-fold catalytic activity.
 - [[asparaginase]]: Discovery target of the ESM-1b pipeline ESM-Ezy; also a docking and MD application.
 - [[beta-glucosidase]]: Bgl3A, redesigned for substrate affinity; catalytic efficiency up 1.4-2.3-fold.
 - [[cellobiose-2-epimerase]]: Flexible loop exchange widened the active-site entrance (variants RmC and StC).
 - [[cellulase]]: Target of ML discovery (MCIC) and of optimal pH and temperature prediction.
+- [[chymosin]]: The cheese protease, expressed in *P. pastoris* under methanol-free glycolytic promoters; its titer is printed only as `N.D.`
 - [[deoxynivalenol-degrading-enzyme]]: Ancestral Anc216 and its mutant Anc216_M5, 16.3 degrees C gain in T50.
 - [[formate-dehydrogenase]]: Steric-hindrance case: P68G eased substrate entry for 11% more activity.
 - [[glutamic-acid-decarboxylase]]: CpHMD found its salt-bridge switch; the designed mutant gained 43.5-fold efficiency.
@@ -55,6 +62,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[glycoside-hydrolase]]: Classified by the CNN DeepGH, whose motif attributions then guided mutant design.
 - [[glycosyltransferase]]: Ancestral UGTAn85 for green biocatalysis; GT1 enzymes as ML discovery targets.
 - [[lipase]]: Deep-learning annotation target, disulfide-engineering case, and MD test case.
+- [[lysozyme]]: Antimicrobial enzyme reaching 2340 mg/L in *P. pastoris*; GRAS, but still labelled "egg white lysozyme" for allergen reasons.
 - [[malate-dehydrogenase]]: ProteinGAN's demonstration enzyme: 24% of generated variants were active.
 - [[maltogenic-amylase]]: Pro-PRIME variant V296F/K418I; anti-staling at a lower dose than wild type.
 - [[mannanase]]: From A. niger CBS513.8; virtual saturation mutagenesis gave mut5, 70% more thermostable.
@@ -70,9 +78,14 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 ### Organisms & strains
 
 - [[aspergillus-niger]]: Filamentous fungus: donor of the engineered mannanase (strain CBS513.8) and a 1.02 g/L human-lactoferrin expression platform.
+- [[aspergillus-oryzae]]: Filamentous host for glycosylated taste proteins (miraculin, curculin, both at 2 mg/L) and an industrial lipase.
+- [[bacillus-megaterium]]: Secretes spider silk via the Sec pathway at about 100 mg/L; secretion here relieves product toxicity, not just purification.
 - [[bacillus-subtilis]]: Bacterial production host for food enzymes and milk proteins; secretion and glycosylation constraints, a genome-reduced strain.
+- [[brevibacillus-choshinensis]]: Secretes Rec1 resilin at 530 mg/L regardless of signal peptide, with column-free purification.
 - [[corynebacterium-glutamicum]]: Food-grade, endotoxin-free secretory host; has made β-lactoglobulin, but at low titer.
 - [[escherichia-coli]]: Bacterial production host for enzymes, designed DNA parts and milk proteins (αs1-casein up to 1.45 g/L); codon usage constrains inverse folding.
+- [[kluyveromyces-lactis]]: Yeast host of a 107 mg/L brazzein process, a sixth of what *P. pastoris* reaches for the same protein.
+- [[kluyveromyces-marxianus]]: Holds the review's highest hemoglobin titer, 7270 mg/L intracellular, at the cost of cell disruption.
 - [[komagataella-phaffii]]: Yeast production host (Pichia pastoris in one source); the review's highest lactoferrin and α-lactalbumin titres.
 - [[lacticaseibacillus-paracasei]]: Cheese-fermentation strain SMN-LBK; integrated metabolomics and transcriptomics of its flavour metabolism.
 - [[lactobacillus-plantarum]]: Source of the phytase gene LpPH.
@@ -89,20 +102,34 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[alpha-lactalbumin]]: Small calcium-binding whey protein; with β-lactoglobulin, the most tractable precision-fermentation target.
 - [[alpha-s1-casein]]: The calcium-sensitive casein scaffold; human and bovine forms differ in length, cysteines and phosphorylation.
 - [[aptamer]]: Short structured RNA that binds a ligand; an early target of generative RNA design.
+- [[beefy-meaty-peptide]]: The umami example: 3160 mg/L in *B. subtilis* against 160 mg/L in *P. pastoris*.
 - [[beta-casein]]: The most abundant casein; cheap to extract, so a weak fermentation target, yet the best-compared recombinant casein.
 - [[beta-lactoglobulin]]: Lipocalin β-barrel of ruminant whey, absent from human milk; a major dairy allergen and an easy expression target.
+- [[brazzein]]: 54-amino-acid sweet protein, 500–2000× sucrose; 639.11 mg/L in 5-L bioreactors; GRAS 2024, unauthorized in the EU.
 - [[casein]]: The micellar scaffold protein family; low folding burden, but function depends on multisite phosphorylation.
 - [[cis-regulatory-element]]: Promoters, enhancers, silencers and insulators; the DNA design target class.
+- [[collagen]]: Highest titer in the review, 13,600 mg/L in *E. coli* at a controlled growth rate; gelatin's food functions are covered here.
+- [[curculin]]: Glycosylated dimer that sweetens and modulates sourness; 2.0 mg/L, needing subunit coexpression and UPR modulation.
+- [[elastin-like-polypeptide]]: Designed repeat biopolymer; the only result carried to 200-L and 500-L vessels, above 5000 mg/L.
 - [[enhancer]]: Distal regulatory element acting over up to 100 kb; designed cell-type-specifically by CODA.
+- [[hemoglobin]]: The coloring-protein family, seven source variants in four hosts; every gain comes from heme supply, not the globin.
 - [[lactoferrin]]: Iron-binding glycoprotein needing 17–19 disulfide bonds and N-glycosylation; the hardest target and the best business case.
 - [[messenger-rna]]: Coding RNA with 5' UTR, CDS and 3' UTR; designed end to end by GEMORNA.
+- [[miraculin]]: Taste-modifying glycoprotein that turns sour sweet below pH 6.5; 2 mg/L in *A. oryzae*.
+- [[monellin]]: Sweet protein, ~3000× sucrose; its single-chain variant reaches 2620–2710 mg/L, the highest of the sweet proteins.
+- [[myoglobin]]: Coloring protein produced in yeast and *C. glutamicum*; gave a 3.5-fold colour gain in plant-based patties.
 - [[opencrispr-1]]: The best-performing Cas9-like effector generated by a fine-tuned protein language model.
+- [[phycocyanin]]: The blue coloring protein: 3520 mg/L as recombinant allophycocyanin in *E. coli*, or 70 mg/L per day phototrophically.
 - [[promoter]]: Core regulatory element for transcription; the most-designed DNA part in the literature surveyed here.
+- [[resilin-like-protein]]: Elastic, photocrosslinkable protein at 530 mg/L; food uses are prospective.
 - [[ribosome-binding-site]]: Bacterial translation-initiation element designed by CNN-guided GANs.
 - [[ribozyme]]: Catalytic RNA; de novo designs have shown validated catalytic and aminoacylation activity.
 - [[rna-toehold-switch]]: RNA sensor that exposes a ribosome binding site on target hybridization; designed de novo by a WGAN.
 - [[signal-peptide]]: The sequence that decides secretion; screened from libraries and now designed generatively.
+- [[silk-protein]]: Spidroins to 1112.2 mg/L in *E. coli*; sericin and fibroin are the food-packaging route.
+- [[soy-leghemoglobin]]: The most-approved precision-fermentation protein: approved in five jurisdictions, pending in the EU.
 - [[tas2r]]: The bitter taste receptor family whose constrained pockets motivate the short-motif hypothesis.
+- [[thaumatin]]: The only sweet protein approved in both the US and the EU; 300 mg/L in *P. pastoris*.
 - [[untranslated-region]]: Untranslated mRNA flank; 5' UTR design is one of the few well-characterized generative RNA contexts.
 
 ### Compounds & metabolites
@@ -119,8 +146,10 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 ### Food products
 
 - [[beer]]: Subject of a 250-beer flavour model; reformulated beers scored 12.7% higher in blind tests.
+- [[cultivated-meat]]: Cultured animal cells: the sibling category, and the one that sets the FDA/USDA jurisdictional split.
 - [[milk]]: The review's most worked example of ML for spoilage, adulteration, grading and composition.
 - [[olive-oil]]: Standard authentication case: SVM for adulteration, NMR with PCA and RF for varieties.
+- [[plant-based-meat]]: Where most of these proteins end up; also the review's main microbial-safety and shelf-life case.
 - [[wine]]: Aroma (ANN), origin (GC-MS with PCA) and sensory-score (XGBoost) prediction.
 
 ### Processes
@@ -132,9 +161,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[ion-exchange-chromatography]]: Charge-based capture; high purity for lactoferrin, poor recovery for the rest.
 - [[isoelectric-precipitation]]: Cheap casein-selective recovery near pH 4.5, trading purity for cost.
 - [[precision-fermentation]]: Expressing a milk protein in a microbial or fungal host to get a molecularly identical product.
+- [[tangential-flow-filtration]]: Standard clarification step; vibro membrane filtration beat hollow fiber on recovery at equal loading.
 - [[ultrafiltration]]: Size-based separation that mannan defeats, used to fractionate the two whey proteins.
 
 ### Pathways
+- [[heme-biosynthesis-pathway]]: The most-engineered pathway in the wiki: every globin titer turns on heme supply and loss.
 - [[unfolded-protein-response]]: The ER stress-signalling pathway that limits secretion, and the engineering target that relieves it.
 
 ### Analytical methods
@@ -154,6 +185,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[proteomics]]: Microbial protein expression under different diets; MS-based nutrient profiling.
 - [[sensory-panel]]: Twelve trained assessors; the ground truth the bitter-peptide pipeline is judged against.
 - [[transcriptomics]]: Gene expression under diet or stress; revealed plasmid genes in acid-stressed Listeria.
+- [[whole-genome-sequencing]]: The cornerstone of production-strain risk assessment, and EFSA's standard method since 2025.
 
 ### Metrics
 
@@ -175,7 +207,9 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 
 - [[allergenicity-assessment]]: 80-residue sliding window above 35% identity, plus structure-based predictors.
 - [[eu-novel-food-regulation]]: The EU route for precision-fermented ingredients, under which none has yet been authorized.
+- [[genetically-modified-microorganism]]: The production organism as regulatory object: SDN1/2/3 edits, product- versus process-based frameworks.
 - [[gras]]: The US 'Generally Recognized As Safe' standard food enzymes must meet.
+- [[novel-food-authorization]]: The global premarket approval landscape, jurisdiction by jurisdiction, with what is approved where.
 - [[production-strain-safety]]: Whole-genome sequencing against resistance genes and toxic gene clusters.
 - [[substantial-equivalence]]: The similarity-based principle the review says fails for AI-designed enzymes.
 - [[toxicity-assessment]]: Toxin-database homology screening plus the 90-day rodent oral toxicity study.
@@ -184,9 +218,12 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 
 - [[efsa]]: European authority behind the production-strain guidelines; admits allergenicity prediction limits.
 - [[fda]]: US regulator behind GRAS; no protein-specific allergenicity guidance.
+- [[impossible-foods]]: The review's worked commercial example: *P. pastoris*, PAOX1, >65% purity, 0.8% S-Hb in the burger.
 
 ### Concepts
 
+- [[alternative-protein]]: The review's subject and its six-class taxonomy; what limits the field is integration, not yield.
+- [[biocontainment]]: Physical barriers and auxotrophic strains, against the escape of engineered production organisms.
 - [[biological-foundation-model]]: Self-supervised model pre-trained on biological corpora, supplying priors for generative design.
 - [[bitter-peptide]]: Peptides from protein breakdown that taste bitter; the off-flavour problem of hydrolysates.
 - [[casein-micelle]]: Phosphorylation-driven calcium phosphate assembly that recombinant caseins cannot organize unaided.
@@ -201,11 +238,13 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[genomic-foundation-model]]: Genomic language model for long-range, single-nucleotide-resolution sequence modelling.
 - [[glycosylation]]: Lactoferrin's shielding, protease resistance and immune signalling; where yeast hosts diverge most from native.
 - [[gut-microbiota]]: The diet-host mediator; fibre, SCFAs and individual responses.
+- [[horizontal-gene-transfer]]: The main environmental risk of these organisms, and what the genome screens look for.
 - [[machine-learning]]: Classical ML and its deep-learning subset, the workflow, and its data and interpretability limits.
 - [[model-based-optimization]]: Optimising against a proxy model offline, with guardrails against OOD failure.
 - [[molecular-farming]]: Producing milk proteins in plant tissue, seed or chloroplast; cheap biomass, low titer, plant-specific glycans.
 - [[multiomics-integration]]: Early, intermediate and late fusion; feature-level most accurate, decision-level most interpretable.
 - [[nutriomics]]: Omics in in vitro and in vivo nutrition studies; host and microbiome pathways.
+- [[off-flavor]]: The unsolved sensory problem: musty in microbial protein, beany in plant protein, masked with additives.
 - [[out-of-distribution]]: Confident but wrong predictions for sequences unlike the training data.
 - [[personalized-nutrition]]: No one-size-fits-all diet; ML predicts individual responses from microbiome and genotype.
 - [[phosphorylation]]: The Ser/Thr modification behind casein's calcium binding, absent in microbial hosts until kinases are coexpressed.
@@ -223,6 +262,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 
 - [[active-site-engineering]]: Remodelling first-shell residues for affinity, steric relief or flexibility.
 - [[ancestral-sequence-reconstruction]]: Inferring ancestral sequences for stable, plastic scaffolds.
+- [[chaperone-coexpression]]: The most-repeated strategy in the review: BiPA, Hac1p, Pdi1/Ero1, PPIase, and 31 chaperones at once.
 - [[codon-optimization]]: Rewriting a gene in synonymous codons; a multiobjective problem that deep learning now handles.
 - [[consensus-sequence-design]]: Using the most frequent residue at each aligned position to raise stability.
 - [[crispr-cas9]]: Gene-editing system that AI is used to optimize, guide and now generate de novo.
@@ -231,6 +271,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[distal-site-engineering]]: Stabilising through residues far from the catalytic centre.
 - [[disulfide-bond-engineering]]: Adding covalent bridges to reduce unfolded-state entropy.
 - [[glycoengineering]]: Rebuilding a yeast host's glycosylation toward the human pattern, by knockout and by added glycosyltransferases.
+- [[multicopy-integration]]: Raising gene dosage, always paired with folding capacity because the secretory pathway saturates.
 - [[protein-hallucination]]: Holistic design coupling structure and sequence to invent new proteins.
 - [[protein-inpainting]]: Rebuilding masked backbone regions around predefined motifs to create functional scaffolds.
 - [[rational-design]]: Design from sequence and structural analysis; the review's organising method.
@@ -293,6 +334,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[raptgen]]: Generates aptamers by interpolating across SELEX-enriched sequence space.
 - [[recurrent-neural-network]]: RNNs, LSTM and GRU for time series in processing, storage and metabolism.
 - [[residpo]]: Residue-level preference optimisation against misfolding, using AlphaFold confidence.
+- [[response-surface-methodology]]: Factorial-design regression for fermentation and medium optimization; the counterpart to ANNs.
 - [[rfdiffusion]]: Diffusion model that builds protein backbones from randomized residue frames, steerable to motifs and binding sites.
 - [[rhodesign]]: Tertiary-structure-aware RNA design that produced experimentally active fluorescent aptamers.
 - [[ribodiffusion]]: Structure-conditioned discrete diffusion for regulatory RNA; validated in silico only.

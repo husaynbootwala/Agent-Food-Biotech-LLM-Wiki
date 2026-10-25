@@ -73,3 +73,9 @@ reader check.
   caption writes "safety–toxicity" where its own column title bar reads "Safety and toxicity
   issues"; Figure 4's solution boxes read "contaminant" where "contaminants" is meant. None of them
   changes a statement the wiki makes.
+
+- 14. **The United States approval status of precision-fermented casein is given both ways.**
+  §2.3.1 (p. 9) says "GRAS approval in the United States for PF-derived casein remains pending (GRAS
+  Notice (GRN) No. 1228)", and Table 2's US cell does not list casein (p. 21); §4.5.2.2 (p. 22) says
+  "New Culture has approval for PF casein", and Figure 5 prints "Casein" in the United States
+  callout (p. 22). Recorded in the register as `us-casein-approval-pending-versus-granted`.

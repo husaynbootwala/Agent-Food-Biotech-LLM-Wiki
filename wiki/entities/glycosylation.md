@@ -3,9 +3,9 @@ title: "Glycosylation"
 type: entity
 category: concept
 aliases: ["N-glycosylation", "glycan heterogeneity"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Glycosylation
@@ -118,6 +118,24 @@ Register entries that involve this page:
 
 - [[contradictions#native-lactoferrin-molecular-weight]]: tension (within one source, minor); status open
 
+### In [[lu-2026-microbial-proteins]]: what it decides about host choice (§2.2.1, p. 9; §2.3.1, p. 9; §3.2, p. 14)
+
+- **It is the reason to accept a low titer.** "*Aspergillus* species are suited for glycosylated
+  proteins like miraculin but yield low titers (2 mg/L)" (§2.2.2, p. 9), and [[curculin]] needed
+  "coexpression strategies involving glycosylated subunits and UPR modulation" in the same genus
+  (§2.2.1, p. 9). See [[aspergillus-oryzae]].
+- **It is what *P. pastoris* is praised for and *S. cerevisiae* faulted for:** the first is "capable
+  of supporting glycosylation while maintaining high-density fermentation capacity, making it
+  especially suitable for complex proteins"; of the second, "its nonmammalian glycosylation patterns
+  may limit certain applications" (§3.2, p. 14).
+- **And it can be added deliberately:** introducing an N-linked glycosylation site into bovine
+  [[beta-casein]] expressed in *P. pastoris* "added approximately 3.6 kDa of glycan without
+  affecting phosphorylation", while the same protein in *S. cerevisiae* "exhibited O-glycosylation
+  of about 7 kDa" (§2.3.1, p. 9). See [[phosphorylation]].
+- Bacterial hosts are judged on its absence: [[corynebacterium-glutamicum]] "achieved promising Hb
+  titers with simplified PTMs", which costs nothing for a globin (§2.1.3, p. 4). See
+  [[post-translational-modification]].
+
 ## Relationships
 
 - **part-of** [[post-translational-modification]]
@@ -132,3 +150,5 @@ Register entries that involve this page:
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §2.4, p. 5; §3.1, pp. 6-8;
   §3.1.1, pp. 8-9; §4.1, p. 12; §4.2, p. 13; §5.3, p. 15; §6.3, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.3, p. 4; §2.2.1, p. 9; §2.2.2, p. 9;
+  §2.3.1, p. 9; §3.2, p. 14

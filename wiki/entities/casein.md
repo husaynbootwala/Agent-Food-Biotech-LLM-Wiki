@@ -3,9 +3,9 @@ title: "Casein"
 type: entity
 category: gene-protein
 aliases: ["caseins", "casein family"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Casein
@@ -103,6 +103,33 @@ Register entries that involve this page:
 - [[contradictions#beta-casein-excluded-then-analysed]]: tension (within one source); status open
 - [[contradictions#human-alphas1-casein-deprioritized-then-featured]]: tension (within one source); status open
 
+### In [[lu-2026-microbial-proteins]] (§2.3.1, p. 9; §4.5.2.2, p. 22)
+
+- The review's framing matches this wiki's other dairy source: caseins "are the major structural
+  proteins in bovine milk and are essential for gel formation and elasticity in dairy applications,
+  particularly cheese" (§2.3.1, p. 9).
+- **Four production results**, two per protein: bovine [[beta-casein]] at 700–1000 mg/L in
+  [[komagataella-phaffii]] and 10 mg/L in [[saccharomyces-cerevisiae]]; bovine [[alpha-s1-casein]] at
+  1130 mg/L in [[escherichia-coli]] BL21 and 56.9 mg/L in a genome-reduced [[bacillus-subtilis]]
+  strain (§2.3.1, p. 9; Table 1, p. 6).
+- **The unsolved problem is structural, not quantitative:** "Despite these advances, replicating
+  native mammalian casein-micelle architecture continues to be a major barrier for full dairy
+  functionality" (§2.3.1, p. 9). See [[casein-micelle]].
+- **Regulatory, and unresolved.** "PF-based companies including Perfect Day and New Culture are
+  advancing recombinant caseins toward animal-free dairy products, although GRAS approval in the
+  United States for PF-derived casein remains pending (GRAS Notice (GRN) No. 1228)" (§2.3.1, p. 9);
+  Table 2's US cell does not list casein (p. 21). Later the same review says "New Culture has
+  approval for PF casein" (§4.5.2.2, p. 22), and Figure 5 prints "Casein" in the US callout (p. 22).
+  The notice itself covers "β-Casein Produced by *E. coli* DSM 35048" (reference list, p. 26). See
+  [[gras]].
+
+> [!contradiction] Is precision-fermented casein approved in the United States?
+> [[lu-2026-microbial-proteins]] says it is pending at §2.3.1 (p. 9) and omits casein from Table 2's
+> US approvals (p. 21), and says New Culture has approval at §4.5.2.2 (p. 22), with "Casein" printed
+> in Figure 5's US callout (p. 22). The wiki asserts neither.
+> See [[contradictions#us-casein-approval-pending-versus-granted]].
+
+- [[contradictions#us-casein-approval-pending-versus-granted]]: contradiction (within one source); status open
 ## Relationships
 
 - **part-of** [[casein-micelle]] — the caseins and colloidal calcium phosphate are its building blocks
@@ -122,3 +149,5 @@ Register entries that involve this page:
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §1, p. 1; §2.1, p. 4; §2 summary,
   p. 5; §3.1.1, p. 8; §3.4, p. 10; §4.1, pp. 10–12; §4.2, pp. 12–13; §5.1, p. 13; §6, p. 15; §7, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.3.1, p. 9; §4.5.2.2, p. 22;
+  Table 1, p. 6

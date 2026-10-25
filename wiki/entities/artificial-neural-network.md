@@ -3,7 +3,7 @@ title: "Artificial neural network (ANN, DNN)"
 type: entity
 category: computational-model
 aliases: ["ANN", "ANNs", "neural network", "neural networks", "deep neural network", "DNN", "DNNs", "multilayer perceptron", "MLP"]
-sources: [xiao-2025-ml-omics, kim-2026-genai-synbio]
+sources: [xiao-2025-ml-omics, kim-2026-genai-synbio, lu-2026-microbial-proteins]
 model_class: [Deep Learning]
 validation: computational only
 code_or_weights_available: Not stated
@@ -23,16 +23,16 @@ high-dimensional data sets through hierarchical feature abstraction" (§5.3, p. 
 | Field | Value |
 |---|---|
 | Architecture | layered networks of interconnected units; "deep architectures (>3 hidden layers)" in one flavour study; multilayer perceptrons in lipidomics ([[xiao-2025-ml-omics]] §4.2, p. 8; §5.3, p. 12; §6.1, p. 14); a feed-forward neural network over genetic circuit variants, used as the predictive module inside a larger architecture ([[kim-2026-genai-synbio]] p. 8) |
-| Task | classification and regression on heterogeneous data: aroma and flavour prediction, texture, shelf life, pathogen identification, bacterial growth, metabolic biomarkers ([[xiao-2025-ml-omics]] §2.1, p. 3; §4.2, p. 8; §5.2, p. 12; §6.2, p. 15); "composition-to-function prediction across diverse logic-gated architectures" for genetic circuits, and rate estimation inside a circuit simulator ([[kim-2026-genai-synbio]] p. 8) |
-| Inputs | GC−MS volatility maps and environmental variables, Maillard reaction data, electronic tongue/nose signals, metabolomics, gut microbiome and metabolite data, starch and salt concentrations ([[xiao-2025-ml-omics]] §2.1, p. 3; §4.2, p. 8; §5.1–5.3, pp. 10–13); genetic circuit compositions from a high-throughput variant library ([[kim-2026-genai-synbio]] p. 8) |
-| Outputs | class labels, scores or predicted quantities ([[xiao-2025-ml-omics]] §5.1, p. 10); predicted circuit function, and reaction rates for a numerical circuit model ([[kim-2026-genai-synbio]] p. 8) |
+| Task | classification and regression on heterogeneous data: aroma and flavour prediction, texture, shelf life, pathogen detection ([[xiao-2025-ml-omics]] §5.1, p. 10); predicting circuit function ([[kim-2026-genai-synbio]] p. 8); and, in [[lu-2026-microbial-proteins]], bioprocess optimization — "modeling complex relationships between process variables and metabolite yields", for "medium design and fermentation control" (§3.4, p. 16) |
+| Inputs | GC−MS volatility maps and environmental variables, Maillard reaction data, electronic tongue and nose signals ([[xiao-2025-ml-omics]] §5.1, p. 10); genetic part libraries ([[kim-2026-genai-synbio]] p. 8); fermentation process variables and nutrient conditions in [[lu-2026-microbial-proteins]] (§3.4, p. 16) |
+| Outputs | class labels, scores or predicted quantities ([[xiao-2025-ml-omics]] §5.1, p. 10); predicted circuit function ([[kim-2026-genai-synbio]] p. 8); predicted metabolite yields and the process conditions that maximize them ([[lu-2026-microbial-proteins]] §3.4, p. 16) |
 | Training data | varies by study; not stated ([[xiao-2025-ml-omics]] §4.2, p. 8); "a high-throughput library of genetic circuit variants in human cells" ([[kim-2026-genai-synbio]] p. 8) |
-| Performance | ANN flavour score of beef fat residues "over 90% prediction accuracy" ([[xiao-2025-ml-omics]] §5.1, p. 10); deep ANN umami intensity "achieving >92% accuracy" for fermented sauces ([[xiao-2025-ml-omics]] §5.3, p. 12); no numbers for either circuit application ([[kim-2026-genai-synbio]] p. 8) |
-| Validation details | computational only as reported; schemes not stated ([[xiao-2025-ml-omics]] §5.1, p. 10; §5.3, p. 12); the circuit simulator work "remains primarily a conceptual in silico simulation with limited biological constraints and no experimental validation" ([[kim-2026-genai-synbio]] p. 8) |
-| Code or weights | not stated ([[xiao-2025-ml-omics]] Table 2, p. 9; [[kim-2026-genai-synbio]] p. 8) |
+| Performance | ANN flavour score of beef fat residues "over 90% prediction accuracy" ([[xiao-2025-ml-omics]] §5.1, p. 10). [[lu-2026-microbial-proteins]] reports no accuracy for any ANN: its one case, "a hybrid ANN-genetic algorithm approach [that] maximized aspartate-β-semialdehyde dehydrogenase production in *E. coli*", is given without a value or baseline (§3.4, p. 16) |
+| Validation details | computational only as reported, schemes not stated ([[xiao-2025-ml-omics]] §5.1, p. 10; §5.3, p. 12; [[kim-2026-genai-synbio]] p. 8). In [[lu-2026-microbial-proteins]] the use is experimental by construction — the model picks process conditions and a fermentation is run — but no predicted-versus-observed comparison is reported (§3.4, p. 16) (ingest inference) |
+| Code or weights | not stated in any of the three sources ([[xiao-2025-ml-omics]] Table 2, p. 9; [[kim-2026-genai-synbio]] p. 8; [[lu-2026-microbial-proteins]] §3.4, p. 16) |
 | Source wording | DNNs offer "automatic feature extraction; processing heterogeneous data fusion" ([[xiao-2025-ml-omics]] Table 2, p. 9); "a recent study trained a feed-forward neural network (FNN) on a high-throughput library of genetic circuit variants in human cells" ([[kim-2026-genai-synbio]] p. 8) |
-| Classification rationale | `Deep Learning`: [[xiao-2025-ml-omics]] lists DNNs under DL (Table 2, p. 9) and calls ANNs a DL tool in Table 1 (p. 6), and [[kim-2026-genai-synbio]] places the FNN work under supervised deep learning for circuits (p. 8). [[xiao-2025-ml-omics]] sometimes treats "ANNs" as a third category beside classical ML and DL (Abstract, p. 1); this page groups ANNs, DNNs, MLPs and FNNs because the sources use the terms for the same layered feed-forward architecture (ingest inference). `validation: computational only` still covers both sources: no source reports a wet-lab test of an ANN prediction ([[kim-2026-genai-synbio]] p. 8 explicitly notes "no experimental validation" for the simulator) |
-| Sources reviewed | [[xiao-2025-ml-omics]], [[kim-2026-genai-synbio]] |
+| Classification rationale | `Deep Learning`: [[xiao-2025-ml-omics]] lists DNNs under DL (Table 2, p. 9) and treats ANNs, DNNs and MLPs as the same layered architecture. [[lu-2026-microbial-proteins]] does not say how deep its ANNs are and treats them as a process-optimization tool beside [[response-surface-methodology]] (§3.4, p. 16), which does not change the class (ingest inference) |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[kim-2026-genai-synbio]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -76,6 +76,27 @@ high-dimensional data sets through hierarchical feature abstraction" (§5.3, p. 
 - Both cases are predictive rather than generative, which is the phase this source assigns to earlier AI
   work in synthetic biology (p. 8; see [[machine-learning]]).
 
+### In [[lu-2026-microbial-proteins]] (§3.4, p. 16; Fig. 3, p. 14)
+
+- This source uses ANNs for **bioprocess optimization**, not for sequence or structure design: "ANN
+  is another powerful tool for optimizing PF by modeling complex relationships between process
+  variables and metabolite yields. Its ability to handle large datasets and detect hidden patterns
+  makes it suitable for medium design and fermentation control" (§3.4, p. 16).
+- It is presented as the counterpart to [[response-surface-methodology]], and Figure 3 draws the two
+  as a single box, "RSM or ANN optimization", feeding both the process-parameter and culture-medium
+  branches of the fermentation stage (Fig. 3, p. 14; image).
+- **The one worked case is a hybrid:** "a hybrid ANN-genetic algorithm approach maximized
+  aspartate-β-semialdehyde dehydrogenase production in *E. coli*, enhancing native protein
+  concentration and shelf life by optimizing nutrient and process conditions" (§3.4, p. 16). No
+  accuracy, yield or baseline is given for it (ingest observation).
+- The review's caveat applies to both tools: "Optimization tools like RSM and ANN are labor-intensive
+  and context-dependent" (§3.4, p. 16).
+- The review also reports ANN-adjacent design work in a different section — ML-designed promoters
+  raising a tryptophan pathway by 106%, and a deep-learning-designed ribosome binding site adding 35%
+  over a conventional strong RBS (§3.3.1, p. 15) — but attributes those to machine learning
+  generally rather than to an ANN. See [[machine-learning]], [[promoter]],
+  [[ribosome-binding-site]].
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -99,3 +120,5 @@ high-dimensional data sets through hierarchical feature abstraction" (§5.3, p. 
   Table 3, p. 11
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): §AI-guided design of synthetic biological modules and
   circuits, p. 8
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.3.1, p. 15; §3.4, p. 16; Fig. 3,
+  p. 14

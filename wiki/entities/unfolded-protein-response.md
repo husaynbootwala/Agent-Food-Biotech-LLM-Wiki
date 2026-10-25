@@ -3,7 +3,7 @@ title: "Unfolded protein response"
 type: entity
 category: pathway
 aliases: ["UPR"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
 updated: 2026-10-23
 ---
@@ -77,6 +77,19 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 | Improvement in alpha-amylase secretion from whole-cascade UPR engineering | approximately 3.3 | -fold | not stated (yeast, per the section context) | not stated | combined modifications in sensing, HAC1 mRNA splicing and ligation, mRNA degradation and translation, Hac1p degradation | [[guo-2026-milk-proteins]] §3.2, p. 9 |
 | Improvement in human serum albumin secretion from whole-cascade UPR engineering | approximately 15.3 | -fold | not stated (yeast, per the section context) | not stated | as above | [[guo-2026-milk-proteins]] §3.2, p. 9 |
 
+### In [[lu-2026-microbial-proteins]] (§2.2.1, p. 9; §2.4.2, p. 11)
+
+- **Activated deliberately to raise secretion.** In [[komagataella-phaffii]] KM71H, "copy-number
+  amplification and activation of the unfolded protein response via Hac1p coexpression increased HLY
+  secretion from 437 mg/L and 61,900 U/mL to 520 mg/L and 78,600 U/mL" (§2.4.2, p. 11). See
+  [[lysozyme]], [[chaperone-coexpression]].
+- **Modulated for a difficult glycoprotein.** [[curculin]] production in [[aspergillus-oryzae]]
+  required "sophisticated coexpression strategies involving glycosylated subunits and UPR
+  modulation" to reach 2.0 mg/L (§2.2.1, p. 9).
+- The review treats the response as a lever rather than a stress symptom: it is listed among the
+  "[p]rocess optimisation strategies" of the secretory pathway, alongside chaperone coexpression and
+  ER–Golgi trafficking engineering (ingest observation).
+
 ## Relationships
 
 - **part-of** host secretory engineering within [[precision-fermentation]]
@@ -90,3 +103,4 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 ## Sources
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): Fig. 2, p. 6; §3.2, p. 9
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.2.1, p. 9; §2.4.2, p. 11

@@ -2,10 +2,10 @@
 title: "Genomics"
 type: entity
 category: analytical-method
-aliases: ["whole genome sequencing", "WGS"]
+aliases: []
 sources: [xiao-2025-ml-omics]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Genomics
@@ -32,6 +32,10 @@ genotype-dependent diet responses, raw-material information and microbial commun
 
 - **part-of** [[multiomics-integration]], [[foodomics]], [[nutriomics]]
 - **used-by** [[support-vector-machine]], [[graph-neural-network]]
+- **uses** [[whole-genome-sequencing]] — [[xiao-2025-ml-omics]] uses "whole genome and whole exome
+  sequencing data" as an input to this layer (Table 1, p. 6). The aliases "whole genome sequencing"
+  and "WGS" were moved to that page on 2026-10-23: they name the technique, not the omics layer, and
+  an alias may belong to only one page
 
 ## Sources
 

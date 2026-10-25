@@ -3,9 +3,9 @@ title: "Ribosome-binding site"
 type: entity
 category: gene-protein
 aliases: ["RBS", "RBSs"]
-sources: [kim-2026-genai-synbio]
+sources: [kim-2026-genai-synbio, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Ribosome-binding site
@@ -41,6 +41,22 @@ Register entries that involve this page:
 
 - [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
 
+### In [[lu-2026-microbial-proteins]] (§3.3.1, p. 15)
+
+- Listed among the "core genetic parts" that genetic module engineering tunes, with promoters,
+  untranslated regions, terminators and regulatory proteins (§3.3.1, p. 15).
+- **One designed-RBS result, with a number:** "a deep learning-based RBS design tool demonstrated
+  high predictive accuracy and generated a novel RBS variant that enhanced gene expression by 35%
+  compared to a conventional strong RBS" (§3.3.1, p. 15). The tool is not named, the host is not
+  stated, and "high predictive accuracy" is not quantified (ingest observation). See
+  [[machine-learning]].
+
+## Quantitative Data
+
+| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
+|---|---|---|---|---|---|---|
+| Gene expression from a deep-learning-designed RBS | 35 | % increase | not stated | not stated | against a conventional strong RBS | [[lu-2026-microbial-proteins]] §3.3.1, p. 15 |
+
 ## Relationships
 
 - **part-of** [[rna-toehold-switch]] — the element the switch hides and then exposes (p. 8)
@@ -55,3 +71,4 @@ Register entries that involve this page:
 ## Sources
 
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 5–6; Fig. 4A, p. 8
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.3.1, p. 15

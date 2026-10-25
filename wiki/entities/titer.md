@@ -3,7 +3,7 @@ title: "Titer"
 type: entity
 category: metric
 aliases: ["expression level", "titre"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
 updated: 2026-10-23
 ---
@@ -123,6 +123,26 @@ Register entries that involve this page:
 - [[contradictions#lactoferrin-titre-text-versus-table-1]]: contradiction (within one source); status open
 - [[contradictions#guo-beta-lactoglobulin-row-cited-to-aspergillus-oryzae]]: contradiction (within one source); status open
 
+### In [[lu-2026-microbial-proteins]]: the review's organising measure, and its limits (Table 1, pp. 5–8; §3.4, p. 16)
+
+- Titer is the one quantity this review reports for almost every result: Table 1's Titers column
+  carries a value for 28 of its 29 rows, and each class summary ranks hosts by it (Table 1,
+  pp. 5–8). It is also one of the three fermentation outcomes the review names, with yield and
+  productivity (§3.4, p. 16).
+- **The units are not consistent.** The same column holds mg/L, U/mL, U/mg and nmol/g DCW, sometimes
+  within one row (the protease row reads "5200 ± 230 U/mL; 12,870 mg/L"), and no activity unit is
+  defined anywhere in the article. Values in different units cannot be compared (ingest
+  observation; [[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] item 8).
+- **Nor are the conditions.** Table 1 gives a host and a value; temperature, pH, medium, feeding and
+  duration appear only where the body text happens to add a vessel size, so even same-unit titers
+  are not strictly comparable (gaps 9).
+- **The review's own caution about scale:** "Shake-flask data are often poorly predictive of
+  fermenter performance due to uncontrolled pH, limited aeration, inadequate mixing, and evaporation
+  effects" (§3.4, p. 16) — a titer therefore belongs to its vessel. See [[fermentation-scale-up]].
+- **And its conclusion that titer is no longer the binding constraint:** translation to food "remains
+  fundamentally constrained by biological and process-level complexity rather than by protein yield
+  alone" (§5, p. 23).
+
 ## Relationships
 
 - **is-a** metric of [[precision-fermentation]]
@@ -138,3 +158,5 @@ Register entries that involve this page:
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §4.1, pp. 10-12;
   Table 1, pp. 11-12; §4.2, pp. 12–13; §6.1, p. 18; §7, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.4, p. 16; §5, p. 23; Table 1,
+  pp. 5–8

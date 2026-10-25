@@ -3,7 +3,7 @@ title: "Trichoderma reesei"
 type: entity
 category: organism-strain
 aliases: ["T. reesei"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 engineering_approach: [Heterologous expression, CRISPR/genome editing]
 created: 2026-10-22
 updated: 2026-10-23
@@ -27,6 +27,7 @@ chassis" for [[precision-fermentation]] of milk proteins ([[guo-2026-milk-protei
 | Approach combination | host engineering is layered: a diversified promoter library replaces reliance on the single strong cbh1 promoter; [[signal-peptide]] choice is then optimized by library screening; and CRISPR/Cas9 knockouts address broth viscosity downstream of both (§3.1, pp. 5–6) |
 | Source wording | "*Trichoderma reesei*, a filamentous fungus widely used in industrial production"; "secretory eukaryotes such as *Komagataella phaffii* and *Trichoderma reesei*" (§3.1, p. 5; §3.1.1, p. 8) |
 | Classification rationale | `Heterologous expression`: the review's framing throughout is the expression of foreign milk proteins in this host. `CRISPR/genome editing` is kept because the review states the CRISPR/Cas9 knockout of four specific genes in its *T. reesei* paragraph as the route to lower broth viscosity (§3.1, p. 6) — but the study it cites for those knockouts is titled for *Aspergillus niger* (reference list, p. 24), so the host of that work is uncertain; see [[contradictions#guo-crispr-knockouts-cited-to-aspergillus-niger]] (ingest inference) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -100,6 +101,19 @@ chassis" for [[precision-fermentation]] of milk proteins ([[guo-2026-milk-protei
 - In the review's synthesis, *T. reesei* and [[aspergillus-niger]] are the filamentous fungi that
   yield about 1 g/L bovine β-lactoglobulin and above 1 g/L human lactoferrin (§4.1, p. 12).
 
+### In [[lu-2026-microbial-proteins]]: a GRAS production organism, named only in the notices (reference list, p. 26)
+
+- The body text of this review never discusses the species. It appears in two of the GRAS notices the
+  reference list cites: "Lysozyme Produced by *Trichoderma reesei*" (GRAS Notice (GRN) No. 853) and
+  "Triacylglycerol Lipase Enzyme Preparation Produced by *Trichoderma reesei* Expressing a Gene
+  Encoding an Engineered Triacylglycerol Lipase From *Thermomyces lanuginosus*" (GRN No. 1196).
+- Both notices are cited in the body for the approval, not the organism: [[lysozyme]]'s GRAS status
+  (§2.4.2, p. 11) and the approval of recombinant lipases (§2.5.3, p. 12). The body's own production
+  host for lysozyme is [[komagataella-phaffii]], so the approved product and the reviewed process use
+  different organisms **(ingest observation)**.
+- This adds nothing to the host's reported performance; it records that the species carries US
+  regulatory precedent for two food enzymes. See [[gras]], [[lipase]].
+
 ## Variants
 
 | Variant | Mutations or genotype | Parent | Approach | Measured change | Conditions & scale | Source |
@@ -148,3 +162,5 @@ Register entries that involve this page:
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1, pp. 5–6; §3.1.1, p. 8;
   §4.1, pp. 10 and 12; Table 1, pp. 11–12
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.4.2, p. 11; §2.5.3, p. 12;
+  reference list, p. 26

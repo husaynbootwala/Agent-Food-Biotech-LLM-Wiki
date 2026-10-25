@@ -3,10 +3,10 @@ title: "Precision fermentation"
 type: entity
 category: process
 aliases: []
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: [Empirical/trial-and-error, ML-guided]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Precision fermentation
@@ -21,12 +21,13 @@ relevant, recruiting host post-translational modification machinery (§1, p. 2).
 
 | Field | Value |
 |---|---|
-| Steps or unit operations | host chassis selection, expression cassette design, expression regulation, fermentation scale-up, downstream purification ([[guo-2026-milk-proteins]] §3, p. 5); Fig. 2 adds metabolic and secretory-pathway rewiring between cassette design and scale-up (Fig. 2, p. 6) |
-| Key parameters | the review names codon usage, translational dynamics, secretory trafficking, folding quality control, host metabolic burden and process conditions as the coupled determinants of expression, all with pronounced nonlinear dependencies (§6, p. 15) |
-| Scale | `bench` for the titers collected in Table 1, each from a laboratory bioreactor whose volume the table states per row (Table 1, pp. 11-12); the review states that validation at larger scale is largely missing and that industrial translation remains underappreciated (§4.2, p. 13; §7, p. 19) |
+| Steps or unit operations | host chassis selection, expression cassette design, expression regulation, fermentation scale-up, downstream purification ([[guo-2026-milk-proteins]] §3, p. 6). [[lu-2026-microbial-proteins]] gives the same chain as five numbered stages — feedstock, host, metabolic engineering and gene editing, fermentation and medium optimization, separation and purification — and argues that they are interdependent rather than sequential (§3, pp. 13–18; Fig. 3, p. 14) |
+| Key parameters | codon usage, translational dynamics, secretory trafficking, folding quality control, host metabolic load ([[guo-2026-milk-proteins]] §3, p. 6). [[lu-2026-microbial-proteins]] adds the fermentation-side list: carbon and nitrogen source, trace elements as cofactors (Mg²⁺, Fe²⁺, Zn²⁺), pH, temperature, dissolved oxygen and agitation speed, against the outcomes titer, yield and productivity (§3.4, p. 16) |
+| Scale | `bench` for the titers of [[guo-2026-milk-proteins]] Table 1, each from a laboratory bioreactor whose volume the row states (Table 1, pp. 11–12); `flask` to `bench` across [[lu-2026-microbial-proteins]] Table 1, which mostly states no scale at all, with 200-L and 500-L runs reported once for [[elastin-like-polypeptide]] (§2.3.3, p. 10; Table 1, pp. 5–8) |
 | Approach combination | the review frames conventional optimization as "iterative trial-and-error" and positions AI as a different framework, with design of experiments integrated with machine learning for medium and feeding optimization (§6, p. 15; §6.3, p. 19); Table 1 reflects strain, signal-peptide and feeding optimization rather than model-driven design (§4.1, p. 12) |
 | Source wording | "By engineering microbial or fungal hosts to express the milk protein itself, it yields a product molecularly identical to its animal-derived counterpart" (§1, p. 2) |
 | Classification rationale | `Empirical/trial-and-error` for the conventional pipeline the review describes and `ML-guided` for the AI-augmented route it reviews in §6; both are stated by the source, so the pair is unambiguous. No DoE/RSM-only or purely mechanistic route is claimed for the platform as a whole (ingest inference on the pairing) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -114,6 +115,44 @@ platform for high-value, functionally defined milk protein ingredients" (§1, p.
   a genuine product advantage, invest in higher titer and simpler downstream processing until the
   economics close, and engage the regulatory framework early (§4.2, p. 13).
 
+### In [[lu-2026-microbial-proteins]]: the definition, the scope and the limit (§1.2, p. 2; §3, pp. 13–18; §5, p. 23)
+
+- **The definition this wiki uses** comes from here: precision fermentation "refers specifically to
+  systems in which genetically modified microorganisms (GMMs) are deployed as precise cellular
+  factories for the targeted synthesis of high-value functional ingredients", as distinct from
+  microbial fermentation at large, which "broadly encompasses the diverse ways microorganisms are
+  harnessed to produce biomass, metabolites, or proteins" (§1.2, p. 2). See
+  [[genetically-modified-microorganism]].
+- **Its claimed advantage over livestock:** it "markedly reduces water, land, and energy use while
+  enabling short production cycles and resilience to climate or supply-chain disruptions" (§1.2,
+  p. 2), and it "achieves shorter production cycles, higher space efficiency, and protein yields,
+  independent of climate or season" (§3, p. 13).
+- **Feedstock is a live variable, not a given** (§3.1, p. 13). Glucose and sucrose "promote rapid
+  growth [but] are costly and compete with food production"; agricultural residues and industrial
+  by-products "reduce expenses but require pretreatment to remove inhibitors like furfural or
+  phenolic compounds"; gas fermentation on CO2 or methane "enables carbon-negative production", with
+  *Ralstonia eutropha* and *Methylomicrobium alcaliphilum* named. Nitrogen has the same structure:
+  ammonium salts "may acidify cultures", nitrates "require energy-intensive reduction", organic
+  sources "enhance growth and metabolite production but degrade slowly".
+- **The five stages are interdependent** (§3.6, pp. 17–18): feedstock shapes metabolism and the
+  impurity burden; host choice sets PTM capacity, secretion and regulatory standing; metabolic
+  engineering must be balanced "against cellular fitness and process stability"; fermentation
+  conditions decide whether upstream design is realised; and downstream cost "largely determined by
+  expression mode and the impurity burden generated upstream". Hence the review's central
+  prescription: "an integrated, systems-level perspective rather than isolated optimization of
+  individual steps".
+- **The binding constraint is coproduction, not titer** (§5, p. 23): "microbial platforms are highly
+  effective in producing individual nutritional, functional, or sensory proteins, [but] current
+  approaches largely operate in isolation and fail to recapitulate the compositional and structural
+  interdependence characteristic of animal-derived foods", with "intracellular resource allocation,
+  protein folding and secretion capacity, and product heterogeneity" named as the practical limits.
+- **Standardization is missing at both ends:** "A major limitation is the lack of standardized
+  chassis strains, with most engineering remaining protein-specific" (§3.3.3, p. 16), and "a key
+  limitation is the lack of platform purification strategies. Each protein–host combination requires
+  bespoke development" (§3.5, p. 17).
+- See [[alternative-protein]] for the product taxonomy this source organises the field by, and
+  [[novel-food-authorization]] for the regulatory routes its products take.
+
 ## Quantitative Data
 
 Every value below is reported second-hand by this review from a cited primary study; the review states
@@ -143,3 +182,6 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §1, p. 2; §3, p. 5; Fig. 2, p. 6;
   §4.1, pp. 10-12; Table 1, pp. 11-12; §4.2, pp. 12–13; §6, p. 15; §6.3, p. 19; §7, pp. 19-20
   (p. 20 for the allergenicity statement)
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §1.2, p. 2; §3, pp. 13–18; §3.1, p. 13;
+  §3.3.3, p. 16; §3.4, p. 16; §3.5, p. 17; §3.6, pp. 17–18; §5, p. 23; Fig. 3, p. 14; Table 1,
+  pp. 5–8

@@ -3,9 +3,9 @@ title: "Sensory panel"
 type: entity
 category: analytical-method
 aliases: ["human sensory test", "expert panel"]
-sources: [steuer-2026-bitter-peptides, xiao-2025-ml-omics]
+sources: [steuer-2026-bitter-peptides, xiao-2025-ml-omics, lu-2026-microbial-proteins]
 created: 2026-10-20
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Sensory panel
@@ -70,6 +70,18 @@ concentrations of samples; here "[a] sensory panel of 12 experienced human asses
 Register entries that involve this page:
 - [[contradictions#non-bitter-count-versus-stated-criterion]]: contradiction (within one source); status open
 
+### In [[lu-2026-microbial-proteins]] (§4.3, p. 19)
+
+- One sensory result, used as a spoilage readout rather than a product evaluation: in a plant-based
+  meat storage study, untreated samples "exceeded microbial limits within 14 days of storage, with
+  sensory scores declining from 90 to 52, accompanied by tissue degradation and off-flavors", while
+  treated samples kept to 56 days (§4.3, p. 19). See [[shelf-life]], [[plant-based-meat]].
+- The scale's range, the number of assessors, the attributes scored and the protocol are all absent
+  (ingest observation), so the figures show a direction only.
+- The review's wider sensory argument is made without panel data: musty off-flavors in microbial
+  protein and beany notes in plant protein are asserted from the literature rather than measured
+  here (§4.1, p. 18). See [[off-flavor]].
+
 ## Relationships
 
 - **validated-by** n/a — the panel is itself the reference method in this source
@@ -84,3 +96,4 @@ Register entries that involve this page:
 - [[steuer-2026-bitter-peptides]] (`de novo bitter peptides.pdf`): §Abstract, p. 1; §Results and
   discussion, pp. 4, 5; §Methods, p. 6; Table 2, p. 4; Fig. 3, p. 5
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §5.2, p. 11; §5.3, p. 13
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §4.1, p. 18; §4.3, p. 19

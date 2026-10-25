@@ -3,7 +3,7 @@ title: "Yarrowia lipolytica"
 type: entity
 category: organism-strain
 aliases: ["Y. lipolytica"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 engineering_approach: [Computational/ML-guided, Random mutagenesis]
 created: 2026-10-23
 updated: 2026-10-23
@@ -20,14 +20,14 @@ secretion" (§6.2, p. 18).
 
 | Field | Value |
 |---|---|
-| Species | *Yarrowia lipolytica* (§6.2, p. 18) |
-| Food role | secretion host in the cited signal-peptide engineering study; the review does not list it among its milk-protein production chassis (§3.1, pp. 7–8; §6.2, p. 18) (ingest observation) |
+| Species | *Yarrowia lipolytica* ([[guo-2026-milk-proteins]] §6.2, p. 18; [[lu-2026-microbial-proteins]] §2.5.3, p. 12) |
+| Food role | secretion host in the cited signal-peptide engineering study, not listed among the milk-protein chassis ([[guo-2026-milk-proteins]] §6.2, p. 18); in [[lu-2026-microbial-proteins]] it is not a host at all but the **source organism** of the Lip2 lipase that [[komagataella-phaffii]] produces, and the organism named in a GRAS notice for a lipase expressed in that yeast (§2.5.3, p. 12; reference list, p. 26) |
 | Parent strain | not stated |
 | Genetic modifications | a 447-member variant library "based on the XPR2-presignal peptide"; individual sequences and mutations are not given (§6.2, p. 18). See [[signal-peptide]] |
-| Products | reporter and enzyme secretion, not milk proteins: extracellular NanoLuc (the assay readout), with "demonstrated transferability to β-galactosidase, α-amylase, and PET hydrolase" (§6.2, p. 18) |
+| Products | reporter and enzyme secretion rather than milk proteins: extracellular NanoLuc, with transferability to β-galactosidase ([[guo-2026-milk-proteins]] §6.2, p. 18); as a gene donor, the Lip2 [[lipase]], which reached 38,500 U/mL when expressed in [[komagataella-phaffii]] ([[lu-2026-microbial-proteins]] §2.5.3, p. 12) |
 | Approach combination | directed-evolution-style library construction followed by machine learning: "Machine learning can also be integrated with directed evolution to identify transferable sequence features underlying high-secretion phenotypes"; the library of 447 XPR2-presignal variants was then mined by ML to "decode the sequence determinants of high secretion", identifying signal peptides that raised extracellular NanoLuc activity up to 2.91-fold (§6.2, p. 18). See [[directed-evolution]], [[machine-learning]] |
 | Source wording | "Wu et al. constructed a library of 447 variants based on the XPR2-presignal peptide in Yarrowia lipolytica and applied machine learning to decode the sequence determinants of high secretion. This approach identified signal peptides that increased extracellular NanoLuc activity by up to 2.91-fold, with demonstrated transferability to β-galactosidase, α-amylase, and PET hydrolase" (§6.2, p. 18) |
-| Classification rationale | `Computational/ML-guided` and `Random mutagenesis`: the only engineering described is a variant library of the native XPR2 presignal mined by machine learning, which the review frames as ML integrated with directed evolution (§6.2, p. 18). The review gives no strain-level genome engineering for this organism (ingest inference) |
+| Classification rationale | `Computational/ML-guided` and `Random mutagenesis` from [[guo-2026-milk-proteins]], whose only engineering of this organism is an ML-guided variant library of its native XPR2 presignal peptide (§6.2, p. 18). [[lu-2026-microbial-proteins]] engineers the *gene* rather than this organism — Lip2 is codon-optimized as syn-lip and expressed elsewhere — so it adds no value here (ingest inference) |
 
 ## Key Details
 
@@ -50,6 +50,19 @@ secretion" (§6.2, p. 18).
   > recombinant-protein or biomanufacturing systems rather than in milk-protein-specific workflows"
   > (§6, p. 16).
 
+### In [[lu-2026-microbial-proteins]] (§2.5.3, p. 12)
+
+- This source uses the species as a **gene donor, not a host**: "*Yarrowia lipolytica* lipase (Lip2)
+  has been efficiently produced in *P. pastoris* through comprehensive strain engineering. Codon
+  optimization via de novo gene design generated syn-lip, which demonstrated significantly enhanced
+  expression compared to the native lip2 gene" (§2.5.3, p. 12). See [[lipase]],
+  [[codon-optimization]].
+- The resulting process reached 38,500 U/mL with 2820 mg/L protein at a wet cell weight of 262 g/L,
+  after 96-h methanol induction under PAOX1 (§2.5.3, p. 12).
+- A GRAS notice for a lipase "Produced by *Komagataella phaffii* Expressing a Gene Encoding Lipase
+  From *Yarrowia lipolytica*" (GRN No. 1201) is in the reference list (p. 26), so the donor–host
+  split is recognised in the regulatory record too. See [[gras]].
+
 ## Variants
 
 | Variant | Mutations or genotype | Parent | Approach | Measured change | Conditions & scale | Source |
@@ -60,6 +73,7 @@ secretion" (§6.2, p. 18).
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
+| Activity of its Lip2 lipase, expressed in another host | 38,500 | U/mL | [[komagataella-phaffii]] | bench | codon-optimized syn-lip; PAOX1; 96-h methanol induction; unit not defined | [[lu-2026-microbial-proteins]] §2.5.3, p. 12 |
 | Size of the XPR2-presignal variant library | 447 | variants | *Yarrowia lipolytica* (strain not stated) | not stated | machine learning applied to decode secretion determinants | [[guo-2026-milk-proteins]] §6.2, p. 18 |
 | Increase in extracellular NanoLuc activity | up to 2.91 | fold | *Yarrowia lipolytica* (strain not stated) | not stated | best variants of the 447-member library; transferable to β-galactosidase, α-amylase and PET hydrolase; temperature, pH, medium and time not stated | [[guo-2026-milk-proteins]] §6.2, p. 18 |
 
@@ -74,3 +88,4 @@ secretion" (§6.2, p. 18).
 ## Sources
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §6, p. 16; §6.2, p. 18; Fig. 5, p. 16
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.5.3, p. 12

@@ -3,7 +3,7 @@ title: "Fed-batch fermentation"
 type: entity
 category: process
 aliases: ["fed-batch", "fed-batch culture"]
-sources: [xiao-2025-ml-omics, guo-2026-milk-proteins]
+sources: [xiao-2025-ml-omics, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: [ML-guided, DoE/RSM]
 created: 2026-10-22
 updated: 2026-10-23
@@ -25,7 +25,7 @@ cues" ([[xiao-2025-ml-omics]] §3, p. 5).
 | Approach combination | deep learning controlled the feeding, by deep reinforcement learning per the cited study's title ([[xiao-2025-ml-omics]] §3, p. 5; reference 56, p. 22). In [[guo-2026-milk-proteins]] two further routes are given: biosensor- or spectroscopy-based closed-loop control (§3.3, p. 10), and Bayesian optimization of carbon source and feeding in [[komagataella-phaffii]], extended by transfer learning (§6.3, p. 19) |
 | Source wording | "DL has been applied to optimize fed-batch fermentation processes for baker's yeast" ([[xiao-2025-ml-omics]] §3, p. 5); "12-L fed-batch fermentation 56.9 mg/L" ([[guo-2026-milk-proteins]] Table 1, p. 11); "maintaining substrate concentrations within the optimal range through closed-loop fed-batch feeding" ([[guo-2026-milk-proteins]] §3.3, p. 10) |
 | Classification rationale | `ML-guided` for the learned feeding policy in [[xiao-2025-ml-omics]] (§3, p. 5) and the Bayesian-optimization and model-predictive-control work in [[guo-2026-milk-proteins]] (§6.3, p. 19). `DoE/RSM` is added because the same source reports Bayesian optimization replacing and extending conventional design of experiments for the feeding design space, with DoE as the stated baseline (§6.3, p. 19) (ingest inference) |
-| Sources reviewed | [[xiao-2025-ml-omics]], [[guo-2026-milk-proteins]] |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -57,10 +57,27 @@ cues" ([[xiao-2025-ml-omics]] §3, p. 5).
   industrial fed-batch fermentation without extra sampling" (§6.4, p. 19), the only `industrial`-scale
   statement this source makes about the mode.
 
+### In [[lu-2026-microbial-proteins]] (§2.2.2, p. 9; §2.3.1–§2.3.3, pp. 9–10; §2.4.1, p. 10; §2.6.1, p. 12)
+
+- It is the default mode for the review's larger titers, named in six Table 1 rows: the
+  [[beefy-meaty-peptide]] at 3160 mg/L, bovine αS1-casein at 56.9 mg/L from a genome-reduced
+  [[bacillus-subtilis]] strain, [[collagen]] at 13,600 mg/L, [[elastin-like-polypeptide]] above
+  5000 mg/L, human [[lactoferrin]] at 1200 mg/L, and [[silk-protein]] at 1112.2 mg/L (Table 1,
+  pp. 6–8).
+- **The one case with a controlled rate** is the collagen fed-batch: 13,600 mg/L "at a growth rate of
+  0.15 h⁻¹, with a corresponding productivity of 570 mg/L/h, while both lower (0.1 h⁻¹) and higher
+  (0.25 h⁻¹) rates resulted in reduced yields and increased acetate accumulation" (§2.3.2, p. 9).
+  Elsewhere the review gives a feeding strategy without rates — "a methanol/glycerol (4:1) feeding
+  strategy" for human lactoferrin (§2.4.1, p. 10), "metal ion supplementation and feeding strategy
+  optimization" for spidroin (§2.6.1, p. 12).
+- "High-cell-density" is the qualifier the review attaches to the mode in most of these rows, without
+  defining a cell density anywhere (ingest observation).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
+| Collagen titer at a controlled specific growth rate | 13,600 | mg/L | [[escherichia-coli]] BL21 | not stated | 0.15 h⁻¹; 570 mg/L/h; 0.1 and 0.25 h⁻¹ gave lower yields and more acetate | [[lu-2026-microbial-proteins]] §2.3.2, p. 9 |
 | Increase in yeast yield | 25.66 | % | [[saccharomyces-cerevisiae]] (baker's yeast) | not stated | DL-adjusted feeding; baseline not stated | [[xiao-2025-ml-omics]] §3, p. 5 |
 | Titer of bovine αs1-casein in fed-batch | 56.9 | mg/L | [[bacillus-subtilis]], genome-reduced strain | bench | 12-L fed-batch fermentation; no temperature, pH, medium or time stated | [[guo-2026-milk-proteins]] Table 1, p. 11 |
 | Experiments needed for Bayesian optimization of carbon source and feeding | 90 | experiments | [[komagataella-phaffii]] | not stated | 3- to 30-fold fewer than conventional DoE; vessel not stated | [[guo-2026-milk-proteins]] §6.3, p. 19 |
@@ -76,3 +93,5 @@ cues" ([[xiao-2025-ml-omics]] §3, p. 5).
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §2.2, p. 4; §3, p. 5; §4.2, p. 8; reference 56, p. 22
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.3, pp. 9–10; §6.3, p. 19;
   §6.4, p. 19; Table 1, pp. 11–12
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.2.2, p. 9; §2.3.1, p. 9; §2.3.2,
+  p. 9; §2.3.3, p. 10; §2.4.1, p. 10; §2.6.1, p. 12; Table 1, pp. 6–8

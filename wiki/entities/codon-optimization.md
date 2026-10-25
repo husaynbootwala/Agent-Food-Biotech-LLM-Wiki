@@ -3,9 +3,9 @@ title: "Codon optimization"
 type: entity
 category: engineering-method
 aliases: ["codon design", "sequence and codon optimization"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Codon optimization
@@ -87,6 +87,20 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 | CodonTransformer training set size | more than one million | DNA-protein sequence pairs | 164 species | in silico | host identity, amino-acid sequence and codon context jointly encoded | [[guo-2026-milk-proteins]] §6.1, p. 18 |
 | Species span of the CodonTransformer training data | 164 | species | n/a (multispecies corpus) | in silico | not stated | [[guo-2026-milk-proteins]] §6.1, p. 18 |
 
+### In [[lu-2026-microbial-proteins]] (§2.1.2, p. 4; §2.5.3, p. 12)
+
+- **For a lipase, it is the step that made the gene usable:** "Codon optimization via de novo gene
+  design generated syn-lip, which demonstrated significantly enhanced expression compared to the
+  native lip2 gene" when *Yarrowia lipolytica* Lip2 was moved into [[komagataella-phaffii]]
+  (§2.5.3, p. 12). The finished process reached 38,500 U/mL. See [[lipase]],
+  [[yarrowia-lipolytica]].
+- **For myoglobin, it is assumed rather than argued:** porcine and bovine myoglobin were expressed
+  in [[saccharomyces-cerevisiae]] from "codon-optimized… genes under the GAL1 promoter" (§2.1.2,
+  p. 4), with no comparison against the native sequence.
+- Neither case reports a codon-usage metric, a tool or a baseline expression level, so the size of
+  the contribution cannot be separated from the other changes made at the same time (ingest
+  observation).
+
 ## Relationships
 
 - **used-in-process** [[precision-fermentation]]
@@ -102,3 +116,4 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §2.3, p. 4; Fig. 2, p. 6;
   §3.1, p. 8; §3.2, p. 9; §4.1, p. 12; §6, p. 15; Fig. 5, p. 16; §6, p. 16; §6.1, pp. 16 and 18;
   Table 2, pp. 17-18
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.2, p. 4; §2.5.3, p. 12
