@@ -3,7 +3,7 @@ title: "Downstream processing"
 type: entity
 category: process
 aliases: ["downstream separation and purification"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: Not stated
 created: 2026-10-22
 updated: 2026-10-23
@@ -22,12 +22,13 @@ acids, exopolysaccharides, leftover media, small-molecule metabolites and flavou
 
 | Field | Value |
 |---|---|
-| Steps or unit operations | "A typical train then runs from clarification to a capture step, one or more polishing steps, and finally concentration and drying" ([[guo-2026-milk-proteins]] §3.4, p. 10); Fig. 2E names micro-/[[ultrafiltration]], precipitation and [[ion-exchange-chromatography]] as the clarification and purification operations (Fig. 2, p. 6) |
+| Steps or unit operations | "A typical train then runs from clarification to a capture step, one or more polishing steps, and finally concentration and drying" ([[guo-2026-milk-proteins]] §3.4, p. 10). [[lu-2026-microbial-proteins]] gives the same train in three named stages: "pretreatment (cell disruption, solid–liquid separation), crude isolation (precipitation, dialysis, ultrafiltration), and fine purification via chromatography (ion exchange, affinity, size exclusion, hydrophobic interaction…)", with SDS-PAGE, HPLC, mass spectrometry or enzymatic assays to check the result (§3.5, pp. 16–17) |
 | Key parameters | where the protein sits (secreted or intracellular), the impurity load of the broth — in yeast systems dominated by mannans at 52%–66% of dry matter — and the purity-versus-recovery trade-off of each route, with recovery "reported far less consistently than purity" (§3.4, p. 10) |
 | Scale | `not stated` for the compared purification routes: the review gives purity and recovery figures without a vessel, batch size or scale for any of them; `pilot` for the monolithic lactoferrin ion-exchange process, which the review calls pilot-scale; the review adds that "most of the few pilot- or industrial-scale purification schemes on record appear only in patents rather than in the open literature" (§3.4, p. 10) |
-| Approach combination | n/a: the review compares published routes and describes a strategic shift "from maximizing purity toward delivering the functionality required in the final food matrix", but does not describe how any route was designed or optimized (§3.4, p. 10) |
+| Approach combination | n/a in [[guo-2026-milk-proteins]], which compares published routes (§5, p. 15). [[lu-2026-microbial-proteins]] recommends an architecture rather than an optimization: "adopting membrane-based technologies for initial clarification, and reserving chromatography for final polishing", with upstream strain engineering used to cut by-product formation before any of it (§3.5, p. 17) |
 | Source wording | "These steps are not a minor tail on the process: across recombinant milk protein routes, downstream operations have been put at 45%–92% of total production cost" (§3.4, p. 10) |
 | Classification rationale | `Not stated`: no optimization approach is attributed to the downstream routes. §6 does map downstream impurities to spectral process analytical technology and impurity-risk models (§6, p. 16), but presents them as a computational entry point rather than as how the reported processes were developed (ingest inference) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -87,6 +88,33 @@ acids, exopolysaccharides, leftover media, small-molecule metabolites and flavou
 - Removal of host impurities such as yeast mannans is one of the determinants of commercial viability
   that Table 1's strain-and-feeding optimizations leave untouched (§4.1, p. 12).
 
+### In [[lu-2026-microbial-proteins]] (§3.5, pp. 16–17)
+
+- **The cost framing is the same as this wiki's other sources:** "Downstream processing is a major
+  cost driver in AP production."
+- **The trade-off it states:** "chromatography achieves high purity but sacrifices yield and requires
+  costly resins, while membrane-based techniques like TFF offer higher throughput with moderate
+  purity"; and "intracellular production yields higher titers but requires energy-intensive cell
+  disruption; secretion simplifies processing but may limit yield". See
+  [[tangential-flow-filtration]], [[ion-exchange-chromatography]].
+- **Pretreatment:** mechanical methods (ultrasonication, high-pressure homogenization) or
+  non-mechanical ones (enzymatic digestion, freeze–thaw). "Due to their mild and efficient
+  conditions, enzymatic methods are widely applied—for instance, Viscozyme treatment improves soybean
+  protein recovery from 42% to 83%", and ultrasonication is standard for disrupting *E. coli* or
+  *P. pastoris*.
+- **Crude isolation:** salting-out, isoelectric precipitation and organic solvent fractionation
+  "exploit solubility differences for rapid bulk extraction"; ultrafiltration with cellulose acetate
+  membranes for concentration and desalting; dialysis for high-salt solutions. A worked case:
+  ammonium sulfate precipitation with overnight dialysis isolated [[phycocyanin]] from cyanobacteria.
+  See [[isoelectric-precipitation]], [[ultrafiltration]].
+- **Fine purification:** gel filtration (size, "requires longer columns and slower flow rates"), ion
+  exchange (charge, "high resolution and scalability"), affinity (His-tags for recombinant proteins)
+  and hydrophobic interaction (surface hydrophobicity, salt-regulated), "often combined for optimal
+  purification".
+- **The limitation that matters most:** "A key limitation is the lack of platform purification
+  strategies. Each protein–host combination requires bespoke development due to variations in
+  physicochemical properties, increasing costs, and timelines" (§3.5, p. 17).
+
 ## Quantitative Data
 
 Every value below is reported second-hand by this review from a cited primary study; the review states
@@ -94,6 +122,7 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
+| Soybean protein recovery with Viscozyme pretreatment | 42 → 83 | % | n/a (plant material) | not stated | enzymatic pretreatment | [[lu-2026-microbial-proteins]] §3.5, p. 17 |
 | Mannan share of broth dry matter | 52%–66% | % of dry matter | yeast systems (species not stated) | not stated | not stated | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 | Mannan molecular-weight range | roughly 2–242 | kDa | yeast systems (species not stated) | not stated | not stated | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 | Downstream share of total production cost | 45%–92% | % of total production cost | not stated | not stated | across recombinant milk protein routes | [[guo-2026-milk-proteins]] §3.4, p. 10 |
@@ -119,3 +148,4 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3, p. 5; Fig. 2, p. 6;
   §3.4, p. 10; §4.1, p. 12; §4.2, p. 13; §6, p. 16; §7, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.5, pp. 16–17

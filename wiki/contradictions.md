@@ -2,7 +2,7 @@
 title: "Contradictions, Tensions & Open Questions"
 type: meta
 aliases: []
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-16
 updated: 2026-10-23
 ---
@@ -23,10 +23,11 @@ change no wiki statement, such as a citation pointing at the wrong reference for
 are kept in the source's `gaps.md` and on its source page instead (`wiki-page-format` §7.4). Entries
 made before that date stay as they were.
 
-With five sources ingested, six entries span sources, all tensions rather than contradictions
+With six sources ingested, seven entries span sources, all tensions rather than contradictions
 (gan-limitations-versus-proteingan-success, alphafold2-docking-and-affinity-claim,
 bitter-peptide-classifier-accuracy, scope-of-generative-design-parts-versus-pathways,
-maturity-of-de-novo-protein-design, inverse-folding-redesign-versus-molecular-identity); every other
+maturity-of-de-novo-protein-design, inverse-folding-redesign-versus-molecular-identity,
+c-glutamicum-maturity-milk-versus-globins); every other
 entry is within one source or an open question a source states. No cross-source contradiction has been
 found yet.
 
@@ -644,3 +645,107 @@ found yet.
   [[extracted/wu-2026-food-enzymes/gaps.md|gaps]].
 - **Status:** open
 - **Pages affected:** [[wu-2026-food-enzymes]], [[molecular-docking]]
+
+## thaumatin-host-awamori-vs-oryzae
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[lu-2026-microbial-proteins]]
+- **Claim A:** The text names *Aspergillus awamori* as the host: "*Aspergillus awamori* strains
+  engineered with BiPA chaperone overexpression demonstrated 2–2.5-fold increases in secretion
+  efficiency (Table 1; Lombraña et al. 2004)" ([[lu-2026-microbial-proteins]] §2.2.1, p. 8). The cited
+  reference is itself titled "…*Aspergillus awamori* Thaumatin Secretion by Modification of bipA Gene
+  Expression" (reference list, p. 27).
+- **Claim B:** Table 1 gives the host for the same study as *A. oryzae*: the thaumatin row reads
+  "P. pastoris; A. oryzae" against "Masuda et al. (2010)" and "Lombraña et al. (2004)"
+  ([[lu-2026-microbial-proteins]] Table 1, p. 5).
+- **Conditions:** The disputed value is a 2- to 2.5-fold increase in secretion efficiency from BiPA
+  chaperone overexpression. No scale, temperature, pH, medium or duration is given on either side, and
+  no absolute titer is reported for this host at all.
+- **Notes:** The reference title settles which organism the primary study used, so the table is very
+  likely the slip (ingest inference). The wiki does not resolve it on the authority of a title it
+  cannot read: [[thaumatin]] and [[aspergillus-oryzae]] both record the disagreement, and the fold-change
+  is attributed to neither host alone. This matters because it decides which organism a reported result
+  belongs to, which is exactly what [[aspergillus-oryzae]]'s Products and Profile rows state. Recorded
+  in [[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] item 2.
+- **Status:** open
+- **Pages affected:** [[lu-2026-microbial-proteins]], [[thaumatin]], [[aspergillus-oryzae]]
+
+## eu-approval-status-figure-vs-table
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[lu-2026-microbial-proteins]]
+- **Claim A:** Figure 5 lists soybean hemoglobin, thaumatin and whey protein against the European Union
+  with no status attached, under a caption that says the figure shows jurisdictions "where specific
+  products derived from microbial synthesis have received regulatory authorization"
+  ([[lu-2026-microbial-proteins]] Fig. 5, p. 22; image).
+- **Claim B:** Table 2 and the text say only one of the three is authorized in the EU: "S-Hb remains
+  pending; Thaumatin approved; Whey protein remains under evaluation" (Table 2, p. 21), and S-Hb
+  "obtained a favorable safety opinion from EFSA in 2024, though it still awaits final authorization by
+  the Commission", while Perfect Day's whey protein application "remains under EFSA evaluation"
+  (§4.5.2.1, p. 21).
+- **Conditions:** Not numeric. Regulatory status in one jurisdiction, as of the article's 2026
+  publication.
+- **Notes:** Table 2 and the body text agree with each other and are specific, so the wiki follows them:
+  [[soy-leghemoglobin]], [[whey-protein]] and [[novel-food-authorization]] record the EU status as
+  pending and under evaluation respectively, and note that Figure 5 does not distinguish the two from
+  approval. The figure is not merely coarser than the table — its caption asserts authorization for
+  everything it shows — so on its own it would make the wiki state that three EU approvals exist where
+  one does (ingest observation). Recorded in
+  [[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] item 3.
+- **Status:** open
+- **Pages affected:** [[lu-2026-microbial-proteins]], [[soy-leghemoglobin]], [[whey-protein]],
+  [[novel-food-authorization]], [[efsa]]
+
+## c-glutamicum-maturity-milk-versus-globins
+
+- **Type:** tension
+- **Sources:** [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]]
+- **Claim A:** *Corynebacterium glutamicum* is an emerging, not-yet-mature host: it is "increasingly
+  developed as a secretory host for recombinant proteins", its constraints are "low target titer and
+  high native protein secretion", and the platforms in its group "remain less mature than the hosts
+  discussed above". Its one milk-protein result, secreted β-lactoglobulin, is reported with no
+  expression level ([[guo-2026-milk-proteins]] §3.1.1, p. 8).
+- **Claim B:** The same organism is a settled chassis for coloring proteins, which "achieved
+  promising Hb titers with simplified PTMs": the engineered HEME3-ΔhrtBA strain gave S-Hb 1100 mg/L,
+  clover Hb 1120 mg/L and porcine Mb 1140 mg/L "in shake flasks, with biochemical properties matching
+  native proteins", after a 90.75-fold increase in heme titer
+  ([[lu-2026-microbial-proteins]] §2.1.3, p. 4; §3.3.2, p. 15).
+- **Conditions:** The protein classes are different, and so is what each needs from the host. Claim A
+  concerns secreted milk proteins, where the host's native secretion background and low titers are
+  the problem, and gives no value, scale or conditions. Claim B concerns intracellular hemoproteins
+  in shake flasks, where the limiting factor is heme supply rather than secretion, and where lacking
+  eukaryotic PTMs costs nothing. Neither source states a temperature, pH, medium or duration.
+- **Notes:** Not incompatible: a host can be immature for one protein class and productive for
+  another, and the two reviews are reporting different literatures (ingest inference). The tension is
+  recorded because a reader meeting only one of them would form the opposite impression of the
+  organism's standing, and because the wiki's own page has to state both. Guo et al. and Lu et al.
+  were published the same year in the same journal and neither cites the other's examples here.
+- **Status:** open
+- **Pages affected:** [[corynebacterium-glutamicum]], [[guo-2026-milk-proteins]],
+  [[lu-2026-microbial-proteins]]
+
+## us-casein-approval-pending-versus-granted
+
+- **Type:** contradiction (within one source)
+- **Sources:** [[lu-2026-microbial-proteins]]
+- **Claim A:** US approval for precision-fermented casein has not been granted: "PF-based companies
+  including Perfect Day and New Culture are advancing recombinant caseins toward animal-free dairy
+  products, although GRAS approval in the United States for PF-derived casein remains pending (GRAS
+  Notice (GRN) No. 1228…)" (§2.3.1, p. 9). Table 2's list of US approvals does not include casein
+  (p. 21).
+- **Claim B:** It has been granted: "New Culture has approval for PF casein (New Culture 2023)"
+  (§4.5.2.2, p. 22), and Figure 5 prints "Casein" first in the United States callout (Fig. 5, p. 22;
+  image). The cited reference is titled "'GRAS' for New Culture Animal-Free Casein" (reference list,
+  p. 27).
+- **Conditions:** Not numeric. US regulatory status of one ingredient class, as of the article's 2026
+  publication. The two claims may be about different routes — GRN 1228 is an FDA notice under
+  review, while a company may self-affirm GRAS without one, as the review says TurtleTree did for
+  lactoferrin (§4.5.2.2, p. 22) — but the review never draws that distinction for casein, and §2.3.1
+  states the status without qualification (ingest inference).
+- **Notes:** This decides whether the wiki can say precision-fermented casein is approved in the
+  United States. [[casein]] and [[novel-food-authorization]] therefore record both statements and
+  assert neither; [[gras]] notes that the review uses "approval" for both FDA notices and
+  self-affirmation. Recorded in [[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] item 14.
+- **Status:** open
+- **Pages affected:** [[lu-2026-microbial-proteins]], [[casein]], [[novel-food-authorization]],
+  [[gras]], [[fda]]

@@ -3,12 +3,12 @@ title: "Genome-scale metabolic model"
 type: entity
 category: computational-model
 aliases: ["GEM", "GEMs", "GEMS"]
-sources: [xiao-2025-ml-omics]
+sources: [xiao-2025-ml-omics, lu-2026-microbial-proteins]
 model_class: [Constraint-based/Systems Biology, Hybrid]
 validation: Not stated
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Genome-scale metabolic model
@@ -31,6 +31,7 @@ constraints on a neural network ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 1
 | Code or weights | not stated |
 | Source wording | "the integration of genome-scale metabolic models (GEMS) with reinforcement learning algorithms represents a shift from descriptive modeling to adaptive bioprocess optimization" (§2.2, p. 4) |
 | Classification rationale | `Constraint-based/Systems Biology` for the model itself; `Hybrid` because both uses in the source couple it to learning (reinforcement learning; the neural network in MINN) (ingest inference) |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -56,6 +57,18 @@ constraints on a neural network ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 1
 Register entries that involve this page:
 - [[contradictions#reference-47-cited-for-two-studies]]: tension (within one source, uncertain); status open
 
+### In [[lu-2026-microbial-proteins]]: as a biosafety tool (§4.4, p. 20)
+
+- This source puts genome-scale reconstructions to a use no other source in the wiki does — risk
+  assessment rather than strain design: "ecological implications are modeled through genome-scale
+  metabolic reconstructions facilitated by COBRA/memote" (§4.4, p. 20).
+- They sit at the end of the [[whole-genome-sequencing]] pipeline for a
+  [[genetically-modified-microorganism]], after the resistance, mobile-element and biosynthetic
+  gene cluster screens, and before environmental monitoring by PCR and metagenomics (§4.4, p. 20).
+  See [[production-strain-safety]].
+- No model, organism, prediction or validation is reported for this use (ingest observation): the
+  review names the toolchain and moves on.
+
 ## Relationships
 
 - **used-in-process** kefir fermentation optimisation (with reinforcement learning)
@@ -66,3 +79,4 @@ Register entries that involve this page:
 ## Sources
 
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §2.2, p. 4; §7.2, p. 18
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §4.4, p. 20

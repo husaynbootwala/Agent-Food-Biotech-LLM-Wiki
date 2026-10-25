@@ -3,10 +3,10 @@ title: "Ultrafiltration"
 type: entity
 category: process
 aliases: ["UF"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: Not stated
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Ultrafiltration
@@ -27,6 +27,7 @@ charge-based methods work better" ([[guo-2026-milk-proteins]] §3.4, p. 10).
 | Approach combination | n/a: the review reports the use of cascaded ultrafiltration from a cited study and does not describe how it was designed or optimized (§3.4, p. 10) |
 | Source wording | "Because mannan overlaps the proteins in size, roughly 2–242 kDa, size-based membrane separation removes it poorly, so charge-based methods work better" (§3.4, p. 10) |
 | Classification rationale | `Not stated`: no optimization approach is attributed to the filtration steps anywhere in the article (ingest inference) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -58,8 +59,22 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
+| Soy leghemoglobin purity after lysis and ultrafiltration | > 65 | % | [[komagataella-phaffii]] | industrial | Impossible Foods process | [[lu-2026-microbial-proteins]] §2.1.1, p. 4 |
 | Mannan molecular-weight range | roughly 2–242 | kDa | yeast systems (species not stated) | not stated | not stated | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 | Mannan share of broth dry matter | 52%–66% | % of dry matter | yeast systems (species not stated) | not stated | not stated | [[guo-2026-milk-proteins]] §3.4, p. 10 |
+
+### In [[lu-2026-microbial-proteins]] (§2.1.1, p. 4; §3.5, pp. 16–17)
+
+- **In the crude-isolation stage:** "Ultrafiltration, a membrane-based process widely applied in
+  protein concentration and desalination, utilizes cellulose acetate membranes valued for their
+  stability, hydrophilicity, and cost-effectiveness" (§3.5, p. 17). It appears again as a
+  fine-purification step beside dialysis (Fig. 3, p. 14; image).
+- **In the review's one industrial process:** [[impossible-foods]] recovers soy leghemoglobin by
+  lysis then ultrafiltration, "yield[ing] S-Hb with > 65% purity" (§2.1.1, p. 4) — the only purity
+  figure attached to a named commercial product here.
+- It belongs to the membrane family the review wants used early: "adopting membrane-based
+  technologies for initial clarification, and reserving chromatography for final polishing"
+  (§3.5, p. 17). See [[tangential-flow-filtration]], [[downstream-processing]].
 
 ## Relationships
 
@@ -72,3 +87,5 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): Fig. 2, p. 6; §3.4, p. 10;
   §4.2, p. 12
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §3.5, pp. 16–17; Fig. 3,
+  p. 14

@@ -3,7 +3,7 @@ title: "Lactoferrin"
 type: entity
 category: gene-protein
 aliases: ["LF", "bLF", "hLF"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
 updated: 2026-10-23
 ---
@@ -149,6 +149,11 @@ nothing.
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
+| Titer of porcine lactoferrin | 2800 | mg/L | [[komagataella-phaffii]] | bench | 5-L fermenter; glucose-inducible G1 promoter | [[lu-2026-microbial-proteins]] §2.4.1, p. 10; Table 1, p. 6 |
+| Titer of human lactoferrin | 1200 | mg/L | [[komagataella-phaffii]] | not stated | pPIC9K vector; methanol/glycerol 4:1 feeding; high-cell-density fermentation | [[lu-2026-microbial-proteins]] §2.4.1, p. 10; Table 1, p. 7 |
+| Titer of recombinant lactoferricin | 60 | mg/L | [[escherichia-coli]] BL21 (DE3) | not stated | lactoferricin–magainin fusion, multimerized, IPTG induction; purified after enzymatic cleavage | [[lu-2026-microbial-proteins]] §2.4.1, p. 10; Table 1, p. 6 |
+| Molecular weight | 80 | kDa | n/a (protein property) | not stated | iron-binding glycoprotein, 703 amino acids | [[lu-2026-microbial-proteins]] §2.4.1, p. 10 |
+| Permitted level in sports and functional beverages, United States | up to 100 | mg per serving | n/a (regulatory limit) | not stated | GRAS Notice (GRN) No. 77 (2001), milk-isolated bLF | [[lu-2026-microbial-proteins]] §2.4.1, p. 11 |
 | Lactoferrin in human colostrum | up to 5 | g/L | human | not stated | colostrum | [[guo-2026-milk-proteins]] §2.4, p. 5 |
 | Lactoferrin in mature human milk | 2–3 | g/L | human | not stated | mature milk | [[guo-2026-milk-proteins]] §2.4, p. 5 |
 | Lactoferrin in cow's colostrum | 1 to 3 | g/L | bovine | not stated | colostrum | [[guo-2026-milk-proteins]] §2.4, p. 5 |
@@ -180,6 +185,32 @@ Register entries that involve this page:
 - [[contradictions#lactoferrin-titre-text-versus-table-1]]: contradiction (within one source); status open
 
 - [[contradictions#native-lactoferrin-molecular-weight]]: tension (within one source, minor); status open
+### In [[lu-2026-microbial-proteins]] (§2.4.1, pp. 10–11; §4.5.2.2, p. 22; Table 1, pp. 6–7; Table 2, p. 21)
+
+- **The protein:** "an 80 kDa iron-binding glycoprotein with 703 amino acids… abundant in biological
+  fluids like milk, serum, and tears, playing key roles in innate immunity and iron regulation"
+  (§2.4.1, p. 10).
+- **Three production results.** Porcine lactoferrin reached 2800 mg/L in [[komagataella-phaffii]]
+  "with the glucose-inducible G1 promoter… in a 5 L fermenter"; human lactoferrin reached 1200 mg/L
+  in the same host "using the pPIC9K vector and a methanol/glycerol (4:1) feeding strategy… in
+  high-cell-density fermentation"; and in [[escherichia-coli]] BL21 (DE3) "a fusion gene combining
+  lactoferricin and a modified magainin spacer was multimerized and expressed under IPTG induction.
+  The tetrameric form maximized expression, yielding 60 mg/L of purified recombinant lactoferricin
+  after enzymatic cleavage" (§2.4.1, p. 10).
+- **Function of the recombinant product:** the porcine protein "exhibited iron-binding capacity and
+  inhibited *E. coli*, *Staphylococcus aureus*, *Candida albicans*, and cancer cell lines (A549,
+  MDA-MB-231, Hep3B), with its hydrolyzed form showing enhanced antimicrobial and anticancer
+  activity" (§2.4.1, pp. 10–11).
+- **Regulatory, in detail.** "The FDA issued GRAS Notice GRN 77 in 2001 for bLF isolated from bovine
+  milk…, approving its use in sports and functional beverages at levels up to 100 mg per serving. In
+  2025, GRN 1219 expanded approval for recombinant bLF produced in *P. pastoris* for use in chewing
+  gum, dietary supplements, and functional foods" (§2.4.1, p. 11); TurtleTree's PF lactoferrin
+  "achieved self-affirmed GRAS status in 2023" (§4.5.2.2, p. 22); Table 2 lists "Lactoferrin
+  approved" for the United States, and the review notes that Singapore has not publicly authorized
+  it (§4.5.2.4, pp. 22–23). See [[gras]], [[novel-food-authorization]].
+- The 2800 mg/L porcine figure is the same Yen et al. 2024 result that [[guo-2026-milk-proteins]]
+  reports as 2.8 g/L in a 5-L bioreactor (Table 1, p. 12); the two agree.
+
 ## Relationships
 
 - **part-of** [[milk]] protein composition (§2.4, p. 5)
@@ -205,3 +236,5 @@ Register entries that involve this page:
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §1, p. 1; §2.4, p. 5; Fig. 1D, p. 3;
   §3.1.1, pp. 8–9; §3.3, p. 10; §3.4, p. 10; §4.1, pp. 10–12; §4.2, pp. 12–13; Table 1, pp. 11–12;
   §5.3, p. 15; §7, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.4.1, pp. 10–11; §4.5.2.2, p. 22;
+  §4.5.2.4, pp. 22–23; Table 1, pp. 6–7; Table 2, p. 21

@@ -3,7 +3,7 @@ title: "EU Novel Food Regulation"
 type: entity
 category: regulatory-safety
 aliases: ["Novel Food Regulation", "Regulation (EU) 2015/2283"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
 updated: 2026-10-23
 ---
@@ -72,6 +72,30 @@ Regulation (Regulation (EU) 2015/2283)" — a different route from the US [[gras
 > objects of assessment and different stages of progress, which the review itself treats as a
 > commercialization asymmetry rather than a scientific disagreement (ingest inference).
 
+### In [[lu-2026-microbial-proteins]] (§4.5.2.1, pp. 20–21; §3.3.3, p. 16)
+
+- **How the regulation is applied to these products:** PF-derived alternative proteins "fall under
+  the Novel Food Regulation (EC 2015/2283), which requires a centralized, science-based premarket
+  authorization", with the dossier, the EFSA panel assessment and the Commission decision described
+  on [[efsa]]. "Across the production chain, EU food-law principles, including traceability,
+  operator responsibility, food-hygiene regulations, good manufacturing practice, and hazard
+  analysis, and critical control points, must be consistently applied" (§4.5.2.1, p. 21).
+- **Labeling is the gap:** "there is currently no standard EU-wide regulation specifically for
+  PF-derived AP products. This gap is presently addressed by national legislation of Member States,
+  within the overarching requirement that all labeling must be clear and not misleading to
+  consumers" (§4.5.2.1, p. 21), which Table 2 repeats as "No harmonized EU-wide regulation
+  specifically for PF-derived APs" (p. 21).
+- **Gene editing makes the EU the strict end of the spectrum.** It "follows a restrictive
+  process-based framework, requiring all genome-edited organisms to fall under stringent GMM
+  legislation without exemption", against the US product-based framework where SDN1 and SDN2 edits
+  are generally exempt — a divergence the review calls a source of "commercialization uncertainty,
+  especially for SDN3-derived products" (§3.3.3, p. 16). See
+  [[genetically-modified-microorganism]].
+- **Its reach beyond the EU:** "The United Kingdom largely follows the assimilated European Union
+  Novel Food Regulation (EC 2015/2283), administered domestically by the Food Standards Agency,
+  while England is advancing precision-breeding rules that may influence future labeling"
+  (§4.5.2.4, p. 22). See [[novel-food-authorization]].
+
 ## Relationships
 
 - **regulated-by** [[efsa]] (safety opinions precede EU Novel Food authorizations, §4.2, p. 13)
@@ -84,3 +108,5 @@ Regulation (Regulation (EU) 2015/2283)" — a different route from the US [[gras
 ## Sources
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §4.2, p. 13; §7, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.3.3, p. 16; §4.5.2.1, pp. 20–21;
+  §4.5.2.4, p. 22; Table 2, p. 21

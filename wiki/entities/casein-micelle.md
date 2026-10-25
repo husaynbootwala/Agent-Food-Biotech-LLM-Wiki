@@ -3,9 +3,9 @@ title: "Casein micelle"
 type: entity
 category: concept
 aliases: ["casein micelles", "biomimetic casein micelle", "artificial casein micelle"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Casein micelle
@@ -63,6 +63,14 @@ responsible for "micellar assembly, stabilization, and nutrient transport in mil
   calcium-mediated micelle assembly, which can be improved by heterologous kinase coexpression and
   postprocessing strategies" (Fig. 4A, p. 14).
 
+### In [[lu-2026-microbial-proteins]] (§2.3.1, p. 9)
+
+- The micelle is named as the limit of the whole recombinant-casein programme, after the titers:
+  "Despite these advances, replicating native mammalian casein-micelle architecture continues to be
+  a major barrier for full dairy functionality" (§2.3.1, p. 9).
+- The review gives no mechanism, composition or assay for the micelle, and no candidate route to
+  assembling one; it is stated as a barrier and left there (ingest observation). See [[casein]].
+
 ## Relationships
 
 - **part-of** [[milk]] — the colloidal form in which caseins occur in milk (§5.1, p. 13)
@@ -82,3 +90,4 @@ responsible for "micellar assembly, stabilization, and nutrient transport in mil
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §2.1, p. 4; §3.1.1, p. 8;
   Table 1, pp. 11–12; §5.1, pp. 13–14; Fig. 4A, p. 14
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.3.1, p. 9

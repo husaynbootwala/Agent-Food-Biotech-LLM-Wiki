@@ -3,9 +3,9 @@ title: "Synthetic biology"
 type: entity
 category: concept
 aliases: ["synbio"]
-sources: [kim-2026-genai-synbio]
+sources: [kim-2026-genai-synbio, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Synthetic biology
@@ -52,6 +52,21 @@ Register entries that involve this page:
 
 - [[contradictions#scope-of-generative-design-parts-versus-pathways]]: tension; status open
 
+### In [[lu-2026-microbial-proteins]] (§3.3.1, p. 15; §2, p. 3; §5, p. 23)
+
+- The review places metabolic engineering inside the discipline: it "serves as a foundational
+  discipline within synthetic biology, dedicated to the rational redesign of cellular metabolism for
+  enhanced bioproduction" (§3.3.1, p. 15), and credits "genomic/metabolic engineering and synthetic
+  biology" with making microbial precision fermentation of alternative proteins possible (§2, p. 3).
+- **Its four engineering strata** are the review's organising scheme for the field, and Figure 3
+  prints them as a list: genetic module, enzyme, pathway, genome (§3.3.1, p. 15; Fig. 3, p. 14;
+  image). The worked examples are ML-designed promoters and ribosome binding sites, heme-synthase
+  screening and subcellular relocation, computational retrosynthesis for pathways, and
+  recombinase- or CRISPR-based genome integration.
+- **Where the review says the field must go:** "the maturation of PF-derived APs will depend not on
+  isolated technological breakthroughs, but on the convergence of synthetic biology, bioprocess
+  engineering, food science, and regulatory science" (§5, p. 23).
+
 ## Relationships
 
 - **uses** [[generative-ai]], [[machine-learning]], [[design-build-test-learn-cycle]]
@@ -64,3 +79,5 @@ Register entries that involve this page:
 ## Sources
 
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): §Summary and §Introduction, p. 1; pp. 7, 9, 10
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2, p. 3; §3.3.1, p. 15; §5, p. 23;
+  Fig. 3, p. 14

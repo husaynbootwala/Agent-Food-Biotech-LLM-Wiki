@@ -3,7 +3,7 @@ title: "Promoter"
 type: entity
 category: gene-protein
 aliases: ["promoters", "synthetic promoter"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
 updated: 2026-10-23
 ---
@@ -106,6 +106,27 @@ Register entries that involve this page:
 
 - [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
 
+### In [[lu-2026-microbial-proteins]] (§2.1.1, p. 4; §2.2.2, p. 9; §2.4.1, p. 10; §2.5.1, p. 11; §2.5.3, p. 12; §3.3.1, p. 15)
+
+- **Promoter choice is the lever the review pulls most often**, and in this source it is usually
+  about avoiding methanol rather than raising strength. In [[komagataella-phaffii]]: the
+  methanol-inducible PAOX1 is the default (soy leghemoglobin, beefy–meaty peptide at the alcohol
+  oxidase 1 locus, bovine β-casein, Lip2 lipase); the constitutive glycolytic PTEF, PGAP and PPGK
+  replaced it for [[chymosin]], "with the PTEF-driven system achiev[ing] superior production
+  compared to PAOX1"; and a glucose-inducible G1 promoter gave 2800 mg/L porcine [[lactoferrin]]
+  (§2.3.1, p. 9; §2.4.1, p. 10; §2.5.1, p. 11; §2.5.3, p. 12).
+- Other promoters named: the self-inducible PsrfA for multicopy [[beefy-meaty-peptide]] expression in
+  [[bacillus-subtilis]] (§2.2.2, p. 9); GAL1 for myoglobin in [[saccharomyces-cerevisiae]] (§2.1.2,
+  p. 4); the cold-shock cspA promoter for cytoplasmic CalB in [[escherichia-coli]] (§2.5.3, p. 12);
+  and PFLD1 as the alternative compared against PAOX1 (§2.5.3, p. 12).
+- **Designed promoters:** "using an ML-driven promoter design tool, researchers optimized a
+  five-gene tryptophan biosynthesis pathway, increasing production by 106%" (§3.3.1, p. 15), and
+  serine recombinase-assisted engineering "facilit[ated] the screening of 95 heterologous promoters"
+  in non-model bacteria (§3.3.1, p. 15). See [[machine-learning]].
+- The review lists promoters first among the "core genetic parts" of genetic module engineering,
+  with ribosome binding sites, untranslated regions, terminators and regulatory proteins (§3.3.1,
+  p. 15).
+
 ## Relationships
 
 - **is-a** [[cis-regulatory-element]]
@@ -123,3 +144,5 @@ Register entries that involve this page:
 
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): Fig. 3C, p. 4; pp. 6–7
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1, pp. 5–8; Table 1, p. 11
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.1.2, p. 4; §2.2.2, p. 9;
+  §2.3.1, p. 9; §2.4.1, p. 10; §2.5.1, p. 11; §2.5.3, p. 12; §3.3.1, p. 15

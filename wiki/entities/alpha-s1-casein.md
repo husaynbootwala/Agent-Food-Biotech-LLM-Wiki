@@ -3,9 +3,9 @@ title: "Alpha-S1-casein"
 type: entity
 category: gene-protein
 aliases: ["CSN1S1", "αs1-casein", "alpha-S1-casein"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Alpha-S1-casein
@@ -90,6 +90,8 @@ nothing.
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
+| Titer on wheat-straw hydrolysate | 1130 | mg/L | [[escherichia-coli]] BL21 | not stated | artificial wheat-straw hydrolysate medium | [[lu-2026-microbial-proteins]] §2.3.1, p. 9; Table 1, p. 6 |
+| Titer in a genome-reduced bacterium | 56.9 | mg/L | [[bacillus-subtilis]], genome-reduced | not stated | high-cell-density fed-batch | [[lu-2026-microbial-proteins]] §2.3.1, p. 9; Table 1, p. 6 |
 | Length of mature human CSN1S1 | approximately 170 | amino acids | human | not stated | sequences retrieved from UniProt and visualized with Protter v1.0 | [[guo-2026-milk-proteins]] §2.1, p. 4 |
 | Length of mature bovine CSN1S1 | 199 | amino acids | bovine | not stated | sequences retrieved from UniProt and visualized with Protter v1.0 | [[guo-2026-milk-proteins]] §2.1, p. 4 |
 | Titer of recombinant bovine αs1-casein | 56.9 | mg/L | [[bacillus-subtilis]], genome-reduced strain | bench | 12-L fed-batch fermentation; no temperature, pH or medium stated | [[guo-2026-milk-proteins]] Table 1, pp. 11–12 |
@@ -102,6 +104,16 @@ nothing.
 Register entries that involve this page:
 
 - [[contradictions#human-alphas1-casein-deprioritized-then-featured]]: tension (within one source); status open
+
+### In [[lu-2026-microbial-proteins]] (§2.3.1, p. 9; Table 1, p. 6)
+
+- **On waste feedstock:** "*E. coli* BL21 cultivated in artificial wheat-straw hydrolysate produced
+  bovine αS1-casein at 1130 mg/L" — the review's clearest case of a milk protein made on an
+  agricultural residue rather than on sugar (§2.3.1, p. 9). See [[precision-fermentation]].
+- **In a reduced genome:** "a genome-reduced *B. subtilis* strain produced 56.9 mg/L under
+  high-cell-density fed-batch conditions" (§2.3.1, p. 9). This is the same Biermann et al. 2025
+  result that [[guo-2026-milk-proteins]] reports, there with a 12-L fed-batch stated (Table 1,
+  p. 11); the two agree on the number and differ only in the conditions each records.
 
 ## Relationships
 
@@ -122,3 +134,4 @@ Register entries that involve this page:
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §2.1, p. 4; Fig. 1A, p. 3; §3.1,
   p. 8; §4.1, pp. 10–12; Table 1, pp. 11–12; §5.1, pp. 13–14; §7, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.3.1, p. 9; Table 1, p. 6

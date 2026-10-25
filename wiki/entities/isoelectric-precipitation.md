@@ -3,10 +3,10 @@ title: "Isoelectric precipitation"
 type: entity
 category: process
 aliases: ["isoelectric point precipitation"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: Not stated
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Isoelectric precipitation
@@ -26,6 +26,7 @@ bringing it down near pH 4.5 at about 77% purity without resolving the other tar
 | Approach combination | n/a: the review reports the purity and recovery figures from cited studies and does not describe how any precipitation route was designed or optimized (§3.4, p. 10) |
 | Source wording | "whereas isoelectric precipitation is selective for casein, bringing it down near pH 4.5 at about 77% purity without resolving the other targets" (§3.4, p. 10) |
 | Classification rationale | `Not stated`: no optimization approach is attributed to the precipitation routes (ingest inference) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -68,6 +69,20 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 | beta-Lactoglobulin purity after hexametaphosphate precipitation | 72 | wt% | not stated | not stated | food-grade salt hexametaphosphate | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 | Recovery of recombinant beta-lactoglobulin by complex coacervation | about 95% | % recovery | recombinant protein from yeast (species not stated) | not stated | alginate, pH 3; residual alginate retained | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 
+### In [[lu-2026-microbial-proteins]] (§2.6.2, pp. 12–13; §3.5, p. 17)
+
+- Grouped with the other solubility-based bulk steps: "Precipitation techniques such as salting-out,
+  isoelectric precipitation, and organic solvent fractionation exploit solubility differences for
+  rapid bulk extraction" (§3.5, p. 17).
+- **Two worked cases.** [[phycocyanin]] was isolated from cyanobacteria by "ammonium sulfate
+  precipitation combined with overnight dialysis"; and [[resilin-like-protein]] was recovered by "a
+  simplified, column-free purification protocol employing ammonium sulfate and ethanol
+  precipitation", which "enabled efficient recovery of functional RLPs" (§3.5, p. 17; §2.6.2,
+  pp. 12–13).
+- The resilin case is the review's clearest example of precipitation replacing chromatography
+  outright, in a review that otherwise calls chromatography "indispensable for obtaining
+  research-grade and therapeutic proteins" (§3.5, p. 17). See [[downstream-processing]].
+
 ## Relationships
 
 - **part-of** [[downstream-processing]]
@@ -80,3 +95,4 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): Fig. 2, p. 6; §3.4, p. 10;
   §4.2, p. 13
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.6.2, pp. 12–13; §3.5, p. 17

@@ -3,9 +3,9 @@ title: "Metagenomics"
 type: entity
 category: analytical-method
 aliases: ["metagenomic sequencing"]
-sources: [xiao-2025-ml-omics]
+sources: [xiao-2025-ml-omics, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Metagenomics
@@ -29,6 +29,17 @@ updated: 2026-10-22
 - Limits: "challenges related to taxonomic resolution and data interpretation, primarily due to
   high-dimensional sparsity" (§7.1, p. 17).
 
+### In [[lu-2026-microbial-proteins]] (§4.4, p. 20)
+
+- Named as the backstop of environmental monitoring for released or escaped production organisms:
+  "For environmental monitoring, event-specific colony PCR, dPCR, and qPCR offer high-sensitivity
+  detection, complemented by metagenomic surveillance" (§4.4, p. 20).
+- The concern it is meant to detect is [[horizontal-gene-transfer]] of exogenous or
+  antibiotic-resistance genes into natural microbial populations, and disruption of soil microbiomes
+  by unintended release (§4.4, p. 20). See [[genetically-modified-microorganism]],
+  [[production-strain-safety]].
+- No method, depth, target or detection limit is given (ingest observation).
+
 ## Relationships
 
 - **measured-by** — complemented by [[transcriptomics]] and [[proteomics]] for activity
@@ -40,3 +51,4 @@ updated: 2026-10-22
 
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §1, p. 2; §2.2, p. 4; §5.1, p. 10; §7.1, p. 17;
   Table 3, p. 11
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §4.4, p. 20

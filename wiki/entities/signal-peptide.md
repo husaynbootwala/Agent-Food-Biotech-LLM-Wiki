@@ -3,9 +3,9 @@ title: "Signal peptide"
 type: entity
 category: gene-protein
 aliases: ["signal peptides", "secretion signal", "presequence"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Signal peptide
@@ -104,6 +104,24 @@ nothing.
 | Size of the XPR2-presignal-peptide variant library | 447 | variants | *Yarrowia lipolytica* | not stated | machine learning applied to decode secretion determinants | [[guo-2026-milk-proteins]] §6.2, p. 18 |
 | Increase in extracellular NanoLuc activity | up to 2.91 | fold | *Yarrowia lipolytica* | not stated | best variants from the 447-member library; transferable to β-galactosidase, α-amylase and PET hydrolase | [[guo-2026-milk-proteins]] §6.2, p. 18 |
 
+### In [[lu-2026-microbial-proteins]]: the recurring lever (§2.1.1, p. 4; §2.5.1, p. 11; §2.5.2, p. 11; §2.6.1, p. 12; §2.6.2, pp. 12–13)
+
+- **A point mutation in one changed the best S-Hb titer:** secretory soy leghemoglobin reached
+  1100 mg/L in [[komagataella-phaffii]] "using a mutated α-Mat signal peptide (V50A) and optimized
+  methanol feeding", before further work took it to 6000 mg/L (§2.1.1, p. 4).
+- **It is what makes a protease extracellular:** in [[escherichia-coli]], "signal peptide
+  engineering increased extracellular protease activity from 61.6 ± 9.6 U/mL to 5200 ± 230 U/mL,
+  raising the extracellular activity percentage from 10% to 91.5%" (§2.5.1, p. 11).
+- **Screened, not designed, for amylase:** "screening of efficient signal peptides, multicopy
+  integration, and engineering of 31 chaperones and 11 vesicle transport factors collectively
+  increased production 3.4-fold" in *P. pastoris* (§2.5.2, p. 11).
+- **Decisive for silk in a Gram-positive host:** secretory production in [[bacillus-megaterium]] ran
+  "via the Sec secretion pathway, with signal sequence selection identified as critical for
+  successful extracellular localization" (§2.6.1, p. 12).
+- **And irrelevant in one host**, which is why the review singles it out:
+  [[brevibacillus-choshinensis]] "achieved extracellular secretion of Rec1 resilin regardless of
+  signal peptide type" (§2.6.2, pp. 12–13).
+
 ## Relationships
 
 - **part-of** expression cassette design for [[precision-fermentation]] (§3.2, p. 9)
@@ -123,3 +141,5 @@ nothing.
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §2.3, p. 4; §3.1, pp. 5–8;
   §3.1.1, p. 8; §3.2, p. 9; Table 1, pp. 11–12; §6, p. 16; Table 2, pp. 17–18; §6.2, p. 18
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.5.1, p. 11; §2.5.2,
+  p. 11; §2.6.1, p. 12; §2.6.2, pp. 12–13

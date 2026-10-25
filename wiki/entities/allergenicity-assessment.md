@@ -3,9 +3,9 @@ title: "Allergenicity assessment"
 type: entity
 category: regulatory-safety
 aliases: []
-sources: [wu-2026-food-enzymes, guo-2026-milk-proteins]
+sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-16
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Allergenicity assessment
@@ -71,6 +71,33 @@ response, which the review calls the primary safety hurdle for novel food protei
 Register entries that involve this page:
 - [[contradictions#allergenicity-prediction-for-de-novo-enzymes]]: open question; status open
 
+### In [[lu-2026-microbial-proteins]] (§4.3, p. 19; §2.4.2, p. 11)
+
+- **Why these products raise the question:** "Microbial PF hosts, including genetically modified
+  strains, may introduce novel allergenic compounds or alter immunoreactivity through modified
+  protein structures. This is further complicated by the utilization of known allergenic substrates
+  (e.g., soy, wheat) in some fermentation processes, creating potential for carryover allergens"
+  (§4.3, p. 19).
+- **The tools are not ready:** "The current understanding of how fermentation affects protein
+  immunogenicity remains incomplete, and existing allergen databases are inadequate for
+  comprehensive safety assessments of these novel proteins" (§4.3, p. 19).
+- **Concentration is itself a risk factor:** "concentrated protein isolates (70%–95% purity) typical
+  of fermentation-derived products may increase exposure to potential allergens, raising questions
+  about dose–response relationships" (§4.3, p. 19).
+- **What the review asks for:** "comprehensive allergenicity assessment protocols must be developed
+  specifically for PF-derived APs, including evaluation of novel epitopes and dose–response
+  relationships" (§4.3, p. 19).
+- **A worked consequence:** [[lysozyme]] carries a mandatory "egg white lysozyme" label in the US
+  "[d]ue to the allergenic potential of lysozyme", whatever organism produced it (§2.4.2, p. 11).
+  [[impossible-foods]] ran "allergenicity and toxicological testing" on its soy leghemoglobin before
+  approval (§2.1.1, p. 4).
+
+## Quantitative Data
+
+| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
+|---|---|---|---|---|---|---|
+| Purity of typical fermentation-derived protein isolates | 70–95 | % | not stated | not stated | given as an allergen-exposure concern | [[lu-2026-microbial-proteins]] §4.3, p. 19 |
+
 ## Relationships
 
 - **part-of** the safety framework with [[toxicity-assessment]] and [[production-strain-safety]]
@@ -84,3 +111,4 @@ Register entries that involve this page:
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §5.1, p. 13; §5.4, p. 14;
   Fig. 8, p. 13
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §2.1, p. 4; §2.3, p. 4; §4.2, p. 13; §7, p. 20
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.4.2, p. 11; §4.3, p. 19

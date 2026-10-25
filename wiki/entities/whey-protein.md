@@ -3,9 +3,9 @@ title: "Whey protein"
 type: entity
 category: substrate-ingredient
 aliases: ["whey proteins", "whey protein ingredient"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Whey protein
@@ -96,6 +96,27 @@ nothing.
 | Protein purity after anion-exchange chromatography | 64%–81 | % purity | not stated (recombinant milk protein broth) | not stated | comparison of three purification routes | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 | Protein recovery by anion-exchange chromatography | 32%–37 | % recovery | not stated (recombinant milk protein broth) | not stated | recovery reported far less consistently than purity | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 
+### In [[lu-2026-microbial-proteins]]: the approvals, jurisdiction by jurisdiction (§4.5.2, pp. 20–23; Table 2, p. 21)
+
+- **United States:** approved. "Perfect Day, Remilk, and Imagindairy each have GRAS status for PF
+  whey protein" (§4.5.2.2, p. 22), and Table 2 lists "Whey protein approved" (p. 21). See [[gras]].
+- **European Union:** **not** approved. "In 2022, Perfect Day submitted a novel food application for
+  its animal-free whey protein produced via PF, which remains under EFSA evaluation" (§4.5.2.1,
+  p. 21), and Table 2 records "Whey protein remains under evaluation" (p. 21). See [[efsa]],
+  [[eu-novel-food-regulation]].
+- **India:** approved — "India has granted premarket approvals for PF-derived proteins such as
+  nonanimal whey" (§4.5.2.4, p. 23); Table 2 gives "Mycoprotein and nonanimal whey protein approved"
+  (p. 21).
+- This makes whey protein, with [[soy-leghemoglobin]], one of the two products in the review whose
+  status differs across jurisdictions. See [[novel-food-authorization]].
+
+> [!contradiction] Figure 5 shows the EU application as an approval
+> Figure 5 (p. 22; image) lists whey protein against the European Union under a caption saying the
+> map shows products that "have received regulatory authorization", while Table 2 and §4.5.2.1
+> (p. 21) say the Perfect Day application remains under EFSA evaluation. This page follows the table
+> and the text.
+> See [[contradictions#eu-approval-status-figure-vs-table]].
+
 ## Relationships
 
 - **part-of** [[milk]] protein composition — the fraction remaining beside the caseins (§2.2, p. 4;
@@ -119,3 +140,5 @@ nothing.
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §2.2, p. 4; §2.3, p. 4;
   §3.1.1, p. 8; §3.4, p. 10; §4.1, pp. 10–12; §4.2, pp. 12–13; Fig. 4B, p. 14; §5.2, pp. 14–15;
   §7, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §4.5.2.1, p. 21; §4.5.2.2, p. 22;
+  §4.5.2.4, p. 23; Table 2, p. 21; Fig. 5, p. 22

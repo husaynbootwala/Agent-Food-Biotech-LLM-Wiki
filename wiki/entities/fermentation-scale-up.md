@@ -3,7 +3,7 @@ title: "Fermentation scale-up"
 type: entity
 category: process
 aliases: ["scale-up"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: [Mechanistic modelling, ML-guided, Other]
 created: 2026-10-22
 updated: 2026-10-23
@@ -26,6 +26,7 @@ preserved as the vessel grows (§3, p. 5).
 | Approach combination | robustness first (membrane and transporter engineering of the chassis, §3.3, pp. 9-10), then dynamic regulation during the run by two routes: biosensor-based genetic feedback circuits, and physical process sensors driving feeding, aeration and agitation (§3.3, p. 10); §6.4 adds machine-learning process control and CFD-metabolic modelling of the vessel (§6.4, p. 19) |
 | Source wording | "While laboratory-stage chassis strains are cultivated under tightly controlled conditions, industrial-scale bioreactors exhibit persistent heterogeneities in temperature, pH, substrate gradients, and dissolved oxygen (DO), compelling microorganisms to continuously reprogram their metabolic pathways and triggering metabolic drift" (§3.3, p. 9) |
 | Classification rationale | `Mechanistic modelling` for the CFD-metabolic modelling of impeller configuration, `ML-guided` for machine-learning process control and interpretable soft sensors (both §6.4, p. 19), and `Other` for the biosensor-based genetic feedback circuits and physical process-sensor control of §3.3 (p. 10), which the `approach` vocabulary does not name (ingest inference on the vocabulary mapping) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
 
 ## Key Details
 
@@ -104,6 +105,27 @@ preserved as the vessel grows (§3, p. 5).
   processes have not yet generated, so "[t]hey are best read as a transferable methodology rather than
   as demonstrated solutions" (§6.4, p. 19).
 
+### In [[lu-2026-microbial-proteins]] (§2.3.3, p. 10; §3.4, p. 16)
+
+- **The problem, stated twice:** "Shake-flask data are often poorly predictive of fermenter
+  performance due to uncontrolled pH, limited aeration, inadequate mixing, and evaporation effects",
+  and "industrial-scale media face variability in composition, cost, availability, and storage
+  logistics, and systematic multiscale validation studies are still limited" (§3.4, p. 16). The
+  review repeats the point as a trade-off: "A major limitation is poor scalability: shake-flask data
+  often fail to predict fermenter performance due to uncontrolled pH and oxygen transfer, requiring
+  costly multiscale validation."
+- **Its prescription:** "Early transition to pilot-scale fermentation and standardized media
+  formulations can reduce scalability risks and accelerate commercialization" (§3.4, p. 16).
+- **The one worked ladder** in the review is [[elastin-like-polypeptide]]: 990 mg/L in shake flask
+  after [[response-surface-methodology]] optimization, then "scale-up to automated bioreactor systems
+  (5 L, 200 L, and 500 L) employing high-cell-density fermentation strategies… with rhELP titers
+  exceeding 5000 mg/L, demonstrating robust scalability compatible with industrial manufacturing
+  requirements" (§2.3.3, p. 10). Two smaller ladders are reported for [[silk-protein]] (218.9 →
+  1112.2 mg/L into a 5-L fermenter) and [[lysozyme]] (340 → 2340 mg/L into a 5-L bioreactor)
+  (§2.4.2, p. 11; §2.6.1, p. 12).
+- Every other result in the review stops at the vessel it was produced in, and most state no scale at
+  all (ingest observation; [[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] item 9).
+
 ## Quantitative Data
 
 Every value below is reported second-hand by this review from a cited primary study; the review states
@@ -111,6 +133,9 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
+| ELP titer, shake flask then automated bioreactors | 990 → > 5000 | mg/L | [[escherichia-coli]] | bench | from shake flask to automated bioreactors at 5, 200 and 500 L; high-cell-density fermentation | [[lu-2026-microbial-proteins]] §2.3.3, p. 10 |
+| Spidroin titer, shake flask then fermenter | 218.9 → 1112.2 | mg/L | [[escherichia-coli]] | bench | from shake flask to a 5-L fermenter; metal ion supplementation and feeding optimization | [[lu-2026-microbial-proteins]] §2.6.1, p. 12 |
+| Lysozyme titer, shake flask then bioreactor | 340 → 2340 | mg/L | [[komagataella-phaffii]] | bench | from shake flask to a 5-L bioreactor; high-density fermentation; about 2.3-fold over single-copy | [[lu-2026-microbial-proteins]] §2.4.2, p. 11 |
 | NaCl tolerance of the membrane-engineered strain | up to 1.2 | M | yeast (species not stated) | not stated | phospholipid composition remodelled by mutagenesis; elevated membrane potential | [[guo-2026-milk-proteins]] §3.3, pp. 9-10 |
 | Scale above which validation is largely missing | hundred-litre | L (as printed, "hundred-liter") | not stated | industrial | not stated | [[guo-2026-milk-proteins]] §4.2, p. 13 |
 | Tank volume in the CFD-metabolic impeller study | 156 | m3 | not stated | industrial | oxygen and glucose gradients; hybrid impeller configurations | [[guo-2026-milk-proteins]] §6.4, p. 19 |
@@ -144,3 +169,5 @@ Register entries that involve this page:
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3, p. 5; Fig. 2, p. 6;
   §3.3, pp. 9-10; §4.2, p. 13; §6.4, p. 19; §7, p. 19; reference list, pp. 22-23
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.3.3, p. 10; §2.4.2, p. 11; §2.6.1,
+  p. 12; §3.4, p. 16

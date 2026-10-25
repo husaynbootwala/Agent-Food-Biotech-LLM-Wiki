@@ -360,4 +360,5 @@ connects the three earlier strands.
   [[contradictions#beta-lactoglobulin-disulfide-count]],
   [[contradictions#guo-crispr-knockouts-cited-to-aspergillus-niger]],
   [[contradictions#guo-beta-lactoglobulin-row-cited-to-aspergillus-oryzae]],
-  [[contradictions#guo-plasmid-yield-cited-to-p-coumaric-study]]   (auto-maintained, §8.1 step 8)
+  [[contradictions#guo-plasmid-yield-cited-to-p-coumaric-study]],
+  [[contradictions#c-glutamicum-maturity-milk-versus-globins]]   (auto-maintained, §8.1 step 8)

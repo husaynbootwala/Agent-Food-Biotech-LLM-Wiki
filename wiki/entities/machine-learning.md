@@ -3,7 +3,7 @@ title: "Machine learning"
 type: entity
 category: concept
 aliases: ["ML", "classical machine learning"]
-sources: [xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, wu-2026-food-enzymes, steuer-2026-bitter-peptides]
+sources: [xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, wu-2026-food-enzymes, steuer-2026-bitter-peptides, lu-2026-microbial-proteins]
 created: 2026-10-22
 updated: 2026-10-23
 ---
@@ -124,6 +124,35 @@ representation learning strategies" within the same AI toolkit (§2.3.1, p. 5).
   "While several machine learning tools have been developed for bitter peptide prediction, this work provides
   experimental sensory validation of a series of designed peptides" (p. 5).
 
+### In [[lu-2026-microbial-proteins]]: ML as one tool inside metabolic engineering (§3.3.1, p. 15)
+
+- The review places ML within its four "key engineering strata" (genetic module, enzyme, pathway,
+  genome) rather than treating it as a field of its own, and calls it "[a] prominent contemporary
+  trend… moving beyond traditional trial-and-error approaches" (§3.3.1, p. 15).
+- **Three worked cases, each with a number:**
+  - *Genetic parts:* "using an ML-driven promoter design tool, researchers optimized a five-gene
+    tryptophan biosynthesis pathway, increasing production by 106%"; and "a deep learning-based RBS
+    design tool demonstrated high predictive accuracy and generated a novel RBS variant that
+    enhanced gene expression by 35% compared to a conventional strong RBS". See [[promoter]],
+    [[ribosome-binding-site]].
+  - *Enzymes:* "a structure-guided ML tool engineered an imine reductase, boosting conversion from
+    10% to 71% and enantioselectivity to 92% ee".
+- **Not ML:** the review's fermentation and medium optimization is
+  [[response-surface-methodology]] and [[artificial-neural-network]] work, discussed separately in
+  §3.4 (p. 16), and its pathway design example is a retrosynthesis tool rather than a learned model
+  (§3.3.1, p. 15).
+- Compared with the wiki's dedicated AI sources, the treatment is brief: three sentences with three
+  numbers, no model named, no dataset, and no validation design (ingest observation). See
+  [[kim-2026-genai-synbio]] and [[wu-2026-food-enzymes]] for the same techniques at length.
+
+## Quantitative Data
+
+| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
+|---|---|---|---|---|---|---|
+| Tryptophan pathway production, ML-designed promoters | 106 | % increase | not stated | not stated | five-gene tryptophan biosynthesis pathway; baseline not described | [[lu-2026-microbial-proteins]] §3.3.1, p. 15 |
+| Gene expression from a deep-learning-designed ribosome binding site | 35 | % increase | not stated | not stated | against a conventional strong RBS | [[lu-2026-microbial-proteins]] §3.3.1, p. 15 |
+| Imine reductase conversion after structure-guided ML engineering | 10 → 71 | % | n/a (purified enzyme) | not stated | enantioselectivity raised to 92% ee | [[lu-2026-microbial-proteins]] §3.3.1, p. 15 |
+
 ## Relationships
 
 - **uses** [[metabolomics]], [[metagenomics]], [[transcriptomics]], [[proteomics]], [[genomics]] data
@@ -142,3 +171,4 @@ representation learning strategies" within the same AI toolkit (§2.3.1, p. 5).
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3, pp. 4–5; §2.3.1, p. 5;
   §2.3.3, p. 6; §6, p. 15
 - [[steuer-2026-bitter-peptides]] (`de novo bitter peptides.pdf`): §Results and discussion, p. 2; p. 5
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.3.1, p. 15; §3.4, p. 16

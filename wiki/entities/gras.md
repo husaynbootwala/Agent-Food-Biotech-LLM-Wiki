@@ -3,7 +3,7 @@ title: "GRAS"
 type: entity
 category: regulatory-safety
 aliases: ["Generally Recognized As Safe"]
-sources: [wu-2026-food-enzymes, guo-2026-milk-proteins]
+sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-16
 updated: 2026-10-23
 ---
@@ -45,6 +45,37 @@ framework the same review discusses for AI-designed enzymes (§5.4, p. 14).
   GRN 000547)" and EU Novel Food authorizations after EFSA opinions (§4.2, p. 13). See
   [[eu-novel-food-regulation]].
 
+### In [[lu-2026-microbial-proteins]]: the widest GRAS survey in the wiki (§2, pp. 4–13; §4.5.2.2, p. 22; Table 2, p. 21)
+
+- **What the route is for:** "microbially produced ingredients that are chemically identical to
+  established food constituents may qualify for streamlined approval routes, such as the GRAS
+  process in the United States or analogous procedures in other countries" (§4.5.1, p. 20). See
+  [[novel-food-authorization]].
+- **The notices this review cites**, by product: [[soy-leghemoglobin]] GRN 737; bovine [[myoglobin]]
+  GRN 1001 (2021, Motif FoodWorks); [[thaumatin]] GRN 738 (2018); [[monellin]] GRN 1183 (2024);
+  [[brazzein]] GRN 1142 (2024); bovine [[lactoferrin]] GRN 77 (2001, milk-isolated, up to 100 mg per
+  serving) and GRN 1219 (2025, recombinant from *P. pastoris*); [[lysozyme]] GRN 853; [[protease]]
+  GRN 1061; [[alpha-amylase]] GRN 1011 and GRN 1097; [[lipase]] GRN 1196 and GRN 1201;
+  [[collagen]] GRN 1171; [[casein]] GRN 1228 (§2.1.1–§2.5.3, pp. 4–13; reference list, p. 26).
+- **Self-affirmation sits alongside the notices.** The review uses "approval" for both: Oobli
+  "received GRAS 'No Questions' letters for brazzein and monellin, marking the first approval of PF
+  sweet proteins", while "TurtleTree's PF-derived lactoferrin achieved self-affirmed GRAS status in
+  2023" and Perfect Day, Remilk and Imagindairy "each have GRAS status for PF whey protein"
+  (§4.5.2.2, p. 22). The two are different procedures, and the review does not distinguish them
+  (ingest observation).
+- **Labeling is not settled by GRAS status:** US "[f]ederal guidance remains nonbinding and
+  provisional" (Table 2, p. 21), and lysozyme must still be labelled "egg white lysozyme" because of
+  its allergenic potential (§2.4.2, p. 11). See [[allergenicity-assessment]].
+- GRAS-certified *strains* are a separate use of the term in this source: *B. subtilis*,
+  *S. cerevisiae*, *K. marxianus* and *C. glutamicum* are called GRAS organisms, "preferred for food
+  applications" (§2.1.3, p. 4; §3.2, pp. 13–15).
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+
+- [[contradictions#us-casein-approval-pending-versus-granted]]: contradiction (within one source); status open
+
 ## Relationships
 
 - **regulated-by** [[fda]]
@@ -57,3 +88,6 @@ framework the same review discusses for AI-designed enzymes (§5.4, p. 14).
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §1, p. 1; §5.4, p. 14
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1, pp. 6–7; §3.1.1, p. 8;
   §4.2, p. 13
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.1.2, p. 4; §2.1.3, p. 4;
+  §2.2.1, pp. 8–9; §2.3.2, p. 9; §2.4.1, pp. 10–11; §2.4.2, p. 11; §2.5.1, p. 11; §2.5.2, p. 11;
+  §2.5.3, p. 12; §3.2, pp. 13–15; §4.5.1, p. 20; §4.5.2.2, p. 22; Table 2, p. 21

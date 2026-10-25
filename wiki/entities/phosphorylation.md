@@ -3,9 +3,9 @@ title: "Phosphorylation"
 type: entity
 category: concept
 aliases: ["casein phosphorylation", "Ser/Thr phosphorylation"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Phosphorylation
@@ -99,6 +99,16 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 | Isoelectric point of native beta-casein | approximately 4.5 | pH units | bovine (native milk protein) | not stated | not stated | [[guo-2026-milk-proteins]] §5.1, p. 13 |
 | Isoelectric point of recombinant beta-casein | approximately 5.5 | pH units | precision-fermented bovine beta-casein (host not stated) | not stated | not stated | [[guo-2026-milk-proteins]] §5.1, p. 13 |
 
+### In [[lu-2026-microbial-proteins]] (§2.3.1, p. 9)
+
+- One observation, on recombinant bovine [[beta-casein]] in [[komagataella-phaffii]]: "introducing
+  an N-linked glycosylation site added approximately 3.6 kDa of glycan without affecting
+  phosphorylation" (§2.3.1, p. 9).
+- The review does not otherwise discuss casein phosphorylation, and does not say whether the
+  recombinant protein's phosphorylation matches the native pattern — which
+  [[guo-2026-milk-proteins]] treats at length (ingest observation). See [[casein]],
+  [[glycosylation]].
+
 ## Relationships
 
 - **part-of** [[post-translational-modification]]
@@ -113,3 +123,4 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §2.1, p. 4; §3.1, p. 7;
   §3.1.1, p. 8; Table 1, pp. 11-12; §4.1, p. 12; §5.1, pp. 13-14; Fig. 4, p. 14; §6, p. 16;
   §7, p. 19
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.3.1, p. 9

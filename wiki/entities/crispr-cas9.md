@@ -3,7 +3,7 @@ title: "CRISPR-Cas9"
 type: entity
 category: engineering-method
 aliases: ["CRISPR", "CRISPR/Cas9", "Cas9"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
 updated: 2026-10-23
 ---
@@ -77,6 +77,31 @@ Register entries that involve this page:
 
 - [[contradictions#guo-crispr-knockouts-cited-to-aspergillus-niger]]: contradiction (within one source); status open
 
+### In [[lu-2026-microbial-proteins]] (§3.3.2, pp. 15–16; §3.3.3, p. 16; §2.5.2, p. 11)
+
+- **Four production strains in this review were built with it**, all on the
+  [[heme-biosynthesis-pathway]]: KU70 deletion in [[komagataella-phaffii]] "substantially increased
+  homologous recombination efficiency, allowing stable integration of eight heme biosynthesis genes
+  and yielding 3500 mg/L Hb in a 10-L bioreactor"; "iterative multimodule optimization" in
+  [[corynebacterium-glutamicum]] for a 90.75-fold heme increase; disruption of "genes encoding
+  heme-degrading proteins" in [[saccharomyces-cerevisiae]]; and "systematic knockout of eight genes
+  that inhibit heme or Hb synthesis" in [[kluyveromyces-marxianus]], of which lsc1 and ssn3 gave the
+  best yield (§3.3.2, pp. 15–16).
+- It is also used outside globins, to integrate a chaperone gene: the native PPIase was coexpressed
+  in [[bacillus-subtilis]] "via Clustered Regularly Interspaced Short Palindromic
+  Repeats-associated protein 9 (CRISPR/Cas9) genomic integration" (§2.5.2, p. 11). See
+  [[chaperone-coexpression]].
+- **The mechanism as the review states it:** "originally derived from bacterial adaptive immunity,
+  [it] enables programmable genome editing through guide-RNA directed Cas9 endonuclease cleavage
+  followed by nonhomologous end joining or homology-directed repair" (§3.3.2, p. 15), and it is "the
+  cornerstone of modern metabolic engineering" because the other engineering strata depend on it
+  (§3.3.1, p. 15).
+- **Its regulatory consequence is the review's own topic.** Edits are classified SDN1, SDN2 or SDN3,
+  and jurisdictions treat them differently — generally exempt in the US for SDN1 and SDN2, no
+  exemption in the EU (§3.3.3, p. 16). See [[genetically-modified-microorganism]].
+- **Its costs:** "High-fidelity CRISPR systems reduce off-target effects but often lower editing
+  efficiency, prolonging development" (§3.3.3, p. 16).
+
 ## Relationships
 
 - **part-of** the gene-editing modules of [[synthetic-gene-circuit]] design (pp. 7–8)
@@ -97,3 +122,5 @@ Register entries that involve this page:
 
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 3–4; pp. 7–8; Fig. 4A, p. 8
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1, pp. 6–8; reference list, p. 24
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.5.2, p. 11; §3.3.1, p. 15; §3.3.2,
+  pp. 15–16; §3.3.3, p. 16

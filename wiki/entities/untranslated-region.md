@@ -3,9 +3,9 @@ title: "Untranslated region"
 type: entity
 category: gene-protein
 aliases: ["UTR", "UTRs", "5' UTR", "3' UTR"]
-sources: [kim-2026-genai-synbio]
+sources: [kim-2026-genai-synbio, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # Untranslated region
@@ -62,6 +62,14 @@ Register entries that involve this page:
 
 - [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
 
+### In [[lu-2026-microbial-proteins]] (§3.3.1, p. 15)
+
+- Named only as one of the "core genetic parts such as promoters, ribosome binding sites (RBSs),
+  untranslated regions, terminators, and regulatory proteins" that genetic module engineering tunes
+  (§3.3.1, p. 15). The review's two ML-designed-part results are for a promoter and an RBS; it
+  reports no UTR design case (ingest observation). See [[machine-learning]], [[promoter]],
+  [[ribosome-binding-site]].
+
 ## Relationships
 
 - **part-of** [[messenger-rna]] (Fig. 3B, p. 4; image)
@@ -77,3 +85,4 @@ Register entries that involve this page:
 ## Sources
 
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): Figs. 3B and 3C, p. 4; pp. 5–6
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.3.1, p. 15

@@ -3,9 +3,9 @@ title: "European Food Safety Authority"
 type: entity
 category: organization
 aliases: ["EFSA"]
-sources: [wu-2026-food-enzymes, guo-2026-milk-proteins]
+sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-16
-updated: 2026-10-22
+updated: 2026-10-23
 ---
 
 # European Food Safety Authority
@@ -52,6 +52,34 @@ de novo designed enzymes ([[wu-2026-food-enzymes]] §5.2, p. 13; §5.4, p. 14).
 Register entries that involve this page:
 - [[contradictions#allergenicity-prediction-for-de-novo-enzymes]]: open question; status open
 
+### In [[lu-2026-microbial-proteins]] (§4.5.1, p. 20; §4.5.2.1, pp. 20–21)
+
+- **The assessment it runs.** Applicants submit "a comprehensive scientific dossier to the European
+  Food Safety Authority (EFSA) describing the production microorganism and genetic construct,
+  fermentation process, final product specifications, toxicological, and allergenicity data,
+  nutritional evaluation, and dietary exposure estimates. EFSA's Panel on Nutrition, Novel Foods and
+  Food Allergens conducts a structured safety assessment based on hazard identification, hazard
+  characterization and exposure assessment", after which the Commission authorizes with conditions
+  of use, labeling and, where relevant, postmarket monitoring (§4.5.2.1, pp. 20–21).
+- **The 2025 guidance is the substantive news.** EFSA's updated "Guidance on the characterization of
+  microorganisms in support of the risk assessment of products used in the food chain" (EFSA 2025b)
+  "expands the scope of assessment to include all food chain products related to microorganisms,
+  imposes stricter microbial characterization requirements with whole-genome sequencing established
+  as the standard method and more detailed scrutiny of safety-related genes, specifies clear
+  mandates for testing viable microorganisms and residual DNA in final products, extends
+  environmental risk assessment to all microbial categories with nine refined risk areas,
+  strengthens the decision-making mechanism under the qualified presumption of safety framework…,
+  and entails substantial implications for applicants by requiring comprehensive updates to dossier
+  preparation" (§4.5.2.1, p. 21). See [[whole-genome-sequencing]], [[production-strain-safety]].
+- **Its live cases:** [[soy-leghemoglobin]] "obtained a favorable safety opinion from EFSA in 2024,
+  though it still awaits final authorization by the Commission"; Perfect Day's [[whey-protein]]
+  application of 2022 "remains under EFSA evaluation"; [[thaumatin]] (E957) is approved, while
+  [[brazzein]] and [[monellin]] "currently lack authorization" (§4.5.2.1, p. 21).
+- EFSA has also published on cell-culture-derived food, including a scientific colloquium and "The
+  Safety of Cell Culture-Derived Food—Ready for Scientific Evaluation" (reference list, p. 25). See
+  [[cultivated-meat]].
+
+- [[contradictions#eu-approval-status-figure-vs-table]]: contradiction (within one source); status open
 ## Relationships
 
 - **regulated-by** n/a; **regulates** [[production-strain-safety]], [[allergenicity-assessment]],
@@ -63,3 +91,5 @@ Register entries that involve this page:
 
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §5, p. 12; §5.2, p. 13; §5.4, p. 14
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §4.2, p. 13
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §4.5.1, p. 20; §4.5.2.1, pp. 20–21;
+  Table 2, p. 21
