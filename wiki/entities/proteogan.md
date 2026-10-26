@@ -48,6 +48,10 @@ representations" ([[ren-2026-protein-generation]] §Comparative analysis, p. 8).
 - **Earlier in the paper** it is described, without being named, as the work that "employed a conditional
   GAN to create different functional proteins based on given Gene Ontology (GO) annotations"
   (§Introduction, p. 1).
+- **Not to be confused with [[proteingan]].** The same sentence first cites "[9] … an unconditional GAN
+  for generating the malate dehydrogenase (MDH) enzyme" (§Introduction, p. 1), which is ProteinGAN (ref.
+  9, p. 11; identified on that page). It is a different model, unconditional rather than label-conditioned,
+  and it is not one of the baselines in Table 1 (p. 10).
 
 ## Quantitative Data
 
@@ -66,8 +70,10 @@ representations" ([[ren-2026-protein-generation]] §Comparative analysis, p. 8).
 - **measured-by** [[maximum-mean-discrepancy]], [[mean-reciprocal-rank]]
 - **contrasts-with** [[proteinrg]] (two-stage, representation-conditioned) and [[progen2]]
 - **used-by** [[oplgan]], which instantiates it once per label without conditioning
+- **contrasts-with** [[proteingan]] (a different model with a similar name: GO-label-conditioned versus
+  unconditional GAN)
 
 ## Sources
 
 - [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, p. 1;
-  §Comparative analysis, pp. 7–8; Table 1, p. 10
+  §Comparative analysis, pp. 7–8; Table 1, p. 10; ref. 9, p. 11

@@ -75,7 +75,7 @@ models, without defining the method itself ([[xiao-2025-ml-omics]] §2.2, p. 4; 
 | Reduction of PPGR prediction error vs. conventional methods | 28 | % | n/a (human cohort, 800 volunteers) | in silico | microbiome data + continuous glucose monitoring | [[xiao-2025-ml-omics]] §3, p. 5 |
 | R² for wine sensory scores (XGBoost) | exceeding 0.5 | dimensionless | n/a (wine) | in silico | 15 sensory descriptors | [[xiao-2025-ml-omics]] §5.3, p. 13 |
 | R², total volatiles of baijiu yeasts (XGBoost) | 0.89 (± 0.03) | dimensionless | seven *W. anomalus* strains | in silico | 315 samples; grouped 5-fold CV by strain | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
-| MAE, same model | 66613 (± 4521) | not stated (total volatiles, µg/L) | seven *W. anomalus* strains | in silico | as above | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
+| MAE, same model | 66613 (± 4521) | not stated (presumably µg/L, the unit the source uses for total volatiles; ingest inference) | seven *W. anomalus* strains | in silico | as above | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
 | R², CatBoost; GBRT; AdaBoost | 0.85; 0.84; 0.71 | dimensionless | seven *W. anomalus* strains | in silico | as above | [[li-2026-baijiu-yeasts]] Fig. 6C, p. 15; image |
 | Permutation test vs. random predictions (XGBoost) | p < 0.01 | dimensionless | seven *W. anomalus* strains | in silico | n = 200 permutations | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
 

@@ -11,7 +11,7 @@ venue: "Journal of Food Science 91:e71100"
 doi: "10.1111/1750-3841.71100"
 article_type: "Original Article (Integrated Food Science)"
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Screening and Identification of Ester-Producing Strains From Fengxiang Taibai Baijiu Fermentation: Machine Learning-Assisted Evaluation Under Ethanol-Acetic Acid Co-Stress
@@ -211,7 +211,7 @@ the validation data are not in the wiki ([[extracted/li-2026-baijiu-yeasts/gaps.
 | PERMANOVA R² | 0.57; 0.55; 0.40; 0.49 | dimensionless | — | in silico | acetic acid; inoculum volume; ethanol; strain | §3.7–3.8, pp. 13–14 |
 | Modelling dataset | 315 | samples | seven strains | in silico | 15 conditions × 3 replicates | §2.9, p. 4 |
 | R², XGBoost; RF; Extra Trees | 0.89 (± 0.03); 0.88 (± 0.04); 0.87 (± 0.04) [Fig. 6C: 0.86] | dimensionless | seven strains | in silico | grouped 5-fold CV by strain; target Tol | §3.9, p. 14; Fig. 6C, p. 15 |
-| MAE, XGBoost; RF; Extra Trees | 66613 (± 4521); 64661 (± 4892); 70247 (± 5123) | not stated (Tol units, µg/L) | seven strains | in silico | as above | §3.9, p. 14 |
+| MAE, XGBoost; RF; Extra Trees | 66613 (± 4521); 64661 (± 4892); 70247 (± 5123) | not stated (presumably µg/L, the unit the source uses for total volatiles, Tol; ingest inference) | seven strains | in silico | as above | §3.9, p. 14 |
 | R² / MAE, CatBoost; GBRT; AdaBoost; KNN; Ridge; ElasticNet | 0.85/70624; 0.84/71472; 0.71/101043; 0.51/126012; 0.35/154068; 0.32/161844 | dimensionless / not stated | seven strains | in silico | as above | Fig. 6C, p. 15; image |
 | XGBoost hyperparameters | learning_rate 0.10; max_depth 6; n_estimators 100; subsample 0.80 | n/a | — | in silico | grid search | §3.9, p. 14 |
 | Predicted yield, F12D-38 | 1.52 × 10⁶; 1.48 × 10⁶; 1.48 × 10⁶ | not stated | W. anomalus F12D-38 | in silico | 10% ethanol; 0.25% acetic acid; both | §3.9, p. 14 |

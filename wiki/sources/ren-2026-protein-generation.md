@@ -213,6 +213,7 @@ No figure in this article prints a data value, so every number above comes from 
 
 - [[proteinrg]]: computational-model, the model introduced here
 - [[proteogan]], [[oplgan]]: computational-model, the GAN baselines
+- [[proteingan]]: computational-model, cited unnamed as ref. 9 in the introduction; not a baseline
 - [[regeneration-learning]], [[data-scarcity]]: concept, the paper's framing
 - [[maximum-mean-discrepancy]], [[mean-reciprocal-rank]]: metric, the evaluation statistics
 - [[t-sne]], [[multiple-sequence-alignment]]: analytical-method, the evaluation tools
@@ -245,8 +246,11 @@ as future work.
   [[shi-2026-ai-enzyme-engineering]] as ProteinGAN's demonstration, generating variants "with nearly 100
   mutations relative to the closest natural homologue" (§3.2.3, p. 6), and here as a ProteinRG case
   reaching "up to 95%" global identity to natural sequences. The two measure different things — mutation
-  count from one homologue against identity to a training set — and neither paper reports catalytic
-  activity, so they are not comparable (§7.7; ingest observation).
+  count from one homologue against identity to a training set. This paper reports no catalytic activity,
+  and [[shi-2026-ai-enzyme-engineering]] says only that ProteinGAN "generated active variants", with no
+  assay or conditions (§3.2.3, p. 6), so they are not comparable (§7.7; ingest observation). This paper
+  also cites the ProteinGAN work itself, unnamed, as ref. 9 (§Introduction, p. 1; p. 11); see
+  [[proteingan]].
 - **Its food hook is lysozyme's allergenicity**, which connects to [[allergenicity-assessment]] and to
   the egg-white problem; [[lu-2026-microbial-proteins]] and [[wu-2026-food-enzymes]] carry the wiki's
   material on how such a claim would actually have to be assessed, which this paper does not attempt.

@@ -87,7 +87,7 @@ multiple decision trees via bootstrap aggregation, effectively mitigating overfi
 | Prediction accuracy for myristic acid (C14:0) in milk | exceeding 93 | % | n/a (milk) | in silico | RF; no validation scheme stated | [[xiao-2025-ml-omics]] §5.1, p. 10 |
 | Olive oil varieties classified (with PCA, NMR metabolomics) | 4 | varieties | n/a (olive oil) | not stated | California ultrahigh-density cultivation systems | [[xiao-2025-ml-omics]] Table 1, p. 6 |
 | R², total volatiles of baijiu yeasts | 0.88 (± 0.04) | dimensionless | seven *W. anomalus* strains | in silico | 315 samples; 5-fold CV grouped by strain | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
-| MAE, same task | 64661 (± 4892) | not stated (total volatiles, µg/L) | seven *W. anomalus* strains | in silico | as above | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
+| MAE, same task | 64661 (± 4892) | not stated (presumably µg/L, the unit the source uses for total volatiles; ingest inference) | seven *W. anomalus* strains | in silico | as above | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
 
 ## Agreements & Contradictions
 

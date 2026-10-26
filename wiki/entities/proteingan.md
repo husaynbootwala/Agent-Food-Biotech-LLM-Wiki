@@ -3,7 +3,7 @@ title: "ProteinGAN"
 type: entity
 category: computational-model
 aliases: []
-sources: [wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering]
+sources: [wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering, ren-2026-protein-generation]
 model_class: [GenAI]
 validation: both
 code_or_weights_available: Not stated
@@ -31,7 +31,7 @@ generates functional ones; the review's main experimentally validated case of ge
 | Code or weights | not stated in either source |
 | Source wording | "ProteinGAN has been successfully used in the design of food enzymes, by learning the diversity of natural protein sequences and generating functional protein sequences" ([[wu-2026-food-enzymes]] §4, p. 12). "ProteinGAN learns the multidimensional amino-acid sequence space and generates variants that are far from natural sequences but maintain similar physical properties" ([[shi-2026-ai-enzyme-engineering]] §3.2.3, p. 6) |
 | Classification rationale | `GenAI`: an adversarial generative model producing novel sequences, which [[wu-2026-food-enzymes]] groups with ProtGPT2 and diffusion models (§4, p. 12) and [[shi-2026-ai-enzyme-engineering]] files under "design" beside [[rfdiffusion]] and [[proteinmpnn]] (Table 4, p. 10) (unambiguous) |
-| Sources reviewed | [[wu-2026-food-enzymes]], [[shi-2026-ai-enzyme-engineering]] |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]] (cites it, adds no Profile detail) |
 
 ## Key Details
 
@@ -45,6 +45,35 @@ generates functional ones; the review's main experimentally validated case of ge
   difficulty with high-dimensional physical constraints — although that criticism is made of GANs for
   structure generation, not for the sequence generation that ProteinGAN does
   (§3.3.2, p. 10; §4, p. 12; ingest observation).
+
+### In [[shi-2026-ai-enzyme-engineering]] (§3.2.3, p. 6; §4.3, p. 9; Table 4, p. 10)
+
+- **The mechanism, in that review's words:** it "employs a self-attention-based GAN to learn the
+  diversity of natural protein sequences. By playing a 'minimax game' between a generator and a
+  discriminator, it creates new, highly diverse sequence variants that maintain the physical properties
+  required for folding" (§4.3, p. 9). See [[generative-adversarial-network]], [[transformer]].
+- **The same malate dehydrogenase case, read as an evolutionary claim:** ProteinGAN "generated active
+  variants with nearly 100 mutations relative to the closest natural homologue, effectively simulating
+  millions of years of evolution in a single computational step" (§3.2.3, p. 6).
+- **Its role in the review's taxonomy** is the alternative to diffusion: it opens the subsection "Expanding
+  Sequence Space with Generative Adversarial Networks", set against [[rfdiffusion]]'s backbone
+  generation (§3.2.3, p. 6; Table 4, p. 10).
+- This review reports none of the limitations [[wu-2026-food-enzymes]] attributes to GANs — mode
+  collapse and high-dimensional physical constraints — so it neither supports nor resolves the tension
+  recorded below (ingest observation).
+
+### In [[ren-2026-protein-generation]] (§Introduction, p. 1; ref. 9, p. 11)
+
+- **Cited, but not named or benchmarked.** The introduction says "[9] introduced an unconditional GAN
+  for generating the malate dehydrogenase (MDH) enzyme" (§Introduction, p. 1). Reference 9 is Repecka
+  et al., "Expanding functional protein sequence spaces using generative adversarial networks", *Nat
+  Mach Intell* 2021 (p. 11), the paper [[wu-2026-food-enzymes]] cites for ProteinGAN (§4, p. 12; References,
+  p. 18), so the unnamed GAN is ProteinGAN (synthesis of the citations above).
+- **Not to be confused with [[proteogan]].** The same sentence goes on: "[10] employed a conditional GAN to
+  create different functional proteins based on given Gene Ontology (GO) annotations" (§Introduction,
+  p. 1). That is ProteoGAN, a different, label-conditioned model, and the one ren-2026 actually benchmarks
+  against [[proteinrg]] (§Comparative analysis, p. 8). ProteinGAN is unconditional and is not in that
+  comparison (Table 1, p. 10).
 
 ## Quantitative Data
 
@@ -72,22 +101,6 @@ Register entries that involve this page:
 - [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
 - [[contradictions#maturity-of-de-novo-protein-design]]: tension; status open
 
-### In [[shi-2026-ai-enzyme-engineering]] (§3.2.3, p. 6; §4.3, p. 9; Table 4, p. 10)
-
-- **The mechanism, in that review's words:** it "employs a self-attention-based GAN to learn the
-  diversity of natural protein sequences. By playing a 'minimax game' between a generator and a
-  discriminator, it creates new, highly diverse sequence variants that maintain the physical properties
-  required for folding" (§4.3, p. 9). See [[generative-adversarial-network]], [[transformer]].
-- **The same malate dehydrogenase case, read as an evolutionary claim:** ProteinGAN "generated active
-  variants with nearly 100 mutations relative to the closest natural homologue, effectively simulating
-  millions of years of evolution in a single computational step" (§3.2.3, p. 6).
-- **Its role in the review's taxonomy** is the alternative to diffusion: it opens the subsection "Expanding
-  Sequence Space with Generative Adversarial Networks", set against [[rfdiffusion]]'s backbone
-  generation (§3.2.3, p. 6; Table 4, p. 10).
-- This review reports none of the limitations [[wu-2026-food-enzymes]] attributes to GANs — mode
-  collapse and high-dimensional physical constraints — so it neither supports nor resolves the tension
-  recorded above (ingest observation).
-
 ## Relationships
 
 - **produces** [[malate-dehydrogenase]] variants
@@ -96,9 +109,14 @@ Register entries that involve this page:
   ([[shi-2026-ai-enzyme-engineering]] §4.3, p. 9)
 - **contrasts-with** [[rfdiffusion]] (sequence-space expansion versus backbone generation)
 - **contrasts-with** [[adaptive-protein-tokenizer]] (sequence generation versus structure tokenisation)
+- **contrasts-with** [[proteogan]] (a different model with a similar name: unconditional versus
+  GO-label-conditioned GAN)
 
 ## Sources
 
-- [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §3.3.2, p. 10; §4, p. 12; Fig. 7, p. 11
+- [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §3.3.2, p. 10; §4, p. 12; Fig. 7, p. 11;
+  References, p. 18
 - [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.2.3, p. 6; §4.3, p. 9;
   Table 4, p. 10
+- [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, p. 1; §Comparative
+  analysis, p. 8; Table 1, p. 10; ref. 9, p. 11

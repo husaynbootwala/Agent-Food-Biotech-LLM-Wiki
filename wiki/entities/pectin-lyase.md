@@ -6,13 +6,17 @@ aliases: []
 sources: [wu-2026-food-enzymes]
 engineering_approach: [Rational design]
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-10-26
 ---
 
 # Pectin lyase
 
 **Definition:** A pectin-degrading enzyme redesigned for acid tolerance and used to clarify orange and apple
 juice ([[wu-2026-food-enzymes]] Table 1, p. 2).
+
+The wiki also has a page for [[pectinase]], recorded from another source that names only "pectinase"
+without saying which pectin-acting activity it means, so the two pages are kept apart and no
+relationship between them is asserted here (ingest observation).
 
 ## Profile
 
