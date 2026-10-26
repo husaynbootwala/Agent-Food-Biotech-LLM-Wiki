@@ -3,9 +3,9 @@ title: "GRAS"
 type: entity
 category: regulatory-safety
 aliases: ["Generally Recognized As Safe"]
-sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # GRAS
@@ -70,6 +70,22 @@ framework the same review discusses for AI-designed enzymes (§5.4, p. 14).
   *S. cerevisiae*, *K. marxianus* and *C. glutamicum* are called GRAS organisms, "preferred for food
   applications" (§2.1.3, p. 4; §3.2, pp. 13–15).
 
+### In [[ullah-2026-enzyme-engineering]] (§5, p. 12)
+
+- **GRAS as the gate on AI-designed food enzymes.** The review names it as an extra burden the sector
+  carries: "AI-designed enzymes used in food processing need to be compliant with the strict regulatory
+  criteria, such as being generally recognized as safe (GRAS) or something similar, meaning that there
+  needs to be considerable testing for toxicity and allergen potential, apart from standard
+  characterization of enzyme catalytic properties" (§5, p. 12). See [[toxicity-assessment]],
+  [[allergenicity-assessment]].
+- It is the only point in the review where regulation is discussed, and no jurisdiction, procedure or
+  notification route is described — "or something similar" is as specific as it gets (ingest
+  observation). The wiki's account of how such an approval actually works comes from
+  [[lu-2026-microbial-proteins]] and [[wu-2026-food-enzymes]].
+- The framing adds one thing the other sources do not: it attaches the requirement specifically to
+  computationally designed enzymes, as a cost that design methods must anticipate rather than a
+  downstream formality (ingest inference).
+
 ## Agreements & Contradictions
 
 Register entries that involve this page:
@@ -82,6 +98,8 @@ Register entries that involve this page:
 - **part-of** the regulatory landscape with [[substantial-equivalence]], [[allergenicity-assessment]] and
   [[toxicity-assessment]]
 - **contrasts-with** the [[efsa]] authorisation route
+- **regulated-by** — it is the gate [[ullah-2026-enzyme-engineering]] places in front of AI-designed
+  food enzymes (§5, p. 12)
 
 ## Sources
 
@@ -91,3 +109,4 @@ Register entries that involve this page:
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.1.2, p. 4; §2.1.3, p. 4;
   §2.2.1, pp. 8–9; §2.3.2, p. 9; §2.4.1, pp. 10–11; §2.4.2, p. 11; §2.5.1, p. 11; §2.5.2, p. 11;
   §2.5.3, p. 12; §3.2, pp. 13–15; §4.5.1, p. 20; §4.5.2.2, p. 22; Table 2, p. 21
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §5, p. 12

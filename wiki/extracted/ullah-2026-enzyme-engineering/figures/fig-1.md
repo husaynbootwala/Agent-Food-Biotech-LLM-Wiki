@@ -3,7 +3,8 @@
 **Caption (verbatim):** Figure 1. Evolution of enzyme engineering: from classical to AI-driven design. Chronological overview illustrating the transition from classical structure-guided engineering and directed evolution to modern AI-driven and automated design−build−test−learn (DBTL) workflows for biocatalyst development. Created with BioRender.com.
 
 **Page:** 2 (PDF page index) · **Image file:** `fig-1.png`
-- read_via: visual (figure), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: figure read visually; caption from the text layer
 - read_via notes: single embedded raster, 2088 × 1042 px, extracted losslessly (about 300 dpi at its printed width of 6.96 in). No vector labels are drawn over it.
 
 **Type:** schematic timeline, one panel, read left to right.

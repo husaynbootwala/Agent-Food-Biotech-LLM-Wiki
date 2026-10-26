@@ -3,7 +3,8 @@
 **Caption (verbatim):** Figure 3. Data-driven enzyme engineering pipeline. Workflow integrating biological data sets, deep mutational scanning, structural analysis, and machine learning to predict functional variants and accelerate enzyme optimization. Created with BioRender.com.
 
 **Page:** 6 (PDF page index) · **Image file:** `fig-3.png`
-- read_via: visual (figure), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: figure read visually; caption from the text layer
 - read_via notes: single embedded raster, 1500 × 490 px, extracted losslessly (about 300 dpi at its printed width of 5.0 in).
 
 **Type:** linear workflow schematic, six numbered steps left to right, linked by curved arrows above and below.

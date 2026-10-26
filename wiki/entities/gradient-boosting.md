@@ -3,12 +3,12 @@ title: "Gradient boosting (incl. XGBoost)"
 type: entity
 category: computational-model
 aliases: ["XGBoost", "extreme gradient boosting", "gradient boosting regression"]
-sources: [xiao-2025-ml-omics, li-2026-baijiu-yeasts]
+sources: [xiao-2025-ml-omics, li-2026-baijiu-yeasts, ullah-2026-enzyme-engineering]
 model_class: [Machine Learning]
 validation: both
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Gradient boosting (incl. XGBoost)
@@ -31,7 +31,7 @@ models, without defining the method itself ([[xiao-2025-ml-omics]] §2.2, p. 4; 
 | Code or weights | not stated in either source; [[li-2026-baijiu-yeasts]] gives data "upon reasonable request" only (p. 17) |
 | Source wording | "extreme gradient boosting (XGBoost) model achieved an area under the curve (AUC) of 0.91" ([[xiao-2025-ml-omics]] §2.2, p. 4); "XGBoost is particularly well-suited for this context. It demonstrates superior performance on small-to-medium-sized datasets" ([[li-2026-baijiu-yeasts]] §1, p. 2) |
 | Classification rationale | `Machine Learning`: a classical ensemble learner, set against [[deep-learning]] in [[xiao-2025-ml-omics]] Table 3 (p. 11) (unambiguous). Validation `both`: computational only in [[xiao-2025-ml-omics]], experimentally checked by fermentation in [[li-2026-baijiu-yeasts]] |
-| Sources reviewed | [[xiao-2025-ml-omics]], [[li-2026-baijiu-yeasts]] |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[li-2026-baijiu-yeasts]], [[ullah-2026-enzyme-engineering]] |
 
 ## Key Details
 
@@ -88,6 +88,17 @@ Register entries that involve this page:
 - [[contradictions#two-auc-0-91-claims]]: tension (within one source, uncertain); status open
 - [[contradictions#f12d-38-predicted-optimum-text-versus-figure]]: contradiction (within one source); status open
 
+### In [[ullah-2026-enzyme-engineering]] (§4.1, pp. 9–10; Fig. 4, p. 8; Table 2, p. 11)
+
+- **One of the supervised learners for mutation–property correlation**, with random forests, Bayesian
+  regression and SVMs (§4.1, pp. 9–10).
+- **Paired with random forests for stability:** "supervised regression models (RF and GB models), trained
+  on melting temperature data, work well in cases involving single point mutations" (§4.1, pp. 9–10).
+- **A component of [[mlde]] pipelines**, which combine "sequence encodings or PLM embeddings with
+  supervised models (Ridge, RF, GBM, CNN)" (Table 2, p. 11).
+- This is the first source in the wiki to apply it to protein sequences rather than to omics or sensory
+  data (ingest observation).
+
 ## Relationships
 
 - **is-a** ensemble method within [[machine-learning]]
@@ -102,3 +113,4 @@ Register entries that involve this page:
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §2.2, p. 4; §3, p. 5; §5.3, p. 13; Table 3, p. 11
 - [[li-2026-baijiu-yeasts]] (`07 Fengxiang Taibai Baijiu Fermentation.pdf`): §1, p. 2; §2.9, p. 4;
   §3.9–3.10, pp. 14–15; Fig. 6C, p. 15; p. 17
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.1, pp. 9–10; Fig. 4, p. 8; Table 2, p. 11

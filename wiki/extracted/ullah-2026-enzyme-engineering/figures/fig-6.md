@@ -3,7 +3,8 @@
 **Caption (verbatim):** Figure 6. AI-driven closed-loop DBTL system. Circular design−build−test−learn framework integrating artificial intelligence, robotic automation, microbial expression, and high-throughput screening for iterative optimization of engineered enzymes. Created with BioRender.com.
 
 **Page:** 10 (PDF page index) · **Image file:** `fig-6.png`
-- read_via: visual (figure), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: figure read visually; caption from the text layer
 - read_via notes: single embedded raster, 1750 × 842 px, extracted losslessly (about 300 dpi at its printed width of 5.83 in).
 
 **Type:** circular cycle schematic with a central inner cycle and corner annotations.

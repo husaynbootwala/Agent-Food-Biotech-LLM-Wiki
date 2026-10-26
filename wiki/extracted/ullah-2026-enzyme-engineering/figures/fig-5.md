@@ -3,7 +3,8 @@
 **Caption (verbatim):** Figure 5. Generative AI for De Novo enzyme design. Computational pipeline for designing novel enzymes using generative models, structure prediction, energy filtering, and experimental validation to create new catalytic proteins. Created with BioRender.com.
 
 **Page:** 9 (PDF page index) · **Image file:** `fig-5.png`
-- read_via: visual (figure), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: figure read visually; caption from the text layer
 - read_via notes: single embedded raster, 2088 × 656 px, extracted losslessly (about 300 dpi at its printed width of 6.96 in).
 
 **Type:** linear pipeline schematic, six stages left to right joined by blue arrows; stage names printed along the bottom.

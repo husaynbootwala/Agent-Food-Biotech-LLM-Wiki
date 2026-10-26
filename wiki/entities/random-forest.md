@@ -3,12 +3,12 @@ title: "Random forest"
 type: entity
 category: computational-model
 aliases: ["RF", "random forests"]
-sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, li-2026-baijiu-yeasts]
+sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, li-2026-baijiu-yeasts, ullah-2026-enzyme-engineering]
 model_class: [Machine Learning]
 validation: computational only
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Random forest
@@ -31,7 +31,7 @@ multiple decision trees via bootstrap aggregation, effectively mitigating overfi
 | Code or weights | not stated (a general algorithm; no specific implementation named) ([[xiao-2025-ml-omics]] §4.1, p. 7); the named enzyme tools GT-Predict and GASP are cited but no availability is given ([[wu-2026-food-enzymes]] Table 2, p. 5) |
 | Source wording | "RF are particularly effective in data mining and feature selection for authenticity testing" ([[xiao-2025-ml-omics]] §4.1, p. 7); in Table 2, "integrating learning to combat overfitting; ranking of feature importance" ([[xiao-2025-ml-omics]] p. 9); "models such as GT-Predict and GASP employ decision trees and random forests, respectively, to effectively identify GT1 glycosyltransferases capable of acting on novel substrates" ([[wu-2026-food-enzymes]] §2.3.1, p. 5) |
 | Classification rationale | `Machine Learning`: [[xiao-2025-ml-omics]] groups RF with "classical ML algorithms" (Table 2, p. 9) and [[wu-2026-food-enzymes]] calls it a "traditional algorithm" alongside SVMs and decision trees (§2.3.1, p. 5) (unambiguous) |
-| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]], [[li-2026-baijiu-yeasts]] |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]], [[li-2026-baijiu-yeasts]], [[ullah-2026-enzyme-engineering]] |
 
 ## Key Details
 
@@ -94,6 +94,23 @@ multiple decision trees via bootstrap aggregation, effectively mitigating overfi
 Register entries that involve this page:
 - [[contradictions#rice-cultivar-name-text-versus-table-2]]: contradiction (within one source, minor); status open
 
+### In [[ullah-2026-enzyme-engineering]] (§4.1, pp. 9–10; Fig. 4, p. 8; Table 2, p. 11)
+
+- **Grouped with the other supervised learners as the classical half of the toolkit:** "The supervised
+  learning techniques include random forests, gradient boosting machines, Bayesian regression models,
+  and support vector machines that have proven to be very strong in modeling the correlation between
+  mutational properties and catalytic efficiency, substrate specificity, enantioselectivity, and
+  thermostability" (§4.1, pp. 9–10). See [[gradient-boosting]], [[support-vector-machine]],
+  [[bayesian-optimization]].
+- **Its stability niche is single mutations:** "supervised regression models (RF and GB models), trained
+  on melting temperature data, work well in cases involving single point mutations" — with
+  [[zero-shot-prediction]] scores and [[rosettafold]] embeddings taking the harder cases (§4.1,
+  pp. 9–10). See [[melting-temperature]].
+- **It is a component of [[mlde]]**, which "Combines sequence encodings or PLM embeddings with
+  supervised models (Ridge, RF, GBM, CNN)" in an active-learning loop (Table 2, p. 11).
+- Fig. 4's panel A covers "Classical machine learning models (random forests, support vector machines,
+  gradient boosting) for sequence−function correlation and property prediction" (p. 8).
+
 ## Relationships
 
 - **is-a** ensemble learning method within [[machine-learning]]
@@ -114,3 +131,4 @@ Register entries that involve this page:
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3.1, p. 5; Table 2, p. 5
 - [[li-2026-baijiu-yeasts]] (`07 Fengxiang Taibai Baijiu Fermentation.pdf`): §2.9, p. 4; §3.9, p. 14;
   Fig. 6, p. 15
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.1, pp. 9–10; Fig. 4, p. 8; Table 2, p. 11

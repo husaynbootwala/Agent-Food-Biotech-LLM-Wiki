@@ -3,12 +3,12 @@ title: "Genome-scale metabolic model"
 type: entity
 category: computational-model
 aliases: ["GEM", "GEMs", "GEMS"]
-sources: [xiao-2025-ml-omics, lu-2026-microbial-proteins]
+sources: [xiao-2025-ml-omics, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering]
 model_class: [Constraint-based/Systems Biology, Hybrid]
 validation: Not stated
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Genome-scale metabolic model
@@ -31,7 +31,7 @@ constraints on a neural network ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 1
 | Code or weights | not stated |
 | Source wording | "the integration of genome-scale metabolic models (GEMS) with reinforcement learning algorithms represents a shift from descriptive modeling to adaptive bioprocess optimization" (§2.2, p. 4) |
 | Classification rationale | `Constraint-based/Systems Biology` for the model itself; `Hybrid` because both uses in the source couple it to learning (reinforcement learning; the neural network in MINN) (ingest inference) |
-| Sources reviewed | [[xiao-2025-ml-omics]], [[lu-2026-microbial-proteins]] |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[lu-2026-microbial-proteins]], [[ullah-2026-enzyme-engineering]] |
 
 ## Key Details
 
@@ -69,6 +69,19 @@ Register entries that involve this page:
 - No model, organism, prediction or validation is reported for this use (ingest observation): the
   review names the toolchain and moves on.
 
+### In [[ullah-2026-enzyme-engineering]] (§4.3, pp. 10–12)
+
+- **Grouped with flux balance analysis and reinforcement learning** as the route to modelling a whole
+  metabolism: "AI-based modeling of metabolic systems can be achieved through combining genome-scale
+  modeling, constraint-based flux balance equations, and reinforcement learning algorithms" (§4.3,
+  pp. 10–12).
+- **A worked case:** "AI-driven flux balance analysis has aided in selecting enzyme candidates for
+  enhanced production of fatty acids in Yarrowia lipolytica through choosing nonconventional enzyme
+  candidates" (§4.3, p. 12). See [[yarrowia-lipolytica]].
+- **Its purpose here is to catch what single-enzyme optimisation misses** — "metabolic burden, resource
+  competition, and interactions between pathways" — for which the models are trained on transcriptomic,
+  proteomic, metabolomic and fluxomic data (§4.3, p. 12). See [[multiomics-integration]].
+
 ## Relationships
 
 - **used-in-process** kefir fermentation optimisation (with reinforcement learning)
@@ -80,3 +93,4 @@ Register entries that involve this page:
 
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §2.2, p. 4; §7.2, p. 18
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §4.4, p. 20
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.3, pp. 10–12

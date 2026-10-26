@@ -3,9 +3,9 @@ title: "Synthetic biology"
 type: entity
 category: concept
 aliases: ["synbio"]
-sources: [kim-2026-genai-synbio, lu-2026-microbial-proteins, li-2024-phenolic-acids]
+sources: [kim-2026-genai-synbio, lu-2026-microbial-proteins, li-2024-phenolic-acids, ullah-2026-enzyme-engineering]
 created: 2026-10-22
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Synthetic biology
@@ -82,6 +82,28 @@ Register entries that involve this page:
   isolated technological breakthroughs, but on the convergence of synthetic biology, bioprocess
   engineering, food science, and regulatory science" (§5, p. 23).
 
+### In [[ullah-2026-enzyme-engineering]] (§4.3, pp. 10–12)
+
+- **Its claim is that enzyme engineering has already become pathway engineering.** "Published evidence
+  clearly shows that enzyme engineering by using the AI approach has already become an integral part of
+  the pathway level synthetic biology approach", with three cases: ML-driven promoter plus enzyme
+  engineering raising "the production of lycopene and isobutanol in E. coli"; AI-driven flux balance
+  analysis selecting "enzyme candidates for enhanced production of fatty acids in Yarrowia lipolytica";
+  and multiomic optimisation improving "the efficiency of amino acid biosynthesis pathways" (§4.3,
+  p. 12). See [[escherichia-coli]], [[yarrowia-lipolytica]].
+- **The platform list:** "DNA assembly, the CRISPR/Cas system for genome editing, and transcriptional
+  circuits to engineer AI-optimized enzymes within a microbial chassis" (§4.3, p. 12). See
+  [[crispr-cas9]].
+- **Why the cell changes the answer:** "In artificial cell systems and optimized microorganisms, enzyme
+  optimization is affected by the cellular environment, metabolic flux distribution, and regulatory
+  interactions", so models are "trained on multiomic data, including transcriptomic, proteomic,
+  metabolomic, and fluxomic data sets, to understand the impact of metabolic burden, resource
+  competition, and interactions between pathways" (§4.3, pp. 10–12). See
+  [[genome-scale-metabolic-model]], [[digital-twin]].
+- **The stated destination is food among other products:** AI-assisted synthetic biology "can develop
+  resilient metabolisms, scale yields, and convert synthesized biocatalysts into functional
+  biocatalysts, such as pharmaceuticals, functional foods, or green chemistry" (§4.3, p. 12).
+
 ## Relationships
 
 - **uses** [[generative-ai]], [[machine-learning]], [[design-build-test-learn-cycle]]
@@ -97,3 +119,4 @@ Register entries that involve this page:
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2, p. 3; §3.3.1, p. 15; §5, p. 23;
   Fig. 3, p. 14
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §1, p. 1; §4.1, p. 6; §7, pp. 9–10
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.3, pp. 10–12; Fig. 6, p. 10

@@ -3,10 +3,10 @@ title: "Yarrowia lipolytica"
 type: entity
 category: organism-strain
 aliases: ["Y. lipolytica"]
-sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2024-phenolic-acids]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2024-phenolic-acids, ullah-2026-enzyme-engineering]
 engineering_approach: [Computational/ML-guided, Random mutagenesis]
 created: 2026-10-23
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Yarrowia lipolytica
@@ -21,7 +21,7 @@ secretion" (§6.2, p. 18).
 | Field | Value |
 |---|---|
 | Species | *Yarrowia lipolytica* ([[guo-2026-milk-proteins]] §6.2, p. 18; [[lu-2026-microbial-proteins]] §2.5.3, p. 12; [[li-2024-phenolic-acids]] §3.2, p. 4) |
-| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]] |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]], [[ullah-2026-enzyme-engineering]] |
 | Food role | secretion host in the cited signal-peptide engineering study, not listed among the milk-protein chassis ([[guo-2026-milk-proteins]] §6.2, p. 18); in [[lu-2026-microbial-proteins]] it is not a host at all but the **source organism** of the Lip2 lipase that [[komagataella-phaffii]] produces, and the organism named in a GRAS notice for a lipase expressed in that yeast (§2.5.3, p. 12; reference list, p. 26); in [[li-2024-phenolic-acids]] it is named once, in a list of "eukaryotic and prokaryotic cell factories" in which the heterologous phosphoketolase pathway has been used to raise erythrose-4-phosphate supply (§3.2, p. 4) |
 | Parent strain | not stated |
 | Genetic modifications | a 447-member variant library "based on the XPR2-presignal peptide"; individual sequences and mutations are not given (§6.2, p. 18). See [[signal-peptide]] |
@@ -86,6 +86,14 @@ secretion" (§6.2, p. 18).
 | Size of the XPR2-presignal variant library | 447 | variants | *Yarrowia lipolytica* (strain not stated) | not stated | machine learning applied to decode secretion determinants | [[guo-2026-milk-proteins]] §6.2, p. 18 |
 | Increase in extracellular NanoLuc activity | up to 2.91 | fold | *Yarrowia lipolytica* (strain not stated) | not stated | best variants of the 447-member library; transferable to β-galactosidase, α-amylase and PET hydrolase; temperature, pH, medium and time not stated | [[guo-2026-milk-proteins]] §6.2, p. 18 |
 
+### In [[ullah-2026-enzyme-engineering]] (§4.3, p. 12)
+
+- **Named for one pathway-level result:** "AI-driven flux balance analysis has aided in selecting enzyme
+  candidates for enhanced production of fatty acids in Yarrowia lipolytica through choosing
+  nonconventional enzyme candidates" (§4.3, p. 12). See [[genome-scale-metabolic-model]].
+- As in the two earlier sources that name this organism, no titer, strain or condition is reported
+  (ingest observation). This is the organism's third single-mention appearance in the wiki.
+
 ## Relationships
 
 - **used-in-process** [[precision-fermentation]] (as a secretion host in the cited study, §6.2, p. 18)
@@ -99,3 +107,4 @@ secretion" (§6.2, p. 18).
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §6, p. 16; §6.2, p. 18; Fig. 5, p. 16
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.5.3, p. 12
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §3.2, p. 4
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.3, p. 12

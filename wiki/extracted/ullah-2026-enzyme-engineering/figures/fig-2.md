@@ -3,7 +3,8 @@
 **Caption (verbatim):** Figure 2. Classical enzyme engineering strategies. Schematic comparison of three classical enzyme engineering strategies. (A) Rational design: targeted site-directed mutagenesis guided by structural and mechanistic knowledge of the active site. (B) Directed evolution: iterative cycles of random mutagenesis and high-throughput screening to accumulate beneficial mutations. (C) Semirational hotspot mutagenesis: focused combinatorial libraries at computationally predicted key positions, balancing screening efficiency with sequence diversity. Created with BioRender.com.
 
 **Page:** 3 (PDF page index) · **Image file:** `fig-2.png`
-- read_via: visual (figure), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: figure read visually; caption from the text layer
 - read_via notes: single embedded raster, 1750 × 971 px, extracted losslessly (about 300 dpi at its printed width of 5.83 in).
 
 **Type:** schematic, three panels side by side separated by vertical rules, plus a shared workflow strip and a text box along the bottom.

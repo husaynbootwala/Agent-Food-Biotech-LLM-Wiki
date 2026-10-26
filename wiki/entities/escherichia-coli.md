@@ -3,10 +3,10 @@ title: "Escherichia coli"
 type: entity
 category: organism-strain
 aliases: ["E. coli"]
-sources: [wu-2026-food-enzymes, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2024-phenolic-acids]
+sources: [wu-2026-food-enzymes, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2024-phenolic-acids, ullah-2026-enzyme-engineering]
 engineering_approach: [Heterologous expression, Rational metabolic engineering, Adaptive laboratory evolution, Random mutagenesis, Synthetic biology circuit design]
 created: 2026-10-16
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Escherichia coli
@@ -27,7 +27,7 @@ factories whose choice imposes sequence-level constraints on enzyme design
 | Approach combination | design-side in [[wu-2026-food-enzymes]]: conditioning of inverse folding on host codon usage, signal peptide design for secretion, and avoidance of N-linked glycosylation motifs when expressing eukaryotic enzymes in prokaryotes (§4.1, p. 12). Design-then-test in [[kim-2026-genai-synbio]]: generative models design the part, the host validates it (pp. 6–8). Host-side in [[guo-2026-milk-proteins]]: cassette and secretion engineering, then coexpression of heterologous kinases or folding enzymes to supply what the host lacks, then a low-pH salting-out purification in the β-lactoglobulin case (§5.1, pp. 13–14; §5.2, p. 14). Pathway-side in [[li-2024-phenolic-acids]]: free the precursor, relieve [[feedback-inhibition]], build the product branch, then — where the product is toxic — add [[dynamic-regulation]] or fall back on mutagenesis and [[adaptive-laboratory-evolution]] (§3, pp. 2–5; §6.2, p. 9; §7, p. 10) |
 | Source wording | "The choice of industrial microbial cell factory (e.g., *Escherichia coli*, *Bacillus subtilis*, or *Pichia pastoris*) imposes sequence-level constraints" ([[wu-2026-food-enzymes]] §4.1, p. 12); "experimentally validated in Escherichia coli (E. coli)" ([[kim-2026-genai-synbio]] p. 3); "*Escherichia coli* is the most established host for recombinant-protein expression" ([[guo-2026-milk-proteins]] §3.1, p. 8); "*E. coli* offers superior titers for structural proteins"; prokaryotic hosts "often accumulate target proteins in the form of inclusion bodies, which necessitate complex and costly denaturation and refolding procedures" ([[lu-2026-microbial-proteins]] §2.6.2, p. 13; §3.2, p. 14); "adaptive laboratory evolution (ALE) was performed to ensure that the PTS⁻Glucose⁺ strain imported glucose without a PEP donor to achieve fast growth rates in *E. coli*" ([[li-2024-phenolic-acids]] §3.1, p. 2) |
 | Classification rationale | `Heterologous expression` covers all three sources: the organism is used as a host for foreign enzymes ([[wu-2026-food-enzymes]] §4.1, p. 12), foreign designed parts ([[kim-2026-genai-synbio]] p. 3) and foreign milk proteins ([[guo-2026-milk-proteins]] Table 1, p. 11). `Rational metabolic engineering` is added for the deliberate coexpression of specified *B. subtilis* kinases and of DsbC in a defined redox-mutant background, which is strain-level engineering aimed at a named modification outcome rather than at expression alone ([[guo-2026-milk-proteins]] §5.1, pp. 13–14; §5.2, p. 14) (ingest inference). [[li-2024-phenolic-acids]] adds three more: `Adaptive laboratory evolution` (stated by name after the phosphotransferase deletion, §3.1, p. 2), `Random mutagenesis` (error-prone PCR and atmospheric and room temperature plasma mutagenesis for the 4-HPA strains, §6.2, p. 9) and `Synthetic biology circuit design` (the Lux and Esa [[quorum-sensing]] circuits, §7, p. 10) |
-| Sources reviewed | [[wu-2026-food-enzymes]], [[kim-2026-genai-synbio]], [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]] |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[kim-2026-genai-synbio]], [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]], [[ullah-2026-enzyme-engineering]] |
 
 ## Key Details
 
@@ -178,6 +178,15 @@ Register entries that involve this page:
 - [[contradictions#figure-4-dsbc-labelled-kinase]]: contradiction (within one source, minor); status open
 - [[contradictions#human-alphas1-casein-deprioritized-then-featured]]: tension (within one source); status open
 
+### In [[ullah-2026-enzyme-engineering]] (§4.3, p. 12)
+
+- **One case, at pathway level:** "ML-driven promoter engineering along with enzyme engineering has
+  increased the production of lycopene and isobutanol in E. coli by allowing simultaneous optimization
+  of gene expression and enzyme kinetics" — the review's evidence that AI enzyme engineering "has
+  already become an integral part of the pathway level synthetic biology approach" (§4.3, p. 12).
+- No titer, yield, strain or condition is given for the lycopene or isobutanol result (ingest
+  observation). See [[synthetic-biology]], [[promoter]].
+
 ## Relationships
 
 - **is-a** bacterial production host
@@ -204,3 +213,4 @@ Register entries that involve this page:
   §3.3, p. 5; §4.1, p. 6; §4.2, p. 6; §4.3, p. 6; §4.4, pp. 6-7; §4.5, p. 7; §4.6, p. 7; §5.1, p. 7;
   §5.2, p. 8; §5.3, p. 8; §5.4, p. 8; §6.1, pp. 8-9; §6.2, p. 9; §6.3, p. 9; §7, p. 10; §8, p. 11;
   Table 2, p. 3
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.3, p. 12

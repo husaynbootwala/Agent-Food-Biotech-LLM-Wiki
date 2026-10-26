@@ -3,10 +3,10 @@ title: "Cell-free protein synthesis"
 type: entity
 category: process
 aliases: ["CFPS", "cell-free systems"]
-sources: [guo-2026-milk-proteins, kim-2026-genai-synbio]
+sources: [guo-2026-milk-proteins, kim-2026-genai-synbio, ullah-2026-enzyme-engineering]
 approach: [ML-guided]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Cell-free protein synthesis
@@ -24,7 +24,7 @@ and translation in a defined lysate" ([[guo-2026-milk-proteins]] §3.1.1, p. 8).
 | Approach combination | `ML-guided` in [[guo-2026-milk-proteins]]: "recent AI-guided design–build–test–learn workflows have raised yields several fold in only a few cycles" (§3.1.1, p. 8); see [[design-build-test-learn-cycle]]. `Not stated` in [[kim-2026-genai-synbio]], which reports cell-free assays as the test step for DL-designed toehold switches without describing how the reactions were optimized (p. 8) |
 | Source wording | "Cell-free protein synthesis (CFPS) dispenses with the living cell, running coupled transcription and translation in a defined lysate; freed from growth and viability constraints, it permits direct control of redox potential, chaperone supply, and reaction conditions, favoring rapid prototyping and on-demand production, and recent AI-guided design–build–test–learn workflows have raised yields several fold in only a few cycles …, though reagent cost and limited scalability still confine it to screening and small-batch use" ([[guo-2026-milk-proteins]] §3.1.1, p. 8). "Promising directions include high-throughput functional assays, cell-free systems, and automated or semi-automated experimental platforms" ([[kim-2026-genai-synbio]] p. 10) |
 | Classification rationale | `ML-guided` is taken from the AI-guided DBTL optimization reported by [[guo-2026-milk-proteins]] (§3.1.1, p. 8). [[kim-2026-genai-synbio]] states no optimization approach for the cell-free assays it cites (pp. 8, 10), so it adds no value to the field (ingest inference) |
-| Sources reviewed | [[guo-2026-milk-proteins]], [[kim-2026-genai-synbio]] |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[kim-2026-genai-synbio]], [[ullah-2026-enzyme-engineering]] |
 
 ## Key Details
 
@@ -62,6 +62,18 @@ and translation in a defined lysate" ([[guo-2026-milk-proteins]] §3.1.1, p. 8).
   functional assays, cell-free systems, and automated or semi-automated experimental platforms" as
   promising scalable validation routes (p. 10).
 
+### In [[ullah-2026-enzyme-engineering]] (§2, p. 2; §2.4, p. 5)
+
+- **Listed among the tools that accelerated classical engineering:** "High-throughput screening
+  technologies, along with microfluidics and cell-free expression systems, can currently screen
+  thousands to millions of enzyme variants, opening up the modulation of these large landscapes of
+  evolution" (§2, p. 2). See [[high-throughput-screening]], [[directed-evolution]].
+- **Grouped with the cellular hosts as an expression route:** "Progress in expression systems, including
+  bacterial, yeast, and cell-free systems, also facilitates the rapid and efficient construction of
+  mutant enzymes" (§2.4, p. 5).
+- The review gives no throughput figure, cost or yield for the cell-free route specifically (ingest
+  observation).
+
 ## Relationships
 
 - **contrasts-with** [[precision-fermentation]] in living hosts such as [[komagataella-phaffii]],
@@ -75,3 +87,4 @@ and translation in a defined lysate" ([[guo-2026-milk-proteins]] §3.1.1, p. 8).
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1.1, p. 8; Fig. 3, p. 7
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): p. 8; p. 10
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §2, p. 2; §2.4, p. 5

@@ -3,12 +3,12 @@ title: "Support vector machine"
 type: entity
 category: computational-model
 aliases: ["SVM", "support vector machines"]
-sources: [xiao-2025-ml-omics, wu-2026-food-enzymes]
+sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, ullah-2026-enzyme-engineering]
 model_class: [Machine Learning]
 validation: computational only
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Support vector machine
@@ -31,7 +31,7 @@ functions (e.g., the radial basis function)" ([[xiao-2025-ml-omics]] §5.3, p. 1
 | Code or weights | not stated (a general algorithm) ([[xiao-2025-ml-omics]] §5.3, p. 12; [[wu-2026-food-enzymes]] §2.3.1, p. 5) |
 | Source wording | "SVM, for example, excels at classification and regression tasks related to food components" ([[xiao-2025-ml-omics]] §5.1, p. 10); "Early approaches relied on traditional algorithms like support vector machines (SVM), random forests, and decision trees" ([[wu-2026-food-enzymes]] §2.3.1, p. 5) |
 | Classification rationale | `Machine Learning`: listed among classical ML methods by both sources ([[xiao-2025-ml-omics]] Table 1, p. 6; §4.2, p. 7; [[wu-2026-food-enzymes]] §2.3.1, p. 5) (unambiguous). `validation: computational only` covers both sources: neither reports wet-lab validation of an SVM prediction (ingest inference) |
-| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]] |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]], [[ullah-2026-enzyme-engineering]] |
 
 ## Key Details
 
@@ -90,6 +90,16 @@ functions (e.g., the radial basis function)" ([[xiao-2025-ml-omics]] §5.3, p. 1
 Register entries that involve this page:
 - [[contradictions#gastrodia-grading-model-description]]: contradiction (within one source); status open
 
+### In [[ullah-2026-enzyme-engineering]] (§4.1, pp. 9–10; Fig. 4, p. 8)
+
+- **Named among the supervised learners** "that have proven to be very strong in modeling the
+  correlation between mutational properties and catalytic efficiency, substrate specificity,
+  enantioselectivity, and thermostability" (§4.1, pp. 9–10). See [[random-forest]],
+  [[gradient-boosting]].
+- Fig. 4's panel A groups it with random forests and gradient boosting for "sequence−function
+  correlation and property prediction", against deep networks in panel B (p. 8).
+- The review gives no performance figure for it in the enzyme setting (ingest observation).
+
 ## Relationships
 
 - **is-a** supervised method within [[machine-learning]]
@@ -105,3 +115,4 @@ Register entries that involve this page:
   pp. 7–8; §5.1, p. 10; §5.2, p. 12; §5.3, p. 12; §6.1, pp. 14–15; §7.2, p. 18; Table 1, p. 6; Table 3,
   p. 11
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3.1, p. 5; Table 2, p. 5
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.1, pp. 9–10; Fig. 4, p. 8
