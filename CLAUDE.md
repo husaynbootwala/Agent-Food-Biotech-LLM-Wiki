@@ -31,6 +31,7 @@ when that job starts (§8). Project-specific choices live only in **§0 Project 
 | `RENDER_DPI` | `200` (figures and tables), `300` (small text, quoted text, labelled values) | Minimum resolution for rendered images (§8.1.2) |
 | `TOOLS_ENV` | `C:/Users/Tanglab/.wiki-tools/venv` | Persistent Python environment for heavy extraction tools, outside the project (§3) |
 | `VERSION_CONTROL` | `git-github` | §10 (`wiki-version-control` skill): git, with a private GitHub repository as backup. The alternative is `off`; if `off`, skip §10 entirely |
+| `INGEST_BATCH_SIZE` | `5` | How many sources are ingested on one branch before the batch is merged and pushed (§10.4). Each source still gets its own `extract:` and `ingest:` commits. `1` restores the one-source-per-branch workflow |
 
 **Category table.** One row per value in `ENTITY_CATEGORIES`, saying what belongs in it. Rewrite this
 table together with `ENTITY_CATEGORIES` for a new wiki.
@@ -282,7 +283,9 @@ missing, don't improvise a git setup: tell the user.
 Rules that always apply when version control is on (a summary; the full list is in §10.1 there):
 - **Approval for every history action:** commit, merge, push, switch/checkout, revert, stash, restore,
   remote, tag and branch deletion each need the user's explicit approval. One approval covers one
-  command.
+  command. The single exception is the **batch approval** of §10.4: at the start of an ingest batch,
+  one approval covers creating that batch's branch and every `extract:` and `ingest:` commit on it.
+  It never covers a merge or a push, and it lapses when the batch ends.
 - **Never rewrite or destroy history, and never bypass the hook** (no `--no-verify`, `reset --hard`,
   `--amend`, `rebase`, force push or `clean`). Undo with `git revert`.
 - **raw/ alarm:** if git, the hook or lint shows any change to an existing file in `raw/`, stop and tell
