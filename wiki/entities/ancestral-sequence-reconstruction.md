@@ -3,9 +3,9 @@ title: "Ancestral sequence reconstruction"
 type: entity
 category: engineering-method
 aliases: ["ASR"]
-sources: [wu-2026-food-enzymes]
+sources: [wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering]
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-10-26
 ---
 
 # Ancestral sequence reconstruction
@@ -34,6 +34,16 @@ homologues ([[wu-2026-food-enzymes]] §2.2, pp. 3–4).
 - ASR is also used to generate training data: it enriches the fitness landscape with stable ancestral nodes,
   providing robust data that lets machine learning capture higher-order epistatic effects (§2.3.3, p. 6).
 
+### In [[shi-2026-ai-enzyme-engineering]] (§3.1.3, pp. 5–6)
+
+- **Described as resurrection:** when combined with consensus design, "researchers can “resurrect” highly
+  stable ancestral versions of modern enzymes" (§3.1.3, pp. 5–6). See [[consensus-sequence-design]].
+- **Its case here is [[d-amino-acid-oxidase]]:** "ASR revealed that certain ancestral mutations were
+  naturally conserved for stability, allowing for the design of a variant with a significant increase in
+  both half-life and Tm" (§3.1.3, pp. 5–6). No value is given for either gain (ingest observation).
+- Both sources treat ancestral sequences as intrinsically more stable than modern ones; this one adds no
+  mechanism beyond that premise (ingest observation).
+
 ## Relationships
 
 - **used-by** [[xylanase]], [[glycosyltransferase]], [[deoxynivalenol-degrading-enzyme]]
@@ -46,3 +56,4 @@ homologues ([[wu-2026-food-enzymes]] §2.2, pp. 3–4).
 
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.2, pp. 3–4; §2.3.3, p. 6;
   Fig. 2, p. 4
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.1.3, pp. 5–6

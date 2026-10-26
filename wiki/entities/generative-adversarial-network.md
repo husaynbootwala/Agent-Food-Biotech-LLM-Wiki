@@ -3,12 +3,12 @@ title: "Generative adversarial network"
 type: entity
 category: computational-model
 aliases: ["GAN", "GANs", "WGAN", "Wasserstein GAN", "conditional GAN"]
-sources: [kim-2026-genai-synbio, wu-2026-food-enzymes, xiao-2025-ml-omics]
+sources: [kim-2026-genai-synbio, wu-2026-food-enzymes, xiao-2025-ml-omics, shi-2026-ai-enzyme-engineering, ren-2026-protein-generation]
 model_class: [GenAI, Deep Learning]
 validation: both
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Generative adversarial network
@@ -31,7 +31,7 @@ each other ([[kim-2026-genai-synbio]] Fig. 2, p. 3; image).
 | Code or weights | not stated in any of the three sources |
 | Source wording | "A pioneering study employed a Wasserstein GAN (WGAN) trained on native E. coli promoters to generate synthetic variants with tunable expression strengths, which were validated in E. coli" ([[kim-2026-genai-synbio]] p. 6). "Early continuous-space generative models, such as generative adversarial networks struggled with this dual requirement due to mode collapse and the inherent difficulty of modeling high-dimensional physical constraints" ([[wu-2026-food-enzymes]] §3.3.2, p. 10). "advancements such as Generative Adversarial Networks (GANs) for augmenting food image data sets" ([[xiao-2025-ml-omics]] §5.2, p. 11) |
 | Classification rationale | `GenAI` (adversarial sampling of new samples) and `Deep Learning` (both networks are neural). [[kim-2026-genai-synbio]] lists GANs as one of the four deep generative model families (Fig. 2, p. 3), [[wu-2026-food-enzymes]] calls them "continuous-space generative models" (§3.3.2, p. 10) and [[xiao-2025-ml-omics]] uses them generatively for data augmentation (§5.2, p. 11) (unambiguous). `validation: both` because designs from [[kim-2026-genai-synbio]] (pp. 5, 6, 8) and [[wu-2026-food-enzymes]] (§4, p. 12) were tested experimentally while much of the reported work is model performance only (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
-| Sources reviewed | [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]] |
+| Sources reviewed | [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]], [[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]] |
 
 ## Key Details
 
@@ -80,6 +80,47 @@ Register entries that involve this page:
 | Length of GAN-designed 5′ UTR fragments | 25 or 50 | nt | not stated (human cells) | not stated | MPRA training data; CNN activity predictor in an iterative GAN framework; no other conditions stated | [[kim-2026-genai-synbio]] p. 5 |
 | Soluble and catalytically active fraction of [[proteingan]]-generated malate dehydrogenase variants | Twenty-four | % | not stated (host not given) | in vitro | "under in vitro test conditions"; temperature, pH, substrate and time not stated; includes variants with up to 106 amino acid substitutions | [[wu-2026-food-enzymes]] §4, p. 12 |
 
+### In [[shi-2026-ai-enzyme-engineering]] (§3.2.3, p. 6; §4.3, p. 9; Table 4, p. 10)
+
+- **One of "Two primary architectures [that] dominate this space"**, with [[diffusion-model]]s, under
+  the heading of moving "beyond screening natural libraries toward 'active creation'" (§4.3, p. 9).
+  This review does not repeat [[wu-2026-food-enzymes]]'s verdict that diffusion displaced GANs; it
+  presents them as parallel options (ingest observation).
+- **The objective, named:** [[proteingan]] "employs a self-attention-based GAN to learn the diversity of
+  natural protein sequences. By playing a 'minimax game' between a generator and a discriminator, it
+  creates new, highly diverse sequence variants that maintain the physical properties required for
+  folding" (§4.3, p. 9).
+- **Its niche here is sequence, not structure:** the GAN subsection is titled "Expanding Sequence Space
+  with Generative Adversarial Networks" (§3.2.3, p. 6), and Table 4 gives ProteinGAN the application
+  "sequence space expansion" (p. 10) — consistent with [[wu-2026-food-enzymes]]'s placement of GANs on
+  the sequence side and its reservations about continuous-space structure generation (ingest
+  observation).
+- **The adversarial objective outlives the architecture:** SCUBA-D, a diffusion model, "incorporat[es]
+  adversarial losses to minimize data-out-of-distribution errors" (§4.3, p. 9).
+
+### In [[ren-2026-protein-generation]] (§Introduction, p. 1; §Method, p. 5; §Comparative analysis, pp. 7–8; Table 1, p. 10)
+
+- **Two of the four baselines are GANs**, and both are benchmarked rather than described approvingly:
+  [[proteogan]], "A conditional GAN tailored for the functional design of proteins, utilizing
+  hierarchical GO annotations", and [[oplgan]], an unconditional one-per-label design
+  (§Comparative analysis, pp. 7–8). See [[gene-ontology]].
+- **A GAN is also inside the winning model.** Module 3 of [[proteinrg]] "use[s] a Conditional
+  Wasserstein Generative Adversarial Network (CWGAN) with Gradient Penalty (CWGAN-GP) … in the
+  generation of protein sequences", extended with "an auxiliary discriminative classifier capable of
+  handling multiple classes" to raise conditional consistency and intra-class diversity
+  (§Method, p. 5). The adversarial objective is therefore not displaced here but embedded as the final
+  stage of a hierarchy (ingest observation).
+- **The one-per-label experiment tests conditioning itself:** training 50 separate unconditional GANs
+  "allows us to evaluate whether training 50 distinct models could be an alternative to employing a
+  conditioning mechanism" (§Comparative analysis, p. 7). It came second of five on both headline
+  metrics, close behind ProteinRG (Table 1, p. 10).
+- **The shared weakness the paper finds in GANs is diversity:** OpLGAN and ProteoGAN are grouped with
+  ProGen as methods that "produce sequences with significantly lower diversity", with average entropy
+  differences of −0.062 and −0.010 against real sequences (§Comparative analysis, p. 8; Table 1, p. 10).
+- The earliest work the paper cites for generative protein design is also a GAN: an "unconditional GAN
+  for generating the malate dehydrogenase (MDH) enzyme" (§Introduction, p. 1). See
+  [[malate-dehydrogenase]], [[proteingan]].
+
 ## Relationships
 
 - **is-a** deep generative model, alongside [[variational-autoencoder]], [[diffusion-model]] and
@@ -89,9 +130,13 @@ Register entries that involve this page:
 - **contrasts-with** [[diffusion-model]] (said to have overcome GAN mode collapse for structure
   generation)
 - **produces** [[promoter]]s, [[enhancer]]s, [[ribosome-binding-site]]s, [[rna-toehold-switch]]es
+- **used-by** [[proteinrg]] as its third module (CWGAN-GP), and instantiated as [[proteogan]] and
+  [[oplgan]] ([[ren-2026-protein-generation]] §Method, p. 5; §Comparative analysis, pp. 7–8)
 
 ## Sources
 
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 5, 6, 7, 8; Fig. 2, p. 3
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.2.3, p. 6; §4.3, p. 9;
+  Table 4, p. 10
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §3.3.2, p. 10; §4, p. 12
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §5.2, p. 11

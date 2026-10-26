@@ -3,9 +3,9 @@ title: "Deep learning"
 type: entity
 category: concept
 aliases: ["DL"]
-sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, kim-2026-genai-synbio, guo-2026-milk-proteins]
+sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, kim-2026-genai-synbio, guo-2026-milk-proteins, shi-2026-ai-enzyme-engineering]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Deep learning
@@ -106,6 +106,26 @@ hierarchical features directly from raw sequences" ([[wu-2026-food-enzymes]] §2
 - **Process control:** a "hybrid deep-learning model based on long short-term memory networks" for
   [[komagataella-phaffii]] substrate feeding (§6.3, p. 19).
 
+### In [[shi-2026-ai-enzyme-engineering]] (§1, p. 1; §4, p. 9; §4.6, pp. 9–10; §6.1, p. 12)
+
+- **The "Algorithmic Revolution" framing:** the field moved "from classical physics-based
+  simulations-which were computationally expensive and often struggled with the vast complexity of
+  protein dynamics-to data-driven deep learning (DL) architectures" that "excel at extracting
+  high-dimensional patterns from the 'big data' of genomics and proteomics" (§4, p. 9).
+- **Four architectures are dissected** as the field's working set: [[graph-neural-network]]s,
+  [[protein-language-model]]s and attention, generative models
+  ([[generative-adversarial-network]]s and [[diffusion-model]]s), and contrastive learning
+  (§4.1–4.4, p. 9).
+- **The trajectory is toward multimodality:** "While early models focused on single tasks-such as 1D
+  sequence-to-function mapping-current Frontier models like ESM3 integrate 1D (sequence), 2D (residue
+  contacts), and 3D (structure) data into unified frameworks" (§4.6, p. 9).
+- **Success still depends on data, not depth:** "a critical evaluation of these algorithms reveals that
+  their success is still highly dependent on the quality of the training data", and generative models
+  need "a rigorous computational filter-integrating metrics like pLDDT … and solubility scores" to raise
+  experimental success (§4.6, p. 10).
+- **Interpretability is the named next requirement** — "Clear-Box" models that explain mutation effects
+  — possibly through reinforcement learning (§4.6, p. 10; §5.2, p. 11). See [[explainable-ai]].
+
 ## Relationships
 
 - **is-a** [[machine-learning]] (listed among "various ML techniques" in [[xiao-2025-ml-omics]] Abstract, p. 1)
@@ -125,3 +145,5 @@ hierarchical features directly from raw sequences" ([[wu-2026-food-enzymes]] §2
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): §Introduction, p. 1; pp. 2–3, 7–8
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §6, pp. 15–16; §6.1, pp. 16, 18;
   §6.2, p. 18; §6.3, p. 19
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §1, p. 1; §4, p. 9;
+  §4.1–§4.4, p. 9; §4.6, pp. 9–10; §5.2, p. 11; §6.1, p. 12

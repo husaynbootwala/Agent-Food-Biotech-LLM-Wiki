@@ -3,12 +3,12 @@ title: "Convolutional neural network"
 type: entity
 category: computational-model
 aliases: ["CNN", "CNNs"]
-sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, kim-2026-genai-synbio]
+sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering]
 model_class: [Deep Learning]
 validation: both
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Convolutional neural network
@@ -31,7 +31,7 @@ and chromatograms, by utilizing convolutional layers that effectively capture lo
 | Code or weights | not stated in any of the three sources |
 | Source wording | "CNNs is one of the most popular DL models and has been widely applied in many fields ranging from image recognition to speech translation" ([[xiao-2025-ml-omics]] §4.2, p. 8). "DL architectures, such as convolutional neural networks (CNNs), represent a significant step forward in representation learning by automatically capturing local sequence patterns" ([[wu-2026-food-enzymes]] §2.3.2, p. 5). "a convolutional neural network (CNN)-based activity predictor" ([[kim-2026-genai-synbio]] p. 5) |
 | Classification rationale | `Deep Learning`: [[xiao-2025-ml-omics]] lists CNNs under DL in Table 2 (p. 9), [[wu-2026-food-enzymes]] calls them a "DL architecture" (§2.3.2, p. 5) and [[kim-2026-genai-synbio]] uses them only as predictors steering a separate generator (pp. 5, 7), so no source treats the CNN itself as generative (unambiguous). `validation: both` because the CNN-steered designs in [[kim-2026-genai-synbio]] were tested in cells (pp. 5, 7) while the [[xiao-2025-ml-omics]] CNN results are reported as model performance only (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
-| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]], [[kim-2026-genai-synbio]] |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]], [[kim-2026-genai-synbio]], [[shi-2026-ai-enzyme-engineering]] |
 
 ## Key Details
 
@@ -71,6 +71,21 @@ and chromatograms, by utilizing convolutional layers that effectively capture lo
   predictors of a property; here they supply the objective that a [[generative-adversarial-network]] or an
   optimizer maximizes (synthesis of the citations above).
 
+### In [[shi-2026-ai-enzyme-engineering]] (§4.1, p. 9; §4.2, p. 9; §5.4, p. 12)
+
+- **As a component of a kinetic predictor:** [[dlkcat]] "utilizes a GNN-based architecture to encode
+  substrate structures, which are then integrated with protein sequence features via a convolutional
+  neural network (CNN) to predict turnover numbers (kcat)" (§4.1, p. 9); Table 4 records the
+  architecture as a "CNN/GNN hybrid" (p. 10).
+- **At genome scale:** [[evo]] uses "a long-context convolutional architecture to model the interplay
+  between DNA, RNA, and proteins" (§4.2, p. 9).
+- **As the edge-deployable architecture for [[biofoundry|biofoundries]].** This is the review's most
+  unusual claim for CNNs: "real-time control of bioreactors and on-site enzymatic sensing require
+  energy-efficient CNN and LSTM frameworks", and CNNs "can be co-optimized using hardware offset binary
+  coding (OBC) techniques, such as the COMET framework, which leverages bit-width asymmetry to enable
+  deployment on low-power edge devices without sacrificing accuracy" (§5.4, p. 12). The hardware detail
+  is outside this wiki's topic and is recorded here only as the stated motivation (ingest observation).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -95,3 +110,5 @@ Register entries that involve this page:
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §3, p. 5; §4.2, p. 8; §5.2, p. 11; Table 2, p. 9
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3.2, pp. 5–6
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 5, 7
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §4.1, p. 9; §4.2, p. 9;
+  §5.4, p. 12; Table 4, p. 10

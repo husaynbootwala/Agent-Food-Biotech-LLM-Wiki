@@ -3,9 +3,9 @@ title: "Distal site engineering"
 type: entity
 category: engineering-method
 aliases: ["remote site engineering"]
-sources: [wu-2026-food-enzymes]
+sources: [wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering]
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-10-26
 ---
 
 # Distal site engineering
@@ -36,6 +36,24 @@ and dynamics improve without interfering with the active site, the review's answ
 - For pH-dependent inactivation the review recommends CpHMD, which predicts pKa values and analyses
   conformational change by simulating dynamic protonation states (§3.1.1, p. 7).
 
+### In [[shi-2026-ai-enzyme-engineering]] (§3.1.1, p. 5; §3.4.3, p. 8; §3.5.1, pp. 8–9)
+
+- **The enzyme as a communication network.** The current trend "treats the enzyme as a dynamic
+  communication network. These models identify distal mutations that act as “hubs” for allosteric
+  signals, allowing for the reorganization of the protein's internal network to improve efficiency
+  without disrupting the core catalytic residues" (§3.5.1, pp. 8–9).
+- **[[dccna]] is the named method:** "By identifying distal mutation sites that are dynamically coupled
+  to the active site, DCCNA enables the modification of catalytic proficiency without disrupting the core
+  structural integrity", which "highlights the importance of allosteric regulation and long-range
+  epistatic interactions in enzyme redesign" (§3.1.1, p. 5). Its case is
+  [[halide-methyltransferase]].
+- **A "distal shell" case with a number:** [[protein-glutaminase]] was engineered by identifying
+  "mutation sites in the “distal shell” that stabilized the active site under compressive force, leading
+  to a 4.28-fold increase in specific activity" (§3.4.3, p. 8).
+- This matches [[wu-2026-food-enzymes]]'s rationale for the same strategy — improve stability without
+  touching the catalytic centre — and adds the network framing and two worked cases (ingest
+  observation).
+
 ## Relationships
 
 - **contrasts-with** [[active-site-engineering]] (remote versus first-shell residues)
@@ -47,3 +65,4 @@ and dynamics improve without interfering with the active site, the review's answ
 ## Sources
 
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §3.1, pp. 6–8; Fig. 4, p. 7
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.1.1, p. 5; §3.4.3, p. 8; §3.5.1, pp. 8–9

@@ -3,12 +3,12 @@ title: "Protein language model"
 type: entity
 category: computational-model
 aliases: ["PLM", "PLMs"]
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, kim-2026-genai-synbio]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering]
 model_class: [Deep Learning, GenAI]
 validation: both
 code_or_weights_available: Not stated
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Protein language model
@@ -31,7 +31,7 @@ physicochemical patterns from large sequence databases by self-supervised learni
 | Code or weights | not stated in any of the three sources |
 | Source wording | "the field has increasingly adopted PLMs based on transformer architecture … PLMs capture implicit evolutionary constraints and physicochemical patterns through self-supervised learning on large-scale databases such as UniRef50" ([[wu-2026-food-enzymes]] §2.3.2, p. 6). "Through pretraining on massive unlabeled datasets, PLMs capture physicochemical, structural, functional, and evolutionary information encoded in amino acid sequences" ([[kim-2026-genai-synbio]] p. 3). "ZymCTRL enables the generation of peptides that follow a learned probability distribution that reflects the desired properties present in a given dataset" ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2) |
 | Classification rationale | `Deep Learning` for the representation-learning role that dominates [[wu-2026-food-enzymes]] §2.3 (pp. 5–6), and `GenAI` because [[wu-2026-food-enzymes]] counts PLMs among the generative tools of de novo design (§1, p. 2; Fig. 1, p. 3), [[steuer-2026-bitter-peptides]] uses one to sample de novo sequences (§Methods, p. 5) and [[kim-2026-genai-synbio]] devotes its PLM section to generation (pp. 3–4) (ingest inference). `validation: both` because sensory, expression and human-cell results exist alongside purely computational classifier metrics (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
-| Sources reviewed | [[wu-2026-food-enzymes]], [[steuer-2026-bitter-peptides]], [[kim-2026-genai-synbio]] |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[steuer-2026-bitter-peptides]], [[kim-2026-genai-synbio]], [[shi-2026-ai-enzyme-engineering]] |
 
 ## Key Details
 
@@ -95,6 +95,30 @@ physicochemical patterns from large sequence databases by self-supervised learni
   systems remains limited, PLMs are becoming increasingly important for biologically grounded and
   functionally integrated protein design" (p. 4).
 
+### In [[shi-2026-ai-enzyme-engineering]] (§2.2, p. 3; §2.6, p. 4; §3.5.3, p. 9; §4.2, p. 9; Table 3, p. 8)
+
+- **PLMs are this review's answer to the data bottleneck.** Because experimentally validated functional
+  labels are "several orders of magnitude smaller than known sequence data", the field has "pivoted from
+  strictly supervised learning to a 'Pre-training & Knowledge Transfer' paradigm": self-supervised
+  learning on unlabelled data lets PLMs "capture deep evolutionary constraints and physicochemical
+  'grammars' embedded within sequences", so that models "infer functional perturbations via zero-shot
+  prediction or substrate-specific transfer learning with minimal labeled input" (§2.2, p. 3). See
+  [[sequence-function-gap]], [[transfer-learning]].
+- **The food-biotechnology argument is explicit:** multimodal integration "significantly enhances the
+  model's generalizability across 'non-model' enzymes prevalent in agricultural and food biotechnology,
+  allowing for robust catalytic inference from sparse and heterogeneous experimental data sets"
+  (§2.2, p. 3).
+- **Paired with structural GNNs as a "dual-view":** their integration captures "both the evolutionary
+  'grammar' of sequences and the geometric 'syntax' of active sites" (§2.6, p. 4). See
+  [[graph-neural-network]].
+- **Named instances:** ESM3 and Evo as milestones, [[evolvepro]] for in-silico directed evolution
+  (§4.2, p. 9). See [[esm]], [[evo]].
+- **In the review's synthesis of trends,** PLM-derived "semantic features" are one of the three strands —
+  with structural dynamics and evolutionary history — that multimodal integration combines (§3.5.3,
+  p. 9).
+- **Its stated limitation, in Table 3** (p. 8): the "PLM/Rosetta" methodology is "limited by training
+  set bias" — the same evolutionary-bias problem the review raises in §1 (ingest observation).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -114,6 +138,8 @@ physicochemical patterns from large sequence databases by self-supervised learni
 
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §1, p. 2; §2.3.1–§2.3.2, pp. 5–6;
   §3.3.3, p. 11; §4.1, p. 12; Table 1, p. 2; Table 2, p. 5; Fig. 1, p. 3; Fig. 3, p. 5
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §2.2, p. 3; §2.6, p. 4;
+  §3.5.3, p. 9; §4.2, p. 9; Table 3, p. 8; Table 4, p. 10
 - [[steuer-2026-bitter-peptides]] (`de novo bitter peptides.pdf`): §Results and discussion, pp. 2, 4, 5;
   §Methods, p. 5; Figs. 2–3, pp. 3, 5
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 3–4
