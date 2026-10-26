@@ -75,6 +75,8 @@ maximizing variance retention" ([[xiao-2025-ml-omics]] §4.1, p. 7; Table 2, p. 
 - **contrasts-with** [[partial-least-squares]] (PLS-DA is the supervised counterpart)
 - **used-by** [[hierarchical-cluster-analysis]], [[support-vector-machine]], [[random-forest]] pipelines
 - **used-in-process** [[food-authentication]]
+- **contrasts-with** [[protocatechuic-acid]] — unrelated, but also abbreviated PCA in the fermentation
+  literature; the alias PCA belongs to this page only (ingest observation)
 
 ## Sources
 

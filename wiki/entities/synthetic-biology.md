@@ -3,9 +3,9 @@ title: "Synthetic biology"
 type: entity
 category: concept
 aliases: ["synbio"]
-sources: [kim-2026-genai-synbio, lu-2026-microbial-proteins]
+sources: [kim-2026-genai-synbio, lu-2026-microbial-proteins, li-2024-phenolic-acids]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-25
 ---
 
 # Synthetic biology
@@ -46,6 +46,21 @@ programmable control over living systems by designing and engineering biological
   explicitly excludes metabolic engineering and pathway design, which are the parts of synthetic biology
   closest to food production (§Introduction, p. 1) `(ingest observation)`.
 
+### In [[li-2024-phenolic-acids]]
+
+- Paired with [[metabolic-engineering]] as the two disciplines behind microbial cell factories: "The
+  development of microbial cell factories using metabolic engineering and synthetic biology approaches,
+  to produce phenolic acids, has become a research focus" (§1, p. 1); biotechnological production of
+  [[4-hydroxybenzoic-acid]] "via synthetic biology may be a feasible alternative used in the food or
+  pharmaceutical industry" (§4.1, p. 6).
+- **The parts it contributes** are regulatory rather than catalytic: metabolite biosensors,
+  [[quorum-sensing]] circuits, thermosensors, phase-dependent [[promoter]]s and CRISPR-dCas9, assembled
+  into the [[dynamic-regulation]] systems of §7 (pp. 9–10). The review's closing proposal is "multilevel
+  circuits", "which integrated different tools from DNA, RNA, and protein levels into a regulatory
+  circuit, to avoid the limitations of a single part and achieve more complex functions" (§7, p. 10).
+- "with the development of synthetic biology, the dynamic regulation strategies will be widely used in
+  the construction of microbial cell factories" (§7, p. 10).
+
 ## Agreements & Contradictions
 
 Register entries that involve this page:
@@ -81,3 +96,4 @@ Register entries that involve this page:
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): §Summary and §Introduction, p. 1; pp. 7, 9, 10
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2, p. 3; §3.3.1, p. 15; §5, p. 23;
   Fig. 3, p. 14
+- [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §1, p. 1; §4.1, p. 6; §7, pp. 9–10

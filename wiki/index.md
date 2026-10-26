@@ -47,11 +47,17 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   (2026). 156 yeasts isolated from a baijiu fermentation; seven ester-producing *W. anomalus* strains
   profiled under ethanol, acetic acid and inoculum stress; an XGBoost model (R² 0.89) ranks strains and
   picks a 14%–16% inoculum. The wiki's first traditional-fermentation source.
+- [[li-2024-phenolic-acids]]: *Recent Advances in Microbial Metabolic Engineering for Production of
+  Natural Phenolic Acids* (2024). Review of microbial cell factories for the fourteen phenolic acids:
+  precursor supply into the shikimate pathway, one engineered branch per acid, and dynamic regulation
+  against product toxicity. The wiki's first source on small-molecule production, and its only one that
+  engineers organisms without a computational model.
 
 ## Entities
 
 ### Enzymes
 
+- [[4-hydroxybenzoate-hydroxylase]]: PobA; its Y385F/T294A variant switches the reaction from 4-HBA to gallic acid.
 - [[alpha-amylase]]: Second most produced enzyme class globally; made at 3806.7 U/mL in *B. subtilis* and 25,000 U/mL in *P. pastoris*.
 - [[alpha-galactosidase]]: Degrades soybean oligosaccharides; mutants screened from an AlphaFold model plus MD.
 - [[amidase]]: Loop-flexibility case: the I97L/G195A variant gained 6.2-fold catalytic activity.
@@ -60,6 +66,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[cellobiose-2-epimerase]]: Flexible loop exchange widened the active-site entrance (variants RmC and StC).
 - [[cellulase]]: Target of ML discovery (MCIC) and of optimal pH and temperature prediction.
 - [[chymosin]]: The cheese protease, expressed in *P. pastoris* under methanol-free glycolytic promoters; its titer is printed only as `N.D.`
+- [[dahp-synthase]]: The feedback-controlled entry step of the shikimate pathway; AroG S180F raised shikimate 85%.
 - [[deoxynivalenol-degrading-enzyme]]: Ancestral Anc216 and its mutant Anc216_M5, 16.3 degrees C gain in T50.
 - [[formate-dehydrogenase]]: Steric-hindrance case: P68G eased substrate entry for 11% more activity.
 - [[glutamic-acid-decarboxylase]]: CpHMD found its salt-bridge switch; the designed mutant gained 43.5-fold efficiency.
@@ -73,10 +80,12 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[mannanase]]: From A. niger CBS513.8; virtual saturation mutagenesis gave mut5, 70% more thermostable.
 - [[nattokinase]]: Two disulfide variants gained both half-life and specific activity.
 - [[pectin-lyase]]: S514D/S538E for acidic juice; 8.39-fold orange juice transmittance.
+- [[phenylalanine-ammonia-lyase]]: PAL, the phenylalanine-branch counterpart; 6.9 g/L cinnamic acid.
 - [[phytase]]: LpPH from L. plantarum; disulfide engineering raised the optimum by 15 degrees C.
 - [[protease]]: Structure-guided variant M84 for high-acid fruit systems; 85 to 92 degrees C.
 - [[pullulanase]]: G692M from three stability predictors; Tm up 3.8 degrees C, half-life 2.1-fold.
 - [[transglutaminase]]: TGm1 from S. mobaraensis; the E28T variant gained 23.7% activity.
+- [[tyrosine-ammonia-lyase]]: TAL, the gateway from tyrosine to p-coumaric acid and the hydroxycinnamic family.
 - [[xylanase]]: Ancestral TmxN3 (half-life 55 to 330 min at 100 degrees C) and disulfide-engineered rMxylcd.
 - [[zearalenone-degrading-enzyme]]: ZD7, mined by the graph network CACLENS; over 80% ZEN degraded in wheat flour.
 
@@ -97,6 +106,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[listeria-monocytogenes]]: Foodborne pathogen; transcriptomics under lactic acid stress found plasmid genes upregulated.
 - [[nicotiana-benthamiana]]: Plant host used as a green bioreactor; lactoferrin at 40 µg/g with antibacterial activity confirmed.
 - [[nicotiana-tabacum]]: Tobacco chloroplast expression of α-lactalbumin, including from freeze-dried chloroplasts.
+- [[pseudomonas-putida]]: KT2440, the review's industrial platform for aromatics and lignin-derived feedstocks.
 - [[saccharomyces-cerevisiae]]: Yeast host for milk proteins and for testing DL-designed promoters; the baker's-yeast fed-batch example is linked here as background.
 - [[streptomyces-mobaraensis]]: Source of the glutamine transaminase TGm1.
 - [[trichoderma-reesei]]: GRAS filamentous fungus with direct secretion; a leading high-titer chassis for β-lactoglobulin and lactoferrin.
@@ -140,15 +150,32 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 
 ### Compounds & metabolites
 
+- [[3-4-dihydroxyphenylacetic-acid]]: Reached from 4-HPA by HpaBC; 1.86 g/L, still too low for industry.
+- [[3-hydroxybenzoic-acid]]: From chorismate via Hyg5; 2.2 g/L, and a 5.3-fold gain from a two-strain coculture.
+- [[4-hydroxybenzoic-acid]]: Typical phenolic acid; 36.6 g/L in growth-arrested C. glutamicum despite its toxicity.
+- [[4-hydroxyphenylacetic-acid]]: 25.4 g/L after plasma mutagenesis, ALE and genome shuffling; quorum sensing added 46.4%.
+- [[caffeic-acid]]: Three routes from tyrosine; cofactor recycling gave 5.5 g/L, and 7.9 g/L is the stated record.
+- [[cinnamic-acid]]: The unsubstituted hydroxycinnamic parent, made from phenylalanine by PAL.
 - [[deoxynivalenol]]: Mycotoxin degraded by ancestral-reconstructed enzymes.
 - [[ethyl-acetate]]: The dominant fruity ester of Fengxiang baijiu and the unit of total esters; peaks at moderate acid and ethanol stress.
+- [[ferulic-acid]]: The only precursor for vanillin that EU and US rules accept as nature-identical; SAM-limited.
+- [[gallic-acid]]: From protocatechuic acid by a PobA double variant; 1.3 g/L de novo.
+- [[gentisate]]: The least-developed member; 365 mg/L from a P. chlororaphis strain.
+- [[p-coumaric-acid]]: Hub compound and precursor-balance showcase; 12.5 g/L once E4P and PEP were balanced.
+- [[phenylacetic-acid]]: 0.77 g/L by fermentation, 11.6 g/L by a five-enzyme whole-cell cascade.
+- [[protocatechuic-acid]]: The review's best-produced compound, 82.7 g/L in growth-arrested C. glutamicum.
+- [[s-adenosylmethionine]]: The methyl donor whose scarcity is the rate-limiting step for ferulic and vanillic acid.
+- [[salicylic-acid]]: 11.5 g/L from glucose; its glucoside is the review's glycosidation example.
 - [[short-chain-fatty-acid]]: Acetic, propionic and butyric acids from microbial fibre fermentation; low in diabetes.
+- [[vanillic-acid]]: Flavour ingredient and vanillin precursor; over 95% yield from ferulic acid by deleting vanAB.
+- [[vanillin]]: 20,000 tons a year; toxic to yeast at 0.5 g/L, tolerated at 25 g/L as its glucoside.
 - [[zearalenone]]: Mycotoxin degraded by ZD7, with its metabolite alpha-ZOL.
 
 ### Substrates & ingredients
 
 - [[daqu]]: Traditional baijiu starter for saccharification and fermentation; source of the ester-producing yeasts.
 - [[dietary-fiber]]: The main dietary lever on the gut microbiota; effects depend on the individual's microbes.
+- [[lignin]]: The renewable aromatic feedstock; its released acids work far better than the depolymerized polymer.
 - [[whey-protein]]: The whey fraction as an ingredient: α-lactalbumin and β-lactoglobulin, hard to separate from each other.
 
 ### Food products
@@ -175,7 +202,10 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[ultrafiltration]]: Size-based separation that mannan defeats, used to fractionate the two whey proteins.
 
 ### Pathways
+
 - [[heme-biosynthesis-pathway]]: The most-engineered pathway in the wiki: every globin titer turns on heme supply and loss.
+- [[pentose-phosphate-pathway]]: Supplies erythrose-4-phosphate; a heterologous phosphoketolase diverts more flux to it.
+- [[shikimate-pathway]]: Where every phenolic acid starts; its PEP and E4P supply and its feedback controls are the targets.
 - [[unfolded-protein-response]]: The ER stress-signalling pathway that limits secretion, and the engineering target that relieves it.
 
 ### Analytical methods
@@ -240,6 +270,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[deep-learning]]: Multilayer-neural-network branch of machine learning; automated feature extraction and its food, enzyme and synbio applications across four sources.
 - [[design-build-test-learn-cycle]]: Synthetic biology's iterative framework, said to be reordering into learn-design-build-test.
 - [[explainable-ai]]: XAI: SHAP, LIME, attention and hybrid models against black-box predictions.
+- [[feedback-inhibition]]: Product inhibition of the shikimate enzymes, relieved by feedback-resistant variants.
 - [[flavor-prediction]]: ML from composition to perceived taste and aroma; two bitter-peptide classifiers compared; baijiu total-volatile prediction.
 - [[food-authentication]]: Origin and adulteration checks; the most frequent foodomics use of ML.
 - [[food-matrix-effects]]: Viscosity, inhibitors and heterogeneity that degrade performance outside buffer.
@@ -257,9 +288,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[off-flavor]]: The unsolved sensory problem: musty in microbial protein, beany in plant protein, masked with additives.
 - [[out-of-distribution]]: Confident but wrong predictions for sequences unlike the training data.
 - [[personalized-nutrition]]: No one-size-fits-all diet; ML predicts individual responses from microbiome and genotype.
+- [[phenolic-acid]]: Fourteen plant compounds in three families, used as food additives, flavourings and preservatives.
 - [[phosphorylation]]: The Ser/Thr modification behind casein's calcium binding, absent in microbial hosts until kinases are coexpressed.
 - [[post-translational-modification]]: The review's organizing idea: sequence fidelity is necessary but not sufficient for function.
 - [[protein-binder]]: Designed proteins and minibinders that engage a chosen target; the most experimentally validated class of de novo design.
+- [[quorum-sensing]]: Cell-density switches used as timers, turning production on once the culture is dense.
 - [[rna-foundation-model]]: Transcriptome-pre-trained model for RNA, split by this wiki's sources into predictive and generative kinds.
 - [[safe-by-design]]: Embedding safety constraints in the generative objective rather than screening after.
 - [[stability-activity-tradeoff]]: Active-site gains often cost stability; the reason for distal-site work.
@@ -271,6 +304,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 ### Engineering methods
 
 - [[active-site-engineering]]: Remodelling first-shell residues for affinity, steric relief or flexibility.
+- [[adaptive-laboratory-evolution]]: Non-rational evolution used to recover growth after deletions and to beat product toxicity.
 - [[ancestral-sequence-reconstruction]]: Inferring ancestral sequences for stable, plastic scaffolds.
 - [[chaperone-coexpression]]: The most-repeated strategy in the review: BiPA, Hac1p, Pdi1/Ero1, PPIase, and 31 chaperones at once.
 - [[codon-optimization]]: Rewriting a gene in synonymous codons; a multiobjective problem that deep learning now handles.
@@ -280,7 +314,9 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[directed-evolution]]: Iterative mutagenesis and screening; the baseline the review moves away from.
 - [[distal-site-engineering]]: Stabilising through residues far from the catalytic centre.
 - [[disulfide-bond-engineering]]: Adding covalent bridges to reduce unfolded-state entropy.
+- [[dynamic-regulation]]: Biosensor and quorum-sensing circuits that separate growth from production in time.
 - [[glycoengineering]]: Rebuilding a yeast host's glycosylation toward the human pattern, by knockout and by added glycosyltransferases.
+- [[metabolic-engineering]]: Redesigning central metabolism and pathway branches to overproduce a metabolite.
 - [[multicopy-integration]]: Raising gene dosage, always paired with folding capacity because the secretory pathway saturates.
 - [[protein-hallucination]]: Holistic design coupling structure and sequence to invent new proteins.
 - [[protein-inpainting]]: Rebuilding masked backbone regions around predefined motifs to create functional scaffolds.
