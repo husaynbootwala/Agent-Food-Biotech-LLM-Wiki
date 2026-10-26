@@ -316,7 +316,7 @@ Every page except `index.md` itself must appear exactly once. Category headings 
 
 ## [YYYY-MM-DD] extract | <Source title>
 - source: <slug> (`raw filename`)             (plain text: the source page may not exist yet)
-- raw/ baseline addition: `<file>`: <sha256>, <bytes>        (if the file was new since the last baseline)
+- raw/ baseline addition: `<file>`: <sha256>, <bytes>        (new files outside a batch; in a batch the baselines are in the batch's opening `update` entry, §10.4 step 1)
 - tools: <tool and version for each element type; fallbacks used and why>
 - coverage: pages N/N; figures X/Y; tables X/Y; equations X/Y; references N; headings N/N
 - image coverage: true page count N; pages rendered: <list + dpi + why>; unreadable: <list or "none">

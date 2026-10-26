@@ -32,6 +32,15 @@ The extraction layer (`EXTRACTION_DIR`, inside `wiki/`) is tracked like the page
    `stash`, `restore`, `remote`, `tag`, and branch deletion. Approval for one command does not cover the
    next. Read-only commands (`status`, `diff`, `log`, `show`, listing branches) and `git add wiki/...`
    need no approval.
+
+   **The one exception is the batch approval (§10.4 step 1).** Sources arrive in batches of
+   `INGEST_BATCH_SIZE` (§0). One approval at the start of a batch covers creating that batch's branch
+   and every `extract:` and `ingest:` commit made on it, for the sources named in that batch. It covers
+   nothing else: the merge, the push and any `revert`, `stash` or `restore` still need their own
+   approval, and so does any commit that is not one of the batch's own `extract:`/`ingest:` pairs. The
+   approval lapses when the batch is merged or abandoned. Anything that stops a batch (§10.4 step 4)
+   suspends it until the user says to continue.
+
 2. **Never rewrite or destroy history.** Never use:
    - `reset --hard`, `commit --amend`, `rebase`, `filter-branch`/`filter-repo`
    - `push --force` or `--force-with-lease`
@@ -279,17 +288,27 @@ Git for Windows runs the hook with its bundled shell, so it works on Windows, ma
 
 ### 10.4 Everyday workflow
 
-**Ingesting a source** (wraps §8.1 in `wiki-ingest`):
-1. **Start a branch.** Check that `main` is clean (`git status`). With approval, run
-   `git switch -c ingest/<source-slug>`.
-2. **Extract and commit the extraction separately** (§8.1 step 1). Stage only the extraction folder and
-   the log (`git add wiki/extracted/<source-slug>/ wiki/log.md`, plus, with approval,
-   `git add "raw/<new file>"` if the source is a new file), show the user the file list and sizes
-   (`git diff --cached --stat`), and commit on approval:
-   - Subject: `extract: <source-slug> (N figures, M tables)`.
-   - Body: tools used; the audit counts; open gaps.
-3. **Ingest** exactly as in §8.1 steps 2–10 (`wiki-ingest`), including the log entry and lint.
-4. **Review.** Run `git add wiki/`, then:
+**Ingesting a batch of sources** (wraps §8.1 in `wiki-ingest`). Sources arrive in batches of
+`INGEST_BATCH_SIZE` (§0). One branch, one merge and one push per batch; one `extract:` and one
+`ingest:` commit per source. With `INGEST_BATCH_SIZE = 1` this is the one-source-per-branch workflow.
+
+1. **Open the batch.** Check that `main` is clean (`git status`). Record the batch's `raw/` baseline:
+   for every file of the batch that is new since the last baseline, compute its SHA-256 and size and
+   write them in one `update` log entry (§8.2 in `wiki-maintenance`), so lint's `raw` check is clean
+   from the first commit and the pre-commit hook accepts each source as it is staged. Then ask for the
+   **batch approval** (§10.1 rule 1), naming the sources it covers, and on approval run
+   `git switch -c ingest/batch-<YYYY-MM-DD>` (append `-b`, `-c` … if the day already has a batch).
+2. **For each source in turn,** run §8.1 steps 1–10 and make its two commits. The batch approval covers
+   both, so do not stop for approval; report each commit in one line as you make it.
+   - After §8.1 step 1, stage only that source's extraction folder, the log and, if it is a new file,
+     its PDF (`git add wiki/extracted/<slug>/ wiki/log.md "raw/<file>"`), show the file list and sizes
+     (`git diff --cached --stat`) and commit:
+     - Subject: `extract: <source-slug> (N figures, M tables)`.
+     - Body: tools used; the audit counts; open gaps.
+   - After §8.1 step 10, review as in step 3, then `git add wiki/` and commit:
+     - Subject: `ingest: <source-slug> (N created, M updated)`, imperative and at most 72 characters.
+     - Body: one line each for pages created, pages updated, contradictions added and image coverage.
+3. **Review each source before its `ingest:` commit.** Run:
    ```
    git diff --cached --name-status          # A = page created, M = page updated, D = deleted
    git diff --cached --numstat -- wiki/     # lines added / removed per page
@@ -297,20 +316,30 @@ Git for Windows runs the hook with its bundled shell, so it works on Windows, ma
    Show the user:
    - the pages created and the pages updated, with counts;
    - **every existing page that lost lines**, with the reason for each removal. Under "merge, don't
-     overwrite" (CLAUDE.md §2 rule 4), an ingest should mostly add. Removed or substantially shortened content
-     suggests information loss and must be called out.
-   - any change under `wiki/extracted/` at this stage: the extraction was already committed, so a change
-     here is a correction and must be explained (or moved to its own `extract:` commit).
-5. **Commit.** Suggest a message and commit on approval. Format:
-   - Subject: `ingest: <source-slug> (N created, M updated)`, imperative and at most 72 characters.
-   - Body: one line each for pages created, pages updated, contradictions added and image coverage.
-6. **Merge into main** on approval, keeping the extract and ingest commits visible as one unit:
+     overwrite" (CLAUDE.md §2 rule 4), an ingest should mostly add. Removed or substantially shortened
+     content suggests information loss and must be called out.
+   - any change under `wiki/extracted/` at this stage: that source's extraction was already committed,
+     so a change here is a correction and must be explained (or moved to its own `extract:` commit).
+4. **Stop the batch** and ask the user before going on if any of this happens: an existing page loses
+   sourced content; lint reports an error that is not fixed; the raw/ alarm fires (§10.1 rule 3); or a
+   source turns out to duplicate or version one already in the wiki (§8.2). Work already committed
+   stays on the branch.
+5. **Review the whole batch** when the last source is done:
+   ```
+   git log --oneline main..ingest/batch-<date>
+   git diff --stat main...ingest/batch-<date>
+   ```
+   Show the user the per-source totals and the batch total, and run a full lint.
+6. **Merge into main** on approval, keeping every commit of the batch visible as one unit:
    ```
    git switch main
-   git merge --no-ff ingest/<source-slug> -m "merge: ingest <source-slug>"
+   git merge --no-ff ingest/batch-<date> -m "merge: ingest batch <date> (<slug>, <slug>, …)"
    ```
-7. **Push** on approval: `git push origin main`. Afterwards, with approval, delete the branch
-   (`git branch -d ingest/<source-slug>`).
+   The same approval covers deleting the branch afterwards (`git branch -d ingest/batch-<date>`).
+7. **Push** on approval: `git push origin main`.
+
+A batch may be merged short of `INGEST_BATCH_SIZE` — if the user says to stop, or if step 4 stopped it
+and they choose not to continue. Never hold a finished batch back waiting for more sources.
 
 **Other changes:**
 - **Commit types:**
@@ -335,9 +364,12 @@ Git for Windows runs the hook with its bundled shell, so it works on Windows, ma
   for an operation.
 - Do not write commit hashes into the log. That would need yet another commit.
 
-**Undoing.** To undo a merged ingest, propose `git revert -m 1 <merge-commit>`. This adds a new commit
-that reverses it, without rewriting history. Log it as an `update` entry. A revert keeps the old
-figures in history; with plain git, the repository does not shrink.
+**Undoing.** To undo a whole merged batch, propose `git revert -m 1 <merge-commit>`: this reverses
+every source in it. To undo **one source** of a merged batch, revert that source's own two commits
+instead, newest first: `git revert <ingest-commit> <extract-commit>`. Either way the revert adds new
+commits without rewriting history, and is logged as an `update` entry. Reverting one source can leave
+later sources of the same batch linking to pages it created, so run lint afterwards and fix what it
+reports. A revert keeps the old figures in history; with plain git, the repository does not shrink.
 
 ### 10.5 Private GitHub repository
 1. The user creates an **empty, private** repository on GitHub (github.com/new). They choose a name, set
@@ -378,8 +410,8 @@ Never run these tests in the real project, and never modify the real `raw/`.
 | Task | Command |
 |---|---|
 | What has changed? | `git status`, then `git diff --stat` |
-| Review an ingest branch | `git diff --stat main...ingest/<slug>`, then `git diff main...ingest/<slug> -- wiki/entities` |
-| Merge an ingest | `git switch main`, then `git merge --no-ff ingest/<slug>` |
+| Review an ingest batch | `git diff --stat main...ingest/batch-<date>`, then `git diff main...ingest/batch-<date> -- wiki/entities` |
+| Merge an ingest batch | `git switch main`, then `git merge --no-ff ingest/batch-<date>` |
 | Undo a merged ingest | `git log --oneline --merges` to find it, then `git revert -m 1 <hash>` |
 | Compare two branches | `git diff --stat <branch-a>...<branch-b>` |
 | History of one page | `git log --follow -p -- wiki/entities/<page>.md` |

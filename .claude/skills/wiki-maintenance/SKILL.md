@@ -14,9 +14,12 @@ lives" in CLAUDE.md §8 says which file holds a section. The hard rules in CLAUD
 ---
 
 ### 8.2 New or changed files in `raw/`
-- **A new file appears:** record its SHA-256 and size in that file's ingest log entry ("raw/ baseline
-  addition"), then ingest it with §8.1. If the user decides not to ingest it, record its baseline line in
-  an `update` log entry instead, so lint's `raw` check stays clean.
+- **A new file appears:** record its SHA-256 and size in the log, then ingest it with §8.1. With version
+  control on, the baselines of a whole batch are recorded together in the `update` entry that opens the
+  batch (§10.4 step 1), so lint's `raw` check stays clean while the rest of the batch waits its turn; a
+  source added outside a batch records its line in its own `extract` entry ("raw/ baseline addition").
+  If the user decides not to ingest a file at all, record its baseline line in an `update` log entry, so
+  lint's `raw` check stays clean.
 - **An existing file's hash differs from the baseline**, or a file disappears: stop and tell the user.
   Do not "fix" `raw/`. Re-ingest only if the user asks, and log it. A re-ingest also rebuilds the
   source's extraction folder; list the extraction files that changed in the log.

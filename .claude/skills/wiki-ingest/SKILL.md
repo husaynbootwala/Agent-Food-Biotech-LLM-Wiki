@@ -14,17 +14,23 @@ lives" in CLAUDE.md §8 says which file holds a section. The hard rules in CLAUD
 ---
 
 ### 8.1 Ingest (one source at a time)
-0. **Version control (only if `VERSION_CONTROL` is on):** before anything else, start the ingest branch
-   (`wiki-version-control` skill, §10.4 step 1). Commit the extraction after step 1 and the pages after
-   step 10 (§10.4).
+0. **Version control (only if `VERSION_CONTROL` is on):** sources are ingested in batches of
+   `INGEST_BATCH_SIZE` (§0). If this is the first source of a batch, open the batch first
+   (`wiki-version-control` skill, §10.4 step 1): record the batch's raw/ baseline, get the batch
+   approval, create the batch branch. Otherwise continue on the branch the batch already has. Commit
+   the extraction after step 1 and the pages after step 10 (§10.4 step 2); the merge and the push
+   happen once, after the last source of the batch.
+
 1. **Extract the source losslessly** into `EXTRACTION_DIR/<source-slug>/` (§8.1.1), with the image
    protocol (§8.1.2) and the tools in §8.1.3. Finish the audit and `gaps.md`, then append the `extract`
    log entry (§6.4) and run `python tools/lint.py --only extracted,raw` **and
    `python tools/extraction_check.py <slug>` (§8.1.4)**. Fix every error the checker reports, and
    inspect every warning and record what you decided in `audit.md`.
-   - **File new since the baseline?** First follow §8.2 (`wiki-maintenance` skill): record its baseline
-     line (in the `extract` entry), and check whether it duplicates, versions or supplements a source
-     already in the wiki.
+    - **File new since the baseline?** First follow §8.2 (`wiki-maintenance` skill): check whether it
+     duplicates, versions or supplements a source already in the wiki. Its baseline line was recorded
+     when the batch was opened (§10.4 step 1); if it was not — a source added mid-batch, or version
+     control `off` — record it now, in the `extract` entry.
+
 2. **Read the source fully,** from the extraction and, where the audit flags doubt, from the PDF itself.
    Text extraction alone is not a full read: read every figure and table description.
    - **Very large sources** (e.g. more than ~150 pages): you may delegate reading of sections to helper
