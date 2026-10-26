@@ -424,3 +424,22 @@ updated: 2026-10-23
 - **Not changed:** the raw/ alarm, never rewriting history or bypassing the hook, the private GitHub repository, extraction committed separately from pages, and the per-source review for lost content (CLAUDE.md §2 rule 4), which now runs before each `ingest:` commit instead of before a single one.
 - **Applied by the user, not the agent:** the harness refuses agent edits under `.claude/skills/` as self-modification, so the five skill edits were handed over as find/replace blocks and applied by the user. All six locations were then read back and verified; two arrived damaged on the first pass (code fences as `'''`, lost indentation) and were corrected. Three stale cross-references found by sweeping afterwards (the §10.7 branch names and the Undoing paragraph) were fixed in the same pass.
 - lint after the change: 0 errors, 115 warnings, unchanged from before it (all heuristic `units` false positives).
+
+## [2026-10-25] update | Open ingest batch 2026-10-25 (five sources): raw/ baseline
+- batch: `ingest/batch-2026-10-25`, approved by the user for the five files below (branch creation and each source's `extract:` and `ingest:` commits; not the merge or the push).
+- raw/ baseline addition (SHA-256, bytes):
+  - `07 Fengxiang Taibai Baijiu Fermentation.pdf`: f8619eb4e52e21c36f0cc89486b85da3a6537290dec46f86d922472d65fcb54e, 3522083
+  - `08 metabolic engineering phenolic acids.pdf`: e8e973255184d2632d60826e61defeb6cb33aafcdbf0db466a2f8d4f604bf85e, 4869904
+  - `09 structural to de novo.pdf`: b24843d5a3f016629333dd7e7e6fb16c04c69e45a1b022ebaf6f9cec376b3865, 12978478
+  - `10 AI driven biocatalyst design.pdf`: 5e8f7a020b73d8009364e091f7d8433cdb7e6b5e20e5468a94140bd8e94a10f6, 10680251
+  - `11 data scarcity in LLMs.pdf`: 7c448b69a799c3cde16c4d645835e20dbf8443cb554a07cbeece16bd677305a8, 2010799
+- §8.2 check: all five are new since the last baseline, and the six ingested files are unchanged. From first-page metadata, none duplicates, versions or supplements an ingested source or one another: an original article on ester-producing yeasts from Fengxiang Taibai baijiu (J. Food Sci. 2026); a review of microbial metabolic engineering for phenolic acids (J. Agric. Food Chem. 2024, 72, 4538); a review of AI-driven enzyme engineering from structure prediction to de novo design (J. Agric. Food Chem. 2026, 74, 9975); a review of enzyme engineering from classical strategies to AI-driven design (J. Agric. Food Chem. 2026, 74, 24761); and a problem-solving protocol on de novo protein sequence generation under data scarcity (Brief. Bioinform. 2026, 27, bbag095). The two enzyme-engineering reviews (09, 10) overlap each other and [[wu-2026-food-enzymes]] in subject, but have different authors, DOIs and pages: neighbouring reviews, not versions.
+
+## [2026-10-25] extract | Screening and Identification of Ester-Producing Strains From Fengxiang Taibai Baijiu Fermentation: Machine Learning-Assisted Evaluation Under Ethanol-Acetic Acid Co-Stress
+- source: li-2026-baijiu-yeasts (`07 Fengxiang Taibai Baijiu Fermentation.pdf`)
+- raw/ baseline: recorded in the batch-opening `update` entry of 2026-10-25.
+- tools: `tools/extract.py` draft (PyMuPDF 1.28.2 text layer, Docling 2.140.0 cross-check, OCR off), finished by hand; figures from the embedded rasters (lossless); no tables or equations in the article.
+- coverage: pages 18/18; figures 7/7; tables 0/0; equations 0/0; references 44; headings 31/31
+- image coverage: true page count 18; pages rendered: all 18 at 200 and 300 dpi; the seven figures (pp. 6, 7, 9, 10, 11, 15, 16) read from their embedded rasters at native resolution (about 2000 px wide), small labels of Figs. 3–5 from 2–3× enlarged crops; unreadable: single blurred glyphs in Fig. 3/4 labels, all identifiable from position.
+- text-layer corrections (checked at 300 dpi): degree sign mapped to U+25E6 (22×), lost superscripts and subscripts (10⁻¹…10⁻⁶, 10⁶, R², Q², R²X, R²Y, H₂SO₄), spaced figure-panel references and line-end en dashes, front-matter footnotes moved out of the first paragraph, one body sentence misread as a Fig. 5 caption restored, six paragraph breaks joined.
+- gaps: 22, see extracted/li-2026-baijiu-yeasts/gaps.md (supplement and data not in raw/; text-vs-figure mismatches on the F12D-38 optimum, the strain PCA, the top-five ranking, the Extra Trees R² and the PERMANOVA p-values; internal inconsistencies in the inoculum-volume peaks, the conclusion's isolate count and the TT control values).
