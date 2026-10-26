@@ -140,3 +140,5 @@ Register entries that involve this page:
   Table 4, p. 10
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §3.3.2, p. 10; §4, p. 12
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §5.2, p. 11
+- [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, p. 1; §Method, p. 5;
+  §Comparative analysis, pp. 7–8; Table 1, p. 10

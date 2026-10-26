@@ -14,7 +14,8 @@ on the right, both built on transformer encoder blocks—are sequentially transf
 produce functional protein sequences.
 
 **Page:** 3 (PDF page index) · **Image file:** `fig-1.png`
-- read_via: visual (embedded raster `p003-xref7.jpeg`, 1900 × 2351 px, extracted losslessly ≈ 300 dpi
+- read_via: visual
+- read_via notes: visual (embedded raster `p003-xref7.jpeg`, 1900 × 2351 px, extracted losslessly ≈ 300 dpi
   at printed size), caption from the text layer.
 - The figure is a schematic; it has no axes, no data series and no numerical values.
 

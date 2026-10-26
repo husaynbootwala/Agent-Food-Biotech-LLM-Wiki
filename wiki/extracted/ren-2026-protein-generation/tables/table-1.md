@@ -6,7 +6,8 @@ OpL−GAN, ProGen, CVAE, and ProteoGAN in terms of MMD (similarity), MRR (condit
 distributions of real and generated sequences.
 
 **Page:** 10 (PDF page index)
-- read_via: visual (200 dpi render of page 10, cells checked one by one) and text-layer
+- read_via: visual, text-layer
+- read_via notes: visual (200 dpi render of page 10, cells checked one by one) and text-layer
 - tool: Docling table structure, then every cell verified against the render; the dotted leader rules
   that Docling had appended to each header cell were removed, and the minus signs restored.
 

@@ -6,7 +6,8 @@ sequences. b. The Shannon entropy result with 10 natural MDH sequences and 10 ge
 c. The MSA result is obtained by the MEGA software.
 
 **Page:** 8 (PDF page index) · **Image file:** `fig-5.png`
-- read_via: visual (embedded raster `p008-xref26.jpeg`, 2000 × 1345 px ≈ 300 dpi at printed size;
+- read_via: visual
+- read_via notes: visual (embedded raster `p008-xref26.jpeg`, 2000 × 1345 px ≈ 300 dpi at printed size;
   panels re-read from 300–600 dpi page crops), caption from the text layer.
 - Subject: malate dehydrogenase (MDH) sequences.
 

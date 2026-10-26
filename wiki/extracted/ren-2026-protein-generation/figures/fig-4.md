@@ -6,7 +6,8 @@ prediction from Alphafold2 are given in a and b. a. GO:0003796, GO:0009253, GO:0
 GO:0003796 GO:0005576 GO:0008152 GO:0031640 GO:0042742.
 
 **Page:** 7 (PDF page index) · **Image file:** `fig-4.png`
-- read_via: visual (embedded raster `p007-xref22.jpeg`, 2000 × 2168 px ≈ 300 dpi at printed size),
+- read_via: visual
+- read_via notes: visual (embedded raster `p007-xref22.jpeg`, 2000 × 2168 px ≈ 300 dpi at printed size),
   caption from the text layer.
 - Layout: two panels (a, b), each a 2 × 3 grid — top row the natural sequence, bottom row the generated
   one; columns are attention map, 3D structure, predicted IDDT plot.

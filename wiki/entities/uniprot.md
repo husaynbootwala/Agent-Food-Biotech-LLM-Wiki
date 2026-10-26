@@ -3,9 +3,9 @@ title: "UniProt"
 type: entity
 category: dataset
 aliases: ["Universal Protein knowledgebase", "UniProtKB"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, wu-2026-food-enzymes]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, wu-2026-food-enzymes, ren-2026-protein-generation]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # UniProt
@@ -51,6 +51,26 @@ updated: 2026-10-23
   rather than UniProt itself (ingest observation). See [[protein-language-model]],
   [[toxicity-assessment]].
 
+### In [[ren-2026-protein-generation]] (§Introduction, pp. 1–2; §Datasets, p. 2; §Method, p. 4)
+
+- **It is the source of both case-study datasets:** "we apply the proposed method to two protein
+  sequence datasets available from the UniProt Knowledgebase [22]: the Lysozyme sequence dataset and the
+  MDH sequence dataset. These datasets consist of protein sequences and protein keywords. They can be
+  accessed online at https://www.uniprot.org/" (§Datasets, p. 2). See [[lysozyme]],
+  [[malate-dehydrogenase]].
+- **The paper uses it to quantify [[data-scarcity]]**, which is the wiki's only set of counts for how
+  little sequence data a specific functional class has: 711 unique full-length hexon sequences, and
+  "∼2650 unique full-length sequences for Lysozyme, comprising 1163 sequences for Lysozyme C and 1490
+  sequences for Lysozyme G" (§Introduction, pp. 1–2).
+- **Its keyword annotation is incomplete, and that changed the method:** "Due to the occasional absence
+  of protein keywords in the UniProtKB database, we have utilized GO annotations to ascertain the
+  functions of protein sequences" (§Datasets, p. 2). The same gap is given earlier as the reason
+  keyword-conditioned generation is fragile — keywords "are not always available or complete in the
+  UniProtKB database" (§Introduction, p. 2). See [[gene-ontology]].
+- **UniRef50, its clustered derivative, is the pretraining corpus** behind the representation model:
+  ESM-2 was "pretrained with 15 billion parameters on a dataset comprising over 60 million protein
+  sequences from the UniRef50 database" (§Method, p. 4). See [[esm]].
+
 ## Relationships
 
 - **used-by** [[protein-language-model]]s and de novo protein design workflows, as the data foundation
@@ -68,3 +88,5 @@ updated: 2026-10-23
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): Fig. 1 caption, p. 3
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3.2, p. 6 (UniRef50); §5.2,
   p. 13 (ToxProt); reference list, p. 16
+- [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, pp. 1–2;
+  §Datasets, p. 2; §Method, p. 4

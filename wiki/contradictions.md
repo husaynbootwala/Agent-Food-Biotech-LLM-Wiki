@@ -2,7 +2,7 @@
 title: "Contradictions, Tensions & Open Questions"
 type: meta
 aliases: []
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation]
 created: 2026-10-16
 updated: 2026-10-25
 ---
@@ -101,8 +101,20 @@ found yet.
   engaging the allergenicity framework at all (ingest observation). Whether short peptides fall outside that
   framework is not discussed in either source.
 - **Status:** open
+- **Update ([[ren-2026-protein-generation]]):** A third source makes the gap concrete in the opposite
+  direction: it sets out to design around an allergen. Lysozyme is introduced as an enzyme used in "food
+  preservation" whose natural source is a problem — "Most natural lysozyme is derived from bird species,
+  which poses a problem for individuals allergic to egg white" — and the stated aim is "to obtain protein
+  sequences with desired functions that could remove the effect of allergenicity"
+  ([[ren-2026-protein-generation]] §Introduction, pp. 1–2). The paper then reports no allergenicity
+  measurement, prediction or assessment of any kind; its evaluation is distributional and structural
+  (ingest observation). Set against [[lu-2026-microbial-proteins]], which records that the FDA requires
+  the "egg white lysozyme" label whatever organism produced it, the open question sharpens into a
+  specific one that no source in this wiki answers: whether a designed sequence that is no longer the
+  natural allergen would be treated as one (ingest inference). See [[lysozyme]].
 - **Pages affected:** [[allergenicity-assessment]], [[efsa]], [[fda]], [[safe-by-design]],
-  [[de-novo-protein-design]], [[steuer-2026-bitter-peptides]]
+  [[de-novo-protein-design]], [[steuer-2026-bitter-peptides]], [[ren-2026-protein-generation]],
+  [[lysozyme]]
 
 ## t50-superscript-definition-unstated
 

@@ -7,7 +7,8 @@ generated lysozyme sequences and five natural lysozyme sequences randomly sample
 and lysozyme G.
 
 **Page:** 6 (PDF page index) · **Image file:** `fig-3.png`
-- read_via: visual (embedded raster `p006-xref18.jpeg`, 2000 × 1165 px ≈ 300 dpi at printed size;
+- read_via: visual
+- read_via notes: visual (embedded raster `p006-xref18.jpeg`, 2000 × 1165 px ≈ 300 dpi at printed size;
   panels re-read from 300–600 dpi page crops), caption from the text layer.
 - Subject: lysozyme sequences.
 

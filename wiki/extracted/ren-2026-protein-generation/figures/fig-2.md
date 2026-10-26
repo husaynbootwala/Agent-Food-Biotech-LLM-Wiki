@@ -6,7 +6,8 @@ generative module, and (c) the second-stage generative module. It begins by gene
 representation of a protein sequence before producing a functional protein sequence.
 
 **Page:** 4 (PDF page index) · **Image file:** `fig-2.png`
-- read_via: visual (embedded raster `p004-xref11.jpeg`, 2000 × 843 px ≈ 300 dpi at printed size; panels
+- read_via: visual
+- read_via notes: visual (embedded raster `p004-xref11.jpeg`, 2000 × 843 px ≈ 300 dpi at printed size; panels
   re-read from 400 dpi page crops because the printed figure is small), caption from the text layer.
 - Architecture schematic: no axes, no plotted data, no numerical values.
 

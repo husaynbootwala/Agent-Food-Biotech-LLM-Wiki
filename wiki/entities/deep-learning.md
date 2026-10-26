@@ -3,7 +3,7 @@ title: "Deep learning"
 type: entity
 category: concept
 aliases: ["DL"]
-sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, kim-2026-genai-synbio, guo-2026-milk-proteins, shi-2026-ai-enzyme-engineering]
+sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, kim-2026-genai-synbio, guo-2026-milk-proteins, shi-2026-ai-enzyme-engineering, ren-2026-protein-generation]
 created: 2026-10-23
 updated: 2026-10-26
 ---
@@ -126,6 +126,20 @@ hierarchical features directly from raw sequences" ([[wu-2026-food-enzymes]] §2
 - **Interpretability is the named next requirement** — "Clear-Box" models that explain mutation effects
   — possibly through reinforcement learning (§4.6, p. 10; §5.2, p. 11). See [[explainable-ai]].
 
+### In [[ren-2026-protein-generation]] (§Introduction, pp. 1–2; §Discussion, p. 10)
+
+- **Its stated advantage over the physics-based alternative:** "deep learning has gained traction as a
+  powerful and efficient approach to protein engineering", against Monte Carlo sequence search that is
+  "computationally intensive and time-consuming" (§Introduction, p. 1).
+- **The binding constraint named is supervision, not capacity:** "a major challenge in the supervised
+  training of these generative models is the scarcity of labeled data" (§Introduction, p. 1), answered
+  by pretraining and fine-tuning (§Introduction, p. 2). See [[data-scarcity]],
+  [[transfer-learning]].
+- **A worked case of a deep model's limits being practical rather than theoretical:** the authors could
+  not test higher-dimensional representations "due to constraints in computational resources", and
+  hypothesise "a threshold dimension beyond which the performance gains may plateau or diminish"
+  (§Discussion, p. 10).
+
 ## Relationships
 
 - **is-a** [[machine-learning]] (listed among "various ML techniques" in [[xiao-2025-ml-omics]] Abstract, p. 1)
@@ -147,3 +161,5 @@ hierarchical features directly from raw sequences" ([[wu-2026-food-enzymes]] §2
   §6.2, p. 18; §6.3, p. 19
 - [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §1, p. 1; §4, p. 9;
   §4.1–§4.4, p. 9; §4.6, pp. 9–10; §5.2, p. 11; §6.1, p. 12
+- [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, pp. 1–2;
+  §Discussion, p. 10

@@ -6,7 +6,8 @@ versus training steps; c. The MRR with and without classifier versus training st
 and without classifier versus training steps.
 
 **Page:** 10 (PDF page index) · **Image file:** `fig-7.png`
-- read_via: visual (embedded raster `p010-xref34.jpeg`, 2000 × 361 px; panels re-read from a 500 dpi
+- read_via: visual
+- read_via notes: visual (embedded raster `p010-xref34.jpeg`, 2000 × 361 px; panels re-read from a 500 dpi
   page crop because the printed strip is small), caption from the text layer.
 - Four line plots in a row, labelled a, b, c, d.
 

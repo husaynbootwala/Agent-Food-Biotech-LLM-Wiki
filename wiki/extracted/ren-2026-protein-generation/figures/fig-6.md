@@ -7,7 +7,8 @@ GO:0006099, 0006107, 0006108, 0006734, 0009507, 0030060, and 0046554. b. The inp
 include GO:0005739, 0005829, 0006099, 0006107, 0006108, 0006734, and 0030060.
 
 **Page:** 9 (PDF page index) · **Image file:** `fig-6.png`
-- read_via: visual (embedded raster `p009-xref30.jpeg`, 2000 × 2433 px ≈ 300 dpi at printed size),
+- read_via: visual
+- read_via notes: visual (embedded raster `p009-xref30.jpeg`, 2000 × 2433 px ≈ 300 dpi at printed size),
   caption from the text layer.
 - Layout: as Fig. 4 — two panels, each a 2 × 3 grid with the natural sequence above and the generated
   one below; columns are attention map, 3D structure, predicted IDDT plot.
