@@ -1,0 +1,30 @@
+Family,Products,Substrates,Strains,Metabolic engineering strategies,Cultivation,Titer,Yield,Ref
+4-Hydroxybenzoic Acid Family,4-HBA,glucose,P. putida,"deletion of pheA, trpE, hexR, and pobA; overexpression of ubiC and aroG^D146N",fed-batch,1.7 g/L,18.1% (mol/mol),27
+4-Hydroxybenzoic Acid Family,4-HBA,glycerol,P. taiwanensis,"deletion of pobA, hpd, quiC, quiC1, and quiC2; integration of aroG^fbr, ech, vdh, fcs, RtPAL, and tyrA^fbr; overexpression of pgi and ppsA; point mutation in trpE",fed-batch,9.9 g/L,19.2% (mol/mol),32
+4-Hydroxybenzoic Acid Family,4-HBA,glucose,C. glutamicum,"deletion of ldhA, qsuB, qsuD, pobA, pyk, and hpdA; overexpression of ubiC (P. rustigianii) in pCRB22; integration of tkt-tal, aroG (S180F), aroCKB, and aroDAE into the genome",growth-arrested production,36.6 g/L,41% (mol/mol),29
+4-Hydroxybenzoic Acid Family,4-HBA,glucose,C. glutamicum,"deletion of qsuABCD, vdh, csm, trpE, benABC, and pobA; overexpression of ubiC^pr, aroK, and aroF^fbr in plasmid; integration of aroCKB, qsuC, aroG^fbr, and aroE into the genome",fed-batch,19 g/L,9.7% (mol/mol),31
+4-Hydroxybenzoic Acid Family,PCA,glucose,E. coli,"deletion of aroF, aroG, tyrR, pheA, tyrA, and trpE; overexpression of quiC",fed-batch,4.2 g/L,18% (mol/mol),36
+4-Hydroxybenzoic Acid Family,PCA,glucose,C. glutamicum,"deletion of ldhA, pcaGH, and poxF; integration of tkt, tal, aroG^fbr, aroA, aroD, aroCKB, qsuB, ubiC, pobA, and aroE into the genome",growth-arrested production,82.7 g/L,32.8% (mol/mol),39
+4-Hydroxybenzoic Acid Family,PCA,p-CA and FA,P. putida,"construction of p-CA-responsive biosensor; overexpression of vanAB^opt, pobA, and hcnK in an autoregulatory system",fed-batch,12.7 g/L,,47
+4-Hydroxybenzoic Acid Family,PCA,depolymerized lignin,P. putida,deletion of pcaGH; overexpression of hps and phi in plasmid,fed-batch,6.73 mg/L,17.5% (w/w),42
+4-Hydroxybenzoic Acid Family,GA,glucose,E. coli,"overexpression of aroL, ppsA, tktA, aroG^fbr, pobA^Y385F/T294A, and ubiC in plasmids",batch,1.3 g/L,,53
+4-Hydroxybenzoic Acid Family,GA,p-CA,E. coli,"overexpression of fcs, ech, tktA, HFD1, pobA^Y385F, and vanAB in plasmids",batch,,100%,55
+4-Hydroxybenzoic Acid Family,GA,FA,E. coli,"overexpression of fcs, ech, tktA, HFD1, pobA^Y385F, and hpaBC in plasmids",batch,,97.9%,55
+4-Hydroxybenzoic Acid Family,GA,TPA,E. coli,"overexpression of tphAabc, tphB, and pobA^mut in plasmids",batch,2.7 mM/L,92.5% (mol/mol),52
+4-Hydroxybenzoic Acid Family,VA,FA,P. putida,deletion of vanAB,batch,,95% (mol/mol),64
+4-Hydroxybenzoic Acid Family,VA,glucose,E. coli,"overexpression of ppsA, tktA, aroG^fbr, metA, and cysE; deletion of metJ; introduction of Bt-asbF and Hs-OMT",batch,0.42 g/L,,65
+4-Hydroxybenzoic Acid Family,SA,glucose,E. coli,"overexpression of heterologous pchB and menF in plasmids; deletion of ptsH, ptsI, pykA, pykF, pheA, and tyrA; integration of glk and galP in genome",batch,11.5 g/L,40% (mol/mol),68
+4-Hydroxybenzoic Acid Family,3-HBA,glucose,E. coli,"overexpression of heterologous hyg5 in plasmids; deletion of ptsH, ptsI, pykA, pykF, pheA, and tyrA; integration of glk and galP in genome",batch,2.2 g/L,,68
+4-Hydroxybenzoic Acid Family,3-HBA,glycerol,E. coli−E. coli,"overexpression of aroE, aroL, aroA, aroC, and hyg5",batch,294 mg/L,,70
+4-Hydroxybenzoic Acid Family,gentisate,glucose,P. chlororaphis,overexpression of hyg5 and sal; deletion of hmgA,batch,365 mg/L,,71
+Hydroxycinnamic Acid Family,CNA,glucose,E. coli,"deletion of crc, tyrR, tyrA, and pykA; overexpression of galP, glk, aroG^fbr, ydiB, aroK, pheA^fbr, and SmPAL",fed-batch,6.9 g/L,,74
+Hydroxycinnamic Acid Family,CNA,glycerol,P. taiwanensis,"deletion of pobA, hpd, quiC, quiC1, quiC2, pykA, phhAB, katG, and PVLB10925; integration of Atpal in the genome; substitution of trpE^P290S, aroF-1^P148L, and pheA^T310I",fed-batch,33.5 mM/L,36.1% (mol/mol),78
+Hydroxycinnamic Acid Family,p-CA,glucose,E. coli,overexpression of tal^opt; construction of a tyrosine overproducing strain,batch,0.97 g/L,,84
+Hydroxycinnamic Acid Family,p-CA,glucose,S. cerevisiae,introducing a phosphoketalose-based pathway and optimizing carbon distribution between glycolysis and the aromatic amino acid biosynthesis pathway,fed-batch,12.5 g/L,,16
+Hydroxycinnamic Acid Family,CaA,glucose,E. coli,"deletion of tyrR; overexpression of tal, hpaB, hpaC, tyrA^fbr, ppsA, tktA, and aroG^fbr in plasmids",batch,50.2 mg/L,,89
+Hydroxycinnamic Acid Family,CaA,glucose,S. cerevisiae,"systems metabolic engineering strategies including rewiring biosynthesis, compartmentalizing, and recycling of the cofactors",fed-batch,5.5 g/L,31.8 mg/g,90
+Hydroxycinnamic Acid Family,FA,glucose,E. coli,"deletion of pykA, pykF, pheA, and tyrR; overexpression of tyrA^fbr, ppsA, tktA, aroG^fbr, luxS, mtn, RtTAL, AtCOMT, and KphpaBC",fed-batch,5.1 g/L,,95
+Hydroxyphenylacetic Acid Family,PAA,phenylalanine,E. coli,"overexpression of kdc, aldH, and aro8 in pBR322 and transformed into RARE strain",batch,0.77 g/L,94% (mol/mol),99
+Hydroxyphenylacetic Acid Family,4-HPA,glucose,E. coli,overexpression of a fusion fragment of the evolved aro10_6D5-TIGR-feaB_2E1 under the control of the Lux and Esa quorum sensing systems in pZBK plasmid,fed-batch,17.4 g/L,23.2%,102
+Hydroxyphenylacetic Acid Family,4-HPA,glucose,E. coli,nonrational engineering strategies,fed-batch,25.4 g/L,,104
+Hydroxyphenylacetic Acid Family,"3, 4-DHPA",glucose and glycerol,E. coli,"deletion of pykA and pykF; overexpression of Aro10, feaB, hpaBC, tyrA^fbr, ppsA, tktA, and aroG^fbr in plasmids",batch,1.86 g/L,0.17 g/g,106
