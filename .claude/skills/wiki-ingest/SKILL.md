@@ -20,13 +20,12 @@ lives" in CLAUDE.md §8 says which file holds a section. The hard rules in CLAUD
    approval, create the batch branch. Otherwise continue on the branch the batch already has. Commit
    the extraction after step 1 and the pages after step 10 (§10.4 step 2); the merge and the push
    happen once, after the last source of the batch.
-
 1. **Extract the source losslessly** into `EXTRACTION_DIR/<source-slug>/` (§8.1.1), with the image
    protocol (§8.1.2) and the tools in §8.1.3. Finish the audit and `gaps.md`, then append the `extract`
    log entry (§6.4) and run `python tools/lint.py --only extracted,raw` **and
    `python tools/extraction_check.py <slug>` (§8.1.4)**. Fix every error the checker reports, and
    inspect every warning and record what you decided in `audit.md`.
-    - **File new since the baseline?** First follow §8.2 (`wiki-maintenance` skill): check whether it
+   - **File new since the baseline?** First follow §8.2 (`wiki-maintenance` skill): check whether it
      duplicates, versions or supplements a source already in the wiki. Its baseline line was recorded
      when the batch was opened (§10.4 step 1); if it was not — a source added mid-batch, or version
      control `off` — record it now, in the `extract` entry.
