@@ -3,9 +3,9 @@ title: "Active site engineering"
 type: entity
 category: engineering-method
 aliases: []
-sources: [wu-2026-food-enzymes]
+sources: [wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Active site engineering
@@ -37,6 +37,24 @@ positioning or stabilise the transition state, as opposed to stabilising the gro
   for pockets with excessive volume or high conformational flexibility ([[transglutaminase]] TGm1 E28T,
   +23.7%) (§3.2.1, p. 9).
 
+### In [[shi-2026-ai-enzyme-engineering]] (§2.3, p. 4; §3.4.2, pp. 7–8; §3.5.3, p. 9)
+
+- **The pocket is the target because it sets specificity:** "The substrate-binding pocket is the most
+  critical structural feature of an enzyme, as its geometry and physicochemical properties dictate
+  specificity and selectivity" (§2.3, p. 4).
+- **Geometric pocket reshaping:** for [[ene-reductase]], "By creating a more “open” cavity through
+  targeted deletions, they inverted the stereoselectivity for bulky cinnamic esters, achieving a 358-fold
+  enhancement in kcat/ Km" (§3.4.2, pp. 7–8).
+- **Second-shell and coevolutionary tuning:** for [[amine-transaminase]], identifying "residues that
+  naturally covary with the active site" optimised "the electronic microenvironment and second-shell
+  interactions", which "allowed them to break the trade-off between activity toward bulky substrates and
+  structural stability" (§3.4.2, pp. 7–8).
+- **Substrate-channel design** in [[nitrilase]] is paired with xylanase N-terminus rigidification as the
+  review's two "surgical" examples (§3.5.3, p. 9).
+- **Tools named for pocket analysis:** CavityPlus for cavity and allosteric-site detection, [[alphatraj]]
+  for subpocket dynamics, AF2BIND for ligand-binding sites without a cocrystallised ligand, and PepNN for
+  peptide binding sites (§2.3, p. 4).
+
 ## Relationships
 
 - **contrasts-with** [[distal-site-engineering]]
@@ -49,3 +67,4 @@ positioning or stabilise the transition state, as opposed to stabilising the gro
 ## Sources
 
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §3.2, pp. 8–9; Fig. 5, p. 8
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §2.3, p. 4; §3.4.2, pp. 7–8; §3.5.3, p. 9

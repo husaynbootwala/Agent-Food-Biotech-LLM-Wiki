@@ -3,9 +3,9 @@ title: "Allergenicity assessment"
 type: entity
 category: regulatory-safety
 aliases: []
-sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins, ren-2026-protein-generation]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Allergenicity assessment
@@ -92,6 +92,25 @@ Register entries that involve this page:
   [[impossible-foods]] ran "allergenicity and toxicological testing" on its soy leghemoglobin before
   approval (§2.1.1, p. 4).
 
+### In [[ren-2026-protein-generation]] (§Introduction, pp. 1–2)
+
+- **Allergenicity is this paper's stated design motivation**, which is why it appears here at all.
+  [[lysozyme]] is introduced as an enzyme used in "medicine, cosmetics, and food preservation"; "Most
+  natural lysozyme is derived from bird species, which poses a problem for individuals allergic to egg
+  white"; and the design problem is then set as "how to obtain protein sequences with desired functions
+  that could remove the effect of allergenicity" (§Introduction, pp. 1–2).
+- **Nothing in the paper assesses it** (ingest observation). No epitope analysis, immunological assay,
+  allergen-database comparison or dose–response work appears anywhere; the generated sequences are
+  evaluated only for distributional similarity, entropy and predicted structure
+  (§Results, p. 5). The paper's own closing position is that "laboratory experiments are necessary to
+  validate the generated results" (§Conclusion, p. 11).
+- **It is therefore a worked instance of the open question this page already records.** The register
+  entry [[contradictions#allergenicity-prediction-for-de-novo-enzymes]] asks how allergenicity would be
+  established for a computationally designed enzyme; this source designs one with reduced allergenicity
+  as the goal and supplies no assessment, while [[lu-2026-microbial-proteins]] records that lysozyme's
+  "egg white lysozyme" label is mandatory in the US regardless of production organism (§2.4.2, p. 11)
+  (ingest observation).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -112,3 +131,5 @@ Register entries that involve this page:
   Fig. 8, p. 13
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §2.1, p. 4; §2.3, p. 4; §4.2, p. 13; §7, p. 20
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.4.2, p. 11; §4.3, p. 19
+- [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, pp. 1–2;
+  §Results, p. 5; §Conclusion, p. 11

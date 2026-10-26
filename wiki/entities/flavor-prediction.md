@@ -3,9 +3,9 @@ title: "Flavor prediction"
 type: entity
 category: concept
 aliases: ["flavour prediction"]
-sources: [xiao-2025-ml-omics, steuer-2026-bitter-peptides]
+sources: [xiao-2025-ml-omics, steuer-2026-bitter-peptides, li-2026-baijiu-yeasts]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-25
 ---
 
 # Flavor prediction
@@ -48,6 +48,17 @@ for precise flavor prediction by identifying underlying patterns in multimodal f
 > panel (Fig. 3, p. 5). Different models, peptide sets and validation (in silico test set vs. prospective
 > sensory test), so not directly comparable. See [[contradictions#bitter-peptide-classifier-accuracy]].
 
+### In [[li-2026-baijiu-yeasts]]
+
+- Aroma prediction for a fermented spirit: an XGBoost model ([[gradient-boosting]]) predicts the total
+  volatile output of each [[wickerhamomyces-anomalus]] strain from ethanol, acetic acid and inoculum
+  conditions (R² 0.89), and is used to choose strains and an inoculum range for [[baijiu]] (§3.9,
+  p. 14). The target is a chemical sum measured by [[gc-ms]], not a sensory score; no sensory panel is
+  used (ingest observation).
+- The paper cites earlier baijiu work: a neural network identifying 18 key aroma compounds of
+  Jiang-flavored baijiu, HCA-MLP and GMM-Random Forest models predicting sensory quality (85% and 84%
+  accuracy), and SHAP analysis of Moutai-flavor baijiu markers (§1, p. 2).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -60,6 +71,8 @@ for precise flavor prediction by identifying underlying patterns in multimodal f
 | Increase in perceived saltiness | 40.5 | % | n/a (tomato soup) | human sensory | piperine 0.55 mg/L | [[xiao-2025-ml-omics]] §5.3, p. 13 |
 | Increase in sensory scores of reformulated beers | 12.7 | % | n/a (commercial beers) | human sensory | double-blind testing | [[xiao-2025-ml-omics]] §5.3, p. 13 |
 | Accuracy of BitterPep-GCN against the panel | 80 | % | n/a (human sensory panel) | human sensory | 31 peptides; 12 panelists | [[steuer-2026-bitter-peptides]] Fig. 3, p. 5 |
+| R², total volatiles of baijiu yeasts (XGBoost) | 0.89 | dimensionless | seven *W. anomalus* strains | in silico | 5-fold CV grouped by strain | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
+| Accuracy predicting baijiu acidity (HCA-MLP); caramel quality (GMM-Random Forest) | 85; 84 | % | n/a (baijiu) | not stated | cited prior work | [[li-2026-baijiu-yeasts]] §1, p. 2 |
 
 ## Agreements & Contradictions
 
@@ -77,3 +90,4 @@ Register entries that involve this page:
 
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §5.3, pp. 12–13
 - [[steuer-2026-bitter-peptides]] (`de novo bitter peptides.pdf`): Abstract, p. 1; Fig. 3, p. 5
+- [[li-2026-baijiu-yeasts]] (`07 Fengxiang Taibai Baijiu Fermentation.pdf`): §1, p. 2; §3.9, p. 14

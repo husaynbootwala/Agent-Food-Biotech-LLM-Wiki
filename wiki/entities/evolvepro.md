@@ -3,12 +3,12 @@ title: "EVOLVEpro"
 type: entity
 category: computational-model
 aliases: []
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, shi-2026-ai-enzyme-engineering]
 model_class: [GenAI, Machine Learning]
 validation: experimentally validated
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # EVOLVEpro
@@ -22,16 +22,16 @@ generative models with [[active-learning]], generating highly active mutants in 
 | Field | Value |
 |---|---|
 | Architecture | not stated as an architecture in either source. [[kim-2026-genai-synbio]] describes a platform that integrates PLM-based generative models with an active-learning loop for "model-guided exploration and iterative optimization" (p. 4); [[guo-2026-milk-proteins]] calls it "a few-shot active-learning framework combining protein language models with activity predictors" (Table 2, pp. 17–18) |
-| Task | in silico [[directed-evolution]]: context-specific protein engineering, i.e. proposing mutants and selecting which experiments to run ([[kim-2026-genai-synbio]] p. 4); answering the bottleneck "Inefficient search of sequence space for active, well-folded variants" ([[guo-2026-milk-proteins]] Table 2, pp. 17–18) |
+| Task | in silico [[directed-evolution]]: context-specific protein engineering, i.e. proposing mutants and selecting which experiments to run ([[kim-2026-genai-synbio]] p. 4); answering the bottleneck "Inefficient search of sequence space for active, well-folded variants" ([[guo-2026-milk-proteins]] Table 2, pp. 17–18); "rapid in silico directed evolution, nominating high-fitness variants by navigating the complex fitness landscape of enzymes" ([[shi-2026-ai-enzyme-engineering]] §4.2, p. 9), and, in that review's argument, the polishing step applied after de novo design (§3.3, p. 7) |
 | Inputs | not stated in either source; implicitly a target protein and the measured activities fed back each cycle ([[kim-2026-genai-synbio]] p. 4; [[guo-2026-milk-proteins]] §6.4, p. 19) (ingest inference) |
 | Outputs | "highly active mutants" proposed with minimal evolutionary cycles, plus the choice of experiments expected to yield maximal information gain ([[kim-2026-genai-synbio]] p. 4); an improved target property ([[guo-2026-milk-proteins]] §6.4, p. 19) |
 | Training data | not stated in either source; [[kim-2026-genai-synbio]] says only that the generative component is PLM-based, and PLMs are pretrained on massive unlabeled datasets (pp. 3–4) |
-| Performance | [[kim-2026-genai-synbio]] does not quantify it: "functional optimization across diverse protein classes" with "minimal evolutionary cycles", and no fold-improvements, cycle counts or library sizes (p. 4). [[guo-2026-milk-proteins]] puts a number on the cycle count: it "improves a target property in about four rounds of in silico evolution" (§6.4, p. 19; Table 2, pp. 17–18) |
-| Validation details | experimental in [[kim-2026-genai-synbio]], across miniature CRISPR nucleases, antibodies and RNA polymerases, "validated in human cells and mice", with no cell line, dose, assay or animal model given (p. 4). [[guo-2026-milk-proteins]] cites the same primary study (Jiang et al. 2025) and adds two caveats for this field: the gains "were scored on activity or solubility rather than on milk-specific function", and the area "remain[s] less mature for milk protein workflows" (§6.4, p. 19) |
-| Code or weights | not stated in either source |
+| Performance | [[kim-2026-genai-synbio]] does not quantify it: "functional optimization across diverse protein classes" with "minimal evolutionary cycles", and no fold-improvements, cycle counts or library sizes (p. 4). [[guo-2026-milk-proteins]] puts a number on the cycle count: it "improves a target property in about four rounds of in silico evolution" (§6.4, p. 19; Table 2, pp. 17–18). [[shi-2026-ai-enzyme-engineering]] gives no number either, naming only T7 RNA polymerase as the example (§4.2, p. 9) |
+| Validation details | experimental in [[kim-2026-genai-synbio]], across miniature CRISPR nucleases, antibodies and RNA polymerases, "validated in human cells and mice", with no cell line, dose, assay or animal model given (p. 4). [[guo-2026-milk-proteins]] cites the same primary study (Jiang et al. 2025) and adds two caveats for this field: the gains "were scored on activity or solubility rather than on milk-specific function", and the area "remain[s] less mature for milk protein workflows" (§6.4, p. 19). [[shi-2026-ai-enzyme-engineering]] reports no validation of its own (§4.2, p. 9) |
+| Code or weights | not stated in any of the three sources |
 | Source wording | "Integration of PLM-based generative models into in silico directed evolution platforms such as EVOLVEpro … is further accelerating context-specific protein engineering through model-guided exploration and iterative optimization. Active learning within this framework identifies experiments expected to yield maximal information gain and enables the generation of highly active mutants with minimal evolutionary cycles. EVOLVEpro demonstrated functional optimization across diverse protein classes, including miniature CRISPR nucleases, antibodies, and RNA polymerases validated in human cells and mice" (p. 4) |
 | Classification rationale | `GenAI`: the mutant-proposing component is a PLM-based generative model ([[kim-2026-genai-synbio]] p. 4). `Machine Learning`: the loop that chooses experiments is active learning, a learning strategy rather than a generator — [[guo-2026-milk-proteins]] describes it as "few-shot active learning" combined with "activity predictors" (§6.4, p. 19; Table 2, pp. 17–18) (ingest inference). `validation: experimentally validated` because both sources report experimental outcomes and neither reports a purely computational claim for the platform (synthesis of the citations above). `code_or_weights_available: Not stated` because neither source mentions code, weights or a server |
-| Sources reviewed | [[kim-2026-genai-synbio]], [[guo-2026-milk-proteins]] |
+| Sources reviewed | [[kim-2026-genai-synbio]], [[guo-2026-milk-proteins]], [[shi-2026-ai-enzyme-engineering]] |
 
 ## Key Details
 
@@ -77,6 +77,23 @@ generative models with [[active-learning]], generating highly active mutants in 
 |---|---|---|---|---|---|---|
 | Rounds of in silico evolution to improve a target property | about four | rounds | not stated | in silico | "few-shot active learning"; target property, protein and selection criterion not stated | [[guo-2026-milk-proteins]] §6.4, p. 19 |
 
+### In [[shi-2026-ai-enzyme-engineering]] (§3.3, p. 7; §4.2, p. 9; Table 4, p. 10)
+
+- **A third framing, as the fix for generative design's weakness.** This review's argument is that de
+  novo platforms produce foldable but rarely catalytic scaffolds, so "a hybrid approach is emerging:
+  using de novo methods to create the 'starting point' scaffold and then applying AI-guided DE (e.g.,
+  EVOLVEpro) to reach industrial-grade performance" (§3.3, p. 7). See [[rfdiffusion]],
+  [[de-novo-protein-design]].
+- **The mechanism is PLM-based fitness navigation:** "EVOLVEpro utilizes PLMs to perform rapid in silico
+  directed evolution, nominating high-fitness variants by navigating the complex fitness landscape of
+  enzymes like T7 RNA polymerase" (§4.2, p. 9). Table 4 records its core architecture as "protein
+  language model" and its application as "in silico directed evolution" (p. 10).
+- T7 RNA polymerase is the only example named here; it overlaps the "RNA polymerases" of
+  [[kim-2026-genai-synbio]] but the review does not say whether it is the same work (ingest
+  observation).
+- This review mentions no [[active-learning]] loop, which both earlier sources make central to the
+  platform (ingest observation).
+
 ## Relationships
 
 - **uses** [[protein-language-model]]-based generative models
@@ -92,3 +109,5 @@ generative models with [[active-learning]], generating highly active mutants in 
 
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 3–4; p. 8; ref. 109, p. 14
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §6.4, p. 19; Table 2, pp. 17–18
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.3, p. 7; §4.2, p. 9;
+  Table 4, p. 10

@@ -3,16 +3,18 @@ title: "Protein hallucination"
 type: entity
 category: engineering-method
 aliases: ["constrained hallucination"]
-sources: [wu-2026-food-enzymes, kim-2026-genai-synbio]
+sources: [wu-2026-food-enzymes, kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Protein hallucination
 
 **Definition:** A holistic design approach that integrates structural and sequence information, implicitly
 coupling the two during generation to architect entirely novel proteins
-([[wu-2026-food-enzymes]] §3.3.4, p. 11).
+([[wu-2026-food-enzymes]] §3.3.4, p. 11). [[shi-2026-ai-enzyme-engineering]] uses the word in the
+opposite sense as well — for the failure mode in which "AI models produce structurally plausible
+scaffolds that ultimately fail to fold or function in vitro" (§6.1, p. 12).
 
 ## Key Details
 
@@ -53,6 +55,27 @@ coupling the two during generation to architect entirely novel proteins
   See [[protein-binder]].
 - The article gives no success rate or structural metric for hallucination `(ingest observation)`.
 
+### In [[shi-2026-ai-enzyme-engineering]] (§3.2.2, p. 6; §3.3, pp. 6–7; §6.1, p. 12)
+
+- **Hallucination as a design method.** "this progress culminated in the design of artificial luciferases
+  through family wide hallucination. By generating thousands of structures with diverse pocket shapes,
+  researchers were able to find an idealized scaffold that perfectly matched a synthetic luciferin
+  substrate" (§3.2.2, p. 6). The review contrasts it with [[rfdiffusion]], which "Unlike previous
+  hallucination-based methods … can generate highly diverse and experimentally foldable scaffolds in a
+  single forward pass" (§3.2.1, p. 6).
+- **Hallucination as the central failure mode.** "A critical bottleneck in generative protein design is
+  the “hallucination” effect, where AI models produce structurally plausible scaffolds that ultimately
+  fail to fold or function in vitro. This discrepancy arises from an emphasis on geometric motifs rather
+  than the underlying thermodynamic principles of protein folding" (§6.1, p. 12).
+- **The proposed defence is filtering, not better generation:** "modern pipelines are increasingly
+  incorporating “discriminative gatekeepers”, such as pLDDT confidence metrics and ProteinMPNN scoring,
+  to ensure sequence-structure compatibility", with physics-based post-processing — molecular dynamics or
+  Rosetta energy functions — "as a high-fidelity filter, effectively pruning nonviable designs before
+  costly experimental validation" (§6.1, p. 12). See [[proteinmpnn]], [[molecular-dynamics]],
+  [[rosetta]].
+- The review uses one word for two opposite things — a deliberate generation technique and an unwanted
+  failure — without distinguishing them (ingest observation).
+
 ## Relationships
 
 - **uses** [[proteinmpnn]] for the sequence step, and trRosetta (plain text: a separate structure
@@ -66,3 +89,5 @@ coupling the two during generation to architect entirely novel proteins
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §3.3.4, p. 11; §4, p. 12;
   Fig. 6, p. 10
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 2–3
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.2.1–§3.2.2, p. 6;
+  §3.3, pp. 6–7; §6.1, p. 12

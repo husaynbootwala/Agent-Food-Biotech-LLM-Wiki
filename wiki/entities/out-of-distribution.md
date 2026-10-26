@@ -3,9 +3,9 @@ title: "Out-of-distribution failure"
 type: entity
 category: concept
 aliases: ["OOD", "distribution shift"]
-sources: [wu-2026-food-enzymes]
+sources: [wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering]
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-10-26
 ---
 
 # Out-of-distribution failure
@@ -33,6 +33,21 @@ in enzyme design produces confident but wrong predictions for variants that may 
 - Fig. 3 illustrates the outcome visually as "Well-folded" versus "Misfolding/Structural collapse"
   (Fig. 3, p. 5).
 
+### In [[shi-2026-ai-enzyme-engineering]] (§1, pp. 1–3; §4.3, p. 9; §5.1, p. 11)
+
+- **Named as a design objective for a generative model:** SCUBA-D "further refines this by incorporating
+  adversarial losses to minimize data-out-of-distribution errors, enabling the generation of novel folds
+  not observed in nature" (§4.3, p. 9).
+- **The underlying worry is evolutionary bias:** "Since the natural protein universe is a product of
+  evolutionary selection, AI models may inherit “evolutionary biases”, making them less effective at
+  designing proteins that occupy the vast, unexplored uncharacterized sequence space" (§1, pp. 1–3).
+- **And it is stated as a limit on generalisation:** "models often struggle to predict the effects of
+  mutations that fall outside the “evolutionary plausibility” boundaries", with the resulting "data bias"
+  leading to models "overfitted to natural sequences, hindering their generalization to non-natural
+  substrates or extreme industrial environments" (§5.1, p. 11).
+- The food-matrix version of the same problem is treated separately as
+  [[physics-informed-machine-learning]] (§5.3, pp. 11–12).
+
 ## Relationships
 
 - **part-of** [[model-based-optimization]]
@@ -46,3 +61,4 @@ in enzyme design produces confident but wrong predictions for variants that may 
 
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3.3, p. 6; §3.3.3, p. 11;
   §4, p. 12; Fig. 3, p. 5
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §1, pp. 1–3; §4.3, p. 9; §5.1, p. 11

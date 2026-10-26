@@ -3,9 +3,9 @@ title: "Transfer learning"
 type: entity
 category: concept
 aliases: ["pre-training and fine-tuning", "fine-tuning"]
-sources: [steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, wu-2026-food-enzymes]
+sources: [steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, wu-2026-food-enzymes, ullah-2026-enzyme-engineering, ren-2026-protein-generation]
 created: 2026-10-20
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Transfer learning
@@ -89,6 +89,37 @@ bitter-taste-specific dataset" ([[steuer-2026-bitter-peptides]] §Results and di
   sparse data limits their ability to generalize to new functional spaces" (§6, pp. 14–15).
 - No quantitative gain from transfer learning is reported in this source (ingest observation).
 
+### In [[ullah-2026-enzyme-engineering]] (§4.1, pp. 9–10)
+
+- **Named as the answer to small experimental datasets:** "Semisupervised learning and transfer learning
+  techniques, by using pretrained protein language models or structural embeddings, make it easier to
+  gain knowledge from small-scale experimental data sets" (§4.1, pp. 9–10). See
+  [[protein-language-model]].
+- This is the same remedy [[kim-2026-genai-synbio]] proposes for the same problem (p. 3); this review
+  adds the pairing with semisupervised learning, which the other sources on this page do not name
+  (ingest observation).
+
+### In [[ren-2026-protein-generation]] (§Introduction, p. 2; §Method, p. 4; §Discussion, p. 10)
+
+- **The clearest statement of the pattern in the wiki**, and the reason the paper exists: "This approach
+  involves pretraining on a vast corpus of unlabeled data followed by fine-tuning on a smaller set of
+  labeled data, effectively addressing the challenge of data scarcity" (§Introduction, p. 2). See
+  [[data-scarcity]].
+- **It is applied twice over.** [[esm|ESM-2]] supplies the pretrained representation, and the paper
+  fine-tunes it on its own data with a cross-entropy objective, keeping most pretrained parameters
+  fixed: "The training process involves adjusting the parameters of the classification network as well
+  as certain parameters of the pretrained model. The remaining parameters in the ESM-2 model are kept
+  fixed" (§Method, p. 4).
+- **A negative result worth recording:** fine-tuning the pretrained model "does not significantly affect
+  the quality of the generated sequences", which the authors attribute to overlap between their training
+  data and the pretraining corpus (§Discussion, p. 10). On this evidence the transfer is carried by the
+  pretrained representation itself rather than by the fine-tuning step (ingest inference).
+- **A semi-supervised variant is noted:** the pretrained output can be used directly as the
+  representation, "useful in a semi-supervised setting, where the dataset includes protein sequences
+  whose annotations are not available" (§Method, p. 4).
+- [[regeneration-learning]] is the architecture that this paper wraps around the transferred
+  representation (§Method, p. 2).
+
 ## Relationships
 
 - **used-by** [[zymctrl]]
@@ -105,3 +136,6 @@ bitter-taste-specific dataset" ([[steuer-2026-bitter-peptides]] §Results and di
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 2, 4, 8, 10
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §6.3, p. 19
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §6, pp. 14–15
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.1, pp. 9–10
+- [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, p. 2; §Method, p. 4;
+  §Discussion, p. 10

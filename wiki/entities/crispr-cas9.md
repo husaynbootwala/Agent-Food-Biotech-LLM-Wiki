@@ -3,9 +3,9 @@ title: "CRISPR-Cas9"
 type: entity
 category: engineering-method
 aliases: ["CRISPR", "CRISPR/Cas9", "Cas9"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # CRISPR-Cas9
@@ -102,6 +102,15 @@ Register entries that involve this page:
 - **Its costs:** "High-fidelity CRISPR systems reduce off-target effects but often lower editing
   efficiency, prolonging development" (§3.3.3, p. 16).
 
+### In [[ullah-2026-enzyme-engineering]] (§4.3, p. 12)
+
+- **Named as one of three synthetic-biology platforms** for putting designed enzymes into a cell: "The
+  platforms used in synthetic biology include DNA assembly, the CRISPR/Cas system for genome editing,
+  and transcriptional circuits to engineer AI-optimized enzymes within a microbial chassis" (§4.3,
+  p. 12).
+- That is the whole of its treatment here: no guide design, delivery method, editing efficiency or
+  organism is given (ingest observation).
+
 ## Relationships
 
 - **part-of** the gene-editing modules of [[synthetic-gene-circuit]] design (pp. 7–8)
@@ -124,3 +133,4 @@ Register entries that involve this page:
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1, pp. 6–8; reference list, p. 24
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.5.2, p. 11; §3.3.1, p. 15; §3.3.2,
   pp. 15–16; §3.3.3, p. 16
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.3, p. 12

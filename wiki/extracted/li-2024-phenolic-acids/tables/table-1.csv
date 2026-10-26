@@ -1,0 +1,15 @@
+Family,Products,structures,R1,R2,R3,R4
+Hydroxybenzoic acids family,4-HBA,benzoic acid core (shared drawing),H,H,OH,H
+Hydroxybenzoic acids family,3-HBA,benzoic acid core (shared drawing),H,H,H,OH
+Hydroxybenzoic acids family,SA,benzoic acid core (shared drawing),OH,H,H,H
+Hydroxybenzoic acids family,PCA,benzoic acid core (shared drawing),H,H,OH,OH
+Hydroxybenzoic acids family,GA,benzoic acid core (shared drawing),H,OH,OH,OH
+Hydroxybenzoic acids family,VA,benzoic acid core (shared drawing),H,H,OH,OCH3
+Hydroxybenzoic acids family,Gentisate,benzoic acid core (shared drawing),OH,H,H,OH
+Hydroxycinnamic acid family,CNA,cinnamic acid core (shared drawing),H,H,H,H
+Hydroxycinnamic acid family,p-CA,cinnamic acid core (shared drawing),H,H,OH,H
+Hydroxycinnamic acid family,CaA,cinnamic acid core (shared drawing),H,H,OH,OH
+Hydroxycinnamic acid family,FA,cinnamic acid core (shared drawing),H,H,OH,OCH3
+Hydroxyphenylacetic acid family,PAA,phenylacetic acid core (shared drawing),H,H,H,H
+Hydroxyphenylacetic acid family,4-HPA,phenylacetic acid core (shared drawing),H,H,OH,H
+Hydroxyphenylacetic acid family,"3, 4-DHPA",phenylacetic acid core (shared drawing),H,H,OH,OH

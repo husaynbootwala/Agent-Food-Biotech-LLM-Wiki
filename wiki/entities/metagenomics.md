@@ -3,9 +3,9 @@ title: "Metagenomics"
 type: entity
 category: analytical-method
 aliases: ["metagenomic sequencing"]
-sources: [xiao-2025-ml-omics, lu-2026-microbial-proteins]
+sources: [xiao-2025-ml-omics, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Metagenomics
@@ -40,7 +40,26 @@ updated: 2026-10-23
   [[production-strain-safety]].
 - No method, depth, target or detection limit is given (ingest observation).
 
+### In [[ullah-2026-enzyme-engineering]] (Table 1, p. 4)
+
+- **It is one of the six engineering strategies**, not merely a discovery method: "Metagenomics& Natural
+  Diversity Mining", which "Exploits the vast sequence diversity of uncultured microorganisms or
+  functional screening of environmental DNA (eDNA) libraries to discover enzymes with intrinsically
+  desired properties" (Table 1, p. 4). The ampersand is printed without a space.
+- **The largest library of any strategy in the table:** "Very large (eDNA: 10⁸−10¹⁰ sequences accessed)",
+  at "Low (no structural knowledge needed for initial discovery)" prior knowledge (Table 1, p. 4).
+- **Its named advantage is that evolution did the work:** "Access to natural evolutionary solutions;
+  discovers thermostable/extremophilic enzymes; complements directed evolution" (Table 1, p. 4).
+- **Its limitations are downstream:** "Identified enzymes may still require engineering for industrial
+  conditions; bioinformatic assembly challenges; difficult heterologous expression" (Table 1, p. 4).
+- **Representative applications:** "Novel PETases from environmental metagenomes; thermophilic glycoside
+  hydrolases from hot-spring eDNA; new amine oxidases" (Table 1, p. 4). See [[pet-hydrolase]].
+
 ## Relationships
+
+- **contrasts-with** [[directed-evolution]] and [[de-novo-protein-design]] as the third way of
+  obtaining a starting sequence — find it rather than make it
+  ([[ullah-2026-enzyme-engineering]] Table 1, p. 4)
 
 - **measured-by** — complemented by [[transcriptomics]] and [[proteomics]] for activity
 - **contrasts-with** [[16s-rrna-gene-sequencing]] (whole-community vs. marker-gene profiling; both named
@@ -52,3 +71,4 @@ updated: 2026-10-23
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §1, p. 2; §2.2, p. 4; §5.1, p. 10; §7.1, p. 17;
   Table 3, p. 11
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §4.4, p. 20
+- [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): Table 1, p. 4

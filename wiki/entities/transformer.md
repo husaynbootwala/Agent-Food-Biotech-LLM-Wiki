@@ -3,12 +3,12 @@ title: "Transformer"
 type: entity
 category: computational-model
 aliases: ["transformers", "seq2seq transformer", "encoder-decoder transformer"]
-sources: [kim-2026-genai-synbio, wu-2026-food-enzymes, steuer-2026-bitter-peptides, guo-2026-milk-proteins]
+sources: [kim-2026-genai-synbio, wu-2026-food-enzymes, steuer-2026-bitter-peptides, guo-2026-milk-proteins, shi-2026-ai-enzyme-engineering, ren-2026-protein-generation]
 model_class: [Deep Learning, GenAI]
 validation: both
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Transformer
@@ -31,7 +31,7 @@ decoder stack joined by cross attention ([[kim-2026-genai-synbio]] Fig. 2, p. 3;
 | Code or weights | not stated in any of the four sources |
 | Source wording | "Common pretraining strategies include bidirectional transformer encoders (BERTs) with masked language modeling (MLM) objectives that learn to recover masked amino acids" ([[kim-2026-genai-synbio]] p. 3). "The core of this architecture is the multi-head attention mechanism" ([[wu-2026-food-enzymes]] §2.3.2, p. 6). "internal transformer architecture, specifically its attention mechanism, is highly effective at capturing sequence motifs" ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2). "CodonTransformer employs a Transformer architecture trained on more than one million DNA–protein sequence pairs spanning 164 species" ([[guo-2026-milk-proteins]] §6.1, p. 18) |
 | Classification rationale | `Deep Learning` as the architecture, and `GenAI` in its autoregressive and masked-diffusion uses, where it samples new sequences rather than only embedding them ([[kim-2026-genai-synbio]] pp. 3, 4, 6; [[steuer-2026-bitter-peptides]] p. 2; [[guo-2026-milk-proteins]] §6.1, p. 18, where CodonTransformer "enables host-specific coding sequence generation"). [[wu-2026-food-enzymes]] uses it only for representation learning, which supports `Deep Learning` alone (§2.3.2, pp. 5–6) (ingest inference). `validation: both` because downstream designs were tested in cells, mice and sensory panels while much transformer-based work is reported computationally (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
-| Sources reviewed | [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]], [[steuer-2026-bitter-peptides]], [[guo-2026-milk-proteins]] |
+| Sources reviewed | [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]], [[steuer-2026-bitter-peptides]], [[guo-2026-milk-proteins]], [[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]] |
 
 ## Key Details
 
@@ -85,6 +85,40 @@ decoder stack joined by cross attention ([[kim-2026-genai-synbio]] Fig. 2, p. 3;
   amino acids for enzyme representation and peptide generation, nucleotides and genomes for design, and
   codons conditioned on the expression host (synthesis of the citations above).
 
+### In [[shi-2026-ai-enzyme-engineering]] (§4.2, p. 9; §4.6, p. 10; Table 4, p. 10)
+
+- **The linguistic analogy, stated as the reason for the architecture:** "The 'sequence-as-language'
+  analogy has led to the adaptation of Transformer architectures for biological data. PLMs treat amino
+  acid sequences as 'sentences' and individual residues as 'words', using self-attention mechanisms to
+  capture long-range dependencies-essential for understanding how distal mutations affect the catalytic
+  center" (§4.2, p. 9). The engineering payoff named is distal mutations — see
+  [[distal-site-engineering]].
+- **[[alphafold2]] is classed as one:** Table 4 gives its core architecture as "transformer/evoformer"
+  (p. 10), and §2.1 calls it "an end-to-end attention-based architecture" (p. 3) — so in this review
+  the architecture spans prediction and generation alike (ingest observation).
+- **Attention appears in generative models too:** [[proteingan]] is "a self-attention-based GAN"
+  (§4.3, p. 9), and cross-attention GNNs model enzyme-substrate interaction (§4.1, p. 9).
+- **The cost is stated:** large Transformer and diffusion models present "a duality of computational
+  demands: the prohibitive cost of training versus the increasing democratization of inference",
+  with VRAM as "the critical bottleneck" and quantization and knowledge distillation as the mitigations
+  (§4.6, p. 10).
+
+### In [[ren-2026-protein-generation]] (§Introduction, p. 2; §Method, pp. 4–5; §Comparative analysis, pp. 7–8)
+
+- **Three different transformer roles appear in one pipeline**, which is unusual among this wiki's
+  sources (ingest observation): [[esm|ESM-2]] "leverages transformer architectures to capture
+  evolutionary patterns in protein sequences" as the representation model (§Introduction, p. 2);
+  the first-stage generator uses "a denoising diffusion probabilistic model (DDPM, [7]) and a
+  transformer-based network" (§Method, p. 4); and within it "The function Rθ is a decoder-only
+  transformer [26] designed to generate the latent representation of a protein sequence, conditioned on
+  the given annotation y" (§Method, p. 5).
+- **A transformer baseline is also benchmarked:** ProGen, "a language model leveraging a
+  state-of-the-art Transformer architecture. Conditional information is integrated by prefixing label
+  tokens to the sequence" (§Comparative analysis, pp. 7–8). See [[progen2]].
+- **Self-attention is drawn as the shared mechanism** of the natural-language and protein models the
+  paper sets side by side: both "utilize multiple self-attention encoder blocks from the transformer
+  architecture" (Fig. 1 caption, p. 3).
+
 ## Relationships
 
 - **is-a** deep learning architecture; the basis of [[protein-language-model]]s,
@@ -101,3 +135,7 @@ decoder stack joined by cross attention ([[kim-2026-genai-synbio]] Fig. 2, p. 3;
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3.2, pp. 5–6
 - [[steuer-2026-bitter-peptides]] (`de novo bitter peptides.pdf`): §Results and discussion, p. 2
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §6.1, p. 18; Table 2, pp. 17–18
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §2.1, p. 3; §4.1, p. 9;
+  §4.2, p. 9; §4.3, p. 9; §4.6, p. 10; Table 4, p. 10
+- [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, p. 2;
+  §Method, pp. 4–5; §Comparative analysis, pp. 7–8; Fig. 1, p. 3

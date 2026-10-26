@@ -3,9 +3,9 @@ title: "Generative AI"
 type: entity
 category: concept
 aliases: ["generative artificial intelligence", "deep generative design", "GenAI"]
-sources: [kim-2026-genai-synbio, wu-2026-food-enzymes, steuer-2026-bitter-peptides]
+sources: [kim-2026-genai-synbio, wu-2026-food-enzymes, steuer-2026-bitter-peptides, ren-2026-protein-generation]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-26
 ---
 
 # Generative AI
@@ -57,6 +57,26 @@ data-driven creation of novel designs with predictable functionality and context
   ranks them, and a small subset is tested with a [[sensory-panel]] — generation cheap, validation the
   bottleneck, exactly as this source predicts (p. 4 there; synthesis of the citations above).
 
+### In [[ren-2026-protein-generation]] (§Introduction, pp. 1–2; §Method, pp. 4–5; Table 1, p. 10)
+
+- **The family, as this paper lists it:** "The rapid advancements in generative models, such as
+  generative adversarial networks (GAN) [5], variational autoencoders (VAE) [6], and diffusion models
+  [7, 8], have revolutionized the fields of image and text generation. These models also hold
+  significant promise for protein design" (§Introduction, p. 1). See
+  [[generative-adversarial-network]], [[variational-autoencoder]], [[diffusion-model]].
+- **Three of them are combined rather than compared** in [[proteinrg]]: a fine-tuned
+  [[protein-language-model]] for the representation, a diffusion model with a decoder-only transformer
+  to generate it, and a conditional Wasserstein GAN to generate the sequence from it (§Method,
+  pp. 4–5). The wiki's other sources mostly set these families against one another (ingest
+  observation).
+- **The paper supplies a head-to-head benchmark**, which is rare in this wiki: four generative models on
+  one dataset and four metrics, with the two-stage design leading on all of them (Table 1, p. 10). See
+  [[maximum-mean-discrepancy]], [[mean-reciprocal-rank]].
+- **The transferable claim is about architecture, not proteins:** "the fundamental concept of employing a
+  large model for learning data representation, dimension reduction, and hierarchical generative
+  modeling is broadly applicable and can be extended to other challenges, such as modeling RNA data or
+  any type of sequence data" (§Conclusion, p. 10).
+
 ## Agreements & Contradictions
 
 Register entries that involve this page:
@@ -79,3 +99,5 @@ Register entries that involve this page:
   Figs. 1–2, pp. 2–3
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §1, p. 2; §4, pp. 11–12
 - [[steuer-2026-bitter-peptides]] (`de novo bitter peptides.pdf`): §Results and discussion, pp. 2, 4
+- [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, pp. 1–2;
+  §Method, pp. 4–5; §Conclusion, p. 10; Table 1, p. 10

@@ -3,9 +3,9 @@ title: "Consensus sequence design"
 type: entity
 category: engineering-method
 aliases: ["consensus sequence analysis"]
-sources: [wu-2026-food-enzymes]
+sources: [wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering]
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-10-26
 ---
 
 # Consensus sequence design
@@ -34,6 +34,17 @@ homologues, on the hypothesis that consensus residues enhance protein stability 
 - It is also used after ancestral reconstruction: consensus protein design helped identify conserved
   residues for the [[deoxynivalenol-degrading-enzyme]] mutant Anc216_M5 (§2.2, p. 4).
 
+### In [[shi-2026-ai-enzyme-engineering]] (§3.1.3, pp. 5–6; Table 2, p. 7)
+
+- **Stated rationale, matching [[wu-2026-food-enzymes]]:** "Consensus sequence design identifies conserved
+  residues across protein families, assuming that high-frequency residues contribute more to structural
+  stability" (§3.1.3, pp. 5–6).
+- **Grouped with [[ancestral-sequence-reconstruction]]** under "Evolutionary Insights", on the premise
+  that "Evolutionary history provides a blueprint for robustness" (§3.1.3, pp. 5–6).
+- **One food case with a number:** CuZnSOD, engineered by "consensus sequence-based semirational design"
+  for "food industry antioxidant application", "doubled t1/2 at 80 °C while maintaining catalytic power"
+  (Table 2, p. 7). See [[superoxide-dismutase]].
+
 ## Relationships
 
 - **used-by** [[glutaminase]], [[deoxynivalenol-degrading-enzyme]]
@@ -46,3 +57,4 @@ homologues, on the hypothesis that consensus residues enhance protein stability 
 
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2, p. 2; §2.1, pp. 2–3; §2.2, p. 4;
   Fig. 2, p. 4
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.1.3, pp. 5–6; Table 2, p. 7

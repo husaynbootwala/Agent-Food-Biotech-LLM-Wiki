@@ -3,10 +3,10 @@ title: "Corynebacterium glutamicum"
 type: entity
 category: organism-strain
 aliases: ["C. glutamicum"]
-sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
-engineering_approach: [Heterologous expression, Rational metabolic engineering, CRISPR/genome editing]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2024-phenolic-acids]
+engineering_approach: [Heterologous expression, Rational metabolic engineering, CRISPR/genome editing, Adaptive laboratory evolution]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-25
 ---
 
 # Corynebacterium glutamicum
@@ -21,15 +21,15 @@ achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins
 
 | Field | Value |
 |---|---|
-| Species | *Corynebacterium glutamicum*. [[guo-2026-milk-proteins]] gives no strain (§3.1.1, p. 8); [[lu-2026-microbial-proteins]] names the engineered HEME3-ΔhrtBA strain (§3.3.2, p. 15) |
-| Food role | established industrial amino-acid producer, now a secretory host for recombinant proteins ([[guo-2026-milk-proteins]] §3.1.1, p. 8) and a GRAS bacterial chassis for coloring proteins, where it gives the highest bacterial globin titers in [[lu-2026-microbial-proteins]] with "simplified PTMs" (§2.1.3, p. 4) |
-| Parent strain | not stated in either source; HEME3-ΔhrtBA's parent is not named ([[lu-2026-microbial-proteins]] §3.3.2, p. 15) |
-| Genetic modifications | [[guo-2026-milk-proteins]] names only fully synthetic [[signal-peptide]] libraries for secretion (§3.1.1, p. 8). [[lu-2026-microbial-proteins]] describes [[crispr-cas9]]-enabled "iterative multimodule optimization of heme biosynthesis, including precursor supply enhancement, metabolic flux redirection, and implementation of the coproporphyrin-dependent pathway", in the ΔhrtBA background (§3.3.2, p. 15). See [[heme-biosynthesis-pathway]] |
-| Products | amino acids (industrially) and secreted recombinant [[beta-lactoglobulin]], level not given ([[guo-2026-milk-proteins]] §3.1.1, p. 8); clover [[hemoglobin]] 1120 mg/L, porcine [[myoglobin]] 1140 mg/L, bovine myoglobin 560 mg/L and [[soy-leghemoglobin]] 1100 mg/L ([[lu-2026-microbial-proteins]] Table 1, p. 5; §3.3.2, p. 15). Titres in Quantitative Data |
-| Approach combination | the two sources describe different programmes in the same host. Milk proteins: express the foreign gene, then fix secretion by screening synthetic signal-peptide libraries ([[guo-2026-milk-proteins]] §3.1.1, p. 8). Globins: rebuild the cofactor supply first — precursor, flux, an alternative heme route and deletion of hrtBA — then express the globin, for a 90.75-fold heme increase ([[lu-2026-microbial-proteins]] §3.3.2, p. 15) |
-| Source wording | "a food-grade, endotoxin-free organism long used industrially for amino-acid production, is increasingly developed as a secretory host for recombinant proteins" ([[guo-2026-milk-proteins]] §3.1.1, p. 8); "*C. glutamicum*, a GRAS bacterium, achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins]] §2.1.3, p. 8) |
-| Classification rationale | `Heterologous expression` covers both sources. `Rational metabolic engineering` and `CRISPR/genome editing` are added for [[lu-2026-microbial-proteins]], which describes multimodule heme-pathway redesign and CRISPR/Cas9 engineering in this host (§3.3.2, p. 15) (ingest inference) |
-| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
+| Species | *Corynebacterium glutamicum*. [[guo-2026-milk-proteins]] gives no strain (§3.1.1, p. 8); [[lu-2026-microbial-proteins]] names the engineered HEME3-ΔhrtBA strain (§3.3.2, p. 15); [[li-2024-phenolic-acids]] names P25 and PCA3 (§3.1, p. 2; §4.2, p. 6) |
+| Food role | established industrial amino-acid producer, now a secretory host for recombinant proteins ([[guo-2026-milk-proteins]] §3.1.1, p. 8) and a GRAS bacterial chassis for coloring proteins, where it gives the highest bacterial globin titers in [[lu-2026-microbial-proteins]] with "simplified PTMs" (§2.1.3, p. 4). In [[li-2024-phenolic-acids]] it is a cell factory for aromatic metabolites and holds that review's two highest titres (§4.1, p. 6; §4.2, p. 6) |
+| Parent strain | not stated in any source; HEME3-ΔhrtBA's parent is not named ([[lu-2026-microbial-proteins]] §3.3.2, p. 15), nor are those of P25 and PCA3 ([[li-2024-phenolic-acids]] §3.1, p. 2; §4.2, p. 6) |
+| Genetic modifications | [[guo-2026-milk-proteins]] names only fully synthetic [[signal-peptide]] libraries for secretion (§3.1.1, p. 8). [[lu-2026-microbial-proteins]] describes [[crispr-cas9]]-enabled "iterative multimodule optimization of heme biosynthesis, including precursor supply enhancement, metabolic flux redirection, and implementation of the coproporphyrin-dependent pathway", in the ΔhrtBA background (§3.3.2, p. 15). See [[heme-biosynthesis-pathway]]. [[li-2024-phenolic-acids]] describes central-metabolism edits instead: ΔptsI ΔiolR with the myo-inositol transporters freed from the IolR repressor (strain P25), and, for the aromatic products, deletions of ldhA, pcaGH, poxF, qsuABCD and pobA with tkt, tal, aroG^fbr, ubiC and the shikimate genes integrated into the genome (§3.1, p. 2; Table 2, p. 3) |
+| Products | amino acids (industrially) and secreted recombinant [[beta-lactoglobulin]], level not given ([[guo-2026-milk-proteins]] §3.1.1, p. 8); clover [[hemoglobin]] 1120 mg/L, porcine [[myoglobin]] 1140 mg/L, bovine myoglobin 560 mg/L and [[soy-leghemoglobin]] 1100 mg/L ([[lu-2026-microbial-proteins]] Table 1, p. 5; §3.3.2, p. 15); and the metabolites [[protocatechuic-acid]] 82.7 g/L, [[4-hydroxybenzoic-acid]] 36.6 and 19 g/L, [[3-hydroxybenzoic-acid]] and shikimate ([[li-2024-phenolic-acids]] §4.1, p. 6; §4.2, p. 6; §4.6, p. 7; Table 2, p. 3). Titres in Quantitative Data |
+| Approach combination | the two sources describe different programmes in the same host. Milk proteins: express the foreign gene, then fix secretion by screening synthetic signal-peptide libraries ([[guo-2026-milk-proteins]] §3.1.1, p. 8). Globins: rebuild the cofactor supply first — precursor, flux, an alternative heme route and deletion of hrtBA — then express the globin, for a 90.75-fold heme increase ([[lu-2026-microbial-proteins]] §3.3.2, p. 15). Metabolites: free the precursor by replacing phosphotransferase uptake, relieve [[feedback-inhibition]], integrate the whole branch into the genome, then run the conversion in growth-arrested cells ([[li-2024-phenolic-acids]] §3.1, p. 2; §4.1–4.2, pp. 5–6) |
+| Source wording | "a food-grade, endotoxin-free organism long used industrially for amino-acid production, is increasingly developed as a secretory host for recombinant proteins" ([[guo-2026-milk-proteins]] §3.1.1, p. 8); "*C. glutamicum*, a GRAS bacterium, achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins]] §2.1.3, p. 8); "Another promising platform is *C. glutamicum*, in which glucose transport was controlled by PTS and myo-inositol transporters" ([[li-2024-phenolic-acids]] §3.1, p. 2) |
+| Classification rationale | `Heterologous expression` covers both sources. `Rational metabolic engineering` and `CRISPR/genome editing` are added for [[lu-2026-microbial-proteins]], which describes multimodule heme-pathway redesign and CRISPR/Cas9 engineering in this host (§3.3.2, p. 15) (ingest inference). `Adaptive laboratory evolution` is added for [[li-2024-phenolic-acids]], which names ALE as the step that restores growth after phosphotransferase-system deletion in the hosts it engineers this way (§3.1, p. 2) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]] |
 
 ## Key Details
 
@@ -77,6 +77,23 @@ achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins
 > impressions of the host's current standing.
 > See [[contradictions#c-glutamicum-maturity-milk-versus-globins]].
 
+### As an aromatic-metabolite cell factory ([[li-2024-phenolic-acids]])
+
+- **The review's two highest titres are both in this host**, and both in growth-arrested cells:
+  82.7 g/L [[protocatechuic-acid]] at 32.8 % (mol/mol) from strain PCA3, "representing the highest PCA
+  production level to date", and 36.6 g/L [[4-hydroxybenzoic-acid]] at 41 % (mol/mol) (§4.2, p. 6;
+  §4.1, p. 6). The 4-HBA case is explicit about why this host: the product is toxic, so "selection of a
+  platform that is more tolerant to 4-HBA" was part of the solution.
+- **Precursor engineering.** Glucose enters through the phosphotransferase system and the myo-inositol
+  transporters IolT1/IolT2, whose genes the repressor IolR silences; deleting ptsI and iolR gave strain
+  P25, with "a similar glucose uptake rate, a 38% increase of PCA production titer, and a 19.1% increase
+  of glucose yield" (§3.1, p. 2). Extra copies of tkt and tal raised shikimate through the
+  [[pentose-phosphate-pathway]] (§3.2, p. 4).
+- **Feedback relief.** Heterologous expression of the feedback-resistant [[dahp-synthase]] variant
+  AroG^S180F "resulted in an 85% increase in shikimate production" (§3.3, p. 5).
+- This extends the standing in the tension above: a third source gives the organism the leading result
+  in its field, for a product class neither of the other two considered (ingest observation).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -86,12 +103,19 @@ achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins
 | Titer of soy leghemoglobin | 1100 | mg/L | [[corynebacterium-glutamicum]] HEME3-ΔhrtBA | flask | shake flasks | [[lu-2026-microbial-proteins]] §3.3.2, p. 15 |
 | Titer of bovine myoglobin | 560 | mg/L | [[corynebacterium-glutamicum]] | not stated | optimized heme biosynthesis pathways | [[lu-2026-microbial-proteins]] §2.1.2, p. 4; Table 1, p. 5 |
 | Heme titer increase from multimodule optimization | 90.75 | -fold | [[corynebacterium-glutamicum]] | flask | precursor supply, flux redirection, coproporphyrin-dependent pathway; baseline strain not described | [[lu-2026-microbial-proteins]] §3.3.2, p. 15 |
+| Titer of protocatechuic acid, strain PCA3 | 82.7 | g/L | [[corynebacterium-glutamicum]] PCA3 | not stated | growth-arrested cells, glucose; both routes; yield 32.8 % (mol/mol) | [[li-2024-phenolic-acids]] §4.2, p. 6 |
+| Titer of 4-hydroxybenzoic acid | 36.6 | g/L | [[corynebacterium-glutamicum]] | not stated | growth-arrested production, glucose; yield 41 % (mol/mol) | [[li-2024-phenolic-acids]] §4.1, p. 6 |
+| Titer of 4-hydroxybenzoic acid | 19 | g/L | [[corynebacterium-glutamicum]] | not stated | fed-batch, glucose; yield 9.7 % (mol/mol) | [[li-2024-phenolic-acids]] Table 2, p. 3 |
+| PCA titer increase, strain P25 (ΔptsI ΔiolR) | 38 | % | [[corynebacterium-glutamicum]] P25 | not stated | vs. control; glucose yield +19.1 % | [[li-2024-phenolic-acids]] §3.1, p. 2 |
+| Shikimate increase with AroG^S180F | 85 | % | [[corynebacterium-glutamicum]] | not stated | heterologous expression on plasmid pCRB237 | [[li-2024-phenolic-acids]] §3.3, p. 5 |
 
 ## Variants
 
 | Variant | Mutations or genotype | Parent | Approach | Measured change | Conditions & scale | Source |
 |---|---|---|---|---|---|---|
 | HEME3-ΔhrtBA | multimodule heme-pathway engineering with hrtBA deleted | not stated | Rational metabolic engineering, CRISPR/genome editing | 90.75-fold heme increase; S-Hb 1100, clover Hb 1120, porcine Mb 1140 mg/L | shake flasks | [[lu-2026-microbial-proteins]] §3.3.2, p. 15 |
+| P25 | ΔptsI ΔiolR | not stated | Rational metabolic engineering | PCA titer +38 %; glucose yield +19.1 %; uptake rate unchanged | not stated | [[li-2024-phenolic-acids]] §3.1, p. 2 |
+| PCA3 | both the DHS and 4-HBA routes to PCA; ΔldhA ΔpcaGH ΔpoxF; tkt, tal, aroG^fbr, ubiC, pobA and shikimate genes integrated | not stated | Rational metabolic engineering | 82.7 g/L protocatechuic acid at 32.8 % (mol/mol) | growth-arrested cells | [[li-2024-phenolic-acids]] §4.2, p. 6; Table 2, p. 3 |
 
 ## Agreements & Contradictions
 
@@ -112,9 +136,14 @@ Register entries that involve this page:
 - **contrasts-with** [[komagataella-phaffii]] and [[trichoderma-reesei]] (the established
   high-titer secretory eukaryotes)
 - **regulated-by** [[gras]]
+- **produces** [[protocatechuic-acid]], [[4-hydroxybenzoic-acid]], [[3-hydroxybenzoic-acid]] via the
+  [[shikimate-pathway]] ([[li-2024-phenolic-acids]])
+- **used-in-process** [[metabolic-engineering]] of [[phenolic-acid]]s
 
 ## Sources
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1.1, p. 8
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.1.2, p. 4;
   §2.1.3, p. 4; §3.2, pp. 13–15; §3.3.2, p. 15; Table 1, p. 5
+- [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §3.1, p. 2; §3.2, p. 4;
+  §3.3, p. 5; §4.1, p. 6; §4.2, p. 6; §4.6, p. 7; §5.1, p. 7; Table 2, p. 3

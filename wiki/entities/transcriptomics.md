@@ -3,9 +3,9 @@ title: "Transcriptomics"
 type: entity
 category: analytical-method
 aliases: ["transcriptomic analysis"]
-sources: [xiao-2025-ml-omics]
+sources: [xiao-2025-ml-omics, li-2024-phenolic-acids]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-25
 ---
 
 # Transcriptomics
@@ -31,6 +31,15 @@ colonic cells and microbiota" ([[xiao-2025-ml-omics]] §2.2, p. 4).
   proteomics and metabolomics (Table 1, p. 6).
 - Metadata standards MIAME and MINSEQE apply to genomics and transcriptomics (§7.1, p. 18).
 
+### In [[li-2024-phenolic-acids]] (§1, p. 1)
+
+- Named with [[genomics]] and [[proteomics]] as the omics technologies whose
+  "advancement … has resolved an increasing number of biosynthesis pathways for phenolic acids" — the
+  knowledge that [[metabolic-engineering]] of [[phenolic-acid]]s depends on. The review gives no method
+  detail, dataset or result for any of the three, and returns to the point only in its outlook, where
+  "The natural biosynthetic pathways of plant-derived natural products should be decoded using omics
+  technologies" (§8, p. 11).
+
 ## Relationships
 
 - **part-of** [[multiomics-integration]], [[foodomics]], [[nutriomics]]
@@ -40,3 +49,4 @@ colonic cells and microbiota" ([[xiao-2025-ml-omics]] §2.2, p. 4).
 
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §2.1, p. 3; §2.2, p. 4; §4.1, p. 7; §5.2, p. 12;
   §7.1, p. 18; Table 1, p. 6
+- [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §1, p. 1; §8, p. 11

@@ -2,9 +2,9 @@
 title: "Contradictions, Tensions & Open Questions"
 type: meta
 aliases: []
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-25
 ---
 
 # Contradictions, Tensions & Open Questions
@@ -101,8 +101,20 @@ found yet.
   engaging the allergenicity framework at all (ingest observation). Whether short peptides fall outside that
   framework is not discussed in either source.
 - **Status:** open
+- **Update ([[ren-2026-protein-generation]]):** A third source makes the gap concrete in the opposite
+  direction: it sets out to design around an allergen. Lysozyme is introduced as an enzyme used in "food
+  preservation" whose natural source is a problem — "Most natural lysozyme is derived from bird species,
+  which poses a problem for individuals allergic to egg white" — and the stated aim is "to obtain protein
+  sequences with desired functions that could remove the effect of allergenicity"
+  ([[ren-2026-protein-generation]] §Introduction, pp. 1–2). The paper then reports no allergenicity
+  measurement, prediction or assessment of any kind; its evaluation is distributional and structural
+  (ingest observation). Set against [[lu-2026-microbial-proteins]], which records that the FDA requires
+  the "egg white lysozyme" label whatever organism produced it, the open question sharpens into a
+  specific one that no source in this wiki answers: whether a designed sequence that is no longer the
+  natural allergen would be treated as one (ingest inference). See [[lysozyme]].
 - **Pages affected:** [[allergenicity-assessment]], [[efsa]], [[fda]], [[safe-by-design]],
-  [[de-novo-protein-design]], [[steuer-2026-bitter-peptides]]
+  [[de-novo-protein-design]], [[steuer-2026-bitter-peptides]], [[ren-2026-protein-generation]],
+  [[lysozyme]]
 
 ## t50-superscript-definition-unstated
 
@@ -749,3 +761,40 @@ found yet.
 - **Status:** open
 - **Pages affected:** [[lu-2026-microbial-proteins]], [[casein]], [[novel-food-authorization]],
   [[gras]], [[fda]]
+
+## f12d-38-predicted-optimum-text-versus-figure
+- **Type:** contradiction (within one source)
+- **Sources:** [[li-2026-baijiu-yeasts]]
+- **Claim A:** "Under globally optimal conditions, F12D-38 exhibited the highest predicted yield … Notably,
+  its peak yield occurred under moderate conditions (6.00% ethanol and 0.09% acetic acid)"
+  ([[li-2026-baijiu-yeasts]] §3.9, p. 14).
+- **Claim B:** The XGBoost response surface for F12D-38 has its highest predicted cell at 4% ethanol and
+  0.15% acetic acid; the 6% × 0.10% cell is lower, and 0.09% acetic acid is not a level of the plotted
+  grid (0.05, 0.10, 0.15, 0.20, 0.25%) ([[li-2026-baijiu-yeasts]] Fig. 7A, p. 16; image).
+- **Conditions:** both are predictions of the same model for the same strain ([[wickerhamomyces-anomalus]]
+  F12D-38) over the ethanol 2.00%–10.00% × acetic acid 0.05%–0.25% grid (§3.9, p. 14); `in silico`.
+- **Notes:** the text may refer to a finer grid than the one plotted (ingest inference), but it does not say
+  so. The wiki therefore records both locations and asserts neither as the optimum. The measured data
+  (single-factor design) peak at 4%–6% ethanol and at 0.10% acetic acid (§3.4–3.5, pp. 7–10), which
+  does not decide between the two. Recorded in [[extracted/li-2026-baijiu-yeasts/gaps.md|gaps]] item 4.
+- **Status:** open
+- **Pages affected:** [[li-2026-baijiu-yeasts]], [[wickerhamomyces-anomalus]], [[gradient-boosting]]
+
+## inoculum-volume-peak-stated-two-ways
+- **Type:** contradiction (within one source)
+- **Sources:** [[li-2026-baijiu-yeasts]]
+- **Claim A:** "most strains exhibited the highest total concentrations at 14%–16% IV, with strain F12D-38
+  reaching a peak at 16% (2103671.66 µg/L) and strain F15D-28 peaking at 14% (2034491.04 µg/L)"
+  ([[li-2026-baijiu-yeasts]] §3.6, p. 12).
+- **Claim B:** "High-potential strains like F12D-38 showed a continuous linear increase (from 1593929.11
+  µg/L to 2103671.66 µg/L)" as IV increased from 12% to 20%, and "Strains F9D-19, F15D-20, and F15D-28
+  also reached peak levels at 20% IV (1988463.30–2034491.04 µg/L)" (§3.6, p. 12).
+- **Conditions:** the same experiment — bench simulated solid-state fermentation of [[baijiu]], inoculum
+  12%–20% of starter powder, no added ethanol or acetic acid (§2.7, p. 4); the values are total volatiles.
+- **Notes:** the same maximum values are attached to two different inoculum levels, so it cannot be
+  decided at which level F12D-38 and F15D-28 peaked. This matters for the paper's recommended inoculum of
+  14%–16%, which the authors also support with the clustering (§3.6, pp. 12–13). The conclusion reuses
+  2103671.66 µg/L as F12D-38's validation result (§4, p. 16). Recorded in
+  [[extracted/li-2026-baijiu-yeasts/gaps.md|gaps]] items 5–6.
+- **Status:** open
+- **Pages affected:** [[li-2026-baijiu-yeasts]], [[wickerhamomyces-anomalus]]

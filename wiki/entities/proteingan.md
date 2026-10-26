@@ -3,12 +3,12 @@ title: "ProteinGAN"
 type: entity
 category: computational-model
 aliases: []
-sources: [wu-2026-food-enzymes]
+sources: [wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering]
 model_class: [GenAI]
 validation: both
 code_or_weights_available: Not stated
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # ProteinGAN
@@ -21,16 +21,17 @@ generates functional ones; the review's main experimentally validated case of ge
 
 | Field | Value |
 |---|---|
-| Architecture | generative adversarial network: a generator produces sequences from random vectors and a discriminator judges them against natural sequences (§4, p. 12; Fig. 7, p. 11) |
-| Task | generate functional protein sequences; used in food enzyme design (§4, p. 12) |
-| Inputs | random vectors, with natural protein sequences as the training distribution (Fig. 7, p. 11) |
-| Outputs | generated protein sequences (Fig. 7, p. 11) |
-| Training data | natural protein sequences; the specific dataset is not stated (§4, p. 12) |
-| Performance | 24% of generated [[malate-dehydrogenase]] variants were soluble and catalytically active, including variants with up to 106 substitutions (§4, p. 12) |
-| Validation details | in vitro testing of solubility and catalytic activity of generated variants (§4, p. 12) |
-| Code or weights | not stated in this source |
-| Source wording | "ProteinGAN has been successfully used in the design of food enzymes, by learning the diversity of natural protein sequences and generating functional protein sequences" (§4, p. 12) |
-| Classification rationale | `GenAI`: an adversarial generative model producing novel sequences, which the review groups with ProtGPT2 and diffusion models (§4, p. 12) |
+| Architecture | generative adversarial network: a generator produces sequences from random vectors and a discriminator judges them against natural sequences ([[wu-2026-food-enzymes]] §4, p. 12; Fig. 7, p. 11). [[shi-2026-ai-enzyme-engineering]] adds the attention mechanism and the training game: it "employs a self-attention-based GAN" that works "By playing a 'minimax game' between a generator and a discriminator" (§4.3, p. 9), tabulated as a "self-attention GAN" (Table 4, p. 10) |
+| Task | generate functional protein sequences; used in food enzyme design ([[wu-2026-food-enzymes]] §4, p. 12); "sequence space expansion", creating "variants that are far from natural sequences but maintain similar physical properties" ([[shi-2026-ai-enzyme-engineering]] §3.2.3, p. 6; Table 4, p. 10) |
+| Inputs | random vectors, with natural protein sequences as the training distribution ([[wu-2026-food-enzymes]] Fig. 7, p. 11); "the multidimensional amino-acid sequence space" ([[shi-2026-ai-enzyme-engineering]] §3.2.3, p. 6) |
+| Outputs | generated protein sequences ([[wu-2026-food-enzymes]] Fig. 7, p. 11; [[shi-2026-ai-enzyme-engineering]] §3.2.3, p. 6) |
+| Training data | natural protein sequences; the specific dataset is not stated in either source ([[wu-2026-food-enzymes]] §4, p. 12; [[shi-2026-ai-enzyme-engineering]] §3.2.3, p. 6) |
+| Performance | 24% of generated [[malate-dehydrogenase]] variants were soluble and catalytically active, including variants with up to 106 substitutions ([[wu-2026-food-enzymes]] §4, p. 12). [[shi-2026-ai-enzyme-engineering]] reports the same MDH work differently: active variants "with nearly 100 mutations relative to the closest natural homologue", with no success rate (§3.2.3, p. 6) |
+| Validation details | in vitro testing of solubility and catalytic activity of generated variants ([[wu-2026-food-enzymes]] §4, p. 12); [[shi-2026-ai-enzyme-engineering]] states only that the variants were active, with no assay or conditions (§3.2.3, p. 6) |
+| Code or weights | not stated in either source |
+| Source wording | "ProteinGAN has been successfully used in the design of food enzymes, by learning the diversity of natural protein sequences and generating functional protein sequences" ([[wu-2026-food-enzymes]] §4, p. 12). "ProteinGAN learns the multidimensional amino-acid sequence space and generates variants that are far from natural sequences but maintain similar physical properties" ([[shi-2026-ai-enzyme-engineering]] §3.2.3, p. 6) |
+| Classification rationale | `GenAI`: an adversarial generative model producing novel sequences, which [[wu-2026-food-enzymes]] groups with ProtGPT2 and diffusion models (§4, p. 12) and [[shi-2026-ai-enzyme-engineering]] files under "design" beside [[rfdiffusion]] and [[proteinmpnn]] (Table 4, p. 10) (unambiguous) |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[shi-2026-ai-enzyme-engineering]] |
 
 ## Key Details
 
@@ -51,6 +52,12 @@ generates functional ones; the review's main experimentally validated case of ge
 |---|---|---|---|---|---|---|
 | Generated variants soluble and catalytically active | 24 | % | n/a (designed sequences) | in vitro | in vitro test conditions; not stated | [[wu-2026-food-enzymes]] §4, p. 12 |
 | Substitutions tolerated in active variants | up to 106 | substitutions | n/a (designed sequences) | in vitro | the substituted variants were among those "soluble and showed malate dehydrogenase catalytic activity under in vitro test conditions"; conditions not stated | [[wu-2026-food-enzymes]] §4, p. 12 |
+| Mutations in active variants, relative to the closest natural homologue | nearly 100 | mutations | n/a (designed sequences) | in vitro | same malate dehydrogenase work, reported without a success rate | [[shi-2026-ai-enzyme-engineering]] §3.2.3, p. 6 |
+
+The last two rows describe the same study at different precision: [[wu-2026-food-enzymes]] prints "up to
+106 substitutions", [[shi-2026-ai-enzyme-engineering]] "nearly 100 mutations relative to the closest
+natural homologue". Neither states the other's framing, so both are recorded as printed (ingest
+observation).
 
 > [!tension] GAN limitations versus ProteinGAN's success
 > [[wu-2026-food-enzymes]] says generative adversarial networks struggled with mode collapse and
@@ -65,12 +72,33 @@ Register entries that involve this page:
 - [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
 - [[contradictions#maturity-of-de-novo-protein-design]]: tension; status open
 
+### In [[shi-2026-ai-enzyme-engineering]] (§3.2.3, p. 6; §4.3, p. 9; Table 4, p. 10)
+
+- **The mechanism, in that review's words:** it "employs a self-attention-based GAN to learn the
+  diversity of natural protein sequences. By playing a 'minimax game' between a generator and a
+  discriminator, it creates new, highly diverse sequence variants that maintain the physical properties
+  required for folding" (§4.3, p. 9). See [[generative-adversarial-network]], [[transformer]].
+- **The same malate dehydrogenase case, read as an evolutionary claim:** ProteinGAN "generated active
+  variants with nearly 100 mutations relative to the closest natural homologue, effectively simulating
+  millions of years of evolution in a single computational step" (§3.2.3, p. 6).
+- **Its role in the review's taxonomy** is the alternative to diffusion: it opens the subsection "Expanding
+  Sequence Space with Generative Adversarial Networks", set against [[rfdiffusion]]'s backbone
+  generation (§3.2.3, p. 6; Table 4, p. 10).
+- This review reports none of the limitations [[wu-2026-food-enzymes]] attributes to GANs — mode
+  collapse and high-dimensional physical constraints — so it neither supports nor resolves the tension
+  recorded above (ingest observation).
+
 ## Relationships
 
 - **produces** [[malate-dehydrogenase]] variants
 - **is-a** generative model used in [[de-novo-protein-design]]
+- **is-a** [[generative-adversarial-network]], self-attention-based
+  ([[shi-2026-ai-enzyme-engineering]] §4.3, p. 9)
+- **contrasts-with** [[rfdiffusion]] (sequence-space expansion versus backbone generation)
 - **contrasts-with** [[adaptive-protein-tokenizer]] (sequence generation versus structure tokenisation)
 
 ## Sources
 
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §3.3.2, p. 10; §4, p. 12; Fig. 7, p. 11
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.2.3, p. 6; §4.3, p. 9;
+  Table 4, p. 10
