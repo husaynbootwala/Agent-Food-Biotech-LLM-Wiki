@@ -3,7 +3,8 @@
 **Caption (verbatim):** FIGURE 7. (A–G) Predicted volatile compound production values for yeast strains F12D-38, F15D-28, F15D-20, F9D-19, F12D-39, F18D-18, and F6D-1 under various conditions. (H) Predicted values of acetic acid and ethanol stress, dual stress, and total scores.
 
 **Page:** 16 (PDF page index) · **Image file:** `fig-7.png`
-- read_via: visual (panels), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: panels read visually; caption from the text layer
 - read_via notes: embedded JPEG raster (2050 × 1644 px), extracted losslessly; read at native resolution.
 
 **Panels A–G — response surfaces, one per strain**

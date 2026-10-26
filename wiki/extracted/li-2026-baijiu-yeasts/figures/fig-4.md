@@ -3,7 +3,8 @@
 **Caption (verbatim):** FIGURE 4. Heatmaps of volatile compounds produced by different yeast strains during solid-state simulated fermentation, grouped into three conditions: Ethanol stress, acetic acid stress, and inoculum volume.
 
 **Page:** 10 (PDF page index) · **Image file:** `fig-4.png`
-- read_via: visual (panels), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: panels read visually; caption from the text layer
 - read_via notes: embedded JPEG raster (2050 × 1909 px), extracted losslessly; labels read from enlarged crops.
 
 **Chart type:** circular heatmap with three sectors, labelled at the centre and in the legend `Inoculum volume` (blue), `Acetic acid` (white) and `Ethanol` (pink). Each sector holds 35 sample columns (7 strains × 5 levels), labelled as in Fig. 3 (e.g. `F12D-38EA10%`, `F15D-20AA0.05%`, `F12D-38IV20%`).

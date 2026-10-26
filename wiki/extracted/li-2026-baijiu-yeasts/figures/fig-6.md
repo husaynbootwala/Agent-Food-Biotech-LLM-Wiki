@@ -3,7 +3,8 @@
 **Caption (verbatim):** FIGURE 6. (A) Acetic acid and ethanol stress tolerance of different yeast strains. (B) Dual acetic acid and ethanol stress tolerance and total score of different yeast strains. (C) Model fitting performance and MEA values for different models. (D–F) Scatter plots of real versus predicted values for XGBoost, RF, and Extra Trees models. (G, I) Distribution plots of real values and residuals.
 
 **Page:** 15 (PDF page index) · **Image file:** `fig-6.png`
-- read_via: visual (panels), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: panels read visually; caption from the text layer
 - read_via notes: embedded JPEG raster (2050 × 1510 px), extracted losslessly; read at native resolution.
 
 **Panel A — single-stress tolerance**

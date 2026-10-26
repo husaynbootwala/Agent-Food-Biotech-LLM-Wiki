@@ -5,7 +5,8 @@
 The figure itself is on p. 11, whose only text is "FIGURE 5. Legend on next page."
 
 **Page:** 11 (figure), 13 (caption) · **Image file:** `fig-5.png`
-- read_via: visual (panels), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: panels read visually; caption from the text layer
 - read_via notes: embedded JPEG raster (1812 × 2550 px), extracted losslessly; small labels read from 2× enlarged crops.
 
 **A-1 — PCA, acetic acid (title "PCA Score Plot (AA)")**

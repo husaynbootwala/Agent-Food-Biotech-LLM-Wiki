@@ -3,12 +3,12 @@ title: "Random forest"
 type: entity
 category: computational-model
 aliases: ["RF", "random forests"]
-sources: [xiao-2025-ml-omics, wu-2026-food-enzymes]
+sources: [xiao-2025-ml-omics, wu-2026-food-enzymes, li-2026-baijiu-yeasts]
 model_class: [Machine Learning]
 validation: computational only
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-25
 ---
 
 # Random forest
@@ -26,12 +26,12 @@ multiple decision trees via bootstrap aggregation, effectively mitigating overfi
 | Inputs | omics and instrument data: GC−MS volatiles, NMR metabolomics, physicochemical parameters, sensor colour changes, DNA sensor arrays, temporal metabolomic profiles, 16S rRNA and dietary intake data ([[xiao-2025-ml-omics]] §4.1, p. 7; §5.2, p. 12; §6.2, p. 16); enzyme sequence features such as amino acid composition or physico-chemical descriptors, and metagenomic data ([[wu-2026-food-enzymes]] §2.3.1, p. 5; Table 2, p. 5) |
 | Outputs | class labels (origin, grade, spoiled or not), predicted contents, and a feature-importance ranking ([[xiao-2025-ml-omics]] Table 2, p. 9; Table 3, p. 11); enzyme family or substrate-reactivity predictions, and predicted activity, optimal temperature and pH ([[wu-2026-food-enzymes]] Table 2, p. 5) |
 | Training data | varies by study; not stated in the review beyond the data type ([[xiao-2025-ml-omics]] §5.1, p. 10); not stated ([[wu-2026-food-enzymes]] §2.3.1, p. 5) |
-| Performance | prediction accuracy for myristic acid in milk "exceeding 93%" ([[xiao-2025-ml-omics]] §5.1, p. 10); other uses reported without numbers; no numbers for the GT-Predict and GASP enzyme tools ([[wu-2026-food-enzymes]] §2.3.1, p. 5; Table 2, p. 5) |
-| Validation details | computational only as reported; neither source states a validation scheme (no train/test split, cross-validation or held-out set is described) for any RF result ([[xiao-2025-ml-omics]] §5.1, p. 10; [[wu-2026-food-enzymes]] §2.3.1, p. 5; ingest observation) |
+| Performance | prediction accuracy for myristic acid in milk "exceeding 93%" ([[xiao-2025-ml-omics]] §5.1, p. 10); no numbers for the GT-Predict and GASP enzyme tools ([[wu-2026-food-enzymes]] §2.3.1, p. 5); R² 0.88 (± 0.04) and the lowest MAE of nine regressors for total volatiles of baijiu yeasts, second to XGBoost on R² ([[li-2026-baijiu-yeasts]] §3.9, p. 14) |
+| Validation details | computational only throughout. [[xiao-2025-ml-omics]] and [[wu-2026-food-enzymes]] state no validation scheme (ingest observation); [[li-2026-baijiu-yeasts]] uses 5-fold cross-validation grouped by strain, and its experimental check applies only to the selected XGBoost model (§2.9, p. 4; §3.10, p. 15) |
 | Code or weights | not stated (a general algorithm; no specific implementation named) ([[xiao-2025-ml-omics]] §4.1, p. 7); the named enzyme tools GT-Predict and GASP are cited but no availability is given ([[wu-2026-food-enzymes]] Table 2, p. 5) |
 | Source wording | "RF are particularly effective in data mining and feature selection for authenticity testing" ([[xiao-2025-ml-omics]] §4.1, p. 7); in Table 2, "integrating learning to combat overfitting; ranking of feature importance" ([[xiao-2025-ml-omics]] p. 9); "models such as GT-Predict and GASP employ decision trees and random forests, respectively, to effectively identify GT1 glycosyltransferases capable of acting on novel substrates" ([[wu-2026-food-enzymes]] §2.3.1, p. 5) |
 | Classification rationale | `Machine Learning`: [[xiao-2025-ml-omics]] groups RF with "classical ML algorithms" (Table 2, p. 9) and [[wu-2026-food-enzymes]] calls it a "traditional algorithm" alongside SVMs and decision trees (§2.3.1, p. 5) (unambiguous) |
-| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]] |
+| Sources reviewed | [[xiao-2025-ml-omics]], [[wu-2026-food-enzymes]], [[li-2026-baijiu-yeasts]] |
 
 ## Key Details
 
@@ -72,12 +72,22 @@ multiple decision trees via bootstrap aggregation, effectively mitigating overfi
   ability to predict the effects of distal mutations", which drove the shift to [[deep-learning]]
   (§2.3.1, p. 5). No performance numbers are given for the enzyme tools (ingest observation).
 
+### In [[li-2026-baijiu-yeasts]] (§2.9, p. 4; §3.9, p. 14; Fig. 6, p. 15)
+
+- One of nine regressors predicting total volatile production of [[wickerhamomyces-anomalus]] strains under
+  ethanol, acetic acid and inoculum-volume conditions. RF reached R² 0.88 (± 0.04) with MAE 64661, the
+  lowest MAE of all nine, but XGBoost ([[gradient-boosting]]) was selected on mean R² and on residuals;
+  RF and Extra Trees "exhibited greater dispersion" in the residual plots (§3.9, p. 14; Fig. 6C, E, H,
+  p. 15).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
 | Prediction accuracy for myristic acid (C14:0) in milk | exceeding 93 | % | n/a (milk) | in silico | RF; no validation scheme stated | [[xiao-2025-ml-omics]] §5.1, p. 10 |
 | Olive oil varieties classified (with PCA, NMR metabolomics) | 4 | varieties | n/a (olive oil) | not stated | California ultrahigh-density cultivation systems | [[xiao-2025-ml-omics]] Table 1, p. 6 |
+| R², total volatiles of baijiu yeasts | 0.88 (± 0.04) | dimensionless | seven *W. anomalus* strains | in silico | 315 samples; 5-fold CV grouped by strain | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
+| MAE, same task | 64661 (± 4892) | not stated (total volatiles, µg/L) | seven *W. anomalus* strains | in silico | as above | [[li-2026-baijiu-yeasts]] §3.9, p. 14 |
 
 ## Agreements & Contradictions
 
@@ -102,3 +112,5 @@ Register entries that involve this page:
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §4.1, p. 7; §5.1, p. 10; §5.2, p. 12; §5.3,
   pp. 12–13; §6.2, pp. 15–16; §7.2, p. 18; Table 1, p. 6; Table 2, p. 9; Table 3, p. 11
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §2.3.1, p. 5; Table 2, p. 5
+- [[li-2026-baijiu-yeasts]] (`07 Fengxiang Taibai Baijiu Fermentation.pdf`): §2.9, p. 4; §3.9, p. 14;
+  Fig. 6, p. 15

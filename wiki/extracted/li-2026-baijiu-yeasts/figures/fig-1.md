@@ -3,7 +3,8 @@
 **Caption (verbatim):** FIGURE 1. (A) Yeast strains isolated at different sampling periods. (B) Average ester production of yeast strains isolated at different periods. (C) Number of yeast strains with ester production exceeding 0.8 g/L at different sampling periods. (D) The seven yeast strains with the highest ester production.
 
 **Page:** 6 (PDF page index) · **Image file:** `fig-1.png`
-- read_via: visual (panels), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: panels read visually; caption from the text layer
 - read_via notes: the embedded raster (2050 × 1809 px, extracted losslessly) is the whole figure; read at native resolution.
 
 **Panel A — strains isolated per sampling day**

@@ -4,7 +4,7 @@ type: meta
 aliases: ["catalog"]
 sources: []
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-25
 ---
 
 # Wiki Index
@@ -42,6 +42,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   fermentation across six protein classes, from soy leghemoglobin and sweet proteins to collagen,
   enzymes and silk, with the enabling technologies, the safety and nutrition challenges, and a
   jurisdiction-by-jurisdiction account of novel-food authorization.
+- [[li-2026-baijiu-yeasts]]: *Screening and Identification of Ester-Producing Strains From Fengxiang
+  Taibai Baijiu Fermentation: Machine Learning-Assisted Evaluation Under Ethanol-Acetic Acid Co-Stress*
+  (2026). 156 yeasts isolated from a baijiu fermentation; seven ester-producing *W. anomalus* strains
+  profiled under ethanol, acetic acid and inoculum stress; an XGBoost model (R² 0.89) ranks strains and
+  picks a 14%–16% inoculum. The wiki's first traditional-fermentation source.
 
 ## Entities
 
@@ -95,6 +100,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[saccharomyces-cerevisiae]]: Yeast host for milk proteins and for testing DL-designed promoters; the baker's-yeast fed-batch example is linked here as background.
 - [[streptomyces-mobaraensis]]: Source of the glutamine transaminase TGm1.
 - [[trichoderma-reesei]]: GRAS filamentous fungus with direct secretion; a leading high-titer chassis for β-lactoglobulin and lactoferrin.
+- [[wickerhamomyces-anomalus]]: Ester-producing baijiu yeast; seven wild isolates, F12D-38 the most stress-tolerant (+15.0% total volatiles).
 - [[yarrowia-lipolytica]]: Yeast host of the 447-variant XPR2-presignal library whose ML-decoded signal peptides raised extracellular NanoLuc activity up to 2.91-fold.
 
 ### Genes & proteins
@@ -135,16 +141,19 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 ### Compounds & metabolites
 
 - [[deoxynivalenol]]: Mycotoxin degraded by ancestral-reconstructed enzymes.
+- [[ethyl-acetate]]: The dominant fruity ester of Fengxiang baijiu and the unit of total esters; peaks at moderate acid and ethanol stress.
 - [[short-chain-fatty-acid]]: Acetic, propionic and butyric acids from microbial fibre fermentation; low in diabetes.
 - [[zearalenone]]: Mycotoxin degraded by ZD7, with its metabolite alpha-ZOL.
 
 ### Substrates & ingredients
 
+- [[daqu]]: Traditional baijiu starter for saccharification and fermentation; source of the ester-producing yeasts.
 - [[dietary-fiber]]: The main dietary lever on the gut microbiota; effects depend on the individual's microbes.
 - [[whey-protein]]: The whey fraction as an ingredient: α-lactalbumin and β-lactoglobulin, hard to separate from each other.
 
 ### Food products
 
+- [[baijiu]]: Chinese distilled spirit, twelve aroma types; Fengxiang Taibai type made by 30-day pit solid-state fermentation.
 - [[beer]]: Subject of a 250-beer flavour model; reformulated beers scored 12.7% higher in blind tests.
 - [[cultivated-meat]]: Cultured animal cells: the sibling category, and the one that sets the FDA/USDA jurisdictional split.
 - [[milk]]: The review's most worked example of ML for spoilage, adulteration, grading and composition.
@@ -161,6 +170,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[ion-exchange-chromatography]]: Charge-based capture; high purity for lactoferrin, poor recovery for the rest.
 - [[isoelectric-precipitation]]: Cheap casein-selective recovery near pH 4.5, trading purity for cost.
 - [[precision-fermentation]]: Expressing a milk protein in a microbial or fungal host to get a molecularly identical product.
+- [[solid-state-fermentation]]: Fermentation on moist solid grain; baijiu pits and a 20 kg jar simulation profiled one factor at a time, then ML-guided.
 - [[tangential-flow-filtration]]: Standard clarification step; vibro membrane filtration beat hollow fiber on recovery at equal loading.
 - [[ultrafiltration]]: Size-based separation that mannan defeats, used to fractionate the two whey proteins.
 
@@ -173,7 +183,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[16s-rrna-gene-sequencing]]: Marker-gene profiling of gut microbes; sparse, limited taxonomic resolution.
 - [[duo-trio-test]]: Discrimination test against a reference; the procedure behind every taste threshold.
 - [[electronic-nose]]: Odour sensor array; with PCA and HCA it separated pig breeds; fused with e-tongue for flavour.
-- [[gc-ms]]: Volatile profiling feeding ML for wine aroma and rice origin; instrument biases noted.
+- [[gc-ms]]: Volatile profiling feeding ML for wine aroma, rice origin and baijiu yeast screening (HS-SPME); instrument biases noted.
 - [[genomics]]: Host genotype, raw-material authentication and microbial tracking in the omics stack.
 - [[lc-ms]]: Metabolomics platform; matrix effects in LC-MS/MS can teach models spurious associations.
 - [[mass-spectrometry]]: LRMS for targeted profiling vs. HRMS fingerprinting about 1,000 volatiles at once.
@@ -191,7 +201,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 
 - [[area-under-the-curve]]: AUC; the review's two AUC values are both 0.91, possibly one result reported twice.
 - [[catalytic-efficiency]]: kcat/Km and related activity measures; gains from 11% to 43.5-fold.
-- [[coefficient-of-determination]]: R2 for regression models; values from 0.5 (wine) to 0.996 (pork fat), not comparable.
+- [[coefficient-of-determination]]: R2 for regression models and PERMANOVA; values from 0.5 (wine) to 0.996 (pork fat), not comparable.
 - [[half-life]]: The review's most-reported stability measure, always with a temperature.
 - [[isoelectric-point]]: A fidelity readout: recombinant caseins and whey proteins shift pI relative to native.
 - [[logp]]: Computed octanol–water partition coefficient; central for bitter peptides, yet it fails to separate tripeptides.
@@ -230,7 +240,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[deep-learning]]: Multilayer-neural-network branch of machine learning; automated feature extraction and its food, enzyme and synbio applications across four sources.
 - [[design-build-test-learn-cycle]]: Synthetic biology's iterative framework, said to be reordering into learn-design-build-test.
 - [[explainable-ai]]: XAI: SHAP, LIME, attention and hybrid models against black-box predictions.
-- [[flavor-prediction]]: ML from composition to perceived taste and aroma; two bitter-peptide classifiers compared.
+- [[flavor-prediction]]: ML from composition to perceived taste and aroma; two bitter-peptide classifiers compared; baijiu total-volatile prediction.
 - [[food-authentication]]: Origin and adulteration checks; the most frequent foodomics use of ML.
 - [[food-matrix-effects]]: Viscosity, inhibitors and heterogeneity that degrade performance outside buffer.
 - [[foodomics]]: Omics applied to the food production system; defined 2009.
@@ -311,16 +321,16 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[generative-adversarial-network]]: Generator-discriminator pair; the architecture behind most experimentally validated AI-designed regulatory DNA and RNA.
 - [[generative-pre-trained-transformer]]: The autoregressive, decoder-only transformer; one kind of autoregressive language model, used for protein and RNA sequence generation.
 - [[genome-scale-metabolic-model]]: Mechanistic model paired with reinforcement learning and in MINN; kefir claim uncited.
-- [[gradient-boosting]]: XGBoost and the PPGR predictor that cut prediction error by 28%.
+- [[gradient-boosting]]: XGBoost: the PPGR predictor that cut prediction error by 28%, and the baijiu-yeast model (R² 0.89) checked by fermentation.
 - [[graph-convolutional-network]]: Residues as nodes, peptide bonds as edges; the architecture of BitterPep-GCN.
 - [[graph-neural-network]]: Networks on biological graphs for cross-omics integration; CACLENS is one.
-- [[hierarchical-cluster-analysis]]: Tree-based clustering; separated pig breeds by odour after PCA.
+- [[hierarchical-cluster-analysis]]: Tree-based clustering; separated pig breeds by odour after PCA, and baijiu yeast strains by key volatiles.
 - [[inverse-folding]]: Mapping structures to sequences; where industrial robustness is decided.
 - [[k-means-clustering]]: Partition clustering of dietary patterns and users for diet recommendation.
 - [[molecular-docking]]: Structure-based simulation of enzyme–substrate binding modes and mutation effects; first step of the rational-design pipeline.
 - [[molecular-dynamics]]: Atomic-level simulation; the dynamic check that static structures lack.
 - [[nevermore]]: Multi-objective safety optimisation blueprint borrowed from ligand design.
-- [[partial-least-squares]]: PLS-DA for supervised group separation, PLSR for spectral content prediction.
+- [[partial-least-squares]]: PLS-DA for supervised group separation, PLSR for spectral content prediction, OPLS-DA for VIP compound selection.
 - [[principal-component-analysis]]: Linear dimensionality reduction; foundational but descriptive.
 - [[pro-prime]]: Language model credited with the maltogenic amylase variant.
 - [[progen2]]: Autoregressive protein language model; fine-tuned on CRISPR operons it generated the Cas9-like effector OpenCRISPR-1, functional in human cells.
@@ -330,7 +340,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[proteinguide]]: Exact continuous-time Markov chain guidance for generative models.
 - [[proteinmpnn]]: Inverse folding model whose sequences express better than natural ones.
 - [[qm-mm]]: Quantum and classical hybrid for transition states and bond breaking.
-- [[random-forest]]: Tree ensemble; the review's workhorse for authentication, spoilage and microbiome markers.
+- [[random-forest]]: Tree ensemble; the review's workhorse for authentication, spoilage and microbiome markers; runner-up for baijiu yeasts.
 - [[raptgen]]: Generates aptamers by interpolating across SELEX-enriched sequence space.
 - [[recurrent-neural-network]]: RNNs, LSTM and GRU for time series in processing, storage and metabolism.
 - [[residpo]]: Residue-level preference optimisation against misfolding, using AlphaFold confidence.

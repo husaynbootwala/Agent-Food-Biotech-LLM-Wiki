@@ -3,7 +3,8 @@
 **Caption (verbatim):** FIGURE 2. (A) Comparison of ester production by dominant yeast strains at different inoculation volume. (B) Differences in Tol concentrations among different yeast strains producing comparable amounts of esters. (C) Comparison of volatile compound production by strain F6D-1 under different ethanol and acetic acid stresses. (D) Comparison of volatile compound production by strain F9D-19 under different ethanol and acetic acid stresses. (E) Comparison of volatile compound production by strain F12D-38 under different ethanol and acetic acid stresses. (F) Comparison of volatile compound production by strain F12D-39 under different ethanol and acetic acid stresses. (G) Comparison of volatile compound production by strain F15D-20 under different ethanol and acetic acid stresses. (H) Comparison of volatile compound production by strain F15D-28 under different ethanol and acetic acid stresses. (I) Comparison of volatile compound production by strain F18D-18 under different ethanol and acetic acid stresses.
 
 **Page:** 7 (PDF page index) · **Image file:** `fig-2.png`
-- read_via: visual (panels), text-layer (caption)
+- read_via: visual, text-layer
+- read_via scope: panels read visually; caption from the text layer
 - read_via notes: embedded raster (2050 × 1483 px, extracted losslessly) is the whole figure; read at native resolution.
 
 **Panel A — radial bar chart by strain and inoculum volume**
