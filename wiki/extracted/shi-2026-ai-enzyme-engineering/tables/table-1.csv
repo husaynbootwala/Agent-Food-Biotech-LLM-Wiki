@@ -1,0 +1,7 @@
+feature,redesign (top-down),de novo design (bottom-up)
+philosophical basis,evolutionary optimization,programming from first principles
+Scaffold source,"natural ""off-the-shelf"" proteins",hallucinated/diffusion backbones
+success rate,high success in folding,"historically low, but rising with AI"
+catalytic efficiency,often high (inherits natural evolution),"moderate, often requires laboratory DE"
+innovation potential,incremental improvements,"exploration of ""Dark Matter"" sequence space"
+core tools,"iCASE, DCCNA, FireProt","RFdiffusion, ProteinMPNN, SCUBA"

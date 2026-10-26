@@ -1,0 +1,5 @@
+methodology,AI feature,advantage,limitation,ref
+PLM/Rosetta,sequence-structure mapping,rapid hotspot identification,limited by training set bias,3
+iCASE/network,hierarchical modular epistasis,predicts mutation synergy,requires complex MD data,36
+B-factor/MD,local flexibility analysis,high success for thermostability,may reduce catalytic turnover,43
+iterative ML,signature-based discovery,vast sequence space coverage,needs HTP validation data,59
