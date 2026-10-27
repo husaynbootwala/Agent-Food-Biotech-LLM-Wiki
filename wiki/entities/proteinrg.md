@@ -90,6 +90,11 @@ leveraging existing large protein sequence models, before producing a functional
 | Sequence dimension: length; amino acid types; total | 2048; 21; 43 008 | residues; types; dimensions | n/a | in silico | one-hot encoding, L × A | [[ren-2026-protein-generation]] §Method, p. 2 |
 | ESM-2 pretraining: parameters; sequences | 15 billion; over 60 million | parameters; sequences | n/a | in silico | UniRef50 database, as stated for the base model | [[ren-2026-protein-generation]] §Method, p. 4 |
 
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
+
 ## Relationships
 
 - **uses** [[esm]] (ESM-2) as the representation model, [[diffusion-model]] in Module 2,

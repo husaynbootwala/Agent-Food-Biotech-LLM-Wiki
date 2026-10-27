@@ -60,6 +60,11 @@ printed ([[extracted/ren-2026-protein-generation/gaps.md|gaps]] item 10; ingest 
 | Distance between distributions | 0.022 | dimensionless | n/a (sequence datasets) | in silico | as above | [[ren-2026-protein-generation]] Table 1, p. 10 |
 | Models trained, one per label | 50 | models | n/a | in silico | unconditional ProteoGAN instances | [[ren-2026-protein-generation]] §Comparative analysis, p. 8 |
 
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
+
 ## Relationships
 
 - **uses** [[proteogan]] as its per-label instance, with conditioning removed

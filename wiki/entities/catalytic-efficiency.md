@@ -60,7 +60,7 @@ turns over its substrate ([[wu-2026-food-enzymes]] §2.3.2, p. 6).
 | Activity gain, transglutaminase TGm1 E28T | 23.7 | % increase | [[streptomyces-mobaraensis]] | in vitro | not stated | [[wu-2026-food-enzymes]] §3.2.1, p. 9 |
 | Activity gain, formate dehydrogenase P68G | 11 | % increase | not stated | in vitro | not stated | [[wu-2026-food-enzymes]] §3.2.2, p. 9 |
 | kcat/Km enhancement (ene-reductase SeER) | 358 | -fold | ene-reductase SeER | in vitro | pocket reshaping; bulky cinnamic esters; conditions not stated | [[shi-2026-ai-enzyme-engineering]] §3.4.2, pp. 7–8 |
-| kcat/Km enhancement (formate dehydrogenase) | 19.4 | -fold | formate dehydrogenase | in vitro | flexible-loop redesign; conditions not stated | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
+| kcat/Km enhancement (formate dehydrogenase) | 19.4 | -fold | not stated (no host given) | in vitro | flexible-loop redesign; conditions not stated | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
 | kcat/Km increase (β-galactosidase) | 4.8 | -fold | β-galactosidase | in vitro | sequence alignment and flexible region modification | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
 | Catalytic efficiency gain, AI-driven global redesign | over 40 | -fold | not stated | not stated | single redesign cycle | [[shi-2026-ai-enzyme-engineering]] §3.5.1, pp. 8–9 |
 

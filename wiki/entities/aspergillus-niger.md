@@ -6,7 +6,7 @@ aliases: ["A. niger"]
 sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 engineering_approach: [Heterologous expression, Natural isolate]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Aspergillus niger
@@ -22,7 +22,7 @@ a filamentous-fungal expression platform for recombinant human [[lactoferrin]]
 |---|---|
 | Species | *Aspergillus niger*; the enzyme source is identified down to strain CBS513.8 ([[wu-2026-food-enzymes]] §3.1.1, p. 7); no strain is named for the lactoferrin platform ([[guo-2026-milk-proteins]] Table 1, p. 12) |
 | Food role | origin of the wild-type gene for a food enzyme ([[mannanase]]) ([[wu-2026-food-enzymes]] §3.1.1, p. 7); expression host for human lactoferrin ([[guo-2026-milk-proteins]] Table 1, p. 12); in [[lu-2026-microbial-proteins]] an example of two things at once — a filamentous fungal host with "remarkable secretion capacity" for industrial scale, and a strain engineered with cellulases to grow on lignocellulose (§3.1, p. 13; §3.2, p. 14) |
-| Parent strain | not stated in either source; CBS513.8 is cited only as the strain the enzyme sequence came from ([[wu-2026-food-enzymes]] §3.1.1, p. 7) |
+| Parent strain | not stated in any of the three sources; CBS513.8 is cited only as the strain the enzyme sequence came from ([[wu-2026-food-enzymes]] §3.1.1, p. 7) |
 | Genetic modifications | not stated: [[wu-2026-food-enzymes]] engineers only the enzyme, not the organism (§3.1.1, p. 7); [[guo-2026-milk-proteins]] records "filamentous-fungal expression" of human lactoferrin without naming any host modification (Table 1, p. 12) |
 | Products | [[mannanase]] ([[wu-2026-food-enzymes]] §3.1.1, p. 7); recombinant human [[lactoferrin]], 1.02 g/L in a 5-L fermenter ([[guo-2026-milk-proteins]] Table 1, p. 12) |
 | Approach combination | the two sources use the organism at different levels: the enzyme source supplies a wild-type sequence for protein-level engineering ([[wu-2026-food-enzymes]] §3.1.1, p. 7), while the lactoferrin work expresses a heterologous milk protein in it ([[guo-2026-milk-proteins]] Table 1, p. 12). Neither reports combining host- and protein-level engineering |

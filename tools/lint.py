@@ -699,7 +699,9 @@ def check_stale(w):
             continue  # a heading in the page header, not a register entry
         if not re.search(r"\*\*Status:\*\*\s*\w+", sec):
             out.append(f"contradictions#{anchor}: no Status line")
-        pa = re.search(r"Pages affected:\*\*(.*)", sec)
+        # The field wraps onto continuation lines, so read to the next "- **" or the end of the
+        # entry. Reading only the first line hid pages named on a second line (fixed 2026-10-26).
+        pa = re.search(r"Pages affected:\*\*(.*?)(?=\n- \*\*|\Z)", sec, re.S)
         for page, _ in links(pa.group(1) if pa else ""):
             if page in w.text and page != "contradictions" and f"contradictions#{anchor}" not in w.text[page]:
                 out.append(f"{page}: named in contradictions#{anchor} but does not link to it")
@@ -934,6 +936,140 @@ def check_derived(w):
     return out
 
 
+def check_counts(w):
+    """A claim of the form "N of the M Table K rows" matches the real row count of that table in the
+    extraction. Conservative: reported only when no source listed on the page has a table-K with M
+    data rows, so a page citing several sources is not flagged for picking the wrong one."""
+    if not w.extract:
+        return []
+    out = []
+    for k, f in w.fm.items():
+        if not f or f.get("type") not in ("entity", "source"):
+            continue
+        srcs = [k] if f.get("type") == "source" else as_list(f.get("sources"))
+        flat = re.sub(r"\s+", " ", w.text[k][f["_end"]:])
+        for m in re.finditer(r"(\d+)\s+of\s+(?:the\s+)?(\d+)\s+Table\s+(\d+)", flat):
+            num, den, tab = int(m.group(1)), int(m.group(2)), int(m.group(3))
+            counts = {}
+            for s in srcs:
+                csv = w.extract / s / "tables" / f"table-{tab}.csv"
+                if csv.is_file():
+                    rows = [r for r in csv.read_text(encoding="utf-8-sig").split("\n")[1:] if r.strip()]
+                    counts[s] = len(rows)
+            if counts and den not in counts.values():
+                where = ", ".join(f"{s} table-{tab}: {n}" for s, n in counts.items())
+                out.append(f"{k}: claims 'of the {den} Table {tab}' but no cited source's table has "
+                           f"{den} data rows ({where})")
+            elif counts and num > max(counts.values()):
+                out.append(f"{k}: claims '{num} of the {den}' for Table {tab}, more rows than any "
+                           f"cited source's table has ({max(counts.values())})")
+    return out
+
+
+_NUMWORD = {"either": 2, "both": 2, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6,
+            "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+
+
+def check_source_count(w):
+    """A phrase like "in either source" or "any of the three sources" agrees with the page's own
+    `sources` list. These go stale silently when a later source is merged into a page (§8.1 step 4)."""
+    out = []
+    for k, f in w.fm.items():
+        if not f or f.get("type") != "entity":
+            continue
+        n = len(as_list(f.get("sources")))
+        if not n:
+            continue
+        flat = re.sub(r"\s+", " ", w.text[k][f["_end"]:])
+        for m in re.finditer(r"\b(?:in|by|of|across|among)\s+(?:any\s+of\s+)?(?:the\s+|all\s+)?"
+                             r"(either|both|two|three|four|five|six|seven|eight|nine|ten)"
+                             r"\s+sources?\b", flat, re.I):
+            said = _NUMWORD[m.group(1).lower()]
+            if said != n:
+                out.append(f"{k}: says '{m.group(1)} source(s)' but the page lists {n}")
+    return out
+
+
+def check_rationale_values(w):
+    """Every value in a page's classification frontmatter is accounted for in the `Classification
+    rationale` row (§5.5): a value no rationale mentions is one nothing on the page supports. An
+    acronym of the value counts, since rationales often abbreviate."""
+    fields = ("engineering_approach", "approach", "model_class", "validation",
+              "code_or_weights_available")
+    out = []
+    for k, f in w.fm.items():
+        if not f or f.get("type") != "entity":
+            continue
+        prof = section(w.text[k][f["_end"]:], "Profile") or ""
+        rat = ""
+        for line in prof.splitlines():
+            if re.match(r"\s*\|\s*Classification rationale\s*\|", line):
+                rat = line.lower()
+        if not rat:
+            continue
+        for fld in fields:
+            vals = as_list(f.get(fld))
+            if len(vals) < 2:
+                continue                       # a single value needs no picking apart
+            for v in vals:
+                acronym = "".join(w0[0] for w0 in re.findall(r"[A-Za-z]+", v))
+                if v.lower() in rat:
+                    continue
+                if len(acronym) > 2 and acronym.lower() in re.sub(r"[^a-z ]", "", rat).split():
+                    continue
+                out.append(f"{k}: {fld} lists `{v}` but the Classification rationale never mentions it")
+    return out
+
+
+def check_register_upkeep(w):
+    """Register bookkeeping that goes stale as sources are added: a source page claiming no entries
+    when the register names it, the preamble's source count, and `Status` printed before a later
+    `Update` block instead of after every one (§6.4)."""
+    out = []
+    reg = w.text.get("contradictions", "")
+    for k, f in w.fm.items():
+        if f and f.get("type") == "source" and f"[[{k}]]" in reg:
+            if re.search(r"Register entries involving this source:\*\*\s*none", w.text[k], re.I):
+                out.append(f"{k}: 'Register entries involving this source: none', but "
+                           f"contradictions.md names [[{k}]]")
+    m = re.search(r"With\s+(\w+)\s+sources?\s+ingested", reg)
+    if m:
+        said = _NUMWORD.get(m.group(1).lower())
+        if said and said != len(w.sources):
+            out.append(f"contradictions: preamble says 'With {m.group(1)} sources ingested' but the "
+                       f"wiki has {len(w.sources)} source pages")
+    for sec in re.split(r"\n## ", reg)[1:]:
+        anchor = sec.split("\n")[0].strip()
+        order = re.findall(r"^- \*\*(Status|Update)", sec, re.M)
+        if "Status" in order and order.index("Status") < len(order) - 1:
+            out.append(f"contradictions#{anchor}: Status is printed before a later Update block; it "
+                       f"states the entry's current standing, so it belongs after every Update")
+    return out
+
+
+def check_organism_column(w):
+    """The `Organism / strain` column of a quantitative-data table holds an organism, not the enzyme
+    or model being measured (§7.7). `not stated` or `n/a (<reason>)` is right when a source gives no
+    host; the enzyme's identity belongs in the Quantity column, where it already is."""
+    wrong = {k.replace("-", " "): (k, f.get("category"))
+             for k, f in w.fm.items()
+             if f and f.get("category") in ("enzyme", "computational-model")}
+    out = []
+    for k, f in w.fm.items():
+        if not f or f.get("type") not in ("entity", "source"):
+            continue
+        for line in w.text[k][f["_end"]:].splitlines():
+            cells = [c.strip() for c in line.split("|")]
+            if len(cells) < 8 or cells[1] in ("Quantity", "Field") or set(cells[1]) <= {"-", ":"}:
+                continue
+            cell = cells[4].lower().strip("[]* ")
+            hit = wrong.get(cell) or wrong.get(cell.replace("-", " "))
+            if hit:
+                out.append(f"{k}: Organism / strain cell is '{cells[4][:38]}', which is a "
+                           f"{hit[1]} page, not an organism")
+    return out
+
+
 def _norm_text(s):
     """Normalize for quotation matching: typography, comments, wikilinks, emphasis, case, whitespace."""
     import unicodedata
@@ -1059,6 +1195,11 @@ CHECKS = {
     "profile-sources": (check_profile_sources, "warning"),
     "locators": (check_locators, "warning"),
     "derived": (check_derived, "warning"),
+    "counts": (check_counts, "error"),
+    "source-count": (check_source_count, "error"),
+    "rationale-values": (check_rationale_values, "warning"),
+    "register-upkeep": (check_register_upkeep, "warning"),
+    "organism-column": (check_organism_column, "warning"),
 }
 
 # Checks that exist but do not run by default, because their false-positive rate is high enough that

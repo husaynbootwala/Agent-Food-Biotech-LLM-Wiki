@@ -113,7 +113,7 @@ mutations (§3.5.1, p. 8; Table 2, p. 7).
 | Activity in a filamentous fungal host | 550 | U/mL | *Aspergillus* (species not stated) | not stated | large-scale production | [[lu-2026-microbial-proteins]] §2.5.3, p. 12; Table 1, p. 7 |
 | Thermal optimum shift, *B. subtilis* lipase | 35 to 60 | °C | *Bacillus subtilis* lipase | in vitro | AI attribute ranking model plus ZnO nanoparticle immobilisation; surfactant-rich matrices | [[shi-2026-ai-enzyme-engineering]] §3.5.1, p. 8 |
 
-The lipase numbers across the three sources measure different things — production titres and activities
+The lipase numbers across the four sources measure different things — production titres and activities
 in [[lu-2026-microbial-proteins]], a thermal optimum in [[shi-2026-ai-enzyme-engineering]], nothing
 quantified in [[wu-2026-food-enzymes]] — and are not comparable (§7.7; ingest observation).
 

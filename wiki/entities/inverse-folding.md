@@ -8,7 +8,7 @@ model_class: [Deep Learning]
 validation: both
 code_or_weights_available: Not stated
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Inverse folding
@@ -30,7 +30,7 @@ can actually express ([[wu-2026-food-enzymes]] §3.3.3, pp. 10–11).
 | Validation details | both. Expression and solubility results are experimental in [[wu-2026-food-enzymes]] (§3.3.3, p. 11) and [[guo-2026-milk-proteins]] (§6.4, p. 19), while the failure mode [[wu-2026-food-enzymes]] highlights — sequences that look compatible in silico but do not fold in vitro — is identified computationally (§3.3.3, p. 11). [[guo-2026-milk-proteins]] adds that the gains "were scored on activity or solubility rather than on milk-specific function" (§6.4, p. 19). [[kim-2026-genai-synbio]] reports no validation (p. 2) |
 | Code or weights | not stated in any of the three sources |
 | Source wording | "Inverse folding models predict optimal amino acid sequences compatible with a given tertiary structure" ([[wu-2026-food-enzymes]] §3.3.3, p. 10). "structure-to-sequence inverse folding frameworks such as ProteinMPNN and LigandMPNN" ([[kim-2026-genai-synbio]] p. 2). "Inverse-folding networks such as ProteinMPNN can recover expression, stability, and function in poorly folding proteins"; "inverse-folding redesign alters the sequence, which conflicts with the goal of bovine-identical products" ([[guo-2026-milk-proteins]] §6.4, p. 19) |
-| Classification rationale | `Deep Learning`: all three sources' accounts centre on the learned models — [[wu-2026-food-enzymes]] treats physics-based [[rosetta]] as the contrasting baseline that DL replaced (§3.3.3, pp. 10–11), [[kim-2026-genai-synbio]] groups the frameworks with DL-based design modules (p. 2) and [[guo-2026-milk-proteins]] calls them networks (§6.4, p. 19) (ingest inference). `validation: both` because expression and stability gains are experimental in two sources while the in-silico-to-in-vitro failure mode is computational (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
+| Classification rationale | `Deep Learning`: all three sources' accounts centre on the learned models — [[wu-2026-food-enzymes]] treats physics-based [[rosetta]] as the contrasting baseline that DL replaced (§3.3.3, pp. 10–11), [[kim-2026-genai-synbio]] groups the frameworks with DL-based design modules (p. 2) and [[guo-2026-milk-proteins]] calls them networks (§6.4, p. 19) (ingest inference). `validation: both` because expression and stability gains are experimental in two of the three sources while the in-silico-to-in-vitro failure mode is computational (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
 | Sources reviewed | [[wu-2026-food-enzymes]], [[kim-2026-genai-synbio]], [[guo-2026-milk-proteins]] |
 
 ## Key Details

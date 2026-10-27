@@ -176,21 +176,21 @@ A review; it reports others' results and runs no experiments.
 | Tm gain: traditional mutagenesis; AI-driven global redesign | 2−5; 20−25 | °C | n/a | not stated | per cycle | §3.5.1, p. 8 |
 | Half-life extension; catalytic efficiency gain from global redesign | up to 20; over 40 | -fold | n/a | not stated | as stated | §3.5.1, p. 8 |
 | Xylanase activity retained at 90 °C (four flexible regions modified) | over 80 | % | *Aspergillus niger* xylanase | in vitro | 90 °C; duration not stated in §3.1.2 | §3.1.2, p. 5 |
-| Xylanase (xynA Mut) activity retained | >85 | % | xylanase | in vitro | 90 °C for 12 h | Table 2, p. 7 |
-| Xylanase (xynAm1) half-life; specific activity increase | 137.6-; 1.3-fold | -fold | xylanase | in vitro | half-life at 50 °C | Table 2, p. 7 |
+| Xylanase (xynA Mut) activity retained | >85 | % | not stated (Table 2 gives no host) | in vitro | 90 °C for 12 h | Table 2, p. 7 |
+| Xylanase (xynAm1) half-life; specific activity increase | 137.6-; 1.3-fold | -fold | not stated (Table 2 gives no host) | in vitro | half-life at 50 °C | Table 2, p. 7 |
 | Xylanase thermal optimum increase; catalytic efficiency gain (GNN) | 20; 42-fold | °C; -fold | industrial xylanase | in vitro | biobleaching | §3.5.1, p. 8 |
-| Nattokinase half-life; catalytic efficiency increase | 20.7-; 2.0-fold | -fold | [[nattokinase]] | in vitro | flexible region shifting | §3.4.1, p. 7; Table 2, p. 7 |
+| Nattokinase half-life; catalytic efficiency increase | 20.7-; 2.0-fold | -fold | not stated (Table 2 gives no host) | in vitro | flexible region shifting | §3.4.1, p. 7; Table 2, p. 7 |
 | Ene-reductase (SeER) kcat/Km enhancement | 358 | -fold | ene-reductase SeER | in vitro | pocket reshaping; bulky cinnamic esters; stereoselectivity inverted | §3.4.2, p. 7; Table 2, p. 7 |
-| Protein-glutaminase specific activity; half-life increase | 4.28-; 1.23-fold | -fold | protein-glutaminase | in vitro | isothermal compressibility perturbation; soy protein processing | §3.4.3, p. 8; Table 2, p. 7 |
-| Formate dehydrogenase kcat/Km enhancement | 19.4 | -fold | formate dehydrogenase | in vitro | flexible-loop redesign by B-factor analysis; half-life extended | Table 2, p. 7 |
+| Protein-glutaminase specific activity; half-life increase | 4.28-; 1.23-fold | -fold | not stated (Table 2 gives no host) | in vitro | isothermal compressibility perturbation; soy protein processing | §3.4.3, p. 8; Table 2, p. 7 |
+| Formate dehydrogenase kcat/Km enhancement | 19.4 | -fold | not stated (Table 2 gives no host) | in vitro | flexible-loop redesign by B-factor analysis; half-life extended | Table 2, p. 7 |
 | β-Galactosidase kcat/Km increase; GOS yield | 4.8-fold; 47.9 | -fold; % | β-galactosidase | in vitro | sequence alignment and flexible region modification | Table 2, p. 7 |
 | Transaminase (BmATA) conversion rate | from 4 to 95 | % | transaminase BmATA | in vitro | 20 mM substrate; ML-guided site selection and disulfide design | Table 2, p. 7 |
-| L-Rhamnose isomerase half-life increase | 5.7 | -fold | L-rhamnose isomerase | in vitro | 75 °C; D-allose synthesis | Table 2, p. 7 |
+| L-Rhamnose isomerase half-life increase | 5.7 | -fold | not stated (Table 2 gives no host) | in vitro | 75 °C; D-allose synthesis | Table 2, p. 7 |
 | Superoxide dismutase (CuZnSOD) half-life | doubled | -fold | CuZnSOD | in vitro | 80 °C; consensus sequence-based semirational design | Table 2, p. 7 |
 | Lipase thermal optimum shift | 35 to 60 | °C | *Bacillus subtilis* lipase | in vitro | AI attribute ranking plus ZnO nanoparticle immobilization | §3.5.1, p. 8 |
 | PET hydrolases discovered from metagenomes | 400+ | count | PET hydrolases from metagenomes | in silico | iterative ML-guided discovery | §3.5.2, p. 9; Table 2, p. 7 |
 | PET hydrolase candidates validated active | >200 | count | PET hydrolases from metagenomes | in vitro | validation method not stated | Table 2, p. 7 |
-| ProteinGAN mutations relative to the closest natural homologue | nearly 100 | mutations | [[malate-dehydrogenase]] | in vitro | variants remained active | §3.2.3, p. 6 |
+| ProteinGAN mutations relative to the closest natural homologue | nearly 100 | mutations | n/a (designed sequences) | in vitro | variants remained active | §3.2.3, p. 6 |
 | ESM3 evolution simulated | 500 million | years | n/a | in silico | generation of bright fluorescent proteins | §4.2, p. 9 |
 | GPU memory for AlphaFold2 or ESM-3 | 24 | GB VRAM | n/a (400-residue protein) | in silico | NVIDIA RTX 3090/4090 | §4.6, p. 10 |
 

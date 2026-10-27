@@ -84,8 +84,8 @@ comparable (ingest observation).
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
-| SAMPLE: iterations run | 20 | iterations | glycoside hydrolase | in vitro | autonomous Gaussian-process agents with cloud laboratory automation; thermostability | [[ullah-2026-enzyme-engineering]] §3.5, p. 8 |
-| SAMPLE: sequence space investigated | less than 2 | % | glycoside hydrolase | in silico | as above | [[ullah-2026-enzyme-engineering]] §3.5, p. 8 |
+| SAMPLE: iterations run | 20 | iterations | not stated (no host given) | in vitro | autonomous Gaussian-process agents with cloud laboratory automation; thermostability | [[ullah-2026-enzyme-engineering]] §3.5, p. 8 |
+| SAMPLE: sequence space investigated | less than 2 | % | not stated (no host given) | in silico | as above | [[ullah-2026-enzyme-engineering]] §3.5, p. 8 |
 | BO-EVO: specificity increase | 4.8 | -fold | RhlA | in vitro | robotic experimentation with Bayesian optimization; rhamnolipid congener biosynthesis | [[ullah-2026-enzyme-engineering]] §3.5, p. 8 |
 | BO-EVO: potential variants examined | only 1 | % | RhlA | in silico | as above | [[ullah-2026-enzyme-engineering]] §3.5, p. 8 |
 

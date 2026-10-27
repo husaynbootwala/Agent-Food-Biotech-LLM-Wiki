@@ -143,7 +143,7 @@ A review; it reports others' results and runs no experiments.
 |---|---|---|---|---|---|---|
 | Beneficial mutations per round of directed evolution | 0.1−1 | % | n/a | in vitro | stated as typical | §2.2, p. 5 |
 | Labeled sequences needed for predictive mutation ranking | 100−1000 | sequences | n/a | in silico | no structural information needed | §4, p. 8 |
-| SAMPLE: iterations; sequence space investigated | 20; less than 2 | iterations; % | glycoside hydrolase | in vitro | autonomous Gaussian-process agents with cloud laboratory automation | §3.5, p. 8 |
+| SAMPLE: iterations; sequence space investigated | 20; less than 2 | iterations; % | not stated (no host given) | in vitro | autonomous Gaussian-process agents with cloud laboratory automation | §3.5, p. 8 |
 | BO-EVO: specificity increase; variants examined | 4.8-fold; only 1 | -fold; % | RhlA | in vitro | robotic experimentation with Bayesian optimization; rhamnolipid congener biosynthesis | §3.5, p. 8 |
 | MLDE improvement in pharmaceutical synthesis | up to 42 | -fold | n/a | not stated | as stated in Table 2 | Table 2, p. 11 |
 | ESMFold/ESM-2 parameters; speed vs. AlphaFold2 | 650M−15B; ∼60× faster | parameters; -fold | n/a | in silico | MSA-free folding; pLDDT comparable to AF2 | Table 2, p. 11 |

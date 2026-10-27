@@ -5,7 +5,7 @@ category: engineering-method
 aliases: []
 sources: [wu-2026-food-enzymes, guo-2026-milk-proteins]
 created: 2026-10-16
-updated: 2026-10-22
+updated: 2026-10-26
 ---
 
 # Disulfide bond engineering
@@ -60,6 +60,7 @@ the entropy of the unfolded state rather than by adding enthalpy
 Register entries that involve this page:
 
 - [[contradictions#figure-4-dsbc-labelled-kinase]]: contradiction (within one source, minor); status open
+- [[contradictions#beta-lactoglobulin-disulfide-count]]: contradiction (within one source); status open
 
 ## Relationships
 

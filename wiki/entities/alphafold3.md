@@ -25,7 +25,7 @@ prediction to complexes of proteins with non-protein components
 | Task | model interactions between enzymes and non-protein components — ligands, ions and chemical modifications — to give insight into catalytic mechanisms ([[wu-2026-food-enzymes]] §3.3.1, p. 9). In [[kim-2026-genai-synbio]] the only task given for the group is "reliable prediction of three-dimensional (3D) structures and broader biomolecular interactions" (p. 2) |
 | Inputs | amino acid sequence, plus DNA, RNA and small molecules ([[wu-2026-food-enzymes]] Fig. 6a, p. 10). Not stated in [[kim-2026-genai-synbio]] |
 | Outputs | predicted complex structure ([[wu-2026-food-enzymes]] Fig. 6a, p. 10). Not stated in [[kim-2026-genai-synbio]] |
-| Training data | not stated in either source |
+| Training data | not stated in any of the three sources |
 | Performance | not quantified; described as showing "great potential" ([[wu-2026-food-enzymes]] §3.3.1, p. 9) and, for the group, as "reliable" ([[kim-2026-genai-synbio]] p. 2). [[shi-2026-ai-enzyme-engineering]] gives numbers, but for "AlphaFold2/AlphaFold3" jointly: pLDDT >90, high confidence for 60−80% of residues, ∼90% experimental success for soluble proteins (Table 5, p. 11); see Quantitative Data |
 | Validation details | no experimental validation is reported for this model alone in any source: [[wu-2026-food-enzymes]] states its promise prospectively and reports no food enzyme case using it (§3.3.1, p. 9), [[kim-2026-genai-synbio]] reports none (p. 2), and the one figure [[shi-2026-ai-enzyme-engineering]] supplies is shared with [[alphafold2]] (Table 5, p. 11) |
 | Code or weights | not stated in any of the three sources |
@@ -75,6 +75,11 @@ prediction to complexes of proteins with non-protein components
 
 Both rows are shared with [[alphafold2]] and are not attributable to AlphaFold3 alone (ingest
 observation).
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#alphafold2-docking-and-affinity-claim]]: tension; status open
 
 ## Relationships
 

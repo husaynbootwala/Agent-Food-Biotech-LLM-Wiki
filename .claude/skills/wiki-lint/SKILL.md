@@ -82,8 +82,32 @@ with the results and anything left unfixed (with reasons).
   - `index`: the index lists exactly the existing pages.
   - `log`: every source page has an ingest log entry and an extract log entry.
   - `people`: under `no-person-pages`, no person pages and no links to them.
+  - `counts`: a claim of the form "N of the M Table K rows" matches the real row count of `table-K.csv`
+    in the extraction. Conservative: reported only when no source the page cites has a `table-K` with
+    M data rows, so a page citing several sources is not flagged for the check picking the wrong one.
+    It verifies the denominator only — the numerator ("17 of the 29 rows naming *E. coli*") depends on
+    what is being counted, so state that basis in the text and check it by hand.
+  - `source-count`: a phrase like "in either source" or "any of the three sources" agrees with the
+    page's own `sources` list. These go stale silently every time a later source is merged into a page
+    (§8.1 step 4), and 36 of them had accumulated by 2026-10-26.
 - **Warnings:**
   - `stale`: pages named in a register entry must link to it (§8.1 step 8); every entry has a Status.
+    `Pages affected` wraps onto continuation lines, and until 2026-10-26 the check read only its first
+    line, so a page named on a later line was never checked — the same single-line-regex blind spot
+    that hid the `locators` findings. Adding a page to `Pages affected` without giving it an
+    `## Agreements & Contradictions` section is the usual cause of a finding here.
+  - `rationale-values`: every value in a page's classification frontmatter is accounted for in the
+    `Classification rationale` row (§5.5). A value no rationale mentions is one nothing on the page
+    supports — on 2026-10-26 two of three findings were values the sources did not support at all. An
+    acronym of the value counts as a mention, since rationales often abbreviate.
+  - `register-upkeep`: register bookkeeping that goes stale as sources are added — a source page
+    claiming "Register entries involving this source: none" when `contradictions.md` names it, the
+    preamble's "With N sources ingested" count, and a `Status` line printed before a later `Update`
+    block instead of after every one (§6.4).
+  - `organism-column`: the `Organism / strain` column of a quantitative-data table holds an organism,
+    not the enzyme or model being measured (§7.7). Where a source gives no host, `not stated` or
+    `n/a (<reason>)` is the right value; the enzyme's identity belongs in the Quantity column, where it
+    already is. `quant` only checks that the cell is non-blank, so an enzyme name passed it.
   - `image-coverage`: every source has a `- image coverage` log line (§8.1.2). Missing means an
     image-reading pass is due.
   - `uncited`: "Key Details" bullet blocks with no locator and no §7.5 label (heuristic).

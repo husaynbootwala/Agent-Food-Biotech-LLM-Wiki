@@ -63,6 +63,11 @@ representations" ([[ren-2026-protein-generation]] §Comparative analysis, p. 8).
 | Distance between distributions | 0.012 | dimensionless | n/a (sequence datasets) | in silico | as above | [[ren-2026-protein-generation]] Table 1, p. 10 |
 | Dataset it supplies: sequences; GO labels | 157 890; 50 | sequences; labels | n/a | in silico | reused as the benchmark set | [[ren-2026-protein-generation]] §Comparative analysis, p. 8 |
 
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
+
 ## Relationships
 
 - **is-a** conditional [[generative-adversarial-network]] for [[de-novo-protein-design]]
