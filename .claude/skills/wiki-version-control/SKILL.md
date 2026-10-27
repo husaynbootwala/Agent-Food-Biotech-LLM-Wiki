@@ -317,7 +317,12 @@ Git for Windows runs the hook with its bundled shell, so it works on Windows, ma
 1. **Open the batch.** Check that `main` is clean (`git status`). Record the batch's `raw/` baseline:
    for every file of the batch that is new since the last baseline, compute its SHA-256 and size and
    write them in one `update` log entry (§8.2 in `wiki-maintenance`), so lint's `raw` check is clean
-   from the first commit and the pre-commit hook accepts each source as it is staged. Then ask for the
+   from the first commit and the pre-commit hook accepts each source as it is staged.
+   **Do this before any commit at all, not just before the batch's own commits.** An unrecorded file in
+   `raw/` is a lint `raw` error, and since the hook blocks on lint errors it blocks *every* commit while
+   one is present — including an unrelated `lint:` or `fix:` commit on `main`. So the moment new sources
+   are dropped into `raw/`, the repository is closed to commits until their baseline lines are in the
+   log. The remedy is the log entry, never working around the check. Then ask for the
    **batch approval** (§10.1 rule 1), naming the sources it covers, and on approval run
    `git switch -c ingest/batch-<YYYY-MM-DD>` (append `-b`, `-c` … if the day already has a batch).
 2. **For each source in turn,** run §8.1 steps 1–10 and make its two commits. The batch approval covers
@@ -426,7 +431,7 @@ Then check each case (`git reset -q` and restore the copy between cases):
 | Modify a raw file without staging it; commit a wiki edit | blocked (lint raw check) |
 | `git rm` a raw file / `git mv` a raw file | blocked |
 | Add a new raw file without a log baseline line | blocked |
-| New raw file present but not staged; commit a wiki edit | passes, with a note |
+| New raw file present but not staged; commit a wiki edit | blocked (lint `raw` error) |
 | Add a new raw file plus a log line `` `file`: <sha256>, <bytes> `` | passes |
 | Stage a file over 50 MB | blocked |
 | Stage a new extraction folder (figures and CSVs) with its log entry | passes |

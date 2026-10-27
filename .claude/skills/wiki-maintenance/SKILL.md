@@ -20,6 +20,10 @@ lives" in CLAUDE.md §8 says which file holds a section. The hard rules in CLAUD
   source added outside a batch records its line in its own `extract` entry ("raw/ baseline addition").
   If the user decides not to ingest a file at all, record its baseline line in an `update` log entry, so
   lint's `raw` check stays clean.
+  **Record the baseline as the first thing you do.** An unrecorded file in `raw/` is a lint `raw` error,
+  and with version control on the pre-commit hook blocks every commit while one is present (§10.3
+  section 4) — so until the line is in the log, nothing can be committed, not even unrelated work.
+  Writing the line needs no approval; it is an edit to `wiki/log.md`.
 - **An existing file's hash differs from the baseline**, or a file disappears: stop and tell the user.
   Do not "fix" `raw/`. Re-ingest only if the user asks, and log it. A re-ingest also rebuilds the
   source's extraction folder; list the extraction files that changed in the log.
