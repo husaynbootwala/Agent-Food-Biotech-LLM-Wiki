@@ -33,7 +33,7 @@ studies, p. 2; §Water kefir as a model system…, pp. 2–3).
 ### In [[khan-2026-water-kefir]]
 
 - **One of the three species linked to mannitol production** from fructose by functional analysis
-  of metagenomic data, with [[liquorilactobacillus-hilgardii]] and *Oenococcus aquikefiri*
+  of metagenomic data, with [[lentilactobacillus-hilgardii]] and *Oenococcus aquikefiri*
   (§Insights from omics studies, p. 2).
 - **A member of the nine reported SynComs**, which were "based on *Zymomonas mobilis* in combination
   with *Liquorilactobacillus hordei*, *Saccharomyces bayanus*, *Bifidobacterium aquikefiri*, and/or

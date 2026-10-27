@@ -64,7 +64,7 @@ de novo designed enzymes ([[wu-2026-food-enzymes]] §5.2, p. 13; §5.4, p. 14).
   product or demonstration of no toxigenic activity" (p. 14).
 - **How much of a water-kefir community is already covered.** "Currently, more than 100 species hold
   EFSA's QPS status. WK-associated species on the list include LAB such as
-  [[lacticaseibacillus-paracasei]], *Lentilactobacillus diolivorans*, *Lentilactobacillus hilgardii*,
+  [[lacticaseibacillus-paracasei]], *Lentilactobacillus diolivorans*, *[[lentilactobacillus-hilgardii|Lentilactobacillus hilgardii]]*,
   *Leuconostoc citreum*, *Leuconostoc mesenteroides*, *Leuconostoc pseudomesenteroides*, and
   *Oenococcus oeni*; yeasts such as *Hanseniaspora uvarum*, *Saccharomyces bayanus*,
   [[saccharomyces-cerevisiae]], and *Schizosaccharomyces pombe*; and, among AAB, only a few species,

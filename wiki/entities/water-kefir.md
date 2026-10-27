@@ -40,7 +40,7 @@ of a symbiotic microbial community residing within water kefir grains (WKGs)"
 - **What it makes.** Metabolomics "has successfully identified and quantified major metabolites in WK,
   including lactic and acetic acids, ethanol, acetoin, mannitol, flavour compounds, vitamins, EPS,
   and other bioactive molecules, including novel compounds" (§Limitations…, p. 4). Specific producers
-  have been linked: fructose → [[mannitol]] by [[liquorilactobacillus-hilgardii]], *Oenococcus
+  have been linked: fructose → [[mannitol]] by [[lentilactobacillus-hilgardii]], *Oenococcus
   aquikefiri* and [[bifidobacterium-aquikefiri]], and glycerol by [[saccharomyces-cerevisiae]]
   (§Insights from omics studies, p. 2).
 - **Why industry wants a defined version.** "Reproducible industrial scale production of these

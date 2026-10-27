@@ -839,7 +839,7 @@ Found while the entity pages were being written, after the `extract:` commit of 
 
 ## [2026-10-27] ingest | Water kefir as a paradigm for multi-omics and genome-scale metabolic modelling in fermented food
 - source: [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`)
-- created: [[water-kefir]], [[water-kefir-grains]], [[dextran]], [[mannitol]], [[lactic-acid]], [[acetic-acid]], [[biogenic-amine]], [[synthetic-microbial-community]], [[starter-culture]], [[cross-feeding]], [[core-microbiome]], [[metagenome-assembled-genome]], [[volatilomics]], [[flux-balance-analysis]], [[cobra-toolbox]], [[carveme]], [[gapseq]], [[modelseed]], [[smetana]], [[metage2metabo]], [[mofa]], [[mixomics]], [[kegg]], [[bigg]], [[liquorilactobacillus-hordei]], [[liquorilactobacillus-hilgardii]], [[bifidobacterium-aquikefiri]], [[zymomonas-mobilis]], [[brettanomyces-bruxellensis]], [[zygotorulaspora-florentina]] (30 pages)
+- created: [[water-kefir]], [[water-kefir-grains]], [[dextran]], [[mannitol]], [[lactic-acid]], [[acetic-acid]], [[biogenic-amine]], [[synthetic-microbial-community]], [[starter-culture]], [[cross-feeding]], [[core-microbiome]], [[metagenome-assembled-genome]], [[volatilomics]], [[flux-balance-analysis]], [[cobra-toolbox]], [[carveme]], [[gapseq]], [[modelseed]], [[smetana]], [[metage2metabo]], [[mofa]], [[mixomics]], [[kegg]], [[bigg]], [[liquorilactobacillus-hordei]], `liquorilactobacillus-hilgardii`, [[bifidobacterium-aquikefiri]], [[zymomonas-mobilis]], [[brettanomyces-bruxellensis]], [[zygotorulaspora-florentina]] (30 pages)
 - updated: [[genome-scale-metabolic-model]], [[multiomics-integration]], [[metagenomics]], [[metabolomics]], [[fermentation-scale-up]], [[efsa]], [[fda]], [[gras]], [[novel-food-authorization]], [[uniprot]], plus [[index]] (11 pages)
 - contradictions/tensions added: none. Nothing in this review conflicts with an ingested source: it reports no result of its own, and where it touches earlier material — genome-scale modelling, multi-omics, regulatory routes — it extends rather than disputes it. The comparisons that could have become entries are recorded on the pages instead, as agreements or as differences of subject (§8.1 step 5).
 - image coverage: see extract entry of 2026-10-27
@@ -990,6 +990,33 @@ Run between the batch review and the merge (§10.4 step 5). Scope: `git diff --n
   - **Two §5.5 omissions:** [[dahp-synthase]] had gone to two sources without a `Sources reviewed` row, and `(ingest arithmetic)` — not a §7.5 label — was in use on six pages.
   - **Two within-source inconsistencies added to the extractions' gaps:** khan-2026 names one organism *Liquorilactobacillus hilgardii* on p. 2 and *Lentilactobacillus hilgardii* on p. 14 (gaps item 7); yin-2024 lists *ptsH* as activated and then twice as repressed in the same section (gaps item 9).
 - **findings rejected on verification (3):** a reviewer read the four single-repression fold changes as binding to the gene list rather than the strain list, which would give *aroK* 3.33-fold and contradict the paper's own conclusion; Table 1 and the Figure 3b matrix agree on the strain order, so the wiki's mapping stands. A second reported [[shikimate-pathway]] as stating that mapping without noting the ambiguity — it is noted, on the source page and in gaps. A third proposed that a figure-derived inference about Figure 3C was supported; it is not, and the inference was removed from the register entry instead.
-- **remaining, not fixed (needs the user):** [[liquorilactobacillus-hilgardii]] should probably be renamed `lentilactobacillus-hilgardii` under §7.1 ("use the current name if the source gives both"). Renaming a page needs approval (§2 rule 6), so for now the page carries both names, the inconsistency is recorded in gaps, and [[efsa]]'s plain-text mention is unchanged.
+- **remaining, not fixed (needs the user):** `liquorilactobacillus-hilgardii` should probably be renamed `lentilactobacillus-hilgardii` under §7.1 ("use the current name if the source gives both"). Renaming a page needs approval (§2 rule 6), so for now the page carries both names, the inconsistency is recorded in gaps, and [[efsa]]'s plain-text mention is unchanged.
 - raw/ integrity: clean.
 - verified: lint 0 errors and 0 warnings; `extraction_check.py` 0 errors on all five sources of the batch.
+
+## [2026-10-27] update | Rename `liquorilactobacillus-hilgardii` to `lentilactobacillus-hilgardii`
+Carried out with the user's approval, after the §8.7 review left it as the one finding only they could
+settle. [[khan-2026-water-kefir]] gives the organism two genus names — *Liquorilactobacillus hilgardii*
+where it links the species to mannitol (p. 2) and *Lentilactobacillus hilgardii* in the EFSA QPS list
+(p. 14) — and §7.1 says to use the current name when a source gives both.
+- renamed: `wiki/entities/liquorilactobacillus-hilgardii.md` → [[lentilactobacillus-hilgardii]]
+  (`git mv`, so the file's history follows it).
+- page: title, heading and the Profile `Species` row rewritten to lead with the current name and record
+  both of the source's forms with their locators; `Liquorilactobacillus hilgardii` kept as an alias; the
+  `## Naming` section rewritten to state which name the page uses and why (§7.1).
+- updated: [[bifidobacterium-aquikefiri]], [[mannitol]] (×2), [[water-kefir]], [[efsa]],
+  [[khan-2026-water-kefir]] (×2), [[index|the index]]. Quotations keep whichever form the source
+  printed — [[mannitol]]'s quoted sentence still reads *Liquorilactobacillus hilgardii*. The index
+  entry needed no reordering: the new slug already sorts between `lactobacillus-plantarum` and
+  `liquorilactobacillus-hordei`.
+- [[efsa]]'s QPS quotation now links the species, with the printed wording preserved through an
+  aliased link, as the same quotation already does for [[lacticaseibacillus-paracasei]].
+- extraction: item 7 of [[extracted/khan-2026-water-kefir/gaps.md|khan-2026's gaps]] reworded — the
+  discrepancy itself is unchanged, only the sentence saying which form the wiki carries. No other file
+  in the extraction layer was touched.
+- **Past log entries edited, with the user's explicit approval (§6.4):** the two
+  `[[liquorilactobacillus-hilgardii]]` links in the `ingest` entry of 2026-10-26 and in the `lint`
+  entry above were changed to plain text, so they no longer point at a page that does not exist.
+  Nothing else in either entry was altered, and neither was retargeted to the new page: at the time
+  they were written the page did not have the new name.
+- verified: lint 0 errors, 0 warnings.

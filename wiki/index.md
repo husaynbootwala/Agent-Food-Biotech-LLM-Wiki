@@ -165,7 +165,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[komagataella-phaffii]]: Yeast production host (Pichia pastoris in one source); the review's highest lactoferrin and α-lactalbumin titres.
 - [[lacticaseibacillus-paracasei]]: Cheese-fermentation strain SMN-LBK; integrated metabolomics and transcriptomics of its flavour metabolism.
 - [[lactobacillus-plantarum]]: Source of the phytase gene LpPH.
-- [[liquorilactobacillus-hilgardii]]: Water kefir LAB linked by functional metagenomics to mannitol production from fructose.
+- [[lentilactobacillus-hilgardii]]: Water kefir LAB linked by functional metagenomics to mannitol production from fructose.
 - [[liquorilactobacillus-hordei]]: Water kefir LAB whose removal from a SynCom markedly raised gluconic acid.
 - [[listeria-monocytogenes]]: Foodborne pathogen; transcriptomics under lactic acid stress found plasmid genes upregulated.
 - [[nicotiana-benthamiana]]: Plant host used as a green bioreactor; lactoferrin at 40 µg/g with antibacterial activity confirmed.

@@ -1,15 +1,15 @@
 ---
-title: "Liquorilactobacillus hilgardii"
+title: "Lentilactobacillus hilgardii"
 type: entity
 category: organism-strain
-aliases: ["L. hilgardii", "Lentilactobacillus hilgardii"]
+aliases: ["L. hilgardii", "Liquorilactobacillus hilgardii"]
 sources: [khan-2026-water-kefir]
 engineering_approach: [Natural isolate]
 created: 2026-10-27
 updated: 2026-10-27
 ---
 
-# Liquorilactobacillus hilgardii
+# Lentilactobacillus hilgardii
 
 **Definition:** A lactic acid bacterium of the [[water-kefir]] community, named by [[khan-2026-water-kefir]] as one of the
 three species whose metagenomic signal was linked to the conversion of fructose into [[mannitol]]
@@ -19,7 +19,7 @@ three species whose metagenomic signal was linked to the conversion of fructose 
 
 | Field | Value |
 |---|---|
-| Species | *Liquorilactobacillus hilgardii*, a lactic acid bacterium of the water kefir community ([[khan-2026-water-kefir]] §Insights from omics studies, p. 2) |
+| Species | *Lentilactobacillus hilgardii*, a lactic acid bacterium of the water kefir community. [[khan-2026-water-kefir]] writes *Liquorilactobacillus hilgardii* where it links the species to mannitol (§Insights from omics studies, p. 2) and *Lentilactobacillus hilgardii* in the EFSA QPS list (§Regulatory and safety considerations…, p. 14); the page uses the current name (§7.1) |
 | Food role | fermentation organism in [[water-kefir]]; linked by functional metagenomics to [[mannitol]] production from fructose |
 | Parent strain | not stated |
 | Genetic modifications | none reported |
@@ -51,11 +51,11 @@ own and gives no titer, rate or abundance for any single species.
 
 **The source gives this organism two different genus names.** It writes *Liquorilactobacillus
 hilgardii* where it links the species to mannitol production (p. 2) and "L. hilgardii" on p. 13, but
-*Lentilactobacillus hilgardii* in the EFSA QPS list on p. 14. Both are carried as the page's names
-here, and the wiki's [[efsa]] page lists the QPS form as plain text. Which is the organism's current
-valid name is not something this source settles, and no other ingested source names it, so the page
-keeps the form the source uses first and records the other as an alias (§7.1; ingest observation).
-Recorded in [[extracted/khan-2026-water-kefir/gaps.md|gaps]] item 7.
+*Lentilactobacillus hilgardii* in the EFSA QPS list on p. 14. Nothing in the article reconciles the
+two, and no other ingested source names the organism. The page is titled with the second form, which
+is the current name, and carries the first as an alias, per §7.1 ("use the current name if the source
+gives both"); quotations keep whichever form the source printed. Recorded in
+[[extracted/khan-2026-water-kefir/gaps.md|gaps]] item 7.
 
 ## Relationships
 

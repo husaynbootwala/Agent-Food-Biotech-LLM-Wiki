@@ -21,7 +21,7 @@ texture of the resulting WK beverage, thereby improving the product quality"
 
 - **It is the review's one worked species-to-metabolite link.** "In WK the conversion of fructose
   into mannitol was particularly linked to Liquorilactobacillus hilgardii, Oenococcus aquikefiri, and
-  Bifidobacterium aquikefiri" (see [[liquorilactobacillus-hilgardii]] and
+  Bifidobacterium aquikefiri" (see [[lentilactobacillus-hilgardii]] and
   [[bifidobacterium-aquikefiri]]) — a result of functional analysis of metagenomic
   data rather than of culture (§Insights from omics studies, p. 2).
 - **It is a design target.** Figure 2's first panel lists it among the "Desired metabolites (e.g.,
@@ -37,7 +37,7 @@ No concentration is reported for mannitol in [[khan-2026-water-kefir]].
 
 ## Relationships
 
-- **produced-by** [[liquorilactobacillus-hilgardii]], [[bifidobacterium-aquikefiri]]
+- **produced-by** [[lentilactobacillus-hilgardii]], [[bifidobacterium-aquikefiri]]
 - **part-of** [[water-kefir]]
 - **substrate-of** n/a; it is made from fructose
 - **measured-by** [[metabolomics]]

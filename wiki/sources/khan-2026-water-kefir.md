@@ -72,7 +72,7 @@ A review; it runs no experiments. What it covers substantively:
 - **Organisms and strains:** the water-kefir consortium — lactic acid bacteria, acetic acid bacteria,
   yeasts, *Bifidobacterium* species and [[zymomonas-mobilis]] (§Introduction to water kefir, p. 2).
   Named with a role: [[liquorilactobacillus-hordei]], *Liquorilactobacillus nagelii*,
-  [[liquorilactobacillus-hilgardii]], *Oenococcus aquikefiri*, [[bifidobacterium-aquikefiri]],
+  [[lentilactobacillus-hilgardii]], *Oenococcus aquikefiri*, [[bifidobacterium-aquikefiri]],
   [[saccharomyces-cerevisiae]], *Saccharomyces bayanus*, [[brettanomyces-bruxellensis]],
   [[zygotorulaspora-florentina]], [[lacticaseibacillus-paracasei]].
 - **Enzymes and proteins:** none is named or engineered. The review works at community and pathway
@@ -237,7 +237,7 @@ The three tool counts are counts of the rows of the named tables (ingest observa
   [[gapseq]], [[modelseed]], [[smetana]], [[metage2metabo]], [[mofa]], [[mixomics]]:
   computational-model, the modelling and integration tools
 - [[kegg]], [[bigg]]: dataset, the reference databases the reconstruction tools are built on
-- [[liquorilactobacillus-hordei]], [[liquorilactobacillus-hilgardii]], [[zymomonas-mobilis]],
+- [[liquorilactobacillus-hordei]], [[lentilactobacillus-hilgardii]], [[zymomonas-mobilis]],
   [[bifidobacterium-aquikefiri]], [[brettanomyces-bruxellensis]], [[zygotorulaspora-florentina]],
   [[saccharomyces-cerevisiae]], [[lacticaseibacillus-paracasei]]: organism-strain, the water-kefir
   community members named with a role

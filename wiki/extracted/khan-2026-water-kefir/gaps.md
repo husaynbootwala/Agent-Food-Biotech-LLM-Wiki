@@ -42,5 +42,6 @@ study", and all 236 references are listed in full on pp. 15–21.
 - **(7) The same species is given two genus names.** The review writes *Liquorilactobacillus
   hilgardii* where it links the species to mannitol production (p. 2) and "L. hilgardii" on p. 13, but
   *Lentilactobacillus hilgardii* in the EFSA QPS list on p. 14. Nothing in the article reconciles them,
-  and the wiki therefore carries one page under the first form with the second as an alias
-  ([[liquorilactobacillus-hilgardii]]).
+  and the wiki therefore carries one page under the current name, *Lentilactobacillus
+  hilgardii*, with the other form as an alias
+  ([[lentilactobacillus-hilgardii]]).
