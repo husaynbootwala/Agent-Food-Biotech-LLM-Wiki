@@ -5,7 +5,7 @@ category: concept
 aliases: ["sequence-function gap", "functional gap"]
 sources: [shi-2026-ai-enzyme-engineering]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Sequence-function gap
@@ -13,7 +13,7 @@ updated: 2026-10-25
 **Definition:** "A critical issue is the sequence-function gap: while we can predict structure with high
 fidelity, translating that structure into precise predictions of catalytic activity (kcat) or substrate
 specificity remains difficult due to the dynamic and transient nature of transition states"
-([[shi-2026-ai-enzyme-engineering]] §1, p. 1).
+([[shi-2026-ai-enzyme-engineering]] §1, p. 2).
 
 ## Key Details
 
@@ -86,5 +86,5 @@ specificity remains difficult due to the dynamic and transient nature of transit
 
 ## Sources
 
-- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §1, p. 1; §2.2, pp. 3–4;
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §1, p. 2; §2.2, pp. 3–4;
   §3.3, pp. 6–7; §4.6, p. 10; §5.1, p. 11

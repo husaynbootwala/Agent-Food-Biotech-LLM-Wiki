@@ -5,14 +5,14 @@ category: concept
 aliases: ["QS", "quorum-sensing circuit"]
 sources: [li-2024-phenolic-acids]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Quorum sensing
 
 **Definition:** Cell-density-dependent gene regulation, used in engineering as a timer: "Quorum-sensing
 circuits (QS) are widely used in the construction of dynamic regulatory systems"
-([[li-2024-phenolic-acids]] §7, p. 9).
+([[li-2024-phenolic-acids]] §7, p. 10).
 
 ## Key Details
 

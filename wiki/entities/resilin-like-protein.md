@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["RLP", "RLPs", "Rec1 resilin"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Resilin-like protein
@@ -13,7 +13,7 @@ updated: 2026-10-23
 **Definition:** Engineered elastomeric proteins that "exhibit exceptional elasticity,
 photocrosslinking capability, and temperature responsiveness, making them valuable for biomedical
 applications including three-dimensional (3D) hydrogels for cell culture and elastic biomaterials"
-([[lu-2026-microbial-proteins]] §2.6.2, p. 13).
+([[lu-2026-microbial-proteins]] §2.6.2, p. 12).
 
 ## Key Details
 

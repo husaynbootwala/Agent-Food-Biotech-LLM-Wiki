@@ -625,3 +625,18 @@ Approved by the user as the first tier of a prevention plan drawn up from the fu
 - **Net effect on `HEAD`:** 0 errors, and warnings from 220 to 390 — `units` 220, `derived` 142, `profile-sources` 20, `locators` 8. The 170 new warnings are mostly real work, listed for a decision rather than fixed here.
 - **Open proposal, not acted on.** `units` has produced 219–220 warnings across four lint runs with no true positive yet, and it now accounts for more than half the warning volume, which trains a reader to ignore the category. Retiring it, or making it opt-in behind `--only units`, would need a §8.6 schema change and the user's approval; recorded here so the next session does not re-derive the argument.
 - Verified: `python tools/lint.py` runs clean on `HEAD` (0 errors) and fires as expected on the corpus. `tools/extraction_check.py` untouched. No wiki page was edited by this change.
+
+## [2026-10-26] lint | The 8 locator errors the repaired `locators` check found
+
+- found and fixed: all eight findings from the widened `locators` check (previous entry), each verified by hand against its extraction's page markers before the edit. None had been found by the nine-agent review, because all eight sit in quotations that span a line break in the markdown — the exact blind spot the check had.
+  - [[digital-twin]]: reference 236 cited p. 24, is on p. 19 (also in Sources).
+  - [[gene-ontology]]: the 157 890-sequence / 50-GO-label sentence cited §Comparative analysis p. 7, is on p. 8 (heading and Sources too) — the same ren-2026 §Comparative analysis slip fixed this morning on [[data-scarcity]], [[lysozyme]], [[variational-autoencoder]] and the source page, where this page was missed; and the "might already encapsulate functional information" sentence cited §Discussion p. 8, is on p. 10.
+  - [[monellin]]: "low-cell-density induction" cited p. 5, is on p. 9; given its section locator (§2.2.1) at the same time.
+  - [[proteinrg]]: three §Discussion quotations cited p. 8, all on p. 10 — the same systematic error the 2026-10-26 batch lint already corrected elsewhere on this page, where §Discussion runs pp. 8–10.
+  - [[quorum-sensing]]: the QS-circuits definition cited §7 p. 9, is on p. 10.
+  - [[resilin-like-protein]]: the elasticity/photocrosslinking clause cited §2.6.2 p. 13, is on p. 12.
+  - [[sequence-function-gap]]: the gap definition cited §1 p. 1, is on p. 2 (also in Sources).
+- Two of the eight are recurrences of errors already corrected on sibling pages in earlier passes, which is the argument for the check over another review: the fix was known, the remaining instance was not.
+- verified: `locators` 0; `tools/extraction_check.py` quote check 0 errors across all eleven sources; lint 0 errors.
+- remaining (not fixed, with reason): 142 `derived` and 20 `profile-sources` findings from the new and tightened checks, left for the user to schedule — they are work on the pages' own claims rather than defects with a known fix, and the `derived` set needs a judgement per claim (verify and label, or drop). 220 `units`, false positives as before; retiring that check is the open proposal in the previous entry.
+- raw/ integrity result: clean; all eleven files match their baselines.

@@ -34,7 +34,7 @@ metabolic behavior in response to nutrients, stress, or fermentation environment
   can improve engineered metabolisms" (§4.3, pp. 10–12). See [[design-build-test-learn-cycle]],
   [[biofoundry]].
 - The review supports the idea with one reference whose title asks the food question directly — "Can
-  digital twin efforts shape microorganism-based alternative food?" (reference 236, p. 24) — but gives
+  digital twin efforts shape microorganism-based alternative food?" (reference 236, p. 19) — but gives
   no worked example, no model and no result of its own (ingest observation).
 
 ## Relationships
@@ -49,4 +49,4 @@ metabolic behavior in response to nutrients, stress, or fermentation environment
 ## Sources
 
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.3, pp. 10–12;
-  reference 236, p. 24
+  reference 236, p. 19

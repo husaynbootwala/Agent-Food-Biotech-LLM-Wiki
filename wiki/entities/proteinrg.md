@@ -53,14 +53,14 @@ leveraging existing large protein sequence models, before producing a functional
 - **Module 3's addition:** an auxiliary discriminative classifier was added "To enhance conditional
   consistency and address the issue of low intra-class diversity", using "mutually exclusive one-hot
   encoding for multi-class generated data" (§Method, p. 5). The β that weights it was tuned to 175,
-  with performance declining above 300 (§Discussion, p. 8).
+  with performance declining above 300 (§Discussion, p. 10).
 - **The representation matters more than the label.** "we observe that the model's performance improves
   with a representation from the protein LLM. Additionally, when comparing performance based on label
   conditions instead of a representation, we observe a faster convergence rate but reduced quality"
-  (§Discussion, p. 8).
+  (§Discussion, p. 10).
 - **Fine-tuning ESM-2 made little difference:** "we observe that fine-tuning ESM-2 does not significantly
   affect the quality of the generated sequences", which the authors attribute to overlap between their
-  training data and ESM-2's pretraining set (§Discussion, p. 8).
+  training data and ESM-2's pretraining set (§Discussion, p. 10).
 - **Generality claimed beyond proteins:** "the fundamental concept of employing a large model for
   learning data representation, dimension reduction, and hierarchical generative modeling is broadly
   applicable and can be extended to other challenges, such as modeling RNA data or any type of sequence

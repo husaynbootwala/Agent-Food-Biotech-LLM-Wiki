@@ -18,7 +18,7 @@ molecular function, its cellular location, and the biological processes or pathw
 
 ## Key Details
 
-### In [[ren-2026-protein-generation]] (§Datasets, p. 2; §Comparative analysis, p. 7; Figs. 4 and 6)
+### In [[ren-2026-protein-generation]] (§Datasets, p. 2; §Comparative analysis, p. 8; Figs. 4 and 6)
 
 - **Why it was used instead of keywords.** "Due to the occasional absence of protein keywords in the
   UniProtKB database, we have utilized GO annotations to ascertain the functions of protein sequences"
@@ -28,7 +28,7 @@ molecular function, its cellular location, and the biological processes or pathw
   sequences as input and produces multi-class GO annotations as output" (§Method, p. 4), and generation
   proceeds "for a given annotation Y = y" (§Method, p. 4).
 - **Scale of the benchmark:** the comparison set "consists of 157 890 protein sequences, each annotated
-  with one of 50 distinct GO functions" (§Comparative analysis, p. 7).
+  with one of 50 distinct GO functions" (§Comparative analysis, p. 8).
 - **Worked examples of the labels used.** For one MDH panel, "the input GO annotations include
   Tricarboxylic acid cycle (GO:0006099), Oxaloacetate metabolic process (GO:0006107), Malate metabolic
   process (GO:0006108), NADH metabolic process (GO:0006734), Chloroplast (GO:0009507), L-MDH activity
@@ -43,7 +43,7 @@ molecular function, its cellular location, and the biological processes or pathw
   representation rather than on GO labels alone gives better quality, and suggests the ESM-2
   representations "might already encapsulate functional information about the protein sequences,
   potentially offering a broader perspective than that provided by GO annotations alone"
-  (§Discussion, p. 8).
+  (§Discussion, p. 10).
 - **A counting discrepancy in one figure** (ingest observation): the Fig. 6 caption lists seven GO
   identifiers for panel b where the body text lists six
   ([[extracted/ren-2026-protein-generation/gaps.md|gaps]] item 7).
@@ -70,5 +70,5 @@ molecular function, its cellular location, and the biological processes or pathw
 ## Sources
 
 - [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Datasets, p. 2; §Method, p. 4;
-  §Lysozyme sequences, p. 5; §Malate dehydrogenase sequences, pp. 5–7; §Comparative analysis, p. 7;
-  §Discussion, p. 8; §Conclusion, p. 11; Fig. 4, p. 7; Fig. 6, p. 9
+  §Lysozyme sequences, p. 5; §Malate dehydrogenase sequences, pp. 5–7; §Comparative analysis, p. 8;
+  §Discussion, p. 10; §Conclusion, p. 11; Fig. 4, p. 7; Fig. 6, p. 9

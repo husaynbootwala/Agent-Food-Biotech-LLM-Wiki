@@ -23,7 +23,7 @@ The native protein is a two-chain heterodimer. "The development of a single-chai
 efficient expression in food-grade [[saccharomyces-cerevisiae]] (675 mg/L) and
 [[komagataella-phaffii]] (2620–2710 mg/L), with the latter benefiting from refined induction strategies
 that improved carbon partitioning." Table 1 names the *P. pastoris* strategy as "low-cell-density
-induction" (p. 5).
+induction" (§2.2.1, p. 9).
 
 ### Regulatory position
 
