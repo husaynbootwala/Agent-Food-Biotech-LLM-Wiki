@@ -34,17 +34,125 @@ for metabolite production ([[chen-2020-terpenoid-flavor]] Abstract, p. 1).
 
 ## Key Details
 
-### In [[xiao-2025-ml-omics]]
+Seven sources use this yeast for four different purposes — a protein host, a small-molecule host, a
+design target for generative models, and benchmark data — and they disagree about its tolerance.
+Grouped by theme rather than by source (§6.3); every bullet cites the source it comes from.
 
-- "By dynamically adjusting feeding strategies in response to real-time metabolic cues, the system achieved a
-  25.66% increase in yeast yield and significantly reduced ethanol byproduct formation" (§3, p. 5). No scale,
-  medium, temperature or time is given. Details are on [[fed-batch-fermentation]].
+### As a protein host
 
+- **A milk-protein chassis** in [[guo-2026-milk-proteins]]: promoters TEF1, PGK1 and GPD
+  (constitutive) and GAL1/GAL10 (galactose-inducible), with α-factor as the universal secretion
+  signal; heterologous protein expression "can reach 49.3% (w/w) of its native protein content"
+  (§3.1, p. 7).
+- **The host for globins that do not need to be secreted.** It carries human (174.2 mg/L), porcine
+  (258.2 mg/L) and bovine (203.9 mg/L) [[hemoglobin]], and porcine (85.9 mg/L) and bovine
+  (68.9 mg/L) [[myoglobin]] — roughly an order of magnitude below [[corynebacterium-glutamicum]] for
+  the same myoglobins, which Table 1 gives as 1140 and 560 mg/L (ingest observation)
+  ([[lu-2026-microbial-proteins]] §2.1.1–§2.1.2, p. 4; Table 1, p. 5).
+- **The myoglobin route is cofactor engineering:** "codon-optimized porcine and bovine myoglobin
+  genes under the GAL1 promoter… accomplished through δ-aminolevulinic acid supplementation and HEM1
+  gene overexpression to enhance heme biosynthesis. The recombinant proteins demonstrated functional
+  oxygen-binding capacity and meat-like coloration properties" ([[lu-2026-microbial-proteins]]
+  §2.1.2, p. 4). CRISPR/Cas9 was later "employed to disrupt genes encoding heme-degrading proteins,
+  thereby reducing heme turnover and further increasing Hb accumulation" (§3.3.2, p. 16), and
+  "strategic subcellular localization of these enzymes significantly improved the efficiency of heme
+  production" (§3.3.1, p. 15).
+- **Food-grade status is why it is used for monellin:** "The development of a single-chain variant
+  enabled efficient expression in food-grade *S. cerevisiae* (675 mg/L)" — against 2620–2710 mg/L for
+  the same protein in [[komagataella-phaffii]] ([[lu-2026-microbial-proteins]] §2.2.1, p. 8). It is
+  also listed among the "GRAS-certified strains (*B. subtilis*, *S. cerevisiae*, *K. marxianus*)…
+  preferred for food applications" (§3.2, p. 15).
+- FDA GRAS status and the absence of endotoxins are given as its biosafety advantages
+  ([[guo-2026-milk-proteins]] §3.1, p. 7). See [[gras]].
 
-### In [[kim-2026-genai-synbio]] (pp. 7, 8)
+### Secretion and glycosylation, the limit every protein source names
 
-- A second source, in which yeast is one of the two standard hosts for validating AI-designed regulatory
-  DNA:
+- It keeps the conserved intracellular modification machinery, including phosphorylation, but "its
+  N-glycosylation is characterized by excessive mannose, which differs significantly from that of
+  mammals" — the same limit [[guo-2026-milk-proteins]] records for [[komagataella-phaffii]] (§3.1,
+  p. 7). See [[glycosylation]].
+- **[[lu-2026-microbial-proteins]] states the same limit** — "While *S. cerevisiae* benefits from
+  extensive characterization, its nonmammalian glycosylation patterns may limit certain applications"
+  (§3.2, p. 14) — and the β-casein result is the illustration: 10 mg/L with "O-glycosylation of about
+  7 kDa", against 700–1000 mg/L in *P. pastoris* (§2.3.1, p. 9).
+- It is named for the proteomic constraint model pcSecYeast, "based on *Saccharomyces cerevisiae*
+  protein secretion", used to enhance α-amylase secretion by fine-tuning the central metabolic nodes
+  LPD1, MDH1 and ACS1 ([[guo-2026-milk-proteins]] §3.2, p. 9).
+- The [[unfolded-protein-response]] results in the same section are reported in yeast (species not
+  stated): HAC1 coexpressed with the folding enzyme PDI1 increased secretion by "approximately 2.2
+  times", and full UPR-cascade engineering improved secretion of α-amylase and human serum albumin by
+  "approximately 3.3-fold and 15.3-fold, respectively, outperforming single HAC1 overexpression"
+  ([[guo-2026-milk-proteins]] §3.2, p. 9). The source introduces the cascade with "In yeast, this
+  process is primarily mediated by HAC1" and names no species for either study (ingest observation).
+
+### As a small-molecule host
+
+- **The eukaryotic precursor route is why it is used.** Terpenoid engineering in
+  [[chen-2020-terpenoid-flavor]] starts from the [[mevalonate-pathway]], which "has been more
+  successfully overexpressed in bacteria" and in yeast, while the bacterial
+  [[methylerythritol-phosphate-pathway]] "has not been commercially successful" in this species
+  "because of the absence of an efficient [4Fe-4S] cluster system" (§Pathway Design, p. 2).
+- **It holds that review's largest whole-cell titer**: >130 g/L [[beta-farnesene]] in 200 000 L
+  bioreactors after >30 strain improvement steps that "reprogrammed central catabolism … to reduce ATP
+  consumption and increase NADH availability" ([[chen-2020-terpenoid-flavor]] §Genomic…, p. 7).
+- **Its own FPP synthase is the obstacle for monoterpenoids**, and the fix is to route around it:
+  because "the endogenous yeast FPP synthase cannot metabolize NPP", an orthogonal
+  [[neryl-pyrophosphate]] pathway "reduced carbon loss by avoiding the competition from FPP synthase
+  and effectively improved the titer of limonene by 6-fold to nearly 1 g/L"
+  ([[chen-2020-terpenoid-flavor]] §Diversification…, p. 3). The alternative is to engineer erg20
+  directly, as in the 1.68 g/L geraniol result (Table 2, p. 3).
+- **Storage, not synthesis, limits its carotenoids.** Lipid droplets created in this host raised the
+  specific yield of [[lycopene]] from 56.2 to 73.5 mg/g dcw and gave ~2.4 g/L in a 5-day fed-batch
+  ([[chen-2020-terpenoid-flavor]] §Genomic…, p. 8). See [[lipid-engineering]].
+- **[[li-2024-phenolic-acids]]'s p-coumaric acid record.** 12.5 g/L at 154.9 mg/g glucose, from the
+  phosphoketolase route of the [[pentose-phosphate-pathway]] with carbon distribution balanced between
+  glycolysis and aromatic amino acid biosynthesis; the review says the study "laid the foundation for
+  the industrial biosynthesis of p-CA" (§5.2, p. 8). An earlier strain with
+  [[tyrosine-ammonia-lyase]] from *Flavobacterium johnsoniae* gave 1.93 g/L.
+- **Caffeic acid by cofactor engineering.** Strain RB209HU reached 5.5 g/L "via enhancing the supply and
+  recycling of cofactors" such as NADPH and FADH₂ ([[li-2024-phenolic-acids]] §5.3, p. 8).
+- **No phosphotransferase edit needed:** unlike [[escherichia-coli]] and
+  [[corynebacterium-glutamicum]], this species does not use that system for glucose uptake, "so it is
+  unnecessary to engineer the system" ([[li-2024-phenolic-acids]] §3.1, p. 2).
+
+### Why cytochrome P450 work goes here
+
+- **Chosen for tolerance and for P450s, not for folding.** The reason [[li-2024-phenolic-acids]] gives
+  for using this yeast is the opposite of the protein sources' reason: it "is highly robust against the
+  toxicity of secondary metabolites and exhibits superior expression of membrane-bound cytochrome P450
+  oxidases" (§5.2, p. 8) — the two properties that matter when the product is a cytotoxic small
+  molecule made by a P450-dependent pathway. Its glycosylation, the limitation the protein sources
+  dwell on, is irrelevant there (ingest observation).
+- **The two reviews agree, for different product classes.** "Instead of *E. coli*, *S. cerevisiae*
+  would be a preferred host to overexpress CYPs, although a great deal of optimization of the redox
+  partners is still required" ([[chen-2020-terpenoid-flavor]] §Diversification…, p. 5), against
+  [[li-2024-phenolic-acids]]'s "superior expression of membrane-bound cytochrome P450 oxidases"
+  (§5.2, p. 8). See [[cytochrome-p450]].
+
+### Tolerance to its own products
+
+- **A toxicity benchmark.** [[vanillin]] "significantly affected the growth of *S. cerevisiae* at
+  0.5 g/L", while its β-D-glucoside "showed no effect on biomass up to 25 g/L" — the review's argument
+  for glycosidation ([[li-2024-phenolic-acids]] §4.5, p. 7).
+- **And tolerance is not unqualified.** [[limonene]] "inhibits *S. cerevisiae* growth at 60 mg/L",
+  and tolerance had to be evolved: "after adapting *S. cerevisiae* to limonene through 200-generations
+  of evolution, fitness of *S. cerevisiae* improved by 9-fold", traced to a truncated Tcb3p
+  ([[chen-2020-terpenoid-flavor]] §Genomic…, p. 7).
+
+> [!tension] How tolerant of its own products is this yeast?
+> [[li-2024-phenolic-acids]] chooses this species because it "is highly robust against the toxicity of
+> secondary metabolites" (§5.2, p. 8), while also reporting that [[vanillin]] "significantly affected
+> the growth of *S. cerevisiae* at 0.5 g/L" (§4.5, p. 7). [[chen-2020-terpenoid-flavor]] reports
+> growth inhibited by [[limonene]] at **60 mg/L**, an order of magnitude lower still, and treats
+> tolerance as something that must be evolved rather than relied on (§Genomic…, p. 7). The compound
+> classes differ — phenolic acids against monoterpenes — so the claims are not strictly incompatible,
+> but a reader taking the robustness claim as general would be misled about monoterpenoids.
+> See [[contradictions#yeast-robustness-to-product-toxicity]].
+
+### As a design target for generative models
+
+- In [[kim-2026-genai-synbio]] yeast is one of the two standard hosts for validating AI-designed
+  regulatory DNA (pp. 7, 8):
   - "A foundational study by Kotopka and Smolke established sequence-to-expression predictive DL-guided
     iterative design frameworks for high-activity yeast promoters through screening, in silico evolution,
     and gradient-based optimization" (p. 7);
@@ -59,121 +167,15 @@ for metabolite production ([[chen-2020-terpenoid-flavor]] Abstract, p. 1).
   - at circuit level, "a supervised DL framework to characterize the combinatorial regulatory effects of
     chromatin regulator pairs on transcriptional activity in yeast" (p. 8).
 - [[evo-2]]-generated "entire yeast chromosomes (∼330 kb)" are in silico only, and the species is not
-  stated (p. 9).
-- No strain, medium or culture condition is given anywhere `(ingest observation)`.
+  stated ([[kim-2026-genai-synbio]] p. 9).
+- No strain, medium or culture condition is given anywhere in that source (ingest observation).
 
+### As benchmark data
 
-### In [[guo-2026-milk-proteins]] (§3.1, p. 7; §3.2, p. 9)
-
-- A third source, which assesses this yeast as a milk protein chassis rather than as a model organism:
-  promoters TEF1, PGK1 and GPD (constitutive) and GAL1/GAL10 (galactose-inducible), with α-factor as the
-  universal secretion signal; heterologous protein expression "can reach 49.3% (w/w) of its native
-  protein content" (§3.1, p. 7).
-- It keeps the conserved intracellular modification machinery, including phosphorylation, but "its
-  N-glycosylation is characterized by excessive mannose, which differs significantly from that of
-  mammals" — the same limit this source records for [[komagataella-phaffii]] (§3.1, p. 7). See
-  [[glycosylation]].
-- It is named for the proteomic constraint model pcSecYeast, "based on *Saccharomyces cerevisiae*
-  protein secretion", used to enhance α-amylase secretion by fine-tuning the central metabolic nodes
-  LPD1, MDH1 and ACS1 (§3.2, p. 9).
-- The [[unfolded-protein-response]] results in the same section are reported in yeast (species not
-  stated): HAC1 coexpressed with the folding enzyme PDI1 increased secretion by "approximately 2.2
-  times", and full UPR-cascade engineering improved secretion of α-amylase and human serum albumin by
-  "approximately 3.3-fold and 15.3-fold, respectively, outperforming single HAC1 overexpression"
-  (§3.2, p. 9). The source introduces the cascade with "In yeast, this process is primarily mediated by
-  HAC1" and names no species for either study (ingest observation).
-- FDA GRAS status and the absence of endotoxins are given as its biosafety advantages (§3.1, p. 7). See
-  [[gras]].
-
-### In [[lu-2026-microbial-proteins]] (§2.1.1–§2.1.2, p. 4; §2.2.1, p. 8; §2.3.1, p. 9; §3.2, pp. 14–15; §3.3.1–§3.3.2, pp. 15–16; Table 1, pp. 5–6)
-
-- **The host for globins that do not need to be secreted.** It carries human (174.2 mg/L), porcine
-  (258.2 mg/L) and bovine (203.9 mg/L) [[hemoglobin]], and porcine (85.9 mg/L) and bovine
-  (68.9 mg/L) [[myoglobin]] — roughly an order of magnitude below [[corynebacterium-glutamicum]] for
-  the same myoglobins, which Table 1 gives as 1140 and 560 mg/L (ingest observation)
-  (§2.1.1–§2.1.2, p. 4; Table 1, p. 5).
-- **The myoglobin route is cofactor engineering:** "codon-optimized porcine and bovine myoglobin
-  genes under the GAL1 promoter… accomplished through δ-aminolevulinic acid supplementation and HEM1
-  gene overexpression to enhance heme biosynthesis. The recombinant proteins demonstrated functional
-  oxygen-binding capacity and meat-like coloration properties" (§2.1.2, p. 4). CRISPR/Cas9 was later
-  "employed to disrupt genes encoding heme-degrading proteins, thereby reducing heme turnover and
-  further increasing Hb accumulation" (§3.3.2, p. 16), and "strategic subcellular localization of
-  these enzymes significantly improved the efficiency of heme production" (§3.3.1, p. 15).
-- **Food-grade status is why it is used for monellin:** "The development of a single-chain variant
-  enabled efficient expression in food-grade *S. cerevisiae* (675 mg/L)" — against 2620–2710 mg/L for
-  the same protein in [[komagataella-phaffii]] (§2.2.1, p. 8). It is also listed among the
-  "GRAS-certified strains (*B. subtilis*, *S. cerevisiae*, *K. marxianus*)… preferred for food
-  applications" (§3.2, p. 15).
-- **Its stated limit matches [[guo-2026-milk-proteins]]:** "While *S. cerevisiae* benefits from
-  extensive characterization, its nonmammalian glycosylation patterns may limit certain applications"
-  (§3.2, p. 14). The β-casein result is the illustration: 10 mg/L with "O-glycosylation of about
-  7 kDa", against 700–1000 mg/L in *P. pastoris* (§2.3.1, p. 9).
-
-### In [[li-2024-phenolic-acids]] (§3.2, p. 4; §5.2–5.3, p. 8)
-
-- **Chosen for tolerance, not for folding.** The reason given for using this yeast is the opposite of the
-  protein sources' reason: it "is highly robust against the toxicity of secondary metabolites and
-  exhibits superior expression of membrane-bound cytochrome P450 oxidases" (§5.2, p. 8) — the two
-  properties that matter when the product is a cytotoxic small molecule made by a P450-dependent
-  pathway. Its glycosylation, the limitation the protein sources dwell on, is irrelevant here (ingest
-  observation).
-- **The review's p-coumaric acid record.** 12.5 g/L at 154.9 mg/g glucose, from the phosphoketolase
-  route of the [[pentose-phosphate-pathway]] with carbon distribution balanced between glycolysis and
-  aromatic amino acid biosynthesis; the review says the study "laid the foundation for the industrial
-  biosynthesis of p-CA" (§5.2, p. 8). An earlier strain with [[tyrosine-ammonia-lyase]] from
-  *Flavobacterium johnsoniae* gave 1.93 g/L.
-- **Caffeic acid by cofactor engineering.** Strain RB209HU reached 5.5 g/L "via enhancing the supply and
-  recycling of cofactors" such as NADPH and FADH₂ (§5.3, p. 8).
-- **No phosphotransferase edit needed:** unlike [[escherichia-coli]] and
-  [[corynebacterium-glutamicum]], this species does not use that system for glucose uptake, "so it is
-  unnecessary to engineer the system" (§3.1, p. 2).
-- **A toxicity benchmark.** [[vanillin]] "significantly affected the growth of *S. cerevisiae* at
-  0.5 g/L", while its β-D-glucoside "showed no effect on biomass up to 25 g/L" — the review's argument
-  for glycosidation (§4.5, p. 7).
-
-### In [[chen-2020-terpenoid-flavor]] (§Diversification…, pp. 3–4; §Translational…, pp. 6–7; §Genomic…, pp. 7–8; Table 2, p. 3)
-
-- **The eukaryotic precursor route is why it is used.** Terpenoid engineering here starts from the
-  [[mevalonate-pathway]], which "has been more successfully overexpressed in bacteria" and in yeast, while
-  the bacterial [[methylerythritol-phosphate-pathway]] "has not been commercially successful" in this
-  species "because of the absence of an efficient [4Fe-4S] cluster system" (§Pathway Design, p. 2).
-- **It holds the review's largest whole-cell titer**: >130 g/L [[beta-farnesene]] in 200 000 L
-  bioreactors after >30 strain improvement steps that "reprogrammed central catabolism … to reduce ATP
-  consumption and increase NADH availability" (§Genomic…, p. 7).
-- **Its own FPP synthase is the obstacle for monoterpenoids**, and the fix is to route around it:
-  because "the endogenous yeast FPP synthase cannot metabolize NPP", an orthogonal
-  [[neryl-pyrophosphate]] pathway "reduced carbon loss by avoiding the competition from FPP synthase
-  and effectively improved the titer of limonene by 6-fold to nearly 1 g/L" (§Diversification…, p. 3).
-  The alternative is to engineer erg20 directly, as in the 1.68 g/L geraniol result (Table 2, p. 3).
-- **Storage, not synthesis, limits its carotenoids.** Lipid droplets created in this host raised the
-  specific yield of [[lycopene]] from 56.2 to 73.5 mg/g dcw and gave ~2.4 g/L in a 5-day fed-batch
-  (§Genomic…, p. 8). See [[lipid-engineering]].
-- **It is the preferred host for [[cytochrome-p450]] work**, which agrees with
-  [[li-2024-phenolic-acids]]: "Instead of *E. coli*, *S. cerevisiae* would be a preferred host to
-  overexpress CYPs, although a great deal of optimization of the redox partners is still required"
-  (§Diversification…, p. 5), against that review's "superior expression of membrane-bound cytochrome
-  P450 oxidases" (§5.2, p. 8). Two reviews of different product classes give the same reason for
-  choosing this host.
-- **But its tolerance is not unqualified.** [[limonene]] "inhibits *S. cerevisiae* growth at 60 mg/L",
-  and tolerance had to be evolved: "after adapting *S. cerevisiae* to limonene through 200-generations
-  of evolution, fitness of *S. cerevisiae* improved by 9-fold", traced to a truncated Tcb3p
-  (§Genomic…, p. 7). See the callout below.
-
-> [!tension] How tolerant of its own products is this yeast?
-> [[li-2024-phenolic-acids]] chooses this species because it "is highly robust against the toxicity of
-> secondary metabolites" (§5.2, p. 8), while also reporting that [[vanillin]] "significantly affected
-> the growth of *S. cerevisiae* at 0.5 g/L" (§4.5, p. 7). [[chen-2020-terpenoid-flavor]] reports
-> growth inhibited by [[limonene]] at **60 mg/L**, an order of magnitude lower still, and treats
-> tolerance as something that must be evolved rather than relied on (§Genomic…, p. 7). The compound
-> classes differ — phenolic acids against monoterpenes — so the claims are not strictly incompatible,
-> but a reader taking the robustness claim as general would be misled about monoterpenoids.
-> See [[contradictions#yeast-robustness-to-product-toxicity]].
-
-### In [[du-2024-synthetic-promoter]] (pp. 4–5; §Comparisons of GC content and §Comparisons of k-mer frequency, p. 14)
-
-The one source on this page that does no yeast experiment at all (every other names a strain, a
-product or a measurement in this organism; ingest observation). *S. cerevisiae* enters as **data**:
-two of the four benchmarks a generative DNA model is measured on.
+[[du-2024-synthetic-promoter]] is the one source on this page that does no yeast experiment at all
+(every other names a strain, a product or a measurement in this organism; ingest observation).
+*S. cerevisiae* enters as **data**: two of the four benchmarks a generative DNA model is measured on
+(pp. 4–5; §Comparisons of GC content and §Comparisons of k-mer frequency, p. 14).
 
 - **The two yeast benchmarks.** 102,954 80 bp core promoter sequences, taken from a dataset of more
   than 30 million random sequences assayed in YPD medium by a "gigantic parallel reporter assay"
@@ -183,14 +185,23 @@ two of the four benchmarks a generative DNA model is measured on.
 - **Why they are there:** to test whether a model trained on bacterial promoters generalises across
   "DNA sequences of different species, lengths, and functional regions" (p. 4). Yeast supplies the
   species change and, at 1,000 bp, the length change.
-- **The yeast benchmarks are where the paper's model is weakest.** On the 1,000 bp set
+- **The yeast benchmarks are where that paper's model is weakest.** On the 1,000 bp set
   [[multinomial-diffusion-model]] loses the [[gc-content]] comparison to
-  [[dirichlet-diffusion-score-model]] — the one place in that source where a competitor is reported to beat it (ingest observation; the three knowledge-based criteria were run on the 50 bp *E. coli* set only, so most criterion-benchmark pairings were never compared) — and the
-  source gives no reason for that one loss. It does state separately that sampling cost rises steeply
-  with length — the batch on one GPU falls to 8 at 1,000 bp against 10,000 at 50 bp (p. 13) — but never
-  connects the two (ingest observation). See [[multinomial-diffusion-model]].
-- **No yeast sequence was built or expressed**, so nothing here bears on *S. cerevisiae* as a
+  [[dirichlet-diffusion-score-model]] — the one place in that source where a competitor is reported to
+  beat it (ingest observation; the three knowledge-based criteria were run on the 50 bp *E. coli* set
+  only, so most criterion-benchmark pairings were never compared) — and the source gives no reason for
+  that one loss. It does state separately that sampling cost rises steeply with length — the batch on
+  one GPU falls to 8 at 1,000 bp against 10,000 at 50 bp (p. 13) — but never connects the two (ingest
+  observation). See [[multinomial-diffusion-model]].
+- **No yeast sequence was built or expressed**, so nothing there bears on *S. cerevisiae* as a
   production host; the designed-and-tested promoters are all *E. coli* (ingest observation).
+
+### Cultivation and process control
+
+- "By dynamically adjusting feeding strategies in response to real-time metabolic cues, the system achieved a
+  25.66% increase in yeast yield and significantly reduced ethanol byproduct formation"
+  ([[xiao-2025-ml-omics]] §3, p. 5). No scale, medium, temperature or time is given. Details are on
+  [[fed-batch-fermentation]].
 
 ## Quantitative Data
 

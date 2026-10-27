@@ -35,95 +35,93 @@ decoder stack joined by cross attention ([[kim-2026-genai-synbio]] Fig. 2, p. 3;
 
 ## Key Details
 
-### In [[kim-2026-genai-synbio]] (pp. 1, 3–9)
+Seven sources use the transformer for different jobs, over different alphabets and at very different
+scales. Grouped by theme rather than by source (§6.3); every bullet cites the source it comes from.
 
-- The article treats the transformer as the common substrate of every foundation model it discusses: PLMs
-  (p. 3), RNA foundation models, where "BERT-based architectures with MLM objectives have been developed
-  to learn RNA representations" (p. 5), and genomic foundation models, where "most GFMs adopt
-  transformer-based BERT architectures trained with MLM objectives, exemplified by DNABERT and related
-  models" (p. 9).
-- Two pretraining objectives are distinguished: bidirectional encoders with masked language modelling,
-  and autoregressive decoders, "such as those based on generative pre-trained transformer (GPT)
-  architectures", which "sequentially predict amino acids to produce coherent, functional sequences"
-  (pp. 3–4). See [[generative-pre-trained-transformer]].
-- Scale limits are explicit at genome level: architectures such as Enformer, Hyena, StripedHyena and Mamba
-  "further enhance scalability for genome-wide modeling of long-range dependencies while mitigating
-  computational constraints" (p. 9) — i.e. the transformer's context length is the constraint those
-  models are designed to relieve. The four are named without further description and have no page.
-- Multimodal and hybrid uses: [[rhodesign]] employs "geometric representation learning with transformer
-  architectures" for RNA tertiary structure (p. 5), and [[gemorna]] "introduced a multimodal transformer
-  framework for de novo mRNA design" combining an encoder-decoder for coding sequences with a
-  decoder-only model for UTRs (p. 6).
-
-### In the earlier sources
+### Why attention
 
 - [[wu-2026-food-enzymes]] makes the mechanistic case for the architecture in enzyme engineering:
   multi-head attention "identifies co-evolutionary signals between residues that are close in 3D but
   distant in the primary sequence, which CNNs cannot capture", and it calls attention "the core of this
   architecture" (§2.3.2, p. 6 there; see [[protein-language-model]]).
-- [[steuer-2026-bitter-peptides]] reports the same mechanism in a generative setting: ZymCTRL's
-  "internal transformer architecture, specifically its attention mechanism, is highly effective at
-  capturing sequence motifs" (§Results and discussion, p. 2 there; see [[zymctrl]]).
-### In [[guo-2026-milk-proteins]] (§6.1, p. 18; Table 2, pp. 17–18)
-
-- A fourth source, which applies the architecture to the **codon** alphabet rather than to amino acids:
-  "CodonTransformer employs a Transformer architecture trained on more than one million DNA–protein
-  sequence pairs spanning 164 species; by jointly encoding host identity, amino-acid sequence, and codon
-  context, it enables host-specific coding sequence generation" (§6.1, p. 18). Table 2 records the
-  bottleneck it answers — "Codon optimization must generalize across host species" — and the outcome,
-  "host-appropriate, natural-like codon usage patterns" that "could be fine-tuned for specific expression
-  hosts" (pp. 17–18). CodonTransformer is mentioned without a page.
-- A second transformer-based model is named in the same paragraph: "Ren et al.'s CodonBERT uses
-  cross-attention between amino-acid and codon sequences to capture context-dependent codon preference
-  with near-complete accuracy" (§6.1, p. 18). No accuracy value is given. CodonBERT is mentioned without
-  a page.
-- Host conditioning is the new element: in the sources discussed above the transformer is conditioned on
-  sequence (and in [[esm]] on structure and function), while here host identity is itself an input
-  (synthesis of the citations above).
-
-- All four sources agree on what attention contributes; they differ in the alphabet and the task —
-  amino acids for enzyme representation and peptide generation, nucleotides and genomes for design, and
-  codons conditioned on the expression host (synthesis of the citations above).
-
-### In [[shi-2026-ai-enzyme-engineering]] (§4.2, p. 9; §4.6, p. 10; Table 4, p. 10)
-
 - **The linguistic analogy, stated as the reason for the architecture:** "The 'sequence-as-language'
   analogy has led to the adaptation of Transformer architectures for biological data. PLMs treat amino
   acid sequences as 'sentences' and individual residues as 'words', using self-attention mechanisms to
   capture long-range dependencies-essential for understanding how distal mutations affect the catalytic
-  center" (§4.2, p. 9). The engineering payoff named is distal mutations — see
-  [[distal-site-engineering]].
-- **[[alphafold2]] is classed as one:** Table 4 gives its core architecture as "transformer/evoformer"
-  (p. 10), and §2.1 calls it "an end-to-end attention-based architecture" (p. 3) — so in this review
-  the architecture spans prediction and generation alike (ingest observation).
-- **Attention appears in generative models too:** [[proteingan]] is "a self-attention-based GAN"
-  (§4.3, p. 9), and cross-attention GNNs model enzyme-substrate interaction (§4.1, p. 9).
-- **The cost is stated:** large Transformer and diffusion models present "a duality of computational
-  demands: the prohibitive cost of training versus the increasing democratization of inference",
-  with VRAM as "the critical bottleneck" and quantization and knowledge distillation as the mitigations
-  (§4.6, p. 10).
+  center" ([[shi-2026-ai-enzyme-engineering]] §4.2, p. 9). The engineering payoff named is distal
+  mutations — see [[distal-site-engineering]].
+- **Self-attention is drawn as the shared mechanism** of the natural-language and protein models
+  [[ren-2026-protein-generation]] sets side by side: both "utilize multiple self-attention encoder
+  blocks from the transformer architecture" (Fig. 1 caption, p. 3).
+- [[steuer-2026-bitter-peptides]] reports the same mechanism in a generative setting: ZymCTRL's
+  "internal transformer architecture, specifically its attention mechanism, is highly effective at
+  capturing sequence motifs" (§Results and discussion, p. 2 there; see [[zymctrl]]).
 
-### In [[ren-2026-protein-generation]] (§Introduction, p. 2; §Method, pp. 4–5; §Comparative analysis, pp. 7–8)
+All seven sources agree on what attention contributes. What they differ on is the alphabet and the
+task — amino acids for enzyme representation and peptide generation, nucleotides and genomes for
+design, codons conditioned on the expression host, and DNA inside a diffusion denoiser — and on the
+training objective and the scale, which is how the rest of this section is organised (scan of the
+seven sources on this page; synthesis of the citations below).
 
-- **Three different transformer roles appear in one pipeline**, which is unusual among this wiki's
-  sources (ingest observation): [[esm|ESM-2]] "leverages transformer architectures to capture
-  evolutionary patterns in protein sequences" as the representation model (§Introduction, p. 2);
-  the first-stage generator uses "a denoising diffusion probabilistic model (DDPM, [7]) and a
-  transformer-based network" (§Method, p. 4); and within it "The function Rθ is a decoder-only
-  transformer [26] designed to generate the latent representation of a protein sequence, conditioned on
-  the given annotation y" (§Method, p. 5).
+### Pretraining objectives: masked encoders and autoregressive decoders
+
+- Two pretraining objectives are distinguished: bidirectional encoders with masked language modelling,
+  and autoregressive decoders, "such as those based on generative pre-trained transformer (GPT)
+  architectures", which "sequentially predict amino acids to produce coherent, functional sequences"
+  ([[kim-2026-genai-synbio]] pp. 3–4). See [[generative-pre-trained-transformer]].
+- **Three different transformer roles appear in one pipeline** in [[ren-2026-protein-generation]],
+  which is unusual among this wiki's sources (ingest observation): [[esm|ESM-2]] "leverages transformer
+  architectures to capture evolutionary patterns in protein sequences" as the representation model
+  (§Introduction, p. 2); the first-stage generator uses "a denoising diffusion probabilistic model
+  (DDPM, [7]) and a transformer-based network" (§Method, p. 4); and within it "The function Rθ is a
+  decoder-only transformer [26] designed to generate the latent representation of a protein sequence,
+  conditioned on the given annotation y" (§Method, p. 5).
 - **A transformer baseline is also benchmarked:** ProGen, "a language model leveraging a
   state-of-the-art Transformer architecture. Conditional information is integrated by prefixing label
-  tokens to the sequence" (§Comparative analysis, pp. 7–8). See [[progen2]].
-- **Self-attention is drawn as the shared mechanism** of the natural-language and protein models the
-  paper sets side by side: both "utilize multiple self-attention encoder blocks from the transformer
-  architecture" (Fig. 1 caption, p. 3).
+  tokens to the sequence" ([[ren-2026-protein-generation]] §Comparative analysis, pp. 7–8). See
+  [[progen2]].
 
-### In [[du-2024-synthetic-promoter]] (§MDM training process, p. 12; Fig. 1, p. 3)
+### The alphabets it is applied to
 
-The one source on this page that uses a transformer as the **denoiser inside a diffusion model**
-rather than as a language model over sequences (the other six all use it autoregressively or as a
-masked encoder; ingest observation).
+- [[kim-2026-genai-synbio]] treats the transformer as the common substrate of every foundation model it
+  discusses: PLMs (p. 3), RNA foundation models, where "BERT-based architectures with MLM objectives
+  have been developed to learn RNA representations" (p. 5), and genomic foundation models, where "most
+  GFMs adopt transformer-based BERT architectures trained with MLM objectives, exemplified by DNABERT
+  and related models" (p. 9).
+- **Codons, not amino acids,** in [[guo-2026-milk-proteins]]: "CodonTransformer employs a Transformer
+  architecture trained on more than one million DNA–protein sequence pairs spanning 164 species; by
+  jointly encoding host identity, amino-acid sequence, and codon context, it enables host-specific
+  coding sequence generation" (§6.1, p. 18). Table 2 records the bottleneck it answers — "Codon
+  optimization must generalize across host species" — and the outcome, "host-appropriate, natural-like
+  codon usage patterns" that "could be fine-tuned for specific expression hosts" (pp. 17–18).
+  CodonTransformer is mentioned without a page.
+- A second transformer-based model is named in the same paragraph: "Ren et al.'s CodonBERT uses
+  cross-attention between amino-acid and codon sequences to capture context-dependent codon preference
+  with near-complete accuracy" ([[guo-2026-milk-proteins]] §6.1, p. 18). No accuracy value is given.
+  CodonBERT is mentioned without a page.
+- **Host conditioning is what is new there:** elsewhere on this page the transformer is conditioned on
+  sequence (and in [[esm]] on structure and function), while in [[guo-2026-milk-proteins]] host identity
+  is itself an input (synthesis of the citations in this subsection).
+
+### Inside other architectures
+
+- Multimodal and hybrid uses: [[rhodesign]] employs "geometric representation learning with transformer
+  architectures" for RNA tertiary structure ([[kim-2026-genai-synbio]] p. 5), and [[gemorna]]
+  "introduced a multimodal transformer framework for de novo mRNA design" combining an encoder-decoder
+  for coding sequences with a decoder-only model for UTRs (p. 6).
+- **[[alphafold2]] is classed as one:** Table 4 of [[shi-2026-ai-enzyme-engineering]] gives its core
+  architecture as "transformer/evoformer" (p. 10), and §2.1 calls it "an end-to-end attention-based
+  architecture" (p. 3) — so in that review the architecture spans prediction and generation alike
+  (ingest observation).
+- **Attention appears in generative models too:** [[proteingan]] is "a self-attention-based GAN"
+  ([[shi-2026-ai-enzyme-engineering]] §4.3, p. 9), and cross-attention GNNs model enzyme-substrate
+  interaction (§4.1, p. 9).
+
+### As the denoiser inside a diffusion model
+
+[[du-2024-synthetic-promoter]] is the one source on this page that uses a transformer this way rather
+than as a language model over sequences (the other six all use it autoregressively or as a masked
+encoder; ingest observation). Citations below are to §MDM training process, p. 12 and Fig. 1, p. 3.
 
 - **What it is given and what it returns.** It receives the noisy one-hot sequence x̂_t and the
   timestep *t*, and predicts the clean sequence: "we employed transformer-based models to predict x̂₀
@@ -145,6 +143,18 @@ masked encoder; ingest observation).
   on a large corpus, and not reused across tasks. It is trained from scratch on 14,098 promoters for
   100 epochs (p. 12) — the opposite end of the scale from the foundation models that dominate this
   page (ingest observation).
+
+### Context length, scale and cost
+
+- Scale limits are explicit at genome level: architectures such as Enformer, Hyena, StripedHyena and Mamba
+  "further enhance scalability for genome-wide modeling of long-range dependencies while mitigating
+  computational constraints" ([[kim-2026-genai-synbio]] p. 9) — i.e. the transformer's context length is
+  the constraint those models are designed to relieve. The four are named without further description
+  and have no page.
+- **The cost is stated:** large Transformer and diffusion models present "a duality of computational
+  demands: the prohibitive cost of training versus the increasing democratization of inference",
+  with VRAM as "the critical bottleneck" and quantization and knowledge distillation as the mitigations
+  ([[shi-2026-ai-enzyme-engineering]] §4.6, p. 10).
 
 ## Relationships
 
