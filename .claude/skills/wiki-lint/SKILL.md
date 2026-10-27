@@ -157,6 +157,19 @@ with the results and anything left unfixed (with reasons).
     Either verify the claim and label it with its basis, or drop it. Quotations, table rows and
     callouts are exempt, because there the claim belongs to a source. Heuristic: expect false
     positives where a source's own superlative sits outside quotation marks.
+    **It matches a list of phrasings, so its silence is weak evidence.** The list was written from the
+    defects of 2026-10-26, which makes it good at those wordings and blind to others; its score against
+    the known-bad corpus flatters it for the same reason, because that corpus is where the wordings came
+    from. The 2026-10-27 QC pass showed it missing "4 of the 16 sources", "three of the five promoters"
+    and "the most widely used host" while catching "the highest" in the same page, and widening it then
+    found seven claims on a wiki that had just been reviewed and reported clean. Treat a clean `derived`
+    as "no known phrasing matched", never as "no derived claims are wrong", and do the §8.7 read anyway.
+    When adding a phrasing, measure both corpora: on 2026-10-27, allowing any noun after `N of the M`
+    gained 5 findings on the known-bad corpus and cost 13 false positives on the live wiki, because
+    `24 of 24 designs` and `7 of 12 panelists` are results the source measured, not the agent's
+    arithmetic. The noun list keeps the distinction, so extend it with corpus- and table-level nouns
+    only. Accepting a locator as a stated basis was also tried and rejected: it cut the known-bad
+    findings from 95 to 21, since a locator says where to look without showing the count is right.
 
 **Judgment checks the script can't make** (do these during every lint):
 - The same entity under two different names (including old species names and trade names): merge into

@@ -905,7 +905,20 @@ _DERIVED = re.compile(
     r"|the\s+(?:highest|lowest|largest|smallest|biggest|best|worst|weakest|strongest|densest)\b"
     r"|(?:more|fewer|less)\s+than\s+any\b"
     r"|\border(?:s)?\s+of\s+magnitude\b"
-    r"|\b\d+\s+of\s+(?:the\s+)?\d+\s+(?:Table|rows?|tabulated|jurisdiction|of\s+the)\b)", re.I)
+    # A count over the corpus or over a table is derived; a count of experimental units is usually
+    # the source's own measured result, copied. Hence the noun list: "4 of the 16 sources" is the
+    # agent's arithmetic, while "24 of 24 designs" and "7 of 12 panelists" are the paper's. Measured
+    # against the known-bad corpus: restricting the digit branch this way instead of allowing any
+    # noun drops 13 false positives on the live wiki (20 findings to 7) and loses 5 on the corpus.
+    r"|\b\d+\s+of\s+(?:the\s+)?\d+\s+"
+    r"(?:sources?|papers?|studies|study|reviews?|rows?|Tables?|tabulated|jurisdictions?"
+    r"|entries|criteria|criterion|benchmarks?|cases?|columns?|sections?|pages?|of\s+the)\b"
+    # Spelled-out numerals, which the digit branch could never match: "three of the four sources".
+    r"|\b(?:two|three|four|five|six|seven|eight|nine|ten)\s+of\s+(?:the\s+)?"
+    r"(?:two|three|four|five|six|seven|eight|nine|ten|\d+)\b"
+    r"|the\s+most\s+(?:widely|commonly|frequently|often)\s+"
+    r"(?:used|reported|studied|cited|applied)\b"
+    r"|\bonly\s+(?:one|two)\s+(?:source|paper|study|review|row|entry|of\s+the)\b)", re.I)
 
 # Accounted for when the sentence carries a section 7.5 label (anywhere, including inside a longer
 # parenthetical) or says what it was derived from.
