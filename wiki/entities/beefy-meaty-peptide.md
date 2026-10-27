@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["BMP", "beefy meaty peptide"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Beefy–meaty peptide
@@ -38,7 +38,7 @@ Table 1, p. 6).
   and fermentation optimization", which the review expects to "raise titers and facilitate regulatory
   acceptance of genetically modified production systems".
 - No regulatory approval is named for it (ingest observation). The source for the *B. subtilis* result
-  is a master's thesis (reference list, p. 28).
+  is a master's thesis (reference list, p. 29).
 
 ## Quantitative Data
 

@@ -2,11 +2,11 @@
 title: "Transglutaminase"
 type: entity
 category: enzyme
-aliases: ["glutamine transaminase", "TGm1"]
+aliases: ["glutamine transaminase"]
 sources: [wu-2026-food-enzymes]
 engineering_approach: [Rational design, Semi-rational design]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Transglutaminase

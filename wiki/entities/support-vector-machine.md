@@ -47,9 +47,9 @@ functions (e.g., the radial basis function)" ([[xiao-2025-ml-omics]] §5.3, p. 1
 - **Safety:** SVM classifies foodborne pathogens and spoilage bacteria in milk from sensor data (§5.2,
   p. 12) ([[milk]]).
 - **Nutrition:** SVM models on gut microbiome profiles and clinical biomarkers predicted individual
-  responses to replacing refined grains with peanuts (§2.2, p. 5); SVM forecasts glucose fluctuations in
+  responses to replacing refined grains with peanuts (§2.2, p. 4); SVM forecasts glucose fluctuations in
   diabetic patients from diet, exercise and glucose data (§6.1, p. 14); SVM on gut microbiome data forecast
-  the effect of dietary fibre on constipation (§6.1, p. 15) ([[personalized-nutrition]]).
+  the effect of dietary fibre on constipation (§6.1, p. 14) ([[personalized-nutrition]]).
 - **Combined with deep learning:** the Gastrodiae rhizoma grading model pairs SVM with CNNs (text, §4.2,
   p. 8) or with GNNs (Table 1, p. 6) — see [[contradictions#gastrodia-grading-model-description]].
 - **Limits:** like other distance- and boundary-based methods, SVM degrades as dimensionality grows and data

@@ -5,14 +5,16 @@ category: engineering-method
 aliases: ["folding helper coexpression", "chaperone engineering"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Chaperone coexpression
 
 **Definition:** Expressing folding helpers alongside the target protein so that the host's secretory
-machinery can keep up with it. It is the most-repeated single strategy in the review, appearing for
-five different proteins in three hosts ([[lu-2026-microbial-proteins]] §2.2.1–§2.5.3, pp. 8–12).
+machinery can keep up with it. It recurs more than any other single strategy in the review, appearing for
+five different proteins in four hosts — *Aspergillus* (*awamori* and *oryzae*), [[komagataella-phaffii]],
+[[bacillus-subtilis]] and [[escherichia-coli]] (count and ranking are ingest observations;
+[[lu-2026-microbial-proteins]] §2.2.1–§2.5.3, pp. 8–12).
 
 ## Key Details
 

@@ -2,9 +2,9 @@
 title: "Contradictions, Tensions & Open Questions"
 type: meta
 aliases: []
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering]
 created: 2026-10-16
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Contradictions, Tensions & Open Questions
@@ -23,7 +23,7 @@ change no wiki statement, such as a citation pointing at the wrong reference for
 are kept in the source's `gaps.md` and on its source page instead (`wiki-page-format` §7.4). Entries
 made before that date stay as they were.
 
-With six sources ingested, seven entries span sources, all tensions rather than contradictions
+With eleven sources ingested, seven entries span sources, all tensions rather than contradictions
 (gan-limitations-versus-proteingan-success, alphafold2-docking-and-affinity-claim,
 bitter-peptide-classifier-accuracy, scope-of-generative-design-parts-versus-pathways,
 maturity-of-de-novo-protein-design, inverse-folding-redesign-versus-molecular-identity,
@@ -34,7 +34,7 @@ found yet.
 ## gan-limitations-versus-proteingan-success
 
 - **Type:** tension (within one source)
-- **Sources:** [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]] (update only)
+- **Sources:** [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]] (update only), [[kim-2026-genai-synbio]] (update only), [[shi-2026-ai-enzyme-engineering]] (update only), [[ren-2026-protein-generation]] (update only)
 - **Claim A:** Early continuous-space generative models, "such as generative adversarial networks[,]
   struggled with this dual requirement due to mode collapse and the inherent difficulty of modeling
   high-dimensional physical constraints", a limitation "largely overcome by the advent of diffusion models"
@@ -67,15 +67,24 @@ found yet.
   functional plausibility within isolated elements without capturing long-range or combinatorial
   dependencies" (p. 6) — a limitation of scope rather than of the architecture
   `(ingest observation)`.
+- **Update ([[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]]):** neither repeats
+  wu's verdict. shi presents GANs and diffusion as "Two primary architectures [that] dominate this
+  space" and restates the [[proteingan]] malate-dehydrogenase success directly (§3.2.3, p. 6; §4.3,
+  p. 9); ren builds its own generator's third module on a conditional Wasserstein GAN and benchmarks
+  two further GANs (§Method, p. 5; §Comparative analysis, pp. 7–8). Both concern sequence generation,
+  so neither tests wu's structure-generation claim, and the entry stands (ingest observation).
 - **Status:** open (no source yet tests GANs on structure generation directly)
 - **Pages affected:** [[proteingan]], [[de-novo-protein-design]], [[xiao-2025-ml-omics]],
   [[generative-adversarial-network]], [[kim-2026-genai-synbio]], [[promoter]], [[enhancer]],
-  [[ribosome-binding-site]], [[untranslated-region]], [[rna-toehold-switch]]
+  [[ribosome-binding-site]], [[untranslated-region]], [[rna-toehold-switch]],
+  [[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]], [[proteinrg]], [[proteogan]],
+  [[oplgan]]
 
 ## allergenicity-prediction-for-de-novo-enzymes
 
 - **Type:** open question
-- **Sources:** [[wu-2026-food-enzymes]]
+- **Sources:** [[wu-2026-food-enzymes]], [[steuer-2026-bitter-peptides]] (update only),
+  [[ren-2026-protein-generation]] (update only), [[lu-2026-microbial-proteins]] (update only)
 - **Question:** Can the allergenicity of de novo designed enzymes be predicted reliably enough for
   regulatory use?
 - **Positions:** [[efsa]] "has explicitly acknowledged that current methods are insufficient to reliably
@@ -100,7 +109,6 @@ found yet.
   evidence of the gap the review describes: a de novo design study that reaches human ingestion without
   engaging the allergenicity framework at all (ingest observation). Whether short peptides fall outside that
   framework is not discussed in either source.
-- **Status:** open
 - **Update ([[ren-2026-protein-generation]]):** A third source makes the gap concrete in the opposite
   direction: it sets out to design around an allergen. Lysozyme is introduced as an enzyme used in "food
   preservation" whose natural source is a problem — "Most natural lysozyme is derived from bird species,
@@ -112,8 +120,10 @@ found yet.
   the "egg white lysozyme" label whatever organism produced it, the open question sharpens into a
   specific one that no source in this wiki answers: whether a designed sequence that is no longer the
   natural allergen would be treated as one (ingest inference). See [[lysozyme]].
+- **Status:** open
 - **Pages affected:** [[allergenicity-assessment]], [[efsa]], [[fda]], [[safe-by-design]],
   [[de-novo-protein-design]], [[steuer-2026-bitter-peptides]], [[ren-2026-protein-generation]],
+  [[lu-2026-microbial-proteins]],
   [[lysozyme]]
 
 ## t50-superscript-definition-unstated
@@ -191,7 +201,7 @@ found yet.
 
 ## threshold-unit-mismatch-in-table-2
 
-- **Type:** tension (within one source) (uncertain)
+- **Type:** contradiction (within one source) (uncertain)
 - **Sources:** [[steuer-2026-bitter-peptides]]
 - **Claim A:** Table 2 reports each bitter taste threshold twice, in µmol/L and in mg/L, as two
   measurements of the same quantity ([[steuer-2026-bitter-peptides]] Table 2, p. 4).
@@ -237,9 +247,16 @@ found yet.
   docking and QM/MM. AlphaFold2 as published predicts structures, not binding affinities (background, not from
   sources); Claim B is best read as AlphaFold2 supplying structures to a docking pipeline (ingest inference).
   A source describing that pipeline explicitly would resolve the entry.
+- **Update ([[shi-2026-ai-enzyme-engineering]], [[ullah-2026-enzyme-engineering]]):** both sharpen the
+  picture without closing it. shi describes AF2BIND "leverag[ing] the internal pair representation of
+  AlphaFold2 to predict ligand-binding sites" (§2.4, p. 4) — binding sites from the representation, not
+  affinities from the structure predictor; ullah notes AlphaFold3 extending "beyond single protein
+  monomers to multimolecular complexes" (§3.2, p. 7). Neither describes a structure-to-affinity
+  pipeline of the kind Claim B implies (ingest observation).
 - **Status:** open
 - **Pages affected:** [[alphafold2]], [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]],
-  [[molecular-docking]]
+  [[molecular-docking]], [[alphafold3]], [[shi-2026-ai-enzyme-engineering]],
+  [[ullah-2026-enzyme-engineering]]
 
 ## bitter-peptide-classifier-accuracy
 
@@ -387,9 +404,18 @@ found yet.
   and differ on how far the field has got within it. The difference may be entirely one of target
   difficulty — redesigning within a known family versus designing a new function — which neither source
   states explicitly `(ingest inference)`.
+- **Update ([[shi-2026-ai-enzyme-engineering]], [[ullah-2026-enzyme-engineering]]):** shi reports
+  figures on both sides of the disagreement — "experimental folding success rates (30−80%)" for de novo
+  designs (§5.2, p. 11) and ∼90 % experimental success for soluble proteins (Table 5, p. 11) — while
+  also putting functional de novo success "substantially lower (<1−5%)" (§3.3, p. 6). ullah ranks
+  inverse folding as producing "structurally viable designs" whose "experimental functional
+  verification still needs to occur" (§4, pp. 8–9). Both therefore support the reading that the split
+  is structure-versus-function rather than optimism-versus-pessimism, without stating it
+  (ingest observation).
 - **Status:** open
 - **Pages affected:** [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]], [[de-novo-protein-design]],
-  [[proteingan]], [[generative-ai]]
+  [[proteingan]], [[generative-ai]], [[shi-2026-ai-enzyme-engineering]],
+  [[ullah-2026-enzyme-engineering]]
 
 ## figure-4b-genome-design-scope-versus-text
 
@@ -732,9 +758,14 @@ found yet.
   recorded because a reader meeting only one of them would form the opposite impression of the
   organism's standing, and because the wiki's own page has to state both. Guo et al. and Lu et al.
   were published the same year in the same journal and neither cites the other's examples here.
+- **Update ([[li-2024-phenolic-acids]]):** a third source gives the organism the highest titre in its
+  whole Table 2 — 82.7 g/L protocatechuic acid in *C. glutamicum* (Table 2, p. 3) — which is a
+  different product class again (phenolic acids, not proteins), so it neither resolves the milk-protein
+  judgement nor contradicts it, but it tells against reading guo's "less mature" as a general verdict
+  on the host (ingest observation).
 - **Status:** open
 - **Pages affected:** [[corynebacterium-glutamicum]], [[guo-2026-milk-proteins]],
-  [[lu-2026-microbial-proteins]]
+  [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]]
 
 ## us-casein-approval-pending-versus-granted
 
@@ -798,3 +829,79 @@ found yet.
   [[extracted/li-2026-baijiu-yeasts/gaps.md|gaps]] items 5–6.
 - **Status:** open
 - **Pages affected:** [[li-2026-baijiu-yeasts]], [[wickerhamomyces-anomalus]]
+
+## esm-ezy-target-text-versus-reference-title
+- **Type:** contradiction (within one source)
+- **Sources:** [[wu-2026-food-enzymes]]
+- **Claim A:** the review's text and Table 2 say the tool discovers asparaginases: "ESM-Ezy model
+  leverages the advanced protein language model ESM-1b to discover novel asparaginases with improved
+  properties (Qian et al., 2025)" (§2.3.2, p. 6), and the Table 2 row reads "ESM-Ezy | ESM-1b |
+  Asparaginase | Discovers novel asparaginases with improved performance (Qian et al., 2025)"
+  (Table 2, p. 5).
+- **Claim B:** the review's own reference list titles the cited study for a different enzyme class:
+  "ESM-Ezy: a deep learning strategy for the mining of novel multicopper oxidases with superior
+  properties. Nat. Commun. 16, 3274" (References, p. 18).
+- **Conditions:** n/a (an attribution, not a measurement). Both statements are in the same review and
+  cite the same primary study, Qian et al. 2025.
+- **Notes:** it decides what the wiki can state about the tool's demonstrated target, so it is a
+  register entry under §7.4 rather than a Limitations note. The wiki follows the review's text and
+  table, and flags the discrepancy on both affected pages. Resolvable only against the primary study,
+  which is not in `raw/` (ingest observation).
+- **Status:** open (resolvable only against Qian et al. 2025)
+- **Pages affected:** [[esm-ezy]], [[asparaginase]], [[wu-2026-food-enzymes]]
+
+## thaumatin-eu-authorization-versus-no-pf-protein-authorized
+- **Type:** tension
+- **Sources:** [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]]
+- **Claim A:** "[S]o far, no precision-fermented protein ingredient has been authorized there" in the
+  European Union ([[guo-2026-milk-proteins]] §4.2, p. 13).
+- **Claim B:** "Thaumatin (E957), a sweet protein derived from fermentation, has already been approved
+  for use, however, other PF-sourced sweet proteins such as brazzein and monellin currently lack
+  authorization" ([[lu-2026-microbial-proteins]] §4.5.2, p. 22; Table 2, p. 21, which records
+  "Thaumatin approved" for the EU).
+- **Conditions:** n/a (regulatory status, not a measurement). The two may not be incompatible: E957 is
+  authorized as a sweetener additive, while guo's claim is about protein *ingredients* under the novel
+  food route. Neither source states the distinction, so the wiki records both (ingest observation).
+- **Notes:** the scope difference is the likely reconciliation but is not asserted by either source.
+- **Status:** open (a source stating thaumatin's authorization route would resolve it)
+- **Pages affected:** [[eu-novel-food-regulation]], [[thaumatin]], [[precision-fermentation]],
+  [[novel-food-authorization]]
+
+## ai-tm-gain-claim-versus-reported-values
+- **Type:** tension
+- **Sources:** [[shi-2026-ai-enzyme-engineering]], [[wu-2026-food-enzymes]]
+- **Claim A:** "Unlike the incremental 2−5 °C Tm gains of traditional mutagenesis, AI-driven global
+  redesign … [achieves] 20−25 °C increases in a single cycle" ([[shi-2026-ai-enzyme-engineering]]
+  §3.5.1, p. 8). No enzyme, baseline or measure is named for the band.
+- **Claim B:** the computation-assisted Tm results [[wu-2026-food-enzymes]] actually reports are all
+  below that band, and two fall inside the range shi calls traditional: [[mannanase]] mut5 +2 °C and
+  [[lipase]] G692M +3.8 °C (§3.2.3, p. 7), and [[deoxynivalenol-degrading-enzyme]] Anc216_M5 +16.3 °C,
+  measured as T50^10 rather than Tm (§2.2, p. 4).
+- **Conditions:** different enzymes, methods and measures; shi gives a general claim with no case
+  attached, wu gives per-case values with their own assays. Not directly comparable (§7.7).
+- **Notes:** recorded because the wiki states both, and a reader comparing them would otherwise read
+  shi's band as describing wu's cases (ingest observation). See also
+  [[contradictions#t50-superscript-definition-unstated]] for wu's own measure ambiguity.
+- **Status:** open (a source reporting a 20−25 °C Tm gain with its enzyme and assay would resolve it)
+- **Pages affected:** [[melting-temperature]], [[stability-activity-tradeoff]],
+  [[shi-2026-ai-enzyme-engineering]], [[wu-2026-food-enzymes]]
+
+## data-versus-architecture-remedy-divergence
+- **Type:** tension
+- **Sources:** [[ren-2026-protein-generation]], [[shi-2026-ai-enzyme-engineering]],
+  [[ullah-2026-enzyme-engineering]], [[kim-2026-genai-synbio]]
+- **Question:** all four name data rather than model architecture as the binding constraint on
+  generative biodesign, and each proposes a different remedy.
+- **Positions:** make the model need less data, by moving the hard modelling step into a pretrained
+  representation ([[ren-2026-protein-generation]] §Introduction, pp. 1–2); choose the next experiment
+  better, through active learning that screens "less than 1% of the potential sequence space"
+  ([[shi-2026-ai-enzyme-engineering]] §5.1, p. 11); standardize and share what exists
+  ([[ullah-2026-enzyme-engineering]] §5, p. 12); and build the missing data on purpose
+  ([[kim-2026-genai-synbio]] p. 10).
+- **Conditions:** n/a (methodological positions, not measurements).
+- **Notes:** no source argues against another's remedy; they differ in emphasis, which is why this is a
+  tension and not a contradiction (synthesis of the citations above).
+- **Status:** open
+- **Pages affected:** [[data-scarcity]], [[active-learning]], [[transfer-learning]],
+  [[ren-2026-protein-generation]], [[shi-2026-ai-enzyme-engineering]],
+  [[ullah-2026-enzyme-engineering]], [[kim-2026-genai-synbio]]

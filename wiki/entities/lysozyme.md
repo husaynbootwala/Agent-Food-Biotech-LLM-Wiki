@@ -73,7 +73,7 @@ activity and thermal stability than egg-derived lysozyme"
   and some lack essential keywords. This limited dataset poses a significant challenge for effectively
   training generative models" (§Introduction, pp. 1–2). The dataset is too small for the paper's own
   baselines, which had to be benchmarked on a different 157 890-sequence set instead
-  (§Comparative analysis, p. 7). See [[uniprot]].
+  (§Comparative analysis, pp. 7–8). See [[uniprot]].
 - **What the generated sequences were shown to do**, all computationally: their [[t-sne]] distribution
   "closely resembles that of the real sequences, suggesting that the generative model has successfully
   learned the underlying distribution of the data"; Shannon entropy per alignment position is
@@ -139,5 +139,5 @@ Register entries that involve this page:
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.4.2, p. 11; §4.5.2.2, p. 22;
   Table 1, p. 7; Table 2, p. 21
 - [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, pp. 1–2;
-  §Comparative analysis, p. 7; §Lysozyme sequences, p. 5; §Results, p. 5; §Conclusion, p. 11;
+  §Comparative analysis, pp. 7–8; §Lysozyme sequences, p. 5; §Results, p. 5; §Conclusion, p. 11;
   Fig. 3, p. 6; Fig. 4, p. 7

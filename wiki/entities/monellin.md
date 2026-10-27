@@ -5,14 +5,14 @@ category: gene-protein
 aliases: ["single-chain monellin", "MNEI"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Monellin
 
 **Definition:** A sweet-tasting protein from *Dioscoreophyllum cumminsii* that "comprises two
 noncovalently linked chains (44 and 50 amino acids) with a sweetness potency ∼3000 times that of
-sucrose" ([[lu-2026-microbial-proteins]] §2.2.1, p. 8). It carries the highest reported titer of any
+sucrose" ([[lu-2026-microbial-proteins]] §2.2.1, p. 8). It carries, by Table 1, the highest reported titer of any
 sweet protein in the review.
 
 ## Key Details

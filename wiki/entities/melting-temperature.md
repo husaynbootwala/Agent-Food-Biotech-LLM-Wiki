@@ -53,11 +53,20 @@ denaturation limit, or as T50^10 ([[wu-2026-food-enzymes]] §3.1.1, p. 7; §2.2,
 > and does not define T50^10 (§2.2, p. 4; §3.1.1, p. 7; Table 1, p. 2).
 > See [[contradictions#t50-superscript-definition-unstated]].
 
+> [!tension] The 20−25 °C claim against the Tm gains actually reported
+> The two rows above come from [[shi-2026-ai-enzyme-engineering]] with no enzyme, baseline or assay
+> attached, while every computation-assisted Tm gain [[wu-2026-food-enzymes]] reports is below that
+> band and two fall inside the 2−5 °C range shi calls traditional mutagenesis: [[mannanase]] mut5
+> +2 °C and [[lipase]] G692M +3.8 °C (§3.2.3, p. 7), with Anc216_M5's +16.3 °C measured as T50^10
+> (§2.2, p. 4). Different enzymes, methods and measures, so not directly comparable (§7.7).
+> See [[contradictions#ai-tm-gain-claim-versus-reported-values]].
+
 
 ## Agreements & Contradictions
 
 Register entries that involve this page:
 - [[contradictions#t50-superscript-definition-unstated]]: tension (minor, uncertain); status open
+- [[contradictions#ai-tm-gain-claim-versus-reported-values]]: tension; status open
 
 ## Relationships
 

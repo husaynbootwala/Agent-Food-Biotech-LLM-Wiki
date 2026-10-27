@@ -25,7 +25,8 @@ homologues ([[wu-2026-food-enzymes]] §2.2, pp. 3–4).
   homologues has motivated extensive application (§2.2, pp. 3–4).
 - Inference methods shown in Fig. 2d are maximum likelihood, Bayesian inference and maximum parsimony, with
   tools GRASP, Ancescon, PAML, MEGA 11 and FastML (Fig. 2d, p. 4).
-- Reported cases: [[xylanase]] TmxN3 (half-life at 100 °C extended from 55 to 330 min),
+- Reported cases: [[xylanase]] TmxN3 (half-life at 100 °C extended from 55 to 330 min; the range is
+  Table 1, p. 2, while §2.2 gives only the 330 min endpoint),
   [[glycosyltransferase]] UGTAn85 (thermostable and alkali-tolerant), and the
   [[deoxynivalenol-degrading-enzyme]] Anc216 (§2.2, p. 4).
 - The review's general conclusion: the core advantage is not one high-performance enzyme but "an ancestral

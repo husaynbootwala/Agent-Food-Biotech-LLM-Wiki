@@ -68,10 +68,10 @@ equations. The supplement (Figs. S2, S6, S7a, S7b, S10 and the metric definition
 
 - **Proteins:** [[lysozyme]] (C and G) and [[malate-dehydrogenase]], both from UniProtKB, plus the
   157 890-sequence, 50-label set taken from the ProteoGAN paper for the comparison
-  (§Datasets, p. 2; §Comparative analysis, p. 7).
+  (§Datasets, p. 2; §Comparative analysis, p. 8).
 - **Computational models:** [[proteinrg]] (this paper), with [[esm|ESM-2]] as the representation model
   and [[alphafold2]] for structure prediction; baselines [[proteogan]], [[oplgan]], ProGen
-  ([[progen2]]) and a conditional [[variational-autoencoder]] (§Comparative analysis, p. 7).
+  ([[progen2]]) and a conditional [[variational-autoencoder]] (§Comparative analysis, pp. 7–8).
 - **Datasets and annotations:** [[uniprot]] (UniProtKB) for sequences, [[gene-ontology]] for the
   conditioning labels (§Datasets, p. 2).
 - **Supporting software**, named without further treatment: Clustal Omega, MMseqs2, scikit-learn,
@@ -146,7 +146,7 @@ equations. The supplement (Figs. S2, S6, S7a, S7b, S10 and the metric definition
 | AED, OpLGAN; ProGen; CVAE; ProteoGAN | −0.062; −0.156; 0.247; −0.010 | dimensionless | n/a | in silico | negative values indicate lower diversity than real sequences | Table 1, p. 10 |
 | Unique full-length lysozyme sequences in UniProtKB | ∼2650 | sequences | n/a (database) | in silico | 1163 lysozyme C and 1490 lysozyme G | §Introduction, p. 1 |
 | Unique full-length hexon sequences in UniProtKB | 711 | sequences | n/a (database) | in silico | cited as the motivating example of data scarcity | §Introduction, p. 1 |
-| Benchmark dataset size; distinct GO functions | 157 890; 50 | sequences; labels | n/a | in silico | taken from the ProteoGAN paper | §Comparative analysis, p. 7 |
+| Benchmark dataset size; distinct GO functions | 157 890; 50 | sequences; labels | n/a | in silico | taken from the ProteoGAN paper | §Comparative analysis, p. 8 |
 | Sequence dimension: length; amino acid types; total | 2048; 21; 43 008 | residues; types; dimensions | n/a | in silico | one-hot encoding, L × A | §Method, p. 2 |
 | ESM-2 embedding dimension | 480 | dimensions | n/a | in silico | reduced to 2 for t-SNE | §Results, p. 5 |
 | Global sequence identity of generated MDH sequences | up to 95 | % | n/a (MDH sequences) | in silico | 32 selected generated sequences, Biopython | §Malate dehydrogenase sequences, p. 6 |
@@ -254,4 +254,7 @@ as future work.
 - **Its food hook is lysozyme's allergenicity**, which connects to [[allergenicity-assessment]] and to
   the egg-white problem; [[lu-2026-microbial-proteins]] and [[wu-2026-food-enzymes]] carry the wiki's
   material on how such a claim would actually have to be assessed, which this paper does not attempt.
-- **Register entries involving this source:** none.
+- **Register entries involving this source:**
+  [[contradictions#allergenicity-prediction-for-de-novo-enzymes]],
+  [[contradictions#gan-limitations-versus-proteingan-success]],
+  [[contradictions#data-versus-architecture-remedy-divergence]].

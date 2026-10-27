@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["ELP", "ELPs", "rhELP", "elastin-like polypeptides"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Elastin-like polypeptide
@@ -57,7 +57,7 @@ observation).
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
-| Titer of recombinant human ELP | > 5000 | mg/L | [[escherichia-coli]] | bench | automated bioreactors at 5, 200 and 500 L; high-cell-density fermentation | [[lu-2026-microbial-proteins]] §2.3.3, p. 10; Table 1, p. 6 |
+| Titer of recombinant human ELP | > 5000 | mg/L | [[escherichia-coli]] | pilot | automated bioreactors at 5, 200 and 500 L; high-cell-density fermentation | [[lu-2026-microbial-proteins]] §2.3.3, p. 10; Table 1, p. 6 |
 | Titer before scale-up | 990 | mg/L | [[escherichia-coli]] | flask | shake flask; induction temperature, OD600 and inducer concentration optimized by RSM | [[lu-2026-microbial-proteins]] §2.3.3, p. 10 |
 
 ## Relationships

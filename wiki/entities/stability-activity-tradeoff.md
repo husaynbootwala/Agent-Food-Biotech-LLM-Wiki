@@ -73,6 +73,18 @@ This review makes the trade-off its organising problem for redesign, and reframe
 | Operational half-life extension, AI-driven global redesign | up to 20 | -fold | not stated | not stated | as stated | [[shi-2026-ai-enzyme-engineering]] §3.5.1, pp. 8–9 |
 | Catalytic efficiency improvement, AI-driven global redesign | over 40 | -fold | not stated | not stated | as stated | [[shi-2026-ai-enzyme-engineering]] §3.5.1, pp. 8–9 |
 
+> [!tension] The 20−25 °C claim against the Tm gains actually reported
+> [[shi-2026-ai-enzyme-engineering]]'s "20−25 °C increases in a single cycle" (§3.5.1, p. 8) names no
+> enzyme or assay, and every computation-assisted Tm gain [[wu-2026-food-enzymes]] reports is below it
+> (+2 °C, +3.8 °C, +16.3 °C as T50^10). Different enzymes, methods and measures (§7.7).
+> See [[contradictions#ai-tm-gain-claim-versus-reported-values]].
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#ai-tm-gain-claim-versus-reported-values]]: tension; status open
+
+
 ## Relationships
 
 - **contrasts-with** [[nattokinase]] (a case where both properties improved, in both sources)

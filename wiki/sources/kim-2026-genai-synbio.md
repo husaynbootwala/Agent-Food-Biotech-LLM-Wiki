@@ -11,7 +11,7 @@ venue: "Cell Systems 17, 101533 (February 18, 2026)"
 doi: "10.1016/j.cels.2026.101533"
 article_type: "Perspective"
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Generative AI for synthetic biology: Designing biological parts, circuits, and genomes
@@ -332,7 +332,8 @@ shares no experimental system with any of them.
   (p. 2, refs. 51–53, which are AlphaFold2, a 2024 study of alternative conformations, and AlphaFold3).
   It makes no claim about docking or affinity prediction, so it neither supports nor contradicts the
   tension already recorded between [[wu-2026-food-enzymes]] and [[xiao-2025-ml-omics]] on that point.
-- **Register entries involving this source:** [[contradictions#scope-of-generative-design-parts-versus-pathways]],
+- **Register entries involving this source:**
+  [[contradictions#data-versus-architecture-remedy-divergence]], [[contradictions#scope-of-generative-design-parts-versus-pathways]],
   [[contradictions#maturity-of-de-novo-protein-design]],
   [[contradictions#figure-4b-genome-design-scope-versus-text]],
   [[contradictions#gan-limitations-versus-proteingan-success]],

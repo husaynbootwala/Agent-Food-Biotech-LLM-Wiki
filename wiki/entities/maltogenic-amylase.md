@@ -6,7 +6,7 @@ aliases: ["maltogenic α-amylase"]
 sources: [wu-2026-food-enzymes, lu-2026-microbial-proteins]
 engineering_approach: [ML-guided engineering]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Maltogenic amylase
@@ -41,12 +41,12 @@ agent in a wheat flour rheological system ([[wu-2026-food-enzymes]] Table 1, p. 
 - The reported gain in optimal temperature (5 °C) matters because dough and baking processes run hot; see
   [[food-matrix-effects]] (Table 1, p. 2).
 
-### In [[lu-2026-microbial-proteins]]: the approved maltogenic enzyme (§2.5.2, p. 11; reference list, p. 26)
+### In [[lu-2026-microbial-proteins]]: the approved maltogenic enzyme (§2.5.2, p. 11; reference list, p. 25)
 
 - This review does not engineer the enzyme; it records that the class is approved. Among the amylase
   GRAS notices it cites is GRN No. 1097, "Maltogenic Alpha-Amylase Enzyme Preparation Produced by
   *Escherichia coli* Expressing a Gene Encoding a Maltogenic Alpha-Amylase From *Geobacillus
-  stearothermophilus*" (reference list, p. 26), given in the body as evidence that "the regulatory
+  stearothermophilus*" (reference list, p. 25), given in the body as evidence that "the regulatory
   pathway for these enzymes is well-established" (§2.5.2, p. 11).
 - The source organism and the production host are therefore both named here, which
   [[wu-2026-food-enzymes]] leaves unstated for its own variant (ingest observation). See
@@ -77,4 +77,4 @@ agent in a wheat flour rheological system ([[wu-2026-food-enzymes]] Table 1, p. 
 ## Sources
 
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): Table 1, p. 2; §1, p. 2
-- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.5.2, p. 11; reference list, p. 26
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.5.2, p. 11; reference list, p. 25

@@ -120,6 +120,12 @@ bitter-taste-specific dataset" ([[steuer-2026-bitter-peptides]] §Results and di
 - [[regeneration-learning]] is the architecture that this paper wraps around the transferred
   representation (§Method, p. 2).
 
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#data-versus-architecture-remedy-divergence]]: tension; status open
+
+
 ## Relationships
 
 - **used-by** [[zymctrl]]

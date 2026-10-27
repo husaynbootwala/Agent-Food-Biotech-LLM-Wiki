@@ -5,7 +5,7 @@ category: concept
 aliases: ["AI-powered virtual cell", "virtual cell emulator"]
 sources: [shi-2026-ai-enzyme-engineering]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Virtual cell
@@ -67,5 +67,5 @@ holistic context of a virtual cell" ([[shi-2026-ai-enzyme-engineering]] §6.3, p
 
 ## Sources
 
-- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.3, pp. 6–7; §5.3, p. 12;
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.3, pp. 6–7; §5.3, p. 11;
   §6.3, p. 12; §6.3.2, p. 13

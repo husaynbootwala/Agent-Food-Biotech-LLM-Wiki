@@ -11,7 +11,7 @@ venue: "Journal of Agricultural and Food Chemistry 72, 4538−4551"
 doi: "10.1021/acs.jafc.3c07658"
 article_type: "Review"
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Recent Advances in Microbial Metabolic Engineering for Production of Natural Phenolic Acids
@@ -315,4 +315,5 @@ indirubin, naringenin, resveratrol, terephthalic acid, tannic acid, casamino aci
   [[directed-evolution]]-style and evolutionary methods — here error-prone PCR, ARTP mutagenesis,
   [[adaptive-laboratory-evolution]] and genome shuffling (§6.2, p. 9; §8, p. 11) — as the complement to
   rational design, from opposite starting points (pathway engineering vs. enzyme engineering).
-- **Register entries involving this source:** none.
+- **Register entries involving this source:**
+  [[contradictions#c-glutamicum-maturity-milk-versus-globins]].

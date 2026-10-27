@@ -6,7 +6,7 @@ aliases: ["anion-exchange chromatography", "cation-exchange chromatography"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Ion-exchange chromatography
@@ -20,8 +20,8 @@ it poorly, so charge-based methods work better, although each trades purity agai
 
 | Field | Value |
 |---|---|
-| Steps or unit operations | not described step by step; the review places it as the capture or polishing operation after clarification, with the protein bound according to its charge — anion exchange for the bulk proteins, cation exchange for strongly basic [[lactoferrin]] ([[guo-2026-milk-proteins]] §3.4, p. 10; Fig. 2, p. 6) |
-| Key parameters | the protein's charge relative to the exchanger; the purity-versus-recovery trade-off, with recovery "reported far less consistently than purity"; a monolithic column format in the pilot-scale lactoferrin case (§3.4, p. 10) |
+| Steps or unit operations | not described step by step; [[guo-2026-milk-proteins]] places it as the capture or polishing operation after clarification, and [[lu-2026-microbial-proteins]] puts it in the fine-purification stage as one of four chromatographic modes, separating "based on electrostatic interactions, offering high resolution and scalability" and "often combined" with the others (§3.5, p. 17), with the protein bound according to its charge — anion exchange for the bulk proteins, cation exchange for strongly basic [[lactoferrin]] ([[guo-2026-milk-proteins]] §3.4, p. 10; Fig. 2, p. 6) |
+| Key parameters | the protein's charge relative to the exchanger; the purity-versus-recovery trade-off, which [[lu-2026-microbial-proteins]] states as cost too — chromatography "achieves high purity but sacrifices yield and requires costly resins", so it is reserved "for final polishing" (§3.5, p. 17) — with recovery "reported far less consistently than purity"; a monolithic column format in the pilot-scale lactoferrin case (§3.4, p. 10) |
 | Scale | `pilot` for the monolithic lactoferrin process, which the review calls pilot-scale; `not stated` for the anion-exchange figures (§3.4, p. 10) |
 | Approach combination | n/a: the review reports outcomes from cited purification studies and does not describe how the chromatography was designed or optimized (§3.4, p. 10) |
 | Source wording | "Anion-exchange chromatography raises protein purity from 20%–41% to 64%–81% but recovers only 32%–37% of the protein, which limits its use for food" (§3.4, p. 10) |

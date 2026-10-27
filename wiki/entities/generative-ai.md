@@ -28,8 +28,9 @@ data-driven creation of novel designs with predictable functionality and context
   modeling grounded in explicit rules" (p. 2).
 - The architectures counted as generative are [[variational-autoencoder]]s,
   [[generative-adversarial-network]]s, autoregressive [[transformer]]s including
-  [[generative-pre-trained-transformer]]s, [[diffusion-model]]s and [[flow-matching]] models; scaled by
-  pre-training they become [[biological-foundation-model]]s (Fig. 2, p. 3; image).
+  [[generative-pre-trained-transformer]]s, [[diffusion-model]]s; scaled by
+  pre-training they become [[biological-foundation-model]]s (Fig. 2, p. 3; image). The body text adds
+  [[flow-matching]] frameworks alongside diffusion, which Fig. 2 does not show (p. 3).
 - The perspective treats generative AI as changing the design framework itself, from the
   [[design-build-test-learn-cycle]] to learn-design-build-test, "transforming the process from rule-based
   to data-driven design" (§Introduction, p. 1).

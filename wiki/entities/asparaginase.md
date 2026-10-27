@@ -6,7 +6,7 @@ aliases: []
 sources: [wu-2026-food-enzymes]
 engineering_approach: [Natural/unengineered]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Asparaginase
@@ -21,7 +21,7 @@ used elsewhere in the review as a [[molecular-docking|docking]] and MD applicati
 |---|---|
 | EC number | not stated |
 | Source organism | not stated (Table 2, p. 5) |
-| Mutations | none: [[esm-ezy]] discovers novel asparaginases rather than mutating a parent (Table 2, p. 5; §2.3.2, p. 6) |
+| Mutations | none: [[esm-ezy]] discovers novel asparaginases rather than mutating a parent (Table 2, p. 5; §2.3.2, p. 6). The review's reference list titles the cited study for multicopper oxidases, so the enzyme class rests on the review's text alone (References, p. 18; ingest observation) |
 | Screening or selection method | ESM-1b embeddings used by [[esm-ezy]] to search for novel asparaginases with improved performance (Table 2, p. 5) |
 | Library size | not stated |
 | Rounds | not stated |
@@ -41,6 +41,18 @@ used elsewhere in the review as a [[molecular-docking|docking]] and MD applicati
   (ingest observation; Fig. 3, p. 5).
 - Asparaginase also appears twice in Table 3, as an AutoDock docking application and an Amber MD application
   (Table 3, p. 7).
+
+> [!contradiction] The enzyme class [[esm-ezy]] was demonstrated on
+> [[wu-2026-food-enzymes]] names asparaginase as the [[esm-ezy]] target in its text and Table 2
+> (§2.3.2, p. 6; Table 2, p. 5), but the study it cites is titled for multicopper oxidases
+> (References, p. 18), so this page's asparaginase attribution rests on the review's text alone.
+> See [[contradictions#esm-ezy-target-text-versus-reference-title]].
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#esm-ezy-target-text-versus-reference-title]]: contradiction (within one source); status open
+
 
 ## Relationships
 

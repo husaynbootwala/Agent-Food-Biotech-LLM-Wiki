@@ -11,7 +11,7 @@ venue: "Biotechnology Advances 90 (2026) 108901"
 doi: "10.1016/j.biotechadv.2026.108901"
 article_type: "Review"
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # From evolution to rational design: AI-driven engineering of safe and highly efficient food enzymes
@@ -47,7 +47,7 @@ small items could not be transcribed (see the gaps file).
 - Proposes an integrated framework spanning sequence-based, structure-based and de novo design, presented as
   one continuum rather than isolated tools (§1, p. 2; Fig. 1, p. 3).
 - Compares how computationally designed enzymes perform in purified buffer versus real food matrices, in a
-  dedicated table (Table 1, p. 2) — the review's main food-specific contribution.
+  dedicated table (Table 1, p. 2), which is the review's main food-specific contribution (ingest observation).
 - Surveys sequence-based AI from feature engineering through [[protein-language-model|PLMs]] to offline
   [[model-based-optimization]], and sets out guardrails against out-of-distribution failure
   (§2.3.3, p. 6; Fig. 3, p. 5).
@@ -387,7 +387,9 @@ which differs from this review's account of it as a structure predictor
 ([[contradictions#alphafold2-docking-and-affinity-claim]]); its one mention of GANs, for food-image
 augmentation, is appended to [[contradictions#gan-limitations-versus-proteingan-success]].
 
-- **Register entries involving this source:** [[contradictions#gan-limitations-versus-proteingan-success]],
+- **Register entries involving this source:**
+  [[contradictions#esm-ezy-target-text-versus-reference-title]],
+  [[contradictions#ai-tm-gain-claim-versus-reported-values]], [[contradictions#gan-limitations-versus-proteingan-success]],
   [[contradictions#allergenicity-prediction-for-de-novo-enzymes]],
   [[contradictions#t50-superscript-definition-unstated]],
   [[contradictions#alphafold2-docking-and-affinity-claim]],

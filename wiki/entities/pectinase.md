@@ -40,7 +40,7 @@ apart and no relationship between them is asserted here (ingest observation).
 
 - **It is one sentence of the review**, cited to a 2026 *Bioresource Technology* paper titled
   "Deep learning-guided engineering of pectinase for enhanced catalytic performance in tobacco
-  processing" (reference 188, p. 20). Everything the wiki can state about the case comes from that
+  processing" (reference 188, p. 18). Everything the wiki can state about the case comes from that
   sentence and that title (ingest observation).
 - **Its context is the food-enzyme passage** of §4, introduced as "tools and techniques have been
   employed for AI-assisted design and engineering of food enzymes" and pairing this case with
@@ -65,4 +65,4 @@ apart and no relationship between them is asserted here (ingest observation).
 ## Sources
 
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4, p. 9; §5, p. 12;
-  reference 188, p. 20
+  reference 188, p. 18

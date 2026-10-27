@@ -6,9 +6,9 @@ aliases: []
 sources: [steuer-2026-bitter-peptides]
 model_class: [Deep Learning]
 validation: both
-code_or_weights_available: code and weights
+code_or_weights_available: code only
 created: 2026-10-20
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # BitterPep-GCN
@@ -28,7 +28,7 @@ non-bitter, which "decodes subtle sequence motifs using a graph-based representa
 | Training data | the BTP640 benchmark dataset, in the original published study; default hyperparameters were retained here (§Methods, p. 5) |
 | Performance | on the 31 peptides tested here, all external to its training set: accuracy 80 %, precision 93 %, F1-score 0.83; confusion matrix 15 / 5 / 1 / 10 (§Results and discussion, p. 5; Fig. 3, p. 5) |
 | Validation details | both: computational classification of 480 tripeptides and 161 generated peptides, then human sensory validation of 31 of them by [[sensory-panel]] and [[duo-trio-test]] (§Results and discussion, pp. 2–5) |
-| Code or weights | the paper states that "the curated dataset, models, and generated peptide sequences" and the KNIME workflow are publicly available at https://github.com/DiPizio-Lab/bitter-peptide-design (§Methods, p. 5), and that "computational models" are deposited there (§Data availability, p. 6). The frontmatter value `code and weights` is inferred from the word "models"; the paper does not say whether trained weights are included, and the repository was not checked (ingest inference) |
+| Code or weights | the paper states that "the curated dataset, models, and generated peptide sequences" and the KNIME workflow are publicly available at https://github.com/DiPizio-Lab/bitter-peptide-design (§Methods, p. 5), and that "computational models" are deposited there (§Data availability, p. 6). The frontmatter value is `code only`, the defensible reading: the paper does not say whether trained weights are included, and the repository was not checked, so "models" cannot be taken to assert published weights (ingest inference) |
 | Source wording | "a bitter peptide taste predictor, BitterPep-GCN, that decodes subtle sequence motifs using a graph-based representation of peptides" (§Introduction, p. 2); "a Graph Convolutional Network specifically optimized for the binary classification of bitter and non-bitter peptides" (§Methods, p. 5) |
 | Classification rationale | `Deep Learning`, not `GenAI`: the model classifies, it does not generate — generation is [[zymctrl]]'s role in the same pipeline (§Abstract, p. 1) (ingest inference) |
 

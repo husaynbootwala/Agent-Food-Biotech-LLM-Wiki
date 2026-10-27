@@ -115,7 +115,7 @@ A review; it reports others' results and runs no experiments.
 
 - **Classical methods are not obsolete:** they "remain just as valid today as they were many decades ago"
   and are "of paramount and continued importance", with knowledge of them "vital for understanding how
-  this field has evolved" (§2, p. 2; §2.5, p. 5).
+  this field has evolved" (§2, p. 3; §2.5, p. 5).
 - **Directed evolution's cost is quantified:** "The efficiency per round of evolution is often low
   (typically 0.1−1% of beneficial mutations per round), requiring multiple iterations" (§2.2, p. 5).
 - **Rational design misses what lies outside the active site,** because function "not only depends upon
@@ -246,4 +246,7 @@ fluorescence reporter systems, automated liquid handling.
   [[shi-2026-ai-enzyme-engineering]] gives [[alphafold2]] and [[rfdiffusion]] benchmark metrics, this
   review gives parameter counts and speed for [[esmfold]] and [[progen2]] (Table 2, p. 11) — the two
   tables are complementary rather than competing.
-- **Register entries involving this source:** none.
+- **Register entries involving this source:**
+  [[contradictions#maturity-of-de-novo-protein-design]],
+  [[contradictions#alphafold2-docking-and-affinity-claim]],
+  [[contradictions#data-versus-architecture-remedy-divergence]].

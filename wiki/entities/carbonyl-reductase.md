@@ -6,7 +6,7 @@ aliases: ["EaSDR6"]
 sources: [shi-2026-ai-enzyme-engineering]
 engineering_approach: [Semi-rational design]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Carbonyl reductase
@@ -46,7 +46,9 @@ zone", engineered for the chiral synthesis of a Vibegron intermediate
 - The same case appears earlier as the review's example of "the collaborative improvement of stability
   and activity … for the synthesis of pharmaceutical intermediates" (§2.5, p. 4).
 - **No value is attached to either gain** in the body text or in Table 2, which makes this the least
-  quantified of the review's fourteen cases (ingest observation).
+  quantified of the review's seventeen Table 2 cases; several other rows (lipase, halide
+  methyltransferase, nitrilase, glucose oxidase, α-amine transaminase) likewise carry no measured value
+  (ingest observation).
 
 ## Quantitative Data
 

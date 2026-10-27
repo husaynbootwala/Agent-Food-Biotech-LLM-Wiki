@@ -5,7 +5,7 @@ category: dataset
 aliases: ["PDB"]
 sources: [kim-2026-genai-synbio, wu-2026-food-enzymes]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Protein Data Bank
@@ -29,7 +29,7 @@ crystal structures" used as input to structure-based design (§3.2.1, p. 9).
   trained on large-scale structural datasets" (p. 5) — the review's only statement of a model trained on
   PDB-derived data, and it names the dataset only through the citation (ingest observation).
 - Its reference entry is "The Protein Data Bank", *Nucleic Acids Research* 28, 235–242 (2000) (ref. 50,
-  p. 15).
+  p. 12).
 
 ### In [[wu-2026-food-enzymes]] (§3.2.1, p. 9; reference list, pp. 18–19)
 

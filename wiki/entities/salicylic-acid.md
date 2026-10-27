@@ -5,7 +5,7 @@ category: compound-metabolite
 aliases: ["SA"]
 sources: [li-2024-phenolic-acids]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Salicylic acid
@@ -22,7 +22,7 @@ Table 1, p. 2).
 - **Route:** chorismate →(isochorismate synthase) isochorismate →(isochorismate pyruvate lyase)
   salicylic acid (Fig. 1, p. 4). Coexpressing the two enzymes in a phenylalanine-overproducing strain
   gave 1.2 g/L in batch culture.
-- **Precursor engineering raised it tenfold:** replacing the endogenous phosphotransferase system,
+- **Precursor engineering raised it about tenfold across two separate studies** (different strains and cultivation modes, so the ratio is the wiki's own comparison, not the review's, §7.7; ingest inference): replacing the endogenous phosphotransferase system,
   deleting pykF and pykA, and "eliminating the carbon flux competing pathway via deletion of pheA and
   tyrA" gave "a titer up to 11.5 g/L, with up to 40% (mol/mol) yield solely from glucose in a 1 L
   reactor". See [[shikimate-pathway]].

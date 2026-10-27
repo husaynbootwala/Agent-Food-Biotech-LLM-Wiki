@@ -5,7 +5,7 @@ category: regulatory-safety
 aliases: ["Novel Food Regulation", "Regulation (EU) 2015/2283"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # EU Novel Food Regulation
@@ -17,7 +17,7 @@ Regulation (Regulation (EU) 2015/2283)" — a different route from the US [[gras
 
 ## Key Details
 
-### In [[guo-2026-milk-proteins]] (§4.2, p. 13; §7, p. 19)
+### In [[guo-2026-milk-proteins]] (§4.2, p. 13; §7, p. 20)
 
 - **What is assessed.** The EU route takes in three objects, not one: the production organism, its
   genetic modification, and the final product (§4.2, p. 13). That is broader than an ingredient-level
@@ -53,12 +53,12 @@ Regulation (Regulation (EU) 2015/2283)" — a different route from the US [[gras
   explicit integration into platform development. Approval of precision fermentation-derived food
   proteins requires evidence of safety equivalence across regulatory jurisdictions, including in vivo
   toxicological assessment, allergenicity profiling, and clearly defined acceptable thresholds for
-  glycoform heterogeneity" (§7, p. 19) ([[toxicity-assessment]]).
+  glycoform heterogeneity" (§7, p. 20) ([[toxicity-assessment]]).
 - **Why allergenicity is not solved by the production route.** "Because precision fermentation preserves
   the primary amino-acid sequence of native milk proteins, the associated allergenic epitopes are
   likewise retained; as a result, animal-free production does not intrinsically confer
   hypoallergenicity", and any deimmunized or hypoallergenic variant "would themselves require rigorous
-  safety validation" (§7, p. 19).
+  safety validation" (§7, p. 20).
 - The source gives no procedural detail of the regulation itself — no application steps, timelines,
   dossier contents or data-protection provisions — so this page records only what it states
   (ingest observation). The identifiers above (Regulation (EU) 2015/2283, the GRN numbers) are
@@ -96,6 +96,21 @@ Regulation (Regulation (EU) 2015/2283)" — a different route from the US [[gras
   while England is advancing precision-breeding rules that may influence future labeling"
   (§4.5.2.4, p. 22). See [[novel-food-authorization]].
 
+> [!tension] No PF protein authorized, yet thaumatin approved
+> [[guo-2026-milk-proteins]] states that "no precision-fermented protein ingredient has been
+> authorized" in the EU (§4.2, p. 13), while [[lu-2026-microbial-proteins]] records that
+> [[thaumatin]] (E957) "has already been approved for use" (§4.5.2, p. 22; Table 2, p. 21). The
+> likely reconciliation — an additive authorization rather than a novel-food protein ingredient — is
+> stated by neither source.
+> See [[contradictions#thaumatin-eu-authorization-versus-no-pf-protein-authorized]].
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#thaumatin-eu-authorization-versus-no-pf-protein-authorized]]: tension; status open
+- [[contradictions#eu-approval-status-figure-vs-table]]: contradiction (within one source); status open
+
+
 ## Relationships
 
 - **regulated-by** [[efsa]] (safety opinions precede EU Novel Food authorizations, §4.2, p. 13)
@@ -107,6 +122,6 @@ Regulation (Regulation (EU) 2015/2283)" — a different route from the US [[gras
 
 ## Sources
 
-- [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §4.2, p. 13; §7, p. 19
+- [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §4.2, p. 13; §7, p. 20
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.3.3, p. 16; §4.5.2.1, pp. 20–21;
   §4.5.2.4, p. 22; Table 2, p. 21

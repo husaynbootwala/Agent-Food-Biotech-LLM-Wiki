@@ -6,7 +6,7 @@ aliases: []
 sources: [wu-2026-food-enzymes, lu-2026-microbial-proteins]
 engineering_approach: [Rational design, Natural/unengineered]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Protease
@@ -48,7 +48,7 @@ high-acid fruit pulp and juice ([[wu-2026-food-enzymes]] Table 1, p. 2).
 - **Two production cases.** In [[escherichia-coli]], "signal peptide engineering increased
   extracellular protease activity from 61.6 ± 9.6 U/mL to 5200 ± 230 U/mL, raising the extracellular
   activity percentage from 10% to 91.5%". In [[komagataella-phaffii]], "the yield of the proteases
-  reached 12,870 mg/L, and the enzyme activity was approximately 49,370 U/mL" — the highest mg/L
+  reached 12,870 mg/L, and the enzyme activity was approximately 49,370 U/mL" — the highest mg/L (ingest observation, from Table 1)
   figure for any enzyme in the review. See [[signal-peptide]].
 - **Bovine [[chymosin]]** is treated here as a protease sub-case: expressed in *P. pastoris* under
   constitutive glycolytic promoters as methanol-free alternatives to PAOX1 (§2.5.1, p. 11).

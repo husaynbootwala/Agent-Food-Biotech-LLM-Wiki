@@ -11,7 +11,7 @@ venue: "Comprehensive Reviews in Food Science and Food Safety 25: e70618"
 doi: "10.1111/1541-4337.70618"
 article_type: "Comprehensive review"
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Toward Rational Design of Precision-Fermented Milk Proteins: Integrating Cross-Species Selection, Post-Translational Modification, and AI Optimization
@@ -185,7 +185,7 @@ states them.
 | Recombinant lactoferrin titer range quoted in the text | 2.8–3.5 | g/L | [[komagataella-phaffii]] | not stated | cites the two studies that Table 1 lists at 2.8 and 3.1 g/L; see gaps item 1 | [[guo-2026-milk-proteins]] §4.1, p. 12 |
 | Titer threshold for cost-efficiency | above roughly 50 | g/L | n/a (economic threshold) | industrial | food proteins vs pharmaceutical recombinant proteins | [[guo-2026-milk-proteins]] §4.2, p. 12 |
 | Cost of recombinant milk protein | about $210–310 | per kg | n/a (cost) | not stated | no year, region or purity basis given | [[guo-2026-milk-proteins]] §4.2, p. 12 |
-| Cost of conventionally produced milk protein | roughly $15–25 | per kg | n/a (cost) | not stated | no year or region given | [[guo-2026-milk-proteins]] §4.2, p. 12 |
+| Cost of conventionally produced milk protein | roughly $15–25 | per kg | n/a (cost) | not stated | no year or region given | [[guo-2026-milk-proteins]] §4.2, p. 13 |
 | Downstream share of total production cost | 45–92 | % | n/a (process economics) | not stated | across recombinant milk protein routes | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 | Yeast mannan content of broth dry matter | 52–66 | % | yeast; species not stated | not stated | fermentation broth | [[guo-2026-milk-proteins]] §3.4, p. 10 |
 | α-lactalbumin in mature human milk | 2.44 ± 0.64 | g/L | human | not stated | not stated | [[guo-2026-milk-proteins]] §2.2, p. 4 |
@@ -351,6 +351,7 @@ connects the three earlier strands.
   contradicts [[kim-2026-genai-synbio]]'s claim that generative design is limited by validation and
   biological context (synthesis of the citations above).
 - **Register entries involving this source:**
+  [[contradictions#thaumatin-eu-authorization-versus-no-pf-protein-authorized]],
   [[contradictions#lactoferrin-titre-text-versus-table-1]],
   [[contradictions#inverse-folding-redesign-versus-molecular-identity]],
   [[contradictions#figure-4-dsbc-labelled-kinase]],

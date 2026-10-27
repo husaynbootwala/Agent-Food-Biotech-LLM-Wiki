@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["human-like collagen", "COL3A1", "recombinant collagen"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Collagen
@@ -25,7 +25,7 @@ which limit product consistency and application scope."
 
 ### Production ([[lu-2026-microbial-proteins]] §2.3.2, p. 9; Table 1, p. 6)
 
-- **[[escherichia-coli]] BL21, 13,600 mg/L** — the highest titer of any protein in the review. It is
+- **[[escherichia-coli]] BL21, 13,600 mg/L** — the highest titer of any protein in the review (next is [[protease]] at 12,870 mg/L; count over Table 1, ingest observation). It is
   also the one result given with a controlled process variable: the value "was achieved at a growth
   rate of 0.15 h⁻¹, with a corresponding productivity of 570 mg/L/h, while both lower (0.1 h⁻¹) and
   higher (0.25 h⁻¹) rates resulted in reduced yields and increased acetate accumulation". See

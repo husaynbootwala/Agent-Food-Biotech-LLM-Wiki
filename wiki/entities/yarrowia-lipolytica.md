@@ -22,7 +22,7 @@ secretion" (§6.2, p. 18).
 |---|---|
 | Species | *Yarrowia lipolytica* ([[guo-2026-milk-proteins]] §6.2, p. 18; [[lu-2026-microbial-proteins]] §2.5.3, p. 12; [[li-2024-phenolic-acids]] §3.2, p. 4) |
 | Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]], [[ullah-2026-enzyme-engineering]] |
-| Food role | secretion host in the cited signal-peptide engineering study, not listed among the milk-protein chassis ([[guo-2026-milk-proteins]] §6.2, p. 18); in [[lu-2026-microbial-proteins]] it is not a host at all but the **source organism** of the Lip2 lipase that [[komagataella-phaffii]] produces, and the organism named in a GRAS notice for a lipase expressed in that yeast (§2.5.3, p. 12; reference list, p. 26); in [[li-2024-phenolic-acids]] it is named once, in a list of "eukaryotic and prokaryotic cell factories" in which the heterologous phosphoketolase pathway has been used to raise erythrose-4-phosphate supply (§3.2, p. 4) |
+| Food role | secretion host in the cited signal-peptide engineering study, not listed among the milk-protein chassis; [[ullah-2026-enzyme-engineering]] adds one pathway-level use, "AI-driven flux balance analysis … for enhanced production of fatty acids" in this organism (§4.3, p. 12) ([[guo-2026-milk-proteins]] §6.2, p. 18); in [[lu-2026-microbial-proteins]] it is not a host at all but the **source organism** of the Lip2 lipase that [[komagataella-phaffii]] produces, and the organism named in a GRAS notice for a lipase expressed in that yeast (§2.5.3, p. 12; reference list, p. 26); in [[li-2024-phenolic-acids]] it is named once, in a list of "eukaryotic and prokaryotic cell factories" in which the heterologous phosphoketolase pathway has been used to raise erythrose-4-phosphate supply (§3.2, p. 4) |
 | Parent strain | not stated |
 | Genetic modifications | a 447-member variant library "based on the XPR2-presignal peptide"; individual sequences and mutations are not given (§6.2, p. 18). See [[signal-peptide]] |
 | Products | reporter and enzyme secretion rather than milk proteins: extracellular NanoLuc, with transferability to β-galactosidase ([[guo-2026-milk-proteins]] §6.2, p. 18); as a gene donor, the Lip2 [[lipase]], which reached 38,500 U/mL when expressed in [[komagataella-phaffii]] ([[lu-2026-microbial-proteins]] §2.5.3, p. 12) |
@@ -92,7 +92,7 @@ secretion" (§6.2, p. 18).
   candidates for enhanced production of fatty acids in Yarrowia lipolytica through choosing
   nonconventional enzyme candidates" (§4.3, p. 12). See [[genome-scale-metabolic-model]].
 - As in the two earlier sources that name this organism, no titer, strain or condition is reported
-  (ingest observation). This is the organism's third single-mention appearance in the wiki.
+  (ingest observation). This is the organism's fourth single-mention appearance in the wiki.
 
 ## Relationships
 
