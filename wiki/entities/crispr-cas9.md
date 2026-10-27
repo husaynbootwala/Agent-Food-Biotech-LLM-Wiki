@@ -41,8 +41,9 @@ generative design, in four places.
   [[rna-foundation-model]], [[diffusion-model]].
 - **As a system generated de novo.** "Extending this direction, de novo CRISPR system design has been
   achieved using a PLM", by fine-tuning [[progen2]] on CRISPR operons mined from assembled genomes and
-  metagenomes to generate Cas9-like effectors that "functioned effectively in human cells"; the best
-  of them is [[opencrispr-1]] (p. 8).
+  metagenomes to generate Cas9-like effectors that "functioned effectively in human cells"; the one
+  the article singles out is [[opencrispr-1]], which it reports as showing "enhanced activity and
+  specificity compared with the native" enzyme (p. 8).
 - **Where this leaves circuit design.** Gene-editing modules are one of the two module classes the
   article says generative AI has reached, the other being sensors; "circuit-level design remains
   largely unexplored" (p. 7).

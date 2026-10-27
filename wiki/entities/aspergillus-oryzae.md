@@ -6,7 +6,7 @@ aliases: ["A. oryzae", "koji mold"]
 sources: [lu-2026-microbial-proteins]
 engineering_approach: [Heterologous expression]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Aspergillus oryzae
@@ -35,7 +35,8 @@ glycosylated proteins like miraculin but yield low titers (2 mg/L)"
 
 Both taste proteins it makes are glycoproteins — [[miraculin]] (24.6 kDa, pH-dependent
 taste-modifying activity retained) and [[curculin]] (a 12.4 kDa dimer). Both came out at 2 mg/L, three
-orders of magnitude below the yeast titers for non-glycosylated sweet proteins. The review accepts
+orders of magnitude below the yeast titers for non-glycosylated sweet proteins (2 against
+2620–2710 mg/L for [[monellin]] in [[komagataella-phaffii]]; ingest observation). The review accepts
 that trade-off explicitly rather than treating the low titer as a failure. See [[glycosylation]].
 
 ### Lipase, at the other end of the scale ([[lu-2026-microbial-proteins]] §2.5.3, p. 12)

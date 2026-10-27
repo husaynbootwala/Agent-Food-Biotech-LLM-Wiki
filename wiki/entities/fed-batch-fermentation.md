@@ -55,7 +55,7 @@ cues" ([[xiao-2025-ml-omics]] §3, p. 5).
   [[bayesian-optimization]]. See also [[near-infrared-spectroscopy]].
 - Interpretable soft sensors (printed "socaiwuft sensors") "can estimate hard-to-measure states in
   industrial fed-batch fermentation without extra sampling" (§6.4, p. 19), the only `industrial`-scale
-  statement this source makes about the mode.
+  statement this source makes about the mode (scan of its fed-batch mentions; ingest observation).
 
 ### In [[lu-2026-microbial-proteins]] (§2.2.2, p. 9; §2.3.1–§2.3.3, pp. 9–10; §2.4.1, p. 10; §2.6.1, p. 12)
 

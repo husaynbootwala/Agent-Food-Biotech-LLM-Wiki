@@ -72,7 +72,8 @@ physicochemical patterns from large sequence databases by self-supervised learni
 
 ### In [[kim-2026-genai-synbio]] (pp. 3–4)
 
-- A third source, and the most detailed on how PLMs are pre-trained: "Through pretraining on massive
+- A third source, and the most detailed of the five on how PLMs are pre-trained
+  (ingest observation): "Through pretraining on massive
   unlabeled datasets, PLMs capture physicochemical, structural, functional, and evolutionary information
   encoded in amino acid sequences" (p. 3).
 - It separates the two pretraining strategies explicitly — bidirectional encoders with masked language
@@ -89,9 +90,10 @@ physicochemical patterns from large sequence databases by self-supervised learni
   targeted representations, or fine-tune models for specific biological contexts, including
   post-translational modifications, fusion oncoproteins, DNA-binding proteins, antimicrobial peptides, and
   therapeutic peptide binders" (p. 4). See [[transfer-learning]].
-- It supplies the clearest validated case of a fine-tuned PLM in this wiki: [[progen2]] fine-tuned on
-  CRISPR operons generated Cas9-like effectors that "functioned effectively in human cells", the best
-  being [[opencrispr-1]] (p. 8).
+- It supplies the only validated case of a fine-tuned PLM in this wiki (scan of the source pages;
+  ingest observation): [[progen2]] fine-tuned on
+  CRISPR operons generated Cas9-like effectors that "functioned effectively in human cells", of which
+  the article singles out [[opencrispr-1]] (p. 8).
 - Its caveat is one the earlier sources do not make: "Although their application to synthetic biological
   systems remains limited, PLMs are becoming increasingly important for biologically grounded and
   functionally integrated protein design" (p. 4).

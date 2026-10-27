@@ -41,7 +41,7 @@ performance" ([[lu-2026-microbial-proteins]] §2.6.1, p. 12).
 - **Low titer, by design of the comparison.** At ~100 mg/L it is an order of magnitude below the
   [[escherichia-coli]] spidroin figures (up to 1112.2 mg/L, reached in 5-L fermenters with metal-ion
   supplementation and feeding optimisation; the flask-scale *E. coli* figure in the same study is
-  218.9 mg/L, so the scales differ, §7.7), and the review's summary accepts the
+  218.9 mg/L, so the scales differ, §7.7; ingest observation), and the review's summary accepts the
   split: "*E. coli* offers superior titers for structural proteins, while… *B. megaterium* enabled
   secretory production (100 mg/L) with reduced toxicity, simplifying downstream processing" (§2.6.2,
   p. 13).

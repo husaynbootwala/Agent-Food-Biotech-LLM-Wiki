@@ -5,7 +5,7 @@ category: concept
 aliases: ["HGT", "lateral gene transfer"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Horizontal gene transfer
@@ -28,7 +28,7 @@ compromising soil health and plant productivity."
 
 Part of the [[whole-genome-sequencing]] pipeline: "tools like MOB-suite and geNomad assess horizontal
 gene transfer potential by detecting mobile genetic elements", alongside CARD and AMRFinderPlus for
-the resistance and virulence genes that would be the worst cargo (§4.4, p. 20). Environmental
+the resistance and virulence genes, which the review treats as the cargo of most concern (§4.4, p. 20; ingest observation). Environmental
 monitoring after release uses "event-specific colony PCR, dPCR, and qPCR… complemented by metagenomic
 surveillance" (§4.4, p. 20). See [[metagenomics]].
 

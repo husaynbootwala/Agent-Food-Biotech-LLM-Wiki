@@ -63,7 +63,8 @@ of laboratory work ([[kim-2026-genai-synbio]] p. 4).
   [[guo-2026-milk-proteins]] reports it already in use on the multiobjective design spaces of
   bioprocessing, where "conventional DOE approaches [are] poorly suited for multiobjective optimization"
   (§6.3, p. 19) (synthesis of the citations above).
-- It is the only page-level number either source gives for the strategy: about four rounds (§6.4, p. 19).
+- It is the only number any of the four sources puts on the strategy itself: about four rounds
+  (§6.4, p. 19; ingest observation).
 
 ### In [[shi-2026-ai-enzyme-engineering]] (§5.1, p. 11)
 

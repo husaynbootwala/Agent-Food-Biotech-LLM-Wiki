@@ -79,8 +79,9 @@ platform for high-value, functionally defined milk protein ingredients" (§1, p.
   proteins, where recombinant [[beta-lactoglobulin]] reproduces native structure, dimerization and
   emulsifying behaviour and recombinant [[alpha-lactalbumin]] retains native-like folding and
   activity; it is unfavourable for caseins and lactoferrin, where the gram-per-litre casein made in
-  *E. coli* is unphosphorylated and the highest-titer lactoferrin carries predominantly non-native
-  high-mannose glycans (§4.1, p. 12).
+  *E. coli* is unphosphorylated and the highest-titer lactoferrin, the 3.1 g/L case (count over
+  Table 1; ingest observation), carries predominantly non-native high-mannose glycans
+  (§4.1, p. 12).
 - Consequence for the metric: "Titer alone is thus an unreliable proxy for a market-ready product"
   ([[titer]], §4.1, p. 12).
 - The gains are concentrated upstream: Table 1 reflects strain, signal-peptide and feeding

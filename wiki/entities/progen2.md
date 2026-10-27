@@ -14,7 +14,8 @@ updated: 2026-10-26
 # ProGen2
 
 **Definition:** An autoregressive [[protein-language-model]]; fine-tuned on CRISPR operons it generated
-Cas9-like effector proteins that functioned in human cells, the best being [[opencrispr-1]]
+Cas9-like effector proteins that functioned in human cells, of which the article singles out
+[[opencrispr-1]]
 ([[kim-2026-genai-synbio]] pp. 4, 8).
 
 The source's exemplar of [[generative-pre-trained-transformer]]-style protein design is the broader

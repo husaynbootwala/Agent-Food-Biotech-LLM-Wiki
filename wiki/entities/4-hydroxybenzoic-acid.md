@@ -5,7 +5,7 @@ category: compound-metabolite
 aliases: ["4-HBA"]
 sources: [li-2024-phenolic-acids]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # 4-Hydroxybenzoic acid
@@ -29,7 +29,8 @@ phenolic acid" because of "the presence of carboxyl and hydroxyl groups on the b
   gave 12 g/L in [[escherichia-coli]]. In [[pseudomonas-putida]] KT2440, strain S6 added disruption of
   degradation and competing pathways, overexpression of ubiC and aroG^D146N and deletion of the glucose
   repressor hexR, for 1.7 g/L fed-batch.
-- **Toxicity drove the best result:** "4-HBA is toxic to microorganisms. Therefore, selection of a
+- **Toxicity drove the review's best 4-HBA result** — 36.6 g/L, the highest of the four 4-HBA
+  titres in Table 2 (1.7, 9.9, 19 and 36.6 g/L; count over Table 2, ingest observation)**:** "4-HBA is toxic to microorganisms. Therefore, selection of a
   platform that is more tolerant to 4-HBA, optimization of biosynthetic pathways …, and an aerobic
   growth-arrested bioprocess, were performed to enhance the 4-HBA titer to 36.6 g/L and yield to 41%
   (mol/mol)" in [[corynebacterium-glutamicum]].

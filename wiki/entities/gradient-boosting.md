@@ -57,8 +57,8 @@ models, without defining the method itself ([[xiao-2025-ml-omics]] §2.2, p. 4; 
   fermentation research", for built-in regularization and for feature importance (§1, p. 2).
 - **Selection:** nine regressors (XGBoost, [[random-forest]], Extra Trees, CatBoost, GBRT, AdaBoost, KNN,
   Ridge, ElasticNet) were compared under 5-fold cross-validation with folds grouped by strain "to prevent
-  data leakage"; XGBoost had the highest mean R² and residuals "centered near zero and no systematic
-  bias", although RF had the lower MAE (§2.9, p. 4; §3.9, p. 14; Fig. 6C, p. 15). The other gradient-boosting
+  data leakage"; the paper reports XGBoost with the highest mean R² and residuals "centered near zero and no
+  systematic bias", although RF had the lower MAE (§2.9, p. 4; §3.9, p. 14; Fig. 6C, p. 15). The other gradient-boosting
   variants (CatBoost 0.85, GBRT 0.84, AdaBoost 0.71) trailed (Fig. 6C, p. 15; image).
 - **Use:** predicted total volatiles of each [[wickerhamomyces-anomalus]] strain over an ethanol (2%–10%) ×
   acetic acid (0.05%–0.25%) grid, ranked strains by stress tolerance and suggested an inoculum of 14%–16%;

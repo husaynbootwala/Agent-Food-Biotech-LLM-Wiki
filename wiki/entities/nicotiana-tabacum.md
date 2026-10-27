@@ -6,7 +6,7 @@ aliases: ["tobacco", "Nicotiana tabacum cv. Perega", "N. tabacum"]
 sources: [guo-2026-milk-proteins]
 engineering_approach: [Heterologous expression]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Nicotiana tabacum
@@ -34,7 +34,7 @@ chloroplasts" (§3.1.1, p. 8).
 
 ### Reported expression ([[guo-2026-milk-proteins]] Table 1, pp. 11–12)
 
-- First expression of α-LA in tobacco: the table records 2.34 mg/g, the first α-LA in tobacco
+- The table records 2.34 mg/g and describes the case as the first α-LA expressed in a tobacco
   chloroplast, with native-like folding and activity (Table 1, pp. 11–12; see the Quantitative Data
   table).
 - A freeze-dried tobacco chloroplast expression system reached 66.5 mg/g, giving "stable, functional

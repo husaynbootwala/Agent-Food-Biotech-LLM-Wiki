@@ -99,7 +99,8 @@ Register entries that involve this page:
 - **The architecture, named at last:** "By treating protein residues as nodes in a graph and using
   message-passing neural networks, ProteinMPNN can predict sequences that maximize the stability of a
   given backbone" (§3.2.1, p. 6). See [[graph-neural-network]].
-- **The comparison with [[rosetta]] is quantified for the first time:** sequence recovery of 52.4% on
+- **The comparison with [[rosetta]] is quantified here for the first time in this wiki**
+  (ingest observation)**:** sequence recovery of 52.4% on
   native backbones against Rosetta's 32.9% (Table 5, p. 11), alongside the qualitative claim that its
   sequences "exhibit far higher success rates in folding and expression compared to traditional
   physics-based models like Rosetta" (§3.2.1, p. 6).

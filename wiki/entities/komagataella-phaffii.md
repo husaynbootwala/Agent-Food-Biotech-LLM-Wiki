@@ -58,15 +58,17 @@ cell factory and as a well-characterised host whose genomic safety regulators sc
   optimized in parallel with native signal peptides such as PHO1 (§3.1, p. 6). See [[signal-peptide]].
 - Its PTM limit is the one that matters for milk proteins: it performs disulfide bond formation and
   N-glycosylation, but "its glycosylation profile is predominantly high-mannose, differing from that of
-  higher eukaryotes" (§3.1, p. 6) — which is why the highest-titer recombinant lactoferrin "carries
-  predominantly non-native high-mannose glycans" (§4.1, p. 12). See [[glycosylation]],
+  higher eukaryotes" (§3.1, p. 6) — which is why the review's highest-titer recombinant lactoferrin, the 3.1 g/L case (Table 1,
+  pp. 11–12; count over Table 1, ingest observation), "carries predominantly non-native
+  high-mannose glycans" (§4.1, p. 12). See [[glycosylation]],
   [[glycoengineering]].
 - Process notes: no endotoxins or comparable harmful metabolites, high cell yield, recovery by
   centrifugation or microfiltration, but "the culture process requires high oxygenation" (§3.1, p. 7).
   Chassis engineering is aimed at methanol-independent strong promoters and at regulating AOX1 through
   overexpression of a single transcription factor (§3.1, p. 7).
-- It carries four of the sixteen rows of Table 1, including the highest milk protein titers in the
-  review: human lactoferrin at 3.1 g/L and porcine lactoferrin at 2.8 g/L (Table 1, pp. 11–12). See
+- It carries four of the sixteen rows of Table 1, including the two highest milk protein titres in
+  the review — human lactoferrin at 3.1 g/L and porcine lactoferrin at 2.8 g/L, against 1.45 g/L
+  for the next (count over Table 1; ingest observation) (Table 1, pp. 11–12). See
   [[lactoferrin]], [[titer]], and the Quantitative Data table below.
 - Nitrogen-metabolism engineering: "Meng et al. (2023) improved the protein content of the HTX-33 strain
   by overexpressing GDH1 and GLN1 to regulate nitrogen metabolism" (§3.2, p. 9). The text names no

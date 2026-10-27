@@ -46,7 +46,8 @@ updated: 2026-10-26
   Diversity Mining", which "Exploits the vast sequence diversity of uncultured microorganisms or
   functional screening of environmental DNA (eDNA) libraries to discover enzymes with intrinsically
   desired properties" (Table 1, p. 4). The ampersand is printed without a space.
-- **The largest library of any strategy in the table:** "Very large (eDNA: 10⁸−10¹⁰ sequences accessed)",
+- **The largest library of the six strategies Table 1 compares** (against 10⁶−10⁹ for directed
+  evolution and under 100 for rational design; count over Table 1, ingest observation)**:** "Very large (eDNA: 10⁸−10¹⁰ sequences accessed)",
   at "Low (no structural knowledge needed for initial discovery)" prior knowledge (Table 1, p. 4).
 - **Its named advantage is that evolution did the work:** "Access to natural evolutionary solutions;
   discovers thermostable/extremophilic enzymes; complements directed evolution" (Table 1, p. 4).

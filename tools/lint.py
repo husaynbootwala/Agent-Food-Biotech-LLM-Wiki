@@ -911,7 +911,13 @@ _DERIVED = re.compile(
 # parenthetical) or says what it was derived from.
 _DERIVED_OK = re.compile(
     r"background, not from sources|ingest observation|ingest inference|synthesis"
-    r"|\bcount (?:of|over)\b|\bby Table\b|\branking\b", re.I)
+    r"|\bcount (?:of|over)\b|\bby Table\b|\branking\b"
+    # An explicitly attributed claim is the source's, not the agent's: "the review reports X is the
+    # highest" needs no label, because the citation already carries the responsibility.
+    r"|\b(?:the\s+)?(?:paper|review|article|source|authors|study|table|figure|caption)\s+"
+    r"(?:itself\s+)?(?:report\w*|state\w*|call\w*|describ\w*|present\w*|say\w*|name\w*|"
+    r"record\w*|claim\w*|attribut\w*|single\w*\s+out)\b"
+    r"|\baccording to\b|\bin the (?:review|article|paper)'s (?:own )?(?:words|terms)\b", re.I)
 
 # "the first" and "the last" are usually ordinals pointing into a list the sentence itself sets up
 # ("the first is X, the second Y"; "the first-stage generator"; "the first of the four obstacles"),

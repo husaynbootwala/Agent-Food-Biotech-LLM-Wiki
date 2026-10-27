@@ -26,7 +26,7 @@ optimisation ([[wu-2026-food-enzymes]] §3.3.1, p. 9).
 | Inputs | amino acid sequence ([[wu-2026-food-enzymes]] Fig. 6a, p. 10); evolutionary information and physical constraints ([[shi-2026-ai-enzyme-engineering]] §2.1, p. 3). [[xiao-2025-ml-omics]] and [[kim-2026-genai-synbio]] state no inputs |
 | Outputs | predicted protein structure ([[wu-2026-food-enzymes]] Fig. 6a, p. 10); predicted nutrient-receptor binding affinities ([[xiao-2025-ml-omics]] §2.2, p. 4); 3D structures and biomolecular interactions ([[kim-2026-genai-synbio]] p. 2); structures plus per-residue pLDDT confidence ([[shi-2026-ai-enzyme-engineering]] Table 5, p. 11; §6.1, p. 12) |
 | Training data | not stated in any of the six sources |
-| Performance | "near-experimental accuracy", unquantified ([[wu-2026-food-enzymes]] §3.3.1, p. 9); "reliable prediction", unquantified ([[kim-2026-genai-synbio]] p. 2); no accuracy or affinity value in [[xiao-2025-ml-omics]] (§2.2, p. 4). [[shi-2026-ai-enzyme-engineering]] is the first to quantify it: pLDDT >90, "high confidence for 60−80% of residues", and a reported experimental success rate of ∼90% for soluble proteins (Table 5, p. 11); see Quantitative Data |
+| Performance | "near-experimental accuracy", unquantified ([[wu-2026-food-enzymes]] §3.3.1, p. 9); "reliable prediction", unquantified ([[kim-2026-genai-synbio]] p. 2); no accuracy or affinity value in [[xiao-2025-ml-omics]] (§2.2, p. 4). [[shi-2026-ai-enzyme-engineering]] is the first of the six sources to quantify it (ingest observation): pLDDT >90, "high confidence for 60−80% of residues", and a reported experimental success rate of ∼90% for soluble proteins (Table 5, p. 11); see Quantitative Data |
 | Validation details | in [[ren-2026-protein-generation]] the comparison is prediction against prediction: both the natural and the generated structures are AlphaFold2 models, so no solved structure enters it (§Lysozyme sequences, p. 5; ingest observation). [[ullah-2026-enzyme-engineering]] reports no accuracy figure of its own, tabulating the capability as "enables rapid structural screening without crystallography" (Table 2, p. 11). [[wu-2026-food-enzymes]] cites cases with experimental results built on its predictions: protease M84, 85 → 92 °C (Table 1, p. 2); pectin lyase S514D/S538E (Table 1, p. 2); α-galactosidase mutants E429I, N380L, T64P (§3.3.1, p. 9). [[xiao-2025-ml-omics]] names nanoscale encapsulation of hydrophobic vitamins as the exemplifying application but reports no validation data (§2.2, p. 4). [[kim-2026-genai-synbio]] reports none (p. 2). [[shi-2026-ai-enzyme-engineering]] reports agreement against experiment twice: "high consistency with experimental X-ray structures" for unspecific peroxygenases (§2.1, p. 3), and the ∼90% experimental success rate of Table 5 (p. 11) |
 | Code or weights | not stated in any of the six sources. [[shi-2026-ai-enzyme-engineering]] states the hardware instead: a 400-residue protein "typically requires a high-end consumer GPU (e.g., NVIDIA RTX 3090/4090 with 24 GB VRAM)", with cloud platforms as the alternative (§4.6, p. 10) |
 | Source wording | "Representative models include AlphaFold2, RoseTTAFold, ESMFold, and OmegaFold"; "AlphaFold2 has been extensively used to predict the structures of various food enzymes" ([[wu-2026-food-enzymes]] §3.3.1, p. 9). "DL-assisted molecular docking tools like AlphaFold2 offer predictions of nutrient-receptor binding affinities" ([[xiao-2025-ml-omics]] §2.2, p. 4). "Landmark developments in structure prediction algorithms, such as AlphaFold, trRosetta, and RoseTTAFold, now enable reliable prediction of three-dimensional (3D) structures and broader biomolecular interactions" ([[kim-2026-genai-synbio]] p. 2). "The true paradigm shift occurred with AlphaFold2, which achieved atomic-level accuracy by integrating evolutionary information and physical constraints through an end-to-end attention-based architecture" ([[shi-2026-ai-enzyme-engineering]] §2.1, p. 3) |
@@ -63,8 +63,8 @@ optimisation ([[wu-2026-food-enzymes]] §3.3.1, p. 9).
 
 ### In [[kim-2026-genai-synbio]] (p. 2)
 
-- A third source, and the first that treats structure prediction purely as an *enabler* of generative
-  design rather than as a design tool itself: "Landmark developments in structure prediction algorithms,
+- A third source, and the first of the six that treats structure prediction purely as an *enabler* of
+  generative design rather than as a design tool itself (ingest observation): "Landmark developments in structure prediction algorithms,
   such as AlphaFold, trRosetta, and RoseTTAFold, now enable reliable prediction of three-dimensional (3D)
   structures and broader biomolecular interactions, catalyzing rapid progress in the field" (p. 2).
 - The sentence cites three references together (51–53), which are the AlphaFold2 paper, a 2024 study of
@@ -78,7 +78,8 @@ optimisation ([[wu-2026-food-enzymes]] §3.3.1, p. 9).
 
 ### In [[shi-2026-ai-enzyme-engineering]] (§2.1, p. 3; §4.6, p. 10; §6.1, p. 12; Table 4, p. 10; Table 5, p. 11)
 
-- **The first source to describe the architecture and to put numbers on it.** It is "an end-to-end
+- **The first of the six sources to describe the architecture and to put numbers on it**
+  (ingest observation). It is "an end-to-end
   attention-based architecture" that "achieved atomic-level accuracy by integrating evolutionary
   information and physical constraints" (§2.1, p. 3), tabulated as "transformer/evoformer" (Table 4,
   p. 10), with pLDDT >90 and ∼90% experimental success for soluble proteins (Table 5, p. 11).

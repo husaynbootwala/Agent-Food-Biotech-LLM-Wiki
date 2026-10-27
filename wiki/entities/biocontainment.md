@@ -5,7 +5,7 @@ category: concept
 aliases: ["containment strategies", "biological containment"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Biocontainment
@@ -23,7 +23,7 @@ through auxotrophic strains that cannot survive outside controlled conditions"
 - **What it is for:** the environmental risks of [[genetically-modified-microorganism]]s —
   [[horizontal-gene-transfer]] of exogenous or antibiotic-resistance genes into natural populations,
   and disruption of soil microbiomes by unintended release (§4.4, p. 20).
-- **Auxotrophy** is the only biological mechanism the review names: a strain engineered to depend on a
+- **Auxotrophy** is the only biological mechanism the review names (scan of §4.4; ingest observation): a strain engineered to depend on a
   nutrient supplied only in the process cannot grow where that nutrient is absent. No gene, pathway or
   worked example is given, and no containment efficiency is reported (ingest observation).
 - In Figure 4 "Containment strategies" is one of the three solutions ranged under the "Ethical,

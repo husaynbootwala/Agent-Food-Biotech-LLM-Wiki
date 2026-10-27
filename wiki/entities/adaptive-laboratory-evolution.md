@@ -5,7 +5,7 @@ category: engineering-method
 aliases: ["ALE", "adaptive evolution"]
 sources: [li-2024-phenolic-acids]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Adaptive laboratory evolution
@@ -28,8 +28,9 @@ important additions to rational engineering methods in metabolic engineering"
 - **To beat product toxicity.** For [[4-hydroxyphenylacetic-acid]], whose toxicity "is regarded as the
   main factor limiting the increase in productivity", "a series of nonrational strategies, including
   atmospheric and room temperature plasma mutagenesis, ALE, and genome shuffling were performed to
-  generate mutant strain GS-2-4, which produced up to 25.4 g/L 4-HPA in a 2 L reactor" — the highest
-  4-HPA titer in the review (§6.2, p. 9).
+  generate mutant strain GS-2-4, which produced up to 25.4 g/L 4-HPA in a 2 L reactor" — the higher of the
+  two 4-HPA titres the review tabulates, 25.4 against 17.4 g/L (§6.2, p. 9; Table 2, p. 3; ingest
+  observation).
 - **As a recommended next step** for [[4-hydroxybenzoic-acid]], alongside solvent-resistance mechanisms
   and efflux pumps (§4.1, p. 6), and in the closing outlook, where mutagenesis, high-throughput
   screening, adaptive evolution and genome shuffling "should be further performed to explore new

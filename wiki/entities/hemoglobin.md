@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["Hb", "haemoglobin"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Hemoglobin
@@ -33,8 +33,8 @@ carries almost all of the regulatory and commercial history, has its own page:
 Seven source variants appear, in four hosts; see the Variants table ([[lu-2026-microbial-proteins]]
 Table 1, p. 5). Two things decide the host choice, and the review states both:
 
-- **Secretion versus titer.** [[kluyveromyces-marxianus]] holds the highest reported titer (7270 mg/L,
-  intracellular) "but requires cell disruption", while [[komagataella-phaffii]] reaches 6000 mg/L
+- **Secretion versus titer.** [[kluyveromyces-marxianus]] holds the highest reported titer of the
+  review's hemoglobin rows (7270 mg/L, intracellular; count over Table 1, ingest observation) "but requires cell disruption", while [[komagataella-phaffii]] reaches 6000 mg/L
   secreted, which "eliminates the need for cell disruption, substantially reduces purification
   complexity, and consequently lowers the overall cost of industrial-scale manufacturing" (§2.1.3, p. 4;
   §3.2, p. 14).

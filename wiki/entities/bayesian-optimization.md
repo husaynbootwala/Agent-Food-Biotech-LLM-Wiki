@@ -22,7 +22,7 @@ multiobjective optimization" ([[guo-2026-milk-proteins]] §6.3, p. 19; Table 2, 
 
 | Field | Value |
 |---|---|
-| Architecture | [[guo-2026-milk-proteins]]: not stated; the source names no surrogate model or acquisition function, and describes it only as a framework or loop that proposes the next experiments, run in batch form ("batch Bayesian optimization") when hardware allows parallel runs (§6.3, p. 19; Table 2, pp. 17-18). [[xiao-2025-ml-omics]]: not stated ("Bayesian optimization algorithms", §5.3, p. 13). [[ullah-2026-enzyme-engineering]] is the only source that names the surrogate: "Gaussian process surrogate models with uncertainty quantification" (Table 2, p. 11) |
+| Architecture | [[guo-2026-milk-proteins]]: mostly described as a framework or loop that proposes the next experiments, run in batch form ("batch Bayesian optimization") when hardware allows parallel runs, with no acquisition function given; it does name a surrogate once, for the CHO medium case — "an active-learning loop with a Gaussian-process surrogate over a 76-dimensional CHO medium space" (§6.3, p. 19; Table 2, pp. 17-18). [[xiao-2025-ml-omics]]: not stated ("Bayesian optimization algorithms", §5.3, p. 13). [[ullah-2026-enzyme-engineering]] names the same family for enzyme work: "Gaussian process surrogate models with uncertainty quantification" (Table 2, p. 11) |
 | Task | [[guo-2026-milk-proteins]]: optimize fermentation medium composition and fed-batch feeding strategies for recombinant-protein production; also optimization of promoters and feeds, and architecture selection for a predictive-control model (§6, p. 16; §6.3, p. 19). [[xiao-2025-ml-omics]]: "to fine-tune food formulas, identifying the ideal flavor combinations" ([[flavor-prediction]]; §5.3, p. 13). [[ullah-2026-enzyme-engineering]] applies it to enzyme variants rather than media: "Iterative enzyme variant selection for thermostability, activity, and substrate range" (Table 2, p. 11) |
 | Inputs | [[guo-2026-milk-proteins]]: experimental variables and their measured outcomes: carbon-source concentrations and feeding strategies, extended by [[transfer-learning]] to glutathione concentration and pH (§6.3, p. 19). [[xiao-2025-ml-omics]]: food formulas (formulation variables not specified; §5.3, p. 13) |
 | Outputs | [[guo-2026-milk-proteins]]: the next experiments to run, and the resulting optimized medium and feeding conditions; in one application, a selected neural-network architecture (§6.3, p. 19). [[xiao-2025-ml-omics]]: flavour combinations identified as ideal (§5.3, p. 13) |
@@ -94,7 +94,9 @@ multiobjective optimization" ([[guo-2026-milk-proteins]] §6.3, p. 19; Table 2, 
 ### In [[ullah-2026-enzyme-engineering]] (§3.5, p. 8; §4, p. 8; Table 2, p. 11)
 
 - **Here it optimizes the enzyme, not the fermentation** — the first source in the wiki to apply it to the
-  enzyme rather than the process (scan of the source pages; ingest observation). Table 2 gives its application as "Iterative enzyme variant selection for thermostability,
+  enzyme rather than the process (scan of the source pages; ingest observation). It is not, however,
+  the only source to name a surrogate: [[guo-2026-milk-proteins]] names a Gaussian-process surrogate
+  for the CHO medium case (§6.3, p. 19). Table 2 gives its application as "Iterative enzyme variant selection for thermostability,
   activity, and substrate range; efficient exploration of combinatorial mutation spaces with limited
   experimental budget", with "Gaussian process surrogate models with uncertainty quantification" as the
   method and P450 thermostability as the worked case (Table 2, p. 11).

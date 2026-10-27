@@ -61,7 +61,7 @@ generative models with [[active-learning]], generating highly active mutants in 
   tools for "protein engineering for foldability and solubility" in recombinant milk protein workflows,
   answering the bottleneck "Inefficient search of sequence space for active, well-folded variants"
   (Table 2, pp. 17–18).
-- It supplies the cycle count the first source withholds: "few-shot active learning such as EVOLVEpro
+- It supplies the cycle count [[kim-2026-genai-synbio]] withholds: "few-shot active learning such as EVOLVEpro
   improves a target property in about four rounds of in silico evolution" (§6.4, p. 19). See
   Quantitative Data.
 - Its qualification is about transfer, not the method: these tools are "attractive for the multidisulfide

@@ -54,7 +54,7 @@ prediction to complexes of proteins with non-protein components
   "AlphaFold" (51–53) include the AlphaFold3 paper, but the article never names the version or discusses
   what AlphaFold3 adds `(ingest observation)`.
 - The phrase "and broader biomolecular interactions" is the only hint of the multi-entity prediction that
-  distinguishes AlphaFold3 from [[alphafold2]]; the article does not attribute it to a version.
+  distinguishes AlphaFold3 from [[alphafold2]] (ingest observation); the article does not attribute it to a version.
 
 ### In [[shi-2026-ai-enzyme-engineering]] (Table 5, p. 11)
 

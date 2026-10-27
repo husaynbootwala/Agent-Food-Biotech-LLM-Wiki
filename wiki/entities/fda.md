@@ -5,7 +5,7 @@ category: organization
 aliases: ["FDA"]
 sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # U.S. Food and Drug Administration
@@ -54,8 +54,8 @@ Register entries that involve this page:
   activities fall under the authority of USDA-FSIS" (§4.5.2.2, pp. 21–22). The boundary runs on "the
   biological source of the cultured cells". See [[cultivated-meat]].
 - **What it has cleared** for precision-fermentation products: soy leghemoglobin as a colour
-  additive in meat analogues, the first PF sweet proteins (Oobli's brazzein and monellin), whey
-  protein for three companies, lysozyme for cheese, and several proteases, amylases, lipases and
+  additive in meat analogues, the sweet proteins the review presents as the first of their kind to
+  be cleared (Oobli's brazzein and monellin), whey protein for three companies, lysozyme for cheese, and several proteases, amylases, lipases and
   recombinant collagen — each by GRAS notice (§4.5.2.2, p. 22). See [[gras]].
 - **It also sets labeling where an allergen is involved:** "the FDA has concluded that 'egg white
   lysozyme' labeling is mandatory for bulk and packaged foods containing lysozyme" (§2.4.2, p. 11).

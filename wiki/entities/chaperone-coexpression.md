@@ -40,8 +40,8 @@ five different proteins in four hosts — *Aspergillus* (*awamori* and *oryzae*)
 - It is almost always combined with raising gene dosage; in the lysozyme and amylase cases
   [[multicopy-integration]] and chaperone coexpression are reported as one strategy, and the review
   does not separate their contributions (ingest observation).
-- The *P. pastoris* amylase case is the only one where the secretory machinery is engineered at scale
-  rather than one helper at a time: "engineering of 31 chaperones and 11 vesicle transport factors"
+- The *P. pastoris* amylase case is the only one of the five where the secretory machinery is
+  engineered at scale rather than one helper at a time (ingest observation): "engineering of 31 chaperones and 11 vesicle transport factors"
   (§2.5.2, p. 11).
 
 ## Quantitative Data

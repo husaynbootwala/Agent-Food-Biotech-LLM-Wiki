@@ -5,7 +5,7 @@ category: metric
 aliases: ["MW", "molecular mass"]
 sources: [steuer-2026-bitter-peptides]
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-10-26
 ---
 
 # Molecular weight
@@ -20,7 +20,8 @@ with "the RDKit Python library, specifically employing the rd.chem module.descri
 
 - Paired with [[logp]] to define the chemical space in which both libraries are projected
   (§Results and discussion, p. 2; Figs. 1–2, p. 3).
-- **Range of the tripeptide library:** 231 Da for VGG, the lowest, to 530 Da for WYY, the highest; all
+- **Range of the tripeptide library:** 231 Da for VGG to 530 Da for WYY, the extremes of the
+  library's own masses (ingest observation); all
   tripeptides "cluster within a similar MW range" at the low-mass edge of the [[bps-1000|BPS-1000]] cloud
   (§Results and discussion, p. 2; Fig. 1A, p. 3).
 - **In the de novo library:** predicted non-bitter peptides "tend to have lower LogP values and higher MW"

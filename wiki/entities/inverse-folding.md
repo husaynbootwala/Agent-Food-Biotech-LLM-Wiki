@@ -64,7 +64,7 @@ can actually express ([[wu-2026-food-enzymes]] §3.3.3, pp. 10–11).
   "Designed or native proteins often express, fold, or solubilize poorly" — and reports that
   "Inverse-folding networks such as [[proteinmpnn]] can recover expression, stability, and function in
   poorly folding proteins" (§6.4, p. 19; Table 2, pp. 17–18).
-- It is the first source to state a reason *not* to use it: "inverse-folding redesign alters the sequence,
+- It is the first source in the wiki to state a reason *not* to use it (scan of the earlier sources; ingest observation): "inverse-folding redesign alters the sequence,
   which conflicts with the goal of bovine-identical products; their use here lies in variant selection
   rather than wholesale redesign" (§6.4, p. 19).
 - It also qualifies the evidence: the gains "were scored on activity or solubility rather than on

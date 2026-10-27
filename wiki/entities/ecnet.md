@@ -8,7 +8,7 @@ model_class: [Deep Learning]
 validation: Not stated
 code_or_weights_available: Not stated
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # ECNet
@@ -39,8 +39,10 @@ names it alongside [[clean]] in a shared "functional annotation" row. The body t
 
 ### In [[shi-2026-ai-enzyme-engineering]] (Table 4, p. 10; Table 5, p. 11)
 
-- Table 4 is the only place ECNet is characterized: category "function", architecture "deep neural
-  network", application "mapping sequence to fitness/epistasis", reference 70 (p. 10).
+- Table 4 is the only place ECNet's **architecture** is given: category "function", architecture
+  "deep neural network", application "mapping sequence to fitness/epistasis", reference 70 (p. 10).
+  Table 5 characterizes it too, but only jointly with [[clean]] and only by performance (next bullet),
+  so no metric on this page belongs to ECNet alone (ingest observation).
 - Table 5 pairs it with [[clean]] under "functional annotation" but attributes the row to reference 33,
   CLEAN's reference, so none of the metrics in that row can be assigned to ECNet with confidence
   (p. 11; ingest observation).

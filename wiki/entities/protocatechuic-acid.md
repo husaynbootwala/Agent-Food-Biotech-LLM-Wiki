@@ -5,7 +5,7 @@ category: compound-metabolite
 aliases: ["protocatechuate"]
 sources: [li-2024-phenolic-acids]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Protocatechuic acid
@@ -24,7 +24,8 @@ one page (§5.4); in sources on fermentation chemistry, read PCA as this compoun
 ### The review's best-produced compound ([[li-2024-phenolic-acids]] §4.2, p. 6)
 
 "Microbial fermentation has become the primary mode of PCA production", and PCA carries the highest
-titer in the whole review: 82.7 g/L at 32.8 % (mol/mol) yield from strain PCA3 in
+titer in the whole review — the largest of the 29 Table 2 titres (count over Table 2; ingest
+observation): 82.7 g/L at 32.8 % (mol/mol) yield from strain PCA3 in
 [[corynebacterium-glutamicum]], "representing the highest PCA production level to date", achieved in
 growth-arrested cells using both biosynthetic routes at once.
 

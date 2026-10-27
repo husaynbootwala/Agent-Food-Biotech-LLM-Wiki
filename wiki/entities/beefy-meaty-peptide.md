@@ -11,7 +11,7 @@ updated: 2026-10-26
 # Beefy–meaty peptide
 
 **Definition:** An umami-enhancing peptide produced by [[precision-fermentation]], and the only
-umami target for which the review reports titers ([[lu-2026-microbial-proteins]] §2.2.2, p. 9;
+umami target for which the review reports titers (scan of §2.2; ingest observation) ([[lu-2026-microbial-proteins]] §2.2.2, p. 9;
 Table 1, p. 6).
 
 ## Key Details

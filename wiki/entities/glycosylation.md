@@ -5,7 +5,7 @@ category: concept
 aliases: ["N-glycosylation", "glycan heterogeneity"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Glycosylation
@@ -91,7 +91,8 @@ receptor recognition, immunomodulation, and inhibition of pathogen adhesion" (§
 
 - Glycosylation is why lactoferrin is "the most constraining" target, pointing "away from prokaryotes
   and toward a glycoengineerable secretory eukaryote" (§3.1.1, pp. 8-9), and why the
-  highest-[[titer]] lactoferrin "carries predominantly non-native high-mannose glycans" (§4.1, p. 12).
+  highest-[[titer]] lactoferrin — the 3.1 g/L case, the largest of Table 1's lactoferrin figures
+  (count over Table 1; ingest observation) — "carries predominantly non-native high-mannose glycans" (§4.1, p. 12).
 - Regulatory consequence: approval of functional milk proteins needs "an agreed limit on acceptable
   glycoform heterogeneity, because the modification pattern differs from that of the native protein"
   ([[efsa]], §4.2, p. 13).

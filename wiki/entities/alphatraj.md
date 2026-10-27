@@ -8,7 +8,7 @@ model_class: [Physics-based/Molecular Simulation]
 validation: Not stated
 code_or_weights_available: Not stated
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # AlphaTraj
@@ -48,7 +48,7 @@ conformational transitions that are vital for substrate entry and product releas
 - **What the output is for:** identifying "conformational transitions that are vital for substrate entry
   and product release" (§2.3, p. 4) — the motions the review elsewhere argues must be preserved rather
   than rigidified (§3.4.1, p. 7). See [[stability-activity-tradeoff]].
-- Table 4 is the only other place it appears, under category "dynamics", reference 28 (p. 10).
+- Table 4 is the only other place it appears in the review (the name occurs twice in all; ingest observation), under category "dynamics", reference 28 (p. 10).
 - The review reports no result, benchmark or application case for AlphaTraj, so this page is thin by the
   source's own limits (ingest observation).
 

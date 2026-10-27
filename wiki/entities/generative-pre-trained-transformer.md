@@ -8,7 +8,7 @@ model_class: [GenAI, Deep Learning]
 validation: both
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Generative pre-trained transformer
@@ -54,7 +54,8 @@ each token from the ones before it, so that sequences are generated one token at
   synonym for it, which is why "autoregressive language model" is not an alias of this page
   `(ingest observation)`.
 - The strongest validated result built on this architecture in the article is [[opencrispr-1]], from a
-  fine-tuned [[progen2]] (p. 8).
+  fine-tuned [[progen2]] — the only one the article reports as tested in cells (p. 8; ingest
+  observation).
 
 ## Relationships
 
