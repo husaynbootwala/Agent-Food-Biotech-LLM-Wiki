@@ -774,3 +774,17 @@ Found by the readiness check after the previous entry, and approved by the user.
 - **The consequence is now documented where a session will meet it:** §10.4 step 1 says the baseline must be recorded before *any* commit, not only before the batch's own, since the repository is closed to commits while an unrecorded file sits in `raw/`; and §8.2 says to record the baseline as the first action on a new file, noting that the line needs no approval because it is an edit to `wiki/log.md`.
 - **Not verified by execution.** The deny rules in `.claude/settings.json` refused `rm` on a `raw/` path even inside the scratchpad copy, so the case was determined by reading `check_raw` and its registered severity rather than by running it. The guard rails were not worked around. The other six hook cases were executed (previous entry).
 - verified: lint 0 errors and 0 warnings; `extraction_check` 0 errors on all eleven sources; no wiki page edited by this change.
+
+## [2026-10-26] update | raw/ baseline for five new sources, ahead of their ingest batch
+Five PDFs were added to `raw/` by the user. This entry records their baseline ahead of anything else, per §10.4 step 1: an unrecorded file in `raw/` is a lint `raw` error, and the pre-commit hook blocks every commit while one is present, so the repository is closed to commits until these lines exist. The papers are **not ingested yet** — the user asked for the baseline only.
+
+- raw/ baseline addition (SHA-256, bytes):
+  - `12 terpenoid flavor and fragrance.pdf`: b10ad8561456067fd404a0cceb725a4d0d02472e61a33624c5d11a19379a1332, 1616885
+  - `13 water kefir multi omics.pdf`: aa79ece1601df1737cd88801925a1fb571a74af1902dff89a689cc2f05d478eb, 1374470
+  - `14 pLM4alg allergenic proteins.pdf`: 57b47b694fa65b7750a5648178ae33f06b0dbb4d2f45dea50a919e534ac25544, 2568567
+  - `15 synthetic promoter e.coli.pdf`: c5a364515f4cc6e96147a8c55600d20faf2def32a23bf7cd4fea8418dd16ad52, 3782095
+  - `16 rewiring metabolic flux crispr.pdf`: fe03e12eef112821eb1c8ef4e6780227b5092c4dce61a73f8faf6c3c08ea0b8c, 3316745
+- Sizes are 1.3–3.8 MB, all far below the hook's 50 MB limit; no Git LFS decision is needed for them.
+- The existing eleven baselines are unchanged, so no file already in `raw/` was touched.
+- No branch was created and no source was read. The batch approval of §10.1 rule 1 has **not** been asked for yet; it is due when the ingest starts, naming these five sources. The branch is named for the date the ingest opens (§10.4 step 1), which may not be this entry's date, so no branch name is fixed here.
+- verified: lint 0 errors and 0 warnings after this entry (the `raw` check reported 5 errors before it).
