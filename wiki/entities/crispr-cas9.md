@@ -3,7 +3,7 @@ title: "CRISPR-Cas9"
 type: entity
 category: engineering-method
 aliases: ["CRISPR", "CRISPR/Cas9", "Cas9"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering, chen-2020-terpenoid-flavor]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering, chen-2020-terpenoid-flavor, yin-2024-dcpf1-glutamicum]
 created: 2026-10-22
 updated: 2026-10-27
 ---
@@ -93,6 +93,29 @@ generative design, in four places.
 - Table 2 credits one result to it directly: 2 g/L β-carotene in [[escherichia-coli]], printed as
   "Crispr-cas9 genome editing" (Table 2, p. 3).
 
+### In [[yin-2024-dcpf1-glutamicum]] (§1, p. 2)
+
+The one source on this page that uses CRISPR **without cutting anything**, and the one that states a
+reason for choosing an effector other than Cas9 (the other five name Cas9 or dCas9 without comparing
+effectors; ingest observation).
+
+- **The incumbent, as this source frames it:** "Among the various CRISPR systems, Cas9 is the most
+  commonly used effector protein", and in *C. glutamicum* "an efficient CRISPR/Cas9-assisted genomic
+  editing system was constructed and applied to delete over 10 genes of *C. glutamicum* ATCC 13032
+  with a 95% success rate".
+- **dCas9 is named with its mutations:** the CRISPRi systems this paper improves on rest on "the dCas9
+  protein, which lacks cleavage activity but retains DNA binding capacity owing to two mutations of
+  D10A and H840A at RuvC1 and HNH nuclease domains, respectively". The same trick is applied here to
+  [[cas12a]] instead, with D917A and E1006A in its RuvC domain.
+- **The reason given for leaving Cas9** is entirely about the guide RNA: Cpf1 "possesses both DNase and
+  RNase activities, allowing it to process pre-crRNA arrays into mature crRNAs independently and uses
+  crRNA alone as a guide rather than tracrRNA", and "the direct repeat sequence of Cpf1 crRNA(∼20 nt)
+  is much shorter than the handle sequence of Cas9 crRNA (∼60 nt), which makes synthesis and assembly
+  of the Cpf1 crRNA array cheaper and easier". For a paper that regulates nine genes at once from one
+  array, that is the deciding property (ingest inference, from the array construction in Table 1 read
+  against this passage).
+- See [[crispr-transcriptional-regulation]] for what the dead enzyme is then used to do.
+
 ## Agreements & Contradictions
 
 Register entries that involve this page:
@@ -157,3 +180,4 @@ Register entries that involve this page:
   pp. 15–16; §3.3.3, p. 16
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.3, p. 12
 - [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Genomic and Strain Optimization, p. 7; Table 2, p. 3
+- [[yin-2024-dcpf1-glutamicum]] (`16 rewiring metabolic flux crispr.pdf`): §1. INTRODUCTION, p. 2

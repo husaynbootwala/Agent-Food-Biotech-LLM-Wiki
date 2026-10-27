@@ -334,6 +334,12 @@ indirubin, naringenin, resveratrol, terephthalic acid, tannic acid, casamino aci
   [[product-toxicity]] and cofactor supply, there it is precursor availability and, for carotenoids,
   storage capacity. The two also differ on how tolerant [[saccharomyces-cerevisiae]] is of its own
   products; see [[contradictions#yeast-robustness-to-product-toxicity]].
+- **The feedback-resistant AroG allele it names is written differently by a later source.** This
+  review has AroG^S180F^ on plasmid pCRB237 for an 85% shikimate increase in *C. glutamicum* (§3.3,
+  p. 5); [[yin-2024-dcpf1-glutamicum]] introduces "*aroG*^S180^ from *E. coli*" into the same host for
+  the same product (§3.3, p. 7). See
+  [[contradictions#arog-feedback-resistant-allele-designation]].
 - **Register entries involving this source:**
   [[contradictions#c-glutamicum-maturity-milk-versus-globins]],
-  [[contradictions#yeast-robustness-to-product-toxicity]].
+  [[contradictions#yeast-robustness-to-product-toxicity]],
+  [[contradictions#arog-feedback-resistant-allele-designation]].

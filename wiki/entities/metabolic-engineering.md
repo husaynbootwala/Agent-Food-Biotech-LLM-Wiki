@@ -3,7 +3,7 @@ title: "Metabolic engineering"
 type: entity
 category: engineering-method
 aliases: ["microbial cell factory engineering"]
-sources: [li-2024-phenolic-acids, chen-2020-terpenoid-flavor]
+sources: [li-2024-phenolic-acids, chen-2020-terpenoid-flavor, yin-2024-dcpf1-glutamicum]
 created: 2026-10-25
 updated: 2026-10-27
 ---
@@ -75,6 +75,34 @@ observation).
   yields near theoretical for anything but C15 sesquiterpenoids, and strain stability at scale, where
   "strain stability and heterogeneity often leads to significantly reduced productivity".
 
+### In [[yin-2024-dcpf1-glutamicum]] (§1, p. 2; §3.2–§3.4, pp. 7–9)
+
+A primary study rather than a review, and the one source on this page that proposes **replacing the
+field's two standard verbs — knock out and overexpress — with a third**.
+
+- **The charge against knockout** is not that it is slow but that it is blunt: "the conventional gene
+  knockout strategy invariably results in the imbalance of intracellular metabolic flux, thereby
+  detrimentally impacting the growth of strains and the conversion of fermentation substrates"
+  (§3.3, p. 8). A deleted gene cannot be turned down by 60%.
+- **The charge against overexpression** is practical: "overexpression using high-copy plasmids or
+  stronger promoters still dominates most efforts to enhance gene expression" (§1, p. 2) — a separate
+  construct per gene, with copy number and promoter strength as the dials the source names.
+- **The alternative offered** is [[crispr-transcriptional-regulation]]: one protein, one plasmid, a
+  crRNA per target, and the direction set by where each guide binds. Nine targets were regulated in one
+  strain (§3.3, p. 8).
+- **The evidence that it costs less** is one comparison: the three-gene repression that raised
+  [[l-serine]] 6.73-fold "did not significantly affect the growth and glucose consumption of the
+  strain" (§3.4, p. 9). The panels behind that claim are in the Supporting Information and not in
+  `raw/` ([[extracted/yin-2024-dcpf1-glutamicum/gaps.md|gaps]] item 1), so the wiki records the claim
+  as made and unverified.
+- **The paper does not claim a replacement**, and proposes a combination: "the integration of this
+  system can be synergistically employed in conjunction with the conventional approach of gene
+  knockout. In this way, the nonessential genes involved in cellular growth are destroyed to limit
+  carbon distribution" (§3.3, p. 8).
+- **And it ends on the limit of rational target choice**, which is where this page's other sources
+  reach for models: better activators and targets might be found "through the establishment of large
+  databases and the prediction of deep learning" (§3.4, p. 9). Nothing computational was done here.
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -100,3 +128,4 @@ observation).
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §1, p. 1; §3, pp. 2–5;
   §4–§6, pp. 5–9; §7, pp. 9–10; §8, pp. 10–11; Table 2, p. 3
 - [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §INTRODUCTION, p. 1; §Pathway Design, p. 2; §OUTLOOK, p. 8; Table 1, p. 2; Fig. 3, p. 4
+- [[yin-2024-dcpf1-glutamicum]] (`16 rewiring metabolic flux crispr.pdf`): §1. INTRODUCTION, p. 2; §3.2, p. 7; §3.3, p. 8; §3.4, p. 9

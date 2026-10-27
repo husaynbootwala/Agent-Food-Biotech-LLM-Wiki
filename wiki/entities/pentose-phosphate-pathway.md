@@ -3,9 +3,9 @@ title: "Pentose phosphate pathway"
 type: entity
 category: pathway
 aliases: ["PPP"]
-sources: [li-2024-phenolic-acids]
+sources: [li-2024-phenolic-acids, yin-2024-dcpf1-glutamicum]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-27
 ---
 
 # Pentose phosphate pathway
@@ -34,6 +34,24 @@ pathway is generally recognized as a general strategy for the availability of E4
   ([[extracted/li-2024-phenolic-acids/gaps.md|gaps]] item 10); Fig. 1 also draws a node `R4P` that the
   caption never defines (item 6).
 
+### In [[yin-2024-dcpf1-glutamicum]] (§3.3, p. 7; §3.4, p. 9; Figs 3a and 4a)
+
+This source pulls the pathway in **opposite directions for its two products**, which is the clearest
+illustration on this page of why it is a branch point rather than a route.
+
+- **For [[shikimic-acid]], it is fed.** *tkt* (transketolase) was transcriptionally activated to raise
+  erythrose 4-phosphate, one of the two condensation partners of [[dahp-synthase]]: activation
+  "lead[s] to an improved supply of glucose and an enhanced accumulation of precursor erythrose
+  4-phosphate (E4P)" (§3.3, p. 7). Figure 3a draws G6P → R5P → (⊕ *tkt*) → E4P.
+- **For [[l-serine]], it is closed.** *gnd* (6-phosphogluconate dehydrogenase) was repressed to keep
+  carbon out of the pathway and in glycolysis, where 3-phosphoglycerate is drawn off to serine (§3.4,
+  p. 9; Fig. 4a).
+- **And the closing did nothing.** SER-03, repressing *gnd* alone, "did not manifest any discernible
+  impact on the increase of L-ser production, which could be attributed to the positioning of the *gnd*
+  gene upstream of the precursor supply pathway" (§3.4, p. 9). It is the only single-gene intervention
+  in the paper with no effect, and the explanation offered is topological: *gnd* sits before the branch
+  that matters (ingest observation).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -51,3 +69,4 @@ pathway is generally recognized as a general strategy for the availability of E4
 
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §3.2, p. 4; §5.2, p. 8;
   Fig. 1, p. 4
+- [[yin-2024-dcpf1-glutamicum]] (`16 rewiring metabolic flux crispr.pdf`): §3.3, p. 7; §3.4, p. 9; Figs 3a and 4a, pp. 6, 8

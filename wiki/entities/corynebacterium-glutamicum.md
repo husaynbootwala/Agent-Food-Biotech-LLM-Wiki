@@ -3,10 +3,10 @@ title: "Corynebacterium glutamicum"
 type: entity
 category: organism-strain
 aliases: ["C. glutamicum"]
-sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2024-phenolic-acids]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2024-phenolic-acids, yin-2024-dcpf1-glutamicum]
 engineering_approach: [Heterologous expression, Rational metabolic engineering, CRISPR/genome editing]
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Corynebacterium glutamicum
@@ -22,14 +22,14 @@ achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins
 | Field | Value |
 |---|---|
 | Species | *Corynebacterium glutamicum*. [[guo-2026-milk-proteins]] gives no strain (§3.1.1, p. 8); [[lu-2026-microbial-proteins]] names the engineered HEME3-ΔhrtBA strain (§3.3.2, p. 15); [[li-2024-phenolic-acids]] names P25 and PCA3 (§3.1, p. 2; §4.2, p. 6) |
-| Food role | established industrial amino-acid producer, now a secretory host for recombinant proteins ([[guo-2026-milk-proteins]] §3.1.1, p. 8) and a GRAS bacterial chassis for coloring proteins, where it gives the highest bacterial globin titers in [[lu-2026-microbial-proteins]] with "simplified PTMs" (§2.1.3, p. 4). In [[li-2024-phenolic-acids]] it is a cell factory for aromatic metabolites and holds that review's two highest titres (§4.1, p. 6; §4.2, p. 6) |
-| Parent strain | not stated in any source; HEME3-ΔhrtBA's parent is not named ([[lu-2026-microbial-proteins]] §3.3.2, p. 15), nor are those of P25 and PCA3 ([[li-2024-phenolic-acids]] §3.1, p. 2; §4.2, p. 6) |
-| Genetic modifications | [[guo-2026-milk-proteins]] names only fully synthetic [[signal-peptide]] libraries for secretion (§3.1.1, p. 8). [[lu-2026-microbial-proteins]] describes [[crispr-cas9]]-enabled "iterative multimodule optimization of heme biosynthesis, including precursor supply enhancement, metabolic flux redirection, and implementation of the coproporphyrin-dependent pathway", in the ΔhrtBA background (§3.3.2, p. 15). See [[heme-biosynthesis-pathway]]. [[li-2024-phenolic-acids]] describes central-metabolism edits instead: ΔptsI ΔiolR with the myo-inositol transporters freed from the IolR repressor (strain P25), and, for the aromatic products, deletions of ldhA, pcaGH, poxF, qsuABCD and pobA with tkt, tal, aroG^fbr, ubiC and the shikimate genes integrated into the genome (§3.1, p. 2; Table 2, p. 3) |
-| Products | amino acids (industrially) and secreted recombinant [[beta-lactoglobulin]], level not given ([[guo-2026-milk-proteins]] §3.1.1, p. 8); clover [[hemoglobin]] 1120 mg/L, porcine [[myoglobin]] 1140 mg/L, bovine myoglobin 560 mg/L and [[soy-leghemoglobin]] 1100 mg/L ([[lu-2026-microbial-proteins]] Table 1, p. 5; §3.3.2, p. 15); and the metabolites [[protocatechuic-acid]] 82.7 g/L, [[4-hydroxybenzoic-acid]] 36.6 and 19 g/L, [[3-hydroxybenzoic-acid]] and shikimate ([[li-2024-phenolic-acids]] §4.1, p. 6; §4.2, p. 6; §4.6, p. 7; Table 2, p. 3). Titres in Quantitative Data |
-| Approach combination | the two sources describe different programmes in the same host. Milk proteins: express the foreign gene, then fix secretion by screening synthetic signal-peptide libraries ([[guo-2026-milk-proteins]] §3.1.1, p. 8). Globins: rebuild the cofactor supply first — precursor, flux, an alternative heme route and deletion of hrtBA — then express the globin, for a 90.75-fold heme increase ([[lu-2026-microbial-proteins]] §3.3.2, p. 15). Metabolites: free the precursor by replacing phosphotransferase uptake, relieve [[feedback-inhibition]], integrate the whole branch into the genome, then run the conversion in growth-arrested cells ([[li-2024-phenolic-acids]] §3.1, p. 2; §4.1–4.2, pp. 5–6) |
-| Source wording | "a food-grade, endotoxin-free organism long used industrially for amino-acid production, is increasingly developed as a secretory host for recombinant proteins" ([[guo-2026-milk-proteins]] §3.1.1, p. 8); "*C. glutamicum*, a GRAS bacterium, achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins]] §2.1.3, p. 8); "Another promising platform is *C. glutamicum*, in which glucose transport was controlled by PTS and myo-inositol transporters" ([[li-2024-phenolic-acids]] §3.1, p. 2) |
-| Classification rationale | `Heterologous expression` covers both sources. `Rational metabolic engineering` and `CRISPR/genome editing` are added for [[lu-2026-microbial-proteins]], which describes multimodule heme-pathway redesign and CRISPR/Cas9 engineering in this host (§3.3.2, p. 15) (ingest inference). `Adaptive laboratory evolution` is **not** claimed: [[li-2024-phenolic-acids]] names ALE only for *E. coli* after phosphotransferase-system deletion, while the *C. glutamicum* strain in the same paragraph (P25) was built by deleting *ptsI* and *iolR* with no evolution step (§3.1, p. 2; ingest observation) |
-| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]] |
+| Food role | established industrial amino-acid producer, now a secretory host for recombinant proteins ([[guo-2026-milk-proteins]] §3.1.1, p. 8) and a GRAS bacterial chassis for coloring proteins, where it gives the highest bacterial globin titers in [[lu-2026-microbial-proteins]] with "simplified PTMs" (§2.1.3, p. 4). In [[li-2024-phenolic-acids]] it is a cell factory for aromatic metabolites and holds that review's two highest titres (§4.1, p. 6; §4.2, p. 6). [[yin-2024-dcpf1-glutamicum]] uses it as a chassis for two amino-acid-adjacent fine chemicals rather than for a protein: [[shikimic-acid]] and [[l-serine]], the latter said to find "extensive application in the domains of medicine, cosmetics, and food" (§3.4, p. 9) |
+| Parent strain | not stated in any source; HEME3-ΔhrtBA's parent is not named ([[lu-2026-microbial-proteins]] §3.3.2, p. 15), nor are those of P25 and PCA3 ([[li-2024-phenolic-acids]] §3.1, p. 2; §4.2, p. 6). [[yin-2024-dcpf1-glutamicum]] names three: wild-type ATCC 13032, the reporter derivative ATCC 13032::*rfp*::*gfp*, and ATCC 13032 SER, a Δ*sdaA* knockout used as the L-serine chassis (Table 2, p. 3) |
+| Genetic modifications | [[guo-2026-milk-proteins]] names only fully synthetic [[signal-peptide]] libraries for secretion (§3.1.1, p. 8). [[lu-2026-microbial-proteins]] describes [[crispr-cas9]]-enabled "iterative multimodule optimization of heme biosynthesis, including precursor supply enhancement, metabolic flux redirection, and implementation of the coproporphyrin-dependent pathway", in the ΔhrtBA background (§3.3.2, p. 15). See [[heme-biosynthesis-pathway]]. [[li-2024-phenolic-acids]] describes central-metabolism edits instead: ΔptsI ΔiolR with the myo-inositol transporters freed from the IolR repressor (strain P25), and, for the aromatic products, deletions of ldhA, pcaGH, poxF, qsuABCD and pobA with tkt, tal, aroG^fbr, ubiC and the shikimate genes integrated into the genome (§3.1, p. 2; Table 2, p. 3). [[yin-2024-dcpf1-glutamicum]] is the one source here that makes **no chromosomal change at all** beyond the pre-existing Δ*sdaA* and reporter insertions: everything is plasmid-borne dCpf1-SoxS plus crRNA arrays, repressing *aroK*, *pyk*, *ptsH*, *hdpA* and activating *iolP*, *tkt*, *aroG*, *aroB*, *aroD*, *aroE* for shikimate, and repressing *glyA*, *pyk*, *gnd* and activating *serA*, *serB*, *serC* for L-serine, with feedback-resistant *aroG*^S180^ and *serA*^fbr^ supplied on the same plasmids (Table 1, p. 2; §3.3–§3.4, pp. 7–9) |
+| Products | amino acids (industrially) and secreted recombinant [[beta-lactoglobulin]], level not given ([[guo-2026-milk-proteins]] §3.1.1, p. 8); clover [[hemoglobin]] 1120 mg/L, porcine [[myoglobin]] 1140 mg/L, bovine myoglobin 560 mg/L and [[soy-leghemoglobin]] 1100 mg/L ([[lu-2026-microbial-proteins]] Table 1, p. 5; §3.3.2, p. 15); and the metabolites [[protocatechuic-acid]] 82.7 g/L, [[4-hydroxybenzoic-acid]] 36.6 and 19 g/L, [[3-hydroxybenzoic-acid]] and shikimate ([[li-2024-phenolic-acids]] §4.1, p. 6; §4.2, p. 6; §4.6, p. 7; Table 2, p. 3). Titres in Quantitative Data. [[yin-2024-dcpf1-glutamicum]] adds [[shikimic-acid]] and [[l-serine]], both reported only as fold changes |
+| Approach combination | the two sources describe different programmes in the same host. Milk proteins: express the foreign gene, then fix secretion by screening synthetic signal-peptide libraries ([[guo-2026-milk-proteins]] §3.1.1, p. 8). Globins: rebuild the cofactor supply first — precursor, flux, an alternative heme route and deletion of hrtBA — then express the globin, for a 90.75-fold heme increase ([[lu-2026-microbial-proteins]] §3.3.2, p. 15). Metabolites: free the precursor by replacing phosphotransferase uptake, relieve [[feedback-inhibition]], integrate the whole branch into the genome, then run the conversion in growth-arrested cells ([[li-2024-phenolic-acids]] §3.1, p. 2; §4.1–4.2, pp. 5–6). [[yin-2024-dcpf1-glutamicum]] runs a different order again: build the regulator first — five activator fusions screened on a dual-fluorescence reporter until one works in both directions — then point it at a pathway, repressing the drains and the product-consuming step while activating the synthetic steps, all transcriptionally and all at once (§3.1–§3.4, pp. 4–9) |
+| Source wording | "a food-grade, endotoxin-free organism long used industrially for amino-acid production, is increasingly developed as a secretory host for recombinant proteins" ([[guo-2026-milk-proteins]] §3.1.1, p. 8); "*C. glutamicum*, a GRAS bacterium, achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins]] §2.1.3, p. 8); "Another promising platform is *C. glutamicum*, in which glucose transport was controlled by PTS and myo-inositol transporters" ([[li-2024-phenolic-acids]] §3.1, p. 2); "a microorganism classified as generally recognized as safe for use in the industrial production of food raw materials and additives, has encountered challenges in achieving widespread adoption and popularization as microbial cell factories. These obstacles arise from the intricate nature of manipulating metabolic flux through conventional methods, such as gene knockout and enzyme overexpression" ([[yin-2024-dcpf1-glutamicum]] Abstract, p. 1) |
+| Classification rationale | `Heterologous expression` covers both sources. `Rational metabolic engineering` and `CRISPR/genome editing` are added for [[lu-2026-microbial-proteins]], which describes multimodule heme-pathway redesign and CRISPR/Cas9 engineering in this host (§3.3.2, p. 15) (ingest inference). `Adaptive laboratory evolution` is **not** claimed: [[li-2024-phenolic-acids]] names ALE only for *E. coli* after phosphotransferase-system deletion, while the *C. glutamicum* strain in the same paragraph (P25) was built by deleting *ptsI* and *iolR* with no evolution step (§3.1, p. 2; ingest observation). [[yin-2024-dcpf1-glutamicum]] supports `CRISPR/genome editing` in an unusual sense and extends what the value covers on this page: the CRISPR machinery is present and programmed, but it is catalytically dead and edits nothing — it regulates transcription (ingest inference). `Heterologous expression` also applies, for the *E. coli*-derived [[soxs]] and *aroG*^S180^ |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]], [[yin-2024-dcpf1-glutamicum]] |
 
 ## Key Details
 
@@ -108,6 +108,47 @@ achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins
 | Titer of 4-hydroxybenzoic acid | 19 | g/L | [[corynebacterium-glutamicum]] | not stated | fed-batch, glucose; yield 9.7 % (mol/mol) | [[li-2024-phenolic-acids]] Table 2, p. 3 |
 | PCA titer increase, strain P25 (ΔptsI ΔiolR) | 38 | % | [[corynebacterium-glutamicum]] P25 | not stated | vs. control; glucose yield +19.1 % | [[li-2024-phenolic-acids]] §3.1, p. 2 |
 | Shikimate increase with AroG^S180F | 85 | % | [[corynebacterium-glutamicum]] | not stated | heterologous expression on plasmid pCRB237 | [[li-2024-phenolic-acids]] §3.3, p. 5 |
+| Shikimic acid increase, nine targets transcriptionally regulated | 27 | -fold | *C. glutamicum* ATCC 13032 SYY-17 | flask | 500 mL baffled flask, fermentation medium I, 120 g/L glucose, 30 °C, 200 rpm, 72 h, 1 mM IPTG; initial OD₅₆₂ 1.0; no titer printed | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 8 |
+| L-serine increase, six targets transcriptionally regulated | 10 | -fold | *C. glutamicum* ATCC 13032 SER-12 (Δ*sdaA* chassis) | flask | 500 mL baffled flask, fermentation medium II, 100 g/L glucose, 30 °C, 200 rpm, 72 h, 1 mM IPTG; initial OD₅₆₂ 1.8; no titer printed | [[yin-2024-dcpf1-glutamicum]] §3.4, p. 9 |
+| Shikimic acid increase, four genes repressed | nearly 9 | -fold | *C. glutamicum* SYY-11 | flask | as for SYY-17 above | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 7 |
+| L-serine increase, three genes repressed | 6.73 | -fold | *C. glutamicum* SER-07 | flask | as for SER-12 above; growth and glucose consumption reported unaffected, on evidence not in `raw/` | [[yin-2024-dcpf1-glutamicum]] §3.4, p. 9 |
+| Residual glucose at 72 h, best single-repression shikimate strain | 3.6 | g/L | *C. glutamicum* SYY-02 | flask | fermentation medium I, 120 g/L glucose at the start | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 7 |
+
+### In [[yin-2024-dcpf1-glutamicum]] (§1–§3.4, pp. 2–9)
+
+The one source on this page that changes what the organism does **without changing its genome** (the
+other three all report knockouts, integrations or both; ingest observation).
+
+- **Why the host matters to the argument.** The paper opens on the same two properties the other
+  sources give — "generally recognized as safe by the United States Food and Drug Administration
+  (FDA)", used industrially for "L-glutamate, L-isoleucine, and L-threonine" — and adds a third:
+  "(i) free of endotoxins for the biosynthesis of products and (ii) a complete understanding of its
+  genomic repertoire and metabolic pathways" (§1, p. 2). See [[gras]].
+- **The complaint is about the tools, not the chassis.** Flux rewiring here has meant knockout on one
+  side and plasmid or promoter overexpression on the other, and "the conventional gene knockout
+  strategy invariably results in the imbalance of intracellular metabolic flux, thereby detrimentally
+  impacting the growth of strains and the conversion of fermentation substrates" (§3.3, p. 8).
+- **What was built instead:** [[crispr-transcriptional-regulation]] on a dCpf1-SoxS fusion
+  ([[cas12a]], [[soxs]]), repressing and activating in the same cell according to where each crRNA
+  binds. The paper states that CRISPRa in this organism did not exist before: "The CRISPRa system was
+  constructed in *C. glutamicum* and the precise activation of target genes was achieved for the first
+  time" (§3.1, p. 6).
+- **Scale of regulation:** nine genes in one strain for [[shikimic-acid]] and six for [[l-serine]],
+  carried on single crRNA arrays, which is possible because Cpf1 processes its own arrays (§3.3, p. 8;
+  §3.4, p. 9).
+- **The chassis strains are three:** wild-type ATCC 13032 for shikimate; ATCC 13032::*rfp*::*gfp*, a
+  reporter strain with GFP downstream of *lysA* and RFP upstream of *idhA* under constitutive
+  promoters, for every fluorescence measurement; and ATCC 13032 SER, a Δ*sdaA* knockout, for L-serine
+  (Table 2, p. 3; §3.1, p. 4).
+- **A striking negative result about where control sits in this organism:** repressing *gnd* alone did
+  nothing for L-serine, "which could be attributed to the positioning of the *gnd* gene upstream of the
+  precursor supply pathway" (§3.4, p. 9), while repressing *aroK* — the step that consumes the product
+  — gave 4.75-fold against 2.28–3.33 for the three precursor-side genes, the highest of the four single repressions (§3.3, p. 7; comparison of the four reported fold changes; ingest observation). Blocking an exit beat feeding an entrance in
+  both pathways (ingest observation, from the two sets of single-gene results).
+- **What this source does not give is a titer.** Both headline results are fold changes against
+  unlabelled mM axes, so none of the numbers here can be put beside the g/L titres this page already
+  carries from [[li-2024-phenolic-acids]] and [[lu-2026-microbial-proteins]] (§7.7; ingest
+  observation; [[extracted/yin-2024-dcpf1-glutamicum/gaps.md|gaps]] item 2).
 
 ## Variants
 
@@ -122,6 +163,7 @@ achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins
 Register entries that involve this page:
 
 - [[contradictions#c-glutamicum-maturity-milk-versus-globins]]: tension; status open
+- [[contradictions#arog-feedback-resistant-allele-designation]]: contradiction (minor); status open
 
 ## Relationships
 
@@ -147,3 +189,4 @@ Register entries that involve this page:
   §2.1.3, p. 8; §3.2, pp. 13–15; §3.3.2, p. 15; Table 1, p. 5
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §3.1, p. 2; §3.2, p. 4;
   §3.3, p. 5; §4.1, p. 6; §4.2, p. 6; §4.6, p. 7; §5.1, p. 7; Table 2, p. 3
+- [[yin-2024-dcpf1-glutamicum]] (`16 rewiring metabolic flux crispr.pdf`): §1. INTRODUCTION, p. 2; §2.1, p. 3; §2.5–2.6, p. 3; §3.1–§3.4, pp. 4–9; Tables 1–2, pp. 2–3; Figs 1–4, pp. 4–8

@@ -2,7 +2,7 @@
 title: "Contradictions, Tensions & Open Questions"
 type: meta
 aliases: []
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, li-2024-phenolic-acids, chen-2020-terpenoid-flavor, du-2024-synthetic-promoter]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, li-2024-phenolic-acids, chen-2020-terpenoid-flavor, du-2024-synthetic-promoter, yin-2024-dcpf1-glutamicum]
 created: 2026-10-16
 updated: 2026-10-27
 ---
@@ -1008,3 +1008,35 @@ found yet.
   which is in `raw/`.
 - **Pages affected:** [[multinomial-diffusion-model]], [[dirichlet-diffusion-score-model]],
   [[du-2024-synthetic-promoter]]
+
+## arog-feedback-resistant-allele-designation
+
+- **Type:** contradiction (minor)
+- **Sources:** [[li-2024-phenolic-acids]], [[yin-2024-dcpf1-glutamicum]]
+- **Claim A:** the feedback-resistant [[dahp-synthase]] allele is **AroG^S180F^**. The review lists
+  it among the feedback-resistant AroG variants "including D146N, S180F and P150L", and reports that
+  AroG^S180F^ on multicopy plasmid pCRB237 "resulted in an 85% increase in shikimate production" in
+  *C. glutamicum* ([[li-2024-phenolic-acids]] §3.3, p. 5).
+- **Claim B:** the allele is ***aroG*^S180^**: "a feedback-resistant DAHP synthase encoded by the gene
+  *aroG*^S180^ from *E. coli* was introduced to improve the yield of SA further"
+  ([[yin-2024-dcpf1-glutamicum]] §3.3, p. 7). Checked against a 450 dpi render of page 7: the
+  superscript reads S180, with no F.
+- **Conditions:** the two describe the same intervention in the same host for the same product — a
+  feedback-resistant *E. coli* AroG expressed from a plasmid in *C. glutamicum* to raise shikimate —
+  so there is no difference in organism, scale or purpose to explain the difference in name. The
+  numbers attached are not comparable: an 85% increase over an unstated baseline in one, and a
+  12.33-fold increase that also includes CRISPRa of the chromosomal copy in the other.
+- **Notes:** a point mutation is named by the residue, its position and the substitution, so "S180"
+  without a substituting residue is an incomplete designation, and "S180F" is the form that appears in
+  the literature the review cites. The likely reading is that [[yin-2024-dcpf1-glutamicum]] dropped
+  the F, but **neither source states the other's form**, and nothing in either lets the wiki decide
+  that they are the same allele rather than two mutations at the same position (ingest inference).
+- **Why it is registered:** the wiki carries a mutation designation. [[dahp-synthase]]'s Variants table
+  has a row for AroG^S180F^ with a measured change attached, and a second source now attaches a second
+  measured change to a differently named allele. Registered as `(minor)` because both sources agree on
+  everything that matters biologically — the enzyme, the position, the feedback resistance, the host
+  and the effect.
+- **Status:** open — resolvable only from the primary papers each source cites, neither of which is in
+  `raw/`.
+- **Pages affected:** [[dahp-synthase]], [[shikimic-acid]], [[shikimate-pathway]],
+  [[corynebacterium-glutamicum]], [[li-2024-phenolic-acids]], [[yin-2024-dcpf1-glutamicum]]

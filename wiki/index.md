@@ -63,6 +63,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   balanced 16 058-sequence set; accuracy rises monotonically with embedding width from 93.4% to
   95.1%, and the models accept sequences with missing or nonstandard residues. The wiki's source for
   what a larger protein language model is worth on a downstream task.
+- [[yin-2024-dcpf1-glutamicum]]: *Rewiring Metabolic Flux in Corynebacterium glutamicum Using a
+  CRISPR/dCpf1-Based Bifunctional Regulation System* (2024). A dead Cpf1 fused to the *E. coli*
+  activator SoxS represses or activates a gene depending only on where its crRNA binds; nine targets
+  regulated in one strain raised shikimic acid 27-fold and L-serine 10-fold. The wiki's first source
+  that rewires a pathway without touching the genome — and it reports no titer.
 - [[du-2024-synthetic-promoter]]: *Synthetic promoter design in Escherichia coli based on
   multinomial diffusion model* (2024). A discrete diffusion model generates 50 bp *E. coli*
   promoters and is benchmarked against two other diffusion models and a WGAN on six criteria; 24
@@ -91,7 +96,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 ## Entities
 
 ### Enzymes
-
 - [[4-hydroxybenzoate-hydroxylase]]: PobA; its Y385F/T294A variant switches the reaction from 4-HBA to gallic acid.
 - [[alpha-amylase]]: Second most produced enzyme class globally; made at 3806.7 U/mL in *B. subtilis* and 25,000 U/mL in *P. pastoris*.
 - [[alpha-galactosidase]]: Degrades soybean oligosaccharides; mutants screened from an AlphaFold model plus MD.
@@ -102,6 +106,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[beta-glucosidase]]: Bgl3A, redesigned for substrate affinity; catalytic efficiency up 1.4-2.3-fold.
 - [[carbonyl-reductase]]: Transition-zone redesign (EaSDR6) that improved thermal stability and activity together.
 - [[carotenoid-cleavage-dioxygenase]]: Cleaves carotenoids to the C13 ionones; the limiting step for apocarotenoids in both platform hosts.
+- [[cas12a]]: Cpf1; its dead form dCpf1, plus five C-terminal activator fusions, is the scaffold of CRISPR transcriptional regulation.
 - [[cellobiose-2-epimerase]]: Flexible loop exchange widened the active-site entrance (variants RmC and StC).
 - [[cellulase]]: Target of ML discovery (MCIC) and of optimal pH and temperature prediction.
 - [[chymosin]]: The cheese protease, expressed in *P. pastoris* under methanol-free glycolytic promoters; its titer is printed only as `N.D.`
@@ -142,7 +147,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[tyrosine-ammonia-lyase]]: TAL, the gateway from tyrosine to p-coumaric acid and the hydroxycinnamic family.
 - [[xylanase]]: Ancestral TmxN3 (half-life 55 to 330 min at 100 degrees C) and disulfide-engineered rMxylcd.
 - [[zearalenone-degrading-enzyme]]: ZD7, mined by the graph network CACLENS; over 80% ZEN degraded in wheat flour.
-
 ### Organisms & strains
 
 - [[aspergillus-niger]]: Filamentous fungus: donor of the engineered mannanase (strain CBS513.8) and a 1.02 g/L human-lactoferrin expression platform.
@@ -203,12 +207,12 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[rna-toehold-switch]]: RNA sensor that exposes a ribosome binding site on target hybridization; designed de novo by a WGAN.
 - [[signal-peptide]]: The sequence that decides secretion; screened from libraries and now designed generatively.
 - [[silk-protein]]: Spidroins to 1112.2 mg/L in *E. coli*; sericin and fibroin are the food-packaging route.
+- [[soxs]]: The *E. coli* activator that, fused to dCpf1, is the only one of five good at both repressing and activating.
 - [[soy-leghemoglobin]]: The most-approved precision-fermentation protein: approved in five jurisdictions, pending in the EU.
 - [[tas2r]]: The bitter taste receptor family whose constrained pockets motivate the short-motif hypothesis.
 - [[thaumatin]]: The only sweet protein approved in both the US and the EU; 300 mg/L in *P. pastoris*.
 - [[untranslated-region]]: Untranslated mRNA flank; 5' UTR design is one of the few well-characterized generative RNA contexts.
 ### Compounds & metabolites
-
 - [[1-8-cineole]]: C10 monoterpene ether; the titer its own source gives twice, as 635 and 653 mg/L.
 - [[3-4-dihydroxyphenylacetic-acid]]: Reached from 4-HPA by HpaBC; 1.86 g/L, still too low for industry.
 - [[3-hydroxybenzoic-acid]]: From chorismate via Hyg5; 2.2 g/L, and a 5.3-fold gain from a two-strain coculture.
@@ -238,6 +242,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[geranyl-pyrophosphate]]: The C10 prenyl precursor whose scarcity holds back every monoterpenoid.
 - [[geranylgeranyl-pyrophosphate]]: The C20 precursor to the carotenoids; the second scarce prenyl pool.
 - [[isopentenyl-pyrophosphate]]: The other C5 building block; its accumulation is itself toxic.
+- [[l-serine]]: Amino acid raised 10-fold in *C. glutamicum*; the clearest case that blocking a degradation exit beats feeding an entrance.
 - [[lactic-acid]]: Water kefir's other major acid, and the measurable the designed communities fell short on.
 - [[limonene]]: Citrus monoterpene; inhibits yeast growth at 60 mg/L, which is why tolerance had to be evolved.
 - [[linalool]]: C10 monoterpene alcohol used in perfumery; 505 mg/L, the one titer both of its source's tables agree on.
@@ -249,13 +254,13 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[protocatechuic-acid]]: The review's best-produced compound, 82.7 g/L in growth-arrested C. glutamicum.
 - [[s-adenosylmethionine]]: The methyl donor whose scarcity is the rate-limiting step for ferulic and vanillic acid.
 - [[salicylic-acid]]: 11.5 g/L from glucose; its glucoside is the review's glycosidation example.
+- [[shikimic-acid]]: The aromatic-amino-acid precursor; raised 27-fold by transcriptional regulation, with no titer reported anywhere in the wiki.
 - [[short-chain-fatty-acid]]: Acetic, propionic and butyric acids from microbial fibre fermentation; low in diabetes.
 - [[vanillic-acid]]: Flavour ingredient and vanillin precursor; over 95% yield from ferulic acid by deleting vanAB.
 - [[vanillin]]: 20,000 tons a year; toxic to yeast at 0.5 g/L, tolerated at 25 g/L as its glucoside.
 - [[viridiflorol]]: C15 sesquiterpene; 25.7 g/L at 0.22 g/g glucose, the one near-theoretical yield in its source.
 - [[zearalenone]]: Mycotoxin degraded by ZD7, with its metabolite alpha-ZOL.
 - [[zeaxanthin]]: C40 xanthophyll; doubled by letting FPP-responsive promoters balance its own pathway.
-
 ### Substrates & ingredients
 
 - [[daqu]]: Traditional baijiu starter for saccharification and fermentation; source of the ester-producing yeasts.
@@ -414,7 +419,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[virtual-cell]]: Simulating an enzyme inside a whole modelled cell rather than in isolation.
 - [[zero-shot-prediction]]: Ranking mutations without having measured any, using a protein language model's own scores.
 ### Engineering methods
-
 - [[active-site-engineering]]: Remodelling first-shell residues for affinity, steric relief or flexibility.
 - [[adaptive-laboratory-evolution]]: Non-rational evolution used to recover growth after deletions and to beat product toxicity.
 - [[ancestral-sequence-reconstruction]]: Inferring ancestral sequences for stable, plastic scaffolds.
@@ -422,6 +426,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[codon-optimization]]: Rewriting a gene in synonymous codons; a multiobjective problem that deep learning now handles.
 - [[consensus-sequence-design]]: Using the most frequent residue at each aligned position to raise stability.
 - [[crispr-cas9]]: Gene-editing system that AI is used to optimize, guide and now generate de novo.
+- [[crispr-transcriptional-regulation]]: CRISPRi and CRISPRa from one dead nuclease: the crRNA's binding site, not the protein, decides repression or activation.
 - [[de-novo-protein-design]]: Building novel enzymes from theozyme matching or generative models.
 - [[directed-evolution]]: Iterative mutagenesis and screening; the baseline the review moves away from.
 - [[distal-site-engineering]]: Stabilising through residues far from the catalytic centre.
@@ -444,7 +449,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[saturation-mutagenesis]]: Trying every amino acid at chosen positions, the commonest semirational tactic.
 - [[semi-rational-design]]: Focused libraries at computationally chosen positions; the hinge between rational design and directed evolution.
 - [[site-directed-mutagenesis]]: The technique by which rational design is carried out, once structure says which residues matter.
-
 ### Computational models
 - [[active-learning]]: Chooses the experiments expected to be most informative, cutting wet-lab rounds in model-guided design.
 - [[adaptive-protein-tokenizer]]: Discretises 3D structure into tokens; trades local fidelity for efficiency.
