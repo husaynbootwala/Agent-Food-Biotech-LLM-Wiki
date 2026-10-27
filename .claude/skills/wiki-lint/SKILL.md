@@ -17,7 +17,10 @@ Run `python tools/lint.py` from the project folder. Fix what it reports, re-run,
 with the results and anything left unfixed (with reasons).
 - `--summary` prints counts only. `--only raw,broken-link` runs selected checks. `--strict` treats
   warnings as failures.
-- Exit codes: `0` = no errors, `1` = errors, `2` = setup problem.
+- Exit codes: `0` = no errors (warnings alone still exit `0`), `1` = errors. A setup problem is
+  documented as `2`, but the script reports those with `sys.exit("<message>")`, which also exits `1`;
+  so `2` never actually occurs. Tell the two apart by whether the output has a `[FAIL]` line, not by
+  the code. **With version control on, a non-zero exit blocks the commit** (§10.3 hook, section 4).
 - `uncited`, `locators` and `derived` are heuristic, and the warnings need judgment: review those
   findings rather than "fixing" them mechanically. Some checks can't be scripted at all; see the
   judgment checks below.
@@ -47,6 +50,10 @@ with the results and anything left unfixed (with reasons).
 - With version control on, `tools/pre-commit` (§10.3) reads the raw-check
   messages ("CHANGED since baseline", "missing from raw/", "no raw/ baseline", "not in the log
   baseline"). Keep that wording stable, or update the hook to match.
+- **The hook blocks commits on lint errors**, so changing a check's severity from warning to error makes
+  it a gate on every commit. Before promoting one, run it over the whole wiki and confirm that what it
+  reports is always a real defect; a heuristic belongs at warning severity. Promoting one also blocks
+  commits until the existing findings are cleared, so clear them in the same change.
 
 **Script checks** (names as printed by the script; details in the header of `tools/lint.py`):
 - **Errors:**

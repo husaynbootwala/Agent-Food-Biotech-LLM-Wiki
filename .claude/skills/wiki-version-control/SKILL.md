@@ -201,8 +201,14 @@ Notes on these rules:
 #   1. an existing file in raw/ is modified, renamed or deleted (adding new files is allowed);
 #   2. a raw/ file no longer matches its baseline in wiki/log.md, or a NEW raw/ file being
 #      committed has no baseline line in the log yet (checked with tools/lint.py --only raw);
-#   3. a staged file is larger than 50 MB (GitHub rejects files over 100 MB).
-# Also prints wiki lint errors and warnings, without blocking.
+#   3. a staged file is larger than 50 MB (GitHub rejects files over 100 MB);
+#   4. wiki lint reports an error (exit 1) or a setup problem (exit 2).
+# Lint WARNINGS are printed and never block: `derived`, `uncited` and `units` are heuristics, so a
+# warning needs judgment rather than an automatic stop. Errors are unambiguous (a miscount, a broken
+# link, a missing Profile row) and there is no good reason to commit one.
+# Note that lint reads the WORKING TREE, not the staged index. Half-finished pages in the working tree
+# can therefore block a commit of something unrelated; finish them, or stage and commit the pages
+# together with the rest of the step as §10.4 does.
 # Emergency bypass (for the user only, rarely needed; the agent never uses it):
 #   git commit --no-verify, then run python tools/lint.py yourself.
 
@@ -267,13 +273,29 @@ done <<EOF
 $staged
 EOF
 
-# 4. Wiki lint, for information only.
+# 4. Wiki lint: errors block, warnings are printed only.
 if [ -n "$PY" ]; then
   lint_out=$("$PY" tools/lint.py --summary 2>&1)
-  issues=$(printf '%s\n' "$lint_out" | grep -E '^\[(FAIL|WARN)\]')
-  if [ -n "$issues" ]; then
-    say "wiki lint (not blocking; run python tools/lint.py for details):"
-    printf '%s\n' "$issues" | sed 's/^/    /' >&2
+  lint_rc=$?
+  fails=$(printf '%s\n' "$lint_out" | grep -E '^\[FAIL\]')
+  warns=$(printf '%s\n' "$lint_out" | grep -E '^\[WARN\]')
+  if [ -n "$warns" ]; then
+    say "wiki lint warnings (not blocking; these need judgment, not a mechanical fix):"
+    printf '%s\n' "$warns" | sed 's/^/    /' >&2
+  fi
+  # Any non-zero exit blocks. Do not test for exit 2 to tell a setup error from a check error:
+  # lint.py reports setup errors with sys.exit("<message>"), which exits 1, so the documented
+  # "2 = setup problem" never actually occurs. A setup error prints no [FAIL] line, so when there is
+  # none, show the whole output instead.
+  if [ "$lint_rc" -ne 0 ]; then
+    if [ -n "$fails" ]; then
+      say "BLOCKED: wiki lint reports errors (run python tools/lint.py for details):"
+      printf '%s\n' "$fails" | sed 's/^/    /' >&2
+    else
+      say "BLOCKED: wiki lint did not complete (run python tools/lint.py for details):"
+      printf '%s\n' "$lint_out" | sed 's/^/    /' >&2
+    fi
+    blocked=1
   fi
 fi
 
@@ -409,6 +431,13 @@ Then check each case (`git reset -q` and restore the copy between cases):
 | Stage a file over 50 MB | blocked |
 | Stage a new extraction folder (figures and CSVs) with its log entry | passes |
 | `git check-ignore -v wiki/extracted/<slug>/figures/fig-1.png` | no output (not ignored) |
+| Add a link to a page that does not exist, and stage it | blocked (lint error) |
+| Add an uncited Key Details bullet, and stage it | passes, with the warning printed |
+| Rename `CLAUDE.md` away so lint cannot run, and stage a wiki edit | blocked ("did not complete") |
+
+The last three test the lint gate of section 4. Check that the warning case really **passes**: a hook
+that blocks on warnings as well would stop legitimate commits, because `derived`, `uncited` and `units`
+are heuristics that report findings needing judgment.
 
 Never run these tests in the real project, and never modify the real `raw/`.
 
