@@ -6,13 +6,14 @@ aliases: ["SeER"]
 sources: [shi-2026-ai-enzyme-engineering]
 engineering_approach: [Semi-rational design]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Ene-reductase
 
 **Definition:** The enzyme whose substrate-binding pocket was "reshaped" by structure-based semirational
-design, giving the largest single kinetic gain in the review — a 358-fold enhancement in kcat/Km with
+design, giving the largest single kinetic gain in the review — the biggest of the three kcat/Km
+figures in Table 2 (19.4-, 4.8- and 358-fold; ingest observation) — a 358-fold enhancement in kcat/Km with
 inverted stereoselectivity ([[shi-2026-ai-enzyme-engineering]] §3.4.2, pp. 7–8; Table 2, p. 7).
 
 ## Profile

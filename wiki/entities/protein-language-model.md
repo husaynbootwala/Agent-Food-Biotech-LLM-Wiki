@@ -50,7 +50,8 @@ physicochemical patterns from large sequence databases by self-supervised learni
 
 ### In [[steuer-2026-bitter-peptides]] (§Results and discussion, p. 2; §Methods, p. 5)
 
-- A second, independent source for the class, and the first that uses a PLM **generatively** in this wiki:
+- A second, independent source for the class, and the first that uses a PLM **generatively** in this wiki (scan of the earlier sources; ingest
+  observation):
   [[zymctrl]], a conditional language model, generates sequences conditioned on a label rather than
   embedding them for a downstream predictor (§Methods, p. 5).
 - It confirms the review's emphasis on attention: ZymCTRL's "internal transformer architecture,

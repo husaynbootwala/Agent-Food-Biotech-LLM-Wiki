@@ -5,7 +5,7 @@ category: metric
 aliases: ["AUC"]
 sources: [xiao-2025-ml-omics]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Area under the curve (AUC)
@@ -18,7 +18,8 @@ p. 4).
 
 ### In [[xiao-2025-ml-omics]]
 
-- The only two AUC values in the review are both 0.91: XGBoost on microbiome data predicting
+- The only two AUC values in the review are both 0.91 (a scan of the extraction finds exactly two
+  AUC figures; ingest observation): XGBoost on microbiome data predicting
   metabolic-syndrome intervention outcomes (§2.2, p. 4) and a model on gut microbial features predicting
   glycaemic responses to high-fiber diets (§3, p. 5), under different references.
 

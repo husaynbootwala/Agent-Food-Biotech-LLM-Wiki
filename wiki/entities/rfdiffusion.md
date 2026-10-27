@@ -81,7 +81,8 @@ perspective around controllable structure generation — so it is recorded here 
   generate highly diverse and experimentally foldable scaffolds in a single forward pass" (§3.2.1,
   p. 6). §4.3 restates it as working "by gradually removing noise from a disordered distribution of
   residues to converge on a stable protein structure" (p. 9).
-- **The first benchmark numbers in this wiki** (Table 5, p. 11): in-silico success "42.5% for TIM
+- **The first benchmark numbers in this wiki for the tool** (no earlier source quantifies it;
+  ingest observation) (Table 5, p. 11): in-silico success "42.5% for TIM
   barrels and 54.1% for NTF2 folds", solving "23 out of 25 functional motif benchmarking problems",
   generalization "extremely high", and experimental success "up to 18−44% for specific targets".
 - **Folding success is not catalytic success.** "While de novo design platforms (e.g., RFdiffusion)

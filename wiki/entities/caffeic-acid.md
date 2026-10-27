@@ -5,7 +5,7 @@ category: compound-metabolite
 aliases: ["CaA"]
 sources: [li-2024-phenolic-acids]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Caffeic acid
@@ -38,7 +38,9 @@ Fig. 2 and its caption ([[extracted/li-2024-phenolic-acids/gaps.md|gaps]] item 9
   50.2 mg/L in shake flasks (§5.3, p. 8).
 - "Cofactors, such as NADPH and FADH₂ … are key compounds for CaA biosynthesis": enhancing their supply
   and recycling gave [[saccharomyces-cerevisiae]] RB209HU 5.5 g/L.
-- The highest value, 7.9 g/L from strain CA20 in a 5 L fermenter, "was the highest fermentation titer
+- The highest value the review reports for this compound anywhere, 7.9 g/L from strain CA20 in a
+  5 L fermenter (against 5.5 g/L and 50.2 mg/L, the only other CaA figures, both in Table 2;
+  ingest observation), "was the highest fermentation titer
   until now" — but it is absent from Table 2, whose best caffeic acid row is the 5.5 g/L strain
   ([[extracted/li-2024-phenolic-acids/gaps.md|gaps]] item 5).
 

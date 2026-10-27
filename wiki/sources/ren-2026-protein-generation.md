@@ -231,11 +231,13 @@ as future work.
 
 ## Relation to Other Sources
 
-- **It is the first research article in this wiki on generative protein design**, where
+- **It is the wiki's second research article on generative sequence design**, after
+  [[steuer-2026-bitter-peptides]], and the first on whole proteins rather than short peptides;
   [[kim-2026-genai-synbio]], [[wu-2026-food-enzymes]], [[shi-2026-ai-enzyme-engineering]] and
-  [[ullah-2026-enzyme-engineering]] are reviews of that field. It is therefore the wiki's one worked
-  example of what such a paper actually reports — and what it does not: no expression, no assay, no
-  enzyme activity.
+  [[ullah-2026-enzyme-engineering]] are reviews of that field (comparison over the wiki's eleven
+  source pages; ingest observation). The contrast with [[steuer-2026-bitter-peptides]] is the
+  informative part: that paper carried its designs to a human sensory panel, while this one
+  reports no expression, no assay and no enzyme activity.
 - **It is a direct instance of the constraint all four reviews name.**
   [[kim-2026-genai-synbio]] argues that data, not architecture, is the binding constraint;
   [[shi-2026-ai-enzyme-engineering]] and [[ullah-2026-enzyme-engineering]] both name scarce and skewed

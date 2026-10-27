@@ -54,7 +54,8 @@ the article has no data- or code-availability statement
 reported from a cited primary study without conditions, replicates or validation design.
 
 **Relevance to this wiki's topic.** This is the first source here with no food-biotechnology content of
-its own: it contains no food, no fermentation and no food-safety material, and its worked examples are
+its own (scan of the source pages; ingest observation): it contains no food, no fermentation and no
+food-safety material, and its worked examples are
 largely therapeutic. It is in scope through `TOPIC`'s "synthetic biology for food" and "computational and
 AI-driven biodesign" clauses — it is the methods-level account of the generative design techniques that
 the food-facing sources in this wiki apply to enzymes and peptides. Every page it touches therefore

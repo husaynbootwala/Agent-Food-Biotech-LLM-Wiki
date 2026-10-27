@@ -30,7 +30,8 @@ frequently reported stability measure ([[wu-2026-food-enzymes]] §2.1, p. 3; §3
 
 ### In [[shi-2026-ai-enzyme-engineering]] (§3.1.3, pp. 5–6; §3.4.1, p. 7; §3.5.1, pp. 8–9; Table 2, p. 7)
 
-- **The largest half-life gains in this wiki come from this review's Table 2** (p. 7; different enzymes and assay temperatures from the [[wu-2026-food-enzymes]] figures below, so not directly comparable, §7.7): 137.6-fold for
+- **The largest half-life gains in this wiki come from this review's Table 2** (a comparison of the
+  fold-changes recorded on this page; ingest observation) (p. 7; different enzymes and assay temperatures from the [[wu-2026-food-enzymes]] figures below, so not directly comparable, §7.7): 137.6-fold for
   [[xylanase]] xynAm1 at 50 °C, 20.7-fold for [[nattokinase]], 5.7-fold for
   [[l-rhamnose-isomerase]] at 75 °C, a doubling for [[superoxide-dismutase]] at 80 °C and 1.23-fold for
   [[protein-glutaminase]].

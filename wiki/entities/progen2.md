@@ -69,7 +69,7 @@ here `(ingest observation)`.
 
 - **Scale and training set, stated:** an "Autoregressive language model (up to 6.4B params); trained on
   280 M protein sequences with taxonomy conditioning" (Table 2, p. 11). This is the only source in the
-  wiki that gives either figure for this model.
+  wiki that gives either figure for this model (scan of the pages citing it; ingest observation).
 - **Its application is family-conditioned enzyme design:** "Generating novel enzyme sequences with
   desired functional properties; exploring vast sequence space beyond natural evolution; enzyme family
   conditioned design" (Table 2, p. 11).

@@ -5,7 +5,7 @@ category: concept
 aliases: ["bitter peptides"]
 sources: [steuer-2026-bitter-peptides, xiao-2025-ml-omics]
 created: 2026-10-20
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Bitter peptide
@@ -32,7 +32,8 @@ properties" ([[steuer-2026-bitter-peptides]] §Introduction, p. 1).
   portion of the possible peptide space; it is skewed toward dipeptides (§Introduction, p. 1;
   §Results and discussion, pp. 2, 4).
 - **Size:** the tripeptide WWW is "one of the most potent bitter agonists known in receptor assays", and it
-  had the lowest threshold measured here, 4.13 µmol/L — far below the other tested peptides, whose
+  had the lowest threshold measured here, 4.13 µmol/L — the smallest of the thresholds printed in
+  Table 2 (ingest observation), far below the other tested peptides, whose
   thresholds run from about 100 to about 1100 µmol/L (§Results and discussion, p. 2; Table 1, p. 2;
   Table 2, p. 4).
 - **Hydrophobicity is not sufficient:** hydrophobicity "has been revealed to be a central property of

@@ -40,7 +40,9 @@ turns over its substrate ([[wu-2026-food-enzymes]] §2.3.2, p. 6).
   [[sequence-function-gap]].
 - **Designed enzymes still lose to natural ones:** "natural enzymes still generally outperform artificial
   ones in terms of kcat and Km" (§3.3, pp. 6–7).
-- **The largest single gain in the review** is a 358-fold kcat/Km enhancement for [[ene-reductase]] by
+- **The largest single gain in the review** — the biggest of the three kcat/Km figures Table 2
+  prints, 19.4-, 4.8- and 358-fold (ingest observation) — is a 358-fold kcat/Km enhancement for
+  [[ene-reductase]] by
   pocket reshaping, with the stereoselectivity inverted (§3.4.2, pp. 7–8; Table 2, p. 7); AI-driven
   global redesign is claimed to improve catalytic efficiency "by over 40-fold" (the source's "single
   cycle" qualifier attaches to the Tm gain, not to this figure; ingest observation) (§3.5.1,

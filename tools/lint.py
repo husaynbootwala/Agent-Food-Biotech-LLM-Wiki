@@ -913,6 +913,26 @@ _DERIVED_OK = re.compile(
     r"background, not from sources|ingest observation|ingest inference|synthesis"
     r"|\bcount (?:of|over)\b|\bby Table\b|\branking\b", re.I)
 
+# "the first" and "the last" are usually ordinals pointing into a list the sentence itself sets up
+# ("the first is X, the second Y"; "the first-stage generator"; "the first of the four obstacles"),
+# not rankings over the corpus. Measured: dropping these removes 13 false positives from 148 with no
+# loss of recall against the known-bad corpus.
+_DERIVED_ORDINAL = re.compile(
+    r"the\s+(?:first|last)\s*-\s*\w"
+    r"|the\s+(?:first|last)\s+(?:is|was|are|were|gives|gave|reach\w*|gets)\b"
+    r"|the\s+(?:first|last)\s+of\s+the\s+(?:two|three|four|five|six)\b"
+    r"|the\s+(?:first|last)\s+(?:missed|correctly|equality|and)\b"
+    r"|\bthe\s+(?:second|third|other)\b", re.I)
+
+# Superlatives used as fixed technical phrases rather than rankings over the corpus: a sole carbon
+# source, a dilution series tasted from the lowest concentration, the best clones of a screening round,
+# a threshold defined as the lowest detectable amount. Measured: 4 of 93 findings.
+_DERIVED_IDIOM = re.compile(
+    r"\bsole\s+(?:carbon|nitrogen|energy|phosphorus)\s+source\b"
+    r"|\bthe\s+(?:lowest|highest)\s+(?:concentration|dilution|dose)\b"
+    r"|\bthe\s+best\s+(?:clones?|variants?|candidates?|hits?|performing)\b"
+    r"|\bthe\s+lowest\s+(?:concentration|amount|level)\s+(?:of|at)\b", re.I)
+
 
 def check_derived(w):
     """Rankings, uniqueness claims and counts in a page's own voice carry a section 7.5 label or say
@@ -925,11 +945,23 @@ def check_derived(w):
         # Strip quoted spans from the whole body first: a superlative inside a quotation is the
         # source's claim. Stripping after sentence-splitting leaves half-quotes that look like prose.
         body = re.sub(r'"[^"]*"', " … ", w.text[k][f["_end"]:])
-        for raw in re.split(r"(?<=[.!?])\s+(?=[A-Z(\[*-])|\n", body):
+        # Join hard-wrapped lines into whole bullets and paragraphs first. Splitting on every newline
+        # separates a superlative at the start of a wrapped sentence from its §7.5 label at the end,
+        # which reported labelled claims as unlabelled — the same wrapping trap as `locators` and
+        # `stale`, hit here by this check itself.
+        units = []
+        for block in re.split(r"\n\s*\n|\n(?=\s*[-*|#>]|\s*\d+\. )", body):
+            units.append(re.sub(r"\s+", " ", block).strip())
+        for raw in [s2 for u in units for s2 in re.split(r"(?<=[.!?])\s+(?=[A-Z(\[*])", u)]:
             flat = re.sub(r"\s+", " ", raw).strip()
             if not flat or flat.startswith(("|", "> ", "- [[contradictions")):
                 continue                       # table rows are governed by `quant`; callouts quote
             m = _DERIVED.search(flat)
+            if m and re.match(r"the\s+(first|last)", m.group(0), re.I) \
+                    and _DERIVED_ORDINAL.search(flat):
+                continue                       # an ordinal into a list, not a ranking
+            if m and _DERIVED_IDIOM.search(flat):
+                continue                       # a fixed technical phrase, not a ranking
             if m and not _DERIVED_OK.search(flat):
                 out.append(f"{k}: derived claim \"{m.group(0)}\" with no §7.5 label or stated basis: "
                            f"…{flat[max(0, m.start() - 40):m.start() + 70]}…")

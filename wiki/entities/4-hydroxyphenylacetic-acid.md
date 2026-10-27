@@ -5,7 +5,7 @@ category: compound-metabolite
 aliases: ["4-HPA"]
 sources: [li-2024-phenolic-acids]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # 4-Hydroxyphenylacetic acid
@@ -36,7 +36,9 @@ Table 1, p. 2).
 - **Toxicity, answered non-rationally:** "The toxicity of 4-HPA is regarded as the main factor limiting
   the increase in productivity." Atmospheric and room temperature plasma mutagenesis,
   [[adaptive-laboratory-evolution]] and genome shuffling gave mutant GS-2-4 at 25.4 g/L in a 2 L
-  reactor — the highest 4-HPA value in the review, and reached without a designed pathway change.
+  reactor — the higher of the two 4-HPA titres in Table 2 (17.4 and 25.4 g/L) and so the highest
+  the review reports, reached without a designed pathway change (count over Table 2;
+  ingest observation).
 - **As a substrate:** overexpressing hpaBC in a 4-HPA strain gives
   [[3-4-dihydroxyphenylacetic-acid]] (§6.3, p. 9).
 

@@ -80,7 +80,8 @@ cell factory and as a well-characterised host whose genomic safety regulators sc
 
 ### In [[lu-2026-microbial-proteins]] (§2.1.1–§2.6.1, pp. 4–13; §3.2, p. 14; §3.3.2, p. 15; Table 1, pp. 5–8)
 
-- **The default host of the whole review.** It is named for 16 of the 29 Table 1 rows, across every
+- **The default host of the whole review.** It is named for 16 of the 29 Table 1 rows (count of rows
+  naming *P. pastoris*, alone or with other hosts; ingest observation), across every
   one of the six protein classes, and each class summary ends by recommending it for some part of the
   problem: "an industrially validated host, achieving high-yield secretory production of heme
   proteins (up to 6000 mg/L) with FDA approval and commercial success" (§2.1.3, p. 4); "the preferred

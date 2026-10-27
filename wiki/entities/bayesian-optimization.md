@@ -93,8 +93,8 @@ multiobjective optimization" ([[guo-2026-milk-proteins]] §6.3, p. 19; Table 2, 
 
 ### In [[ullah-2026-enzyme-engineering]] (§3.5, p. 8; §4, p. 8; Table 2, p. 11)
 
-- **Here it optimizes the enzyme, not the fermentation** — the first source in the wiki to apply it that
-  way. Table 2 gives its application as "Iterative enzyme variant selection for thermostability,
+- **Here it optimizes the enzyme, not the fermentation** — the first source in the wiki to apply it to the
+  enzyme rather than the process (scan of the source pages; ingest observation). Table 2 gives its application as "Iterative enzyme variant selection for thermostability,
   activity, and substrate range; efficient exploration of combinatorial mutation spaces with limited
   experimental budget", with "Gaussian process surrogate models with uncertainty quantification" as the
   method and P450 thermostability as the worked case (Table 2, p. 11).

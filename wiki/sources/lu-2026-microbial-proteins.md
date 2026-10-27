@@ -71,8 +71,9 @@ five figures, both tables and the back matter. The file holds 29 pages while its
 This is a review; it reports others' results and runs no experiment of its own. What it covers
 substantively:
 
-- **Organisms and strains:** [[komagataella-phaffii]] (the dominant host, named for 16 of the 29 Table 1
-  rows), [[escherichia-coli]], [[bacillus-subtilis]], [[saccharomyces-cerevisiae]],
+- **Organisms and strains:** [[komagataella-phaffii]] (the dominant host, named for 16 of the 29
+  Table 1 rows — a count of the rows naming it, alone or with other hosts; ingest observation),
+  [[escherichia-coli]], [[bacillus-subtilis]], [[saccharomyces-cerevisiae]],
   [[corynebacterium-glutamicum]], [[kluyveromyces-marxianus]], [[kluyveromyces-lactis]],
   [[aspergillus-oryzae]], [[aspergillus-niger]], [[bacillus-megaterium]],
   [[brevibacillus-choshinensis]], [[yarrowia-lipolytica]] (as the source of the Lip2 lipase),
@@ -428,7 +429,8 @@ perspective" (p. 1), and Lu et al. are almost
   correlate poorly with in vitro or in vivo performance", p. 10); Lu et al. locate it in scale and
   integration ("shake-flask data are often poorly predictive of fermenter performance", §3.4, p. 16;
   "often underappreciated in laboratory-scale studies", §5, p. 23).
-- On regulation, this source is the most detailed in the wiki: [[eu-novel-food-regulation]], [[gras]],
+- On regulation, this source is the most detailed in the wiki (compared against the regulatory
+  content of the other ten source pages; ingest observation): [[eu-novel-food-regulation]], [[gras]],
   [[efsa]] and [[fda]] all gain jurisdiction-by-jurisdiction content here that no earlier source
   supplies.
 
