@@ -31,7 +31,7 @@ with strain F12D-38 giving about 15.0% more total volatiles than the traditional
 Fengxiang Taibai baijiu (FTB) is a Chinese distilled spirit made by natural solid-state fermentation of
 grains with a [[daqu]] starter; its aroma is described as "dominated by ethyl acetate and hexyl acetate"
 and shaped by ester-producing microorganisms (§1, pp. 1–2). The paper isolates yeasts from nine sampling
-days of an industrial 30-day pit fermentation, screens them for total esters, identifies the best seven by
+days of an industrial 30-day pit fermentation, screens them for total esters, identifies seven by
 D1/D2 LSU rRNA sequencing, measures their volatile profiles by HS-SPME-[[gc-ms]] under single-factor
 stress designs, and trains nine regression algorithms on 315 fermentation samples to predict total
 volatiles (§2, pp. 2–5). It calls itself "an exploratory application of XGBoost-based predictive modeling"
@@ -110,8 +110,8 @@ the validation data are not in the wiki ([[extracted/li-2026-baijiu-yeasts/gaps.
 3. **Profile under stress.** Each strain in the bench [[solid-state-fermentation]] under the single-factor
    design; volatiles by HS-SPME-GC-MS; per factor, PCA (UV scaling), OPLS-DA with VIP > 1 (Pareto
    scaling), HCA of the VIP compounds, and PERMANOVA (§2.7–2.10, pp. 4–5; §3.4, p. 7).
-4. **Model.** Nine regressors compared on total volatiles; the best by mean R² across folds kept, checked
-   by permutation test, then used to predict each strain over an ethanol × acetic acid grid and to rank
+4. **Model.** Nine regressors compared on total volatiles; the paper keeps the one with the highest mean R²
+   across folds, checked by permutation test, then used to predict each strain over an ethanol × acetic acid grid and to rank
    strains by predicted tolerance (§2.9, p. 4; §3.9, p. 14).
 5. **Validate.** The five top-ranked strains fermented "under optimized inoculation conditions" and
    compared with TT (§3.10, p. 15).
@@ -144,14 +144,14 @@ the validation data are not in the wiki ([[extracted/li-2026-baijiu-yeasts/gaps.
   Fig. 5F, p. 11). Eight VIP compounds were shared by all four factors (Fig. 5E, p. 11).
 - **Model.** XGBoost, [[random-forest]] and Extra Trees led, with mean R² 0.89, 0.88 and 0.87; XGBoost was
   chosen for its residuals "centered near zero and no systematic bias" (§3.9, p. 14). Predicted yields
-  rose then fell with stress for every strain; F12D-38 had the highest predicted yield (§3.9, p. 14).
+  rose then fell with stress for every strain; the paper reports F12D-38 with the highest predicted yield (§3.9, p. 14).
 - **Validation.** All five shortlisted strains gave higher total volatiles than TT; F12D-38 gave a 15.0%
   increase. The authors caution that "these results are based on laboratory-scale validation" and that
   pilot-scale studies are needed (§3.10, p. 15).
 
 > [!contradiction] Where F12D-38's predicted optimum lies
 > The text says F12D-38's peak predicted yield "occurred under moderate conditions (6.00% ethanol and
-> 0.09% acetic acid)" (§3.9, p. 14). In Fig. 7A the highest predicted cell is at 4% ethanol and 0.15%
+> 0.09% acetic acid)" (§3.9, p. 14). In Fig. 7A the highest predicted cell, read off the heat map (image; ingest observation), is at 4% ethanol and 0.15%
 > acetic acid, and 0.09% is not a level of the plotted grid (Fig. 7A, p. 16; image).
 > See [[contradictions#f12d-38-predicted-optimum-text-versus-figure]].
 

@@ -48,8 +48,7 @@ given for either modality (ingest observation), so the comparison is directional
 
 The review's purification workflow is "pretreatment (cell disruption, solid–liquid separation), crude
 isolation (precipitation, dialysis, ultrafiltration), and fine purification via chromatography (ion
-exchange, affinity, size exclusion, hydrophobic interaction…)" (§3.5, p. 17). TFF belongs to the first
-two stages; see [[ultrafiltration]], [[isoelectric-precipitation]],
+exchange, affinity, size exclusion, hydrophobic interaction…)" (§3.5, p. 17). TFF belongs to the pretreatment and crude-isolation stages; see [[ultrafiltration]], [[isoelectric-precipitation]],
 [[ion-exchange-chromatography]].
 
 ## Quantitative Data

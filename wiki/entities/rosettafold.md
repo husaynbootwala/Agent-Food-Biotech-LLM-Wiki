@@ -57,7 +57,7 @@ complexes ([[wu-2026-food-enzymes]] §3.3.1, p. 9).
 
 ### In [[shi-2026-ai-enzyme-engineering]] (§2.1, p. 3; §3.2.2, p. 6; Table 4, p. 10)
 
-- **The first source to say what the architecture does:** RoseTTAFold2 "optimized the multitrack network
+- **The first of the sources here to say what the architecture does** (ingest observation)**:** RoseTTAFold2 "optimized the multitrack network
   architecture for simultaneous modeling of protein sequences, distances, and 3D coordinates, offering
   superior computational efficiency for large-scale structural analysis" (§2.1, p. 3). Table 4 records
   it as a "three-track architecture" for "fast tertiary and complex modeling" (p. 10).

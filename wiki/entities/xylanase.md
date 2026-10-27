@@ -39,8 +39,8 @@ flexible-region engineering, "highlight[ing] AI's ability to precisely locate an
 
 - The review's argument is that ancestral enzymes are intrinsically stable because they adapted to ancient
   extreme temperatures, which suits harsh food processing (§2.2, pp. 3–4).
-- TmxN3 reaches an optimal temperature of 100 °C, the highest value reported anywhere in the review
-  (Table 1, p. 2).
+- TmxN3 reaches an optimal temperature of 100 °C, the highest of the optimal temperatures in
+  Table 1 (against 60, 65, 80, 85 and 92 °C; count over Table 1, ingest observation) (Table 1, p. 2).
 - In wheat dough and bread it raised loaf height by about 30% and cut hardness and gumminess by more than
   50%, which the review attributes to overcoming thermal inactivation (Table 1, p. 2).
 - The prose and the table describe the same study from different angles: §2.2 reports kinetics and, for
@@ -70,7 +70,9 @@ flexible-region engineering, "highlight[ing] AI's ability to precisely locate an
   "systematic modification of highly flexible regions (HFRs)", gained 137.6-fold in half-life at 50 °C
   and 1.3-fold in specific activity; xynA Mut, by "rigidifying N-terminus and flexible loop regions",
   "retained >85% activity at 90 °C for 12 h".
-- **The largest efficiency gain the review reports for any enzyme:** "GNN-based topological optimization
+- **The largest efficiency gain the review reports for a xylanase** — not for any enzyme, since the
+  same Table 2 gives [[ene-reductase]] a 358-fold kcat/Km gain (count over Table 2; ingest
+  observation): "GNN-based topological optimization
   of industrial xylanases achieved a 20 °C increase in thermal optima and a 42-fold improvement in
   catalytic efficiency for eco-friendly biobleaching processes" (§3.5.1, p. 8). See
   [[graph-neural-network]].

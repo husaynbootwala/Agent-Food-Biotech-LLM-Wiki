@@ -8,7 +8,7 @@ model_class: [Deep Learning]
 validation: experimentally validated
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # UTR-LM
@@ -59,8 +59,8 @@ datasets and fine-tuned to predict ribosome loading", which "enabled the identif
 - The primary study is cited as reference 156, "A 5′ UTR language model for decoding untranslated regions
   of mRNA and function predictions" (ref. 156, p. 15).
 - No performance or experimental numbers are reported for UTR-LM itself in this source, so this page has
-  no `## Quantitative Data` table `(ingest observation)`. The only numbers in the surrounding paragraph
-  are the two fragment lengths (25 or 50 nt) of the MPRA/GAN framework above, which is not UTR-LM. That
+  no `## Quantitative Data` table `(ingest observation)`. The only numbers anywhere in the surrounding
+  paragraph `(ingest observation)` are the two fragment lengths (25 or 50 nt) of the MPRA/GAN framework above, which is not UTR-LM. That
   framework has no page of its own; the lengths are recorded on
   [[generative-adversarial-network]], with the assay and element pages
   [[massively-parallel-reporter-assay]] and [[untranslated-region]].

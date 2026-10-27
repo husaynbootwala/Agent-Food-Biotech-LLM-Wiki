@@ -22,7 +22,7 @@ prediction to complexes of proteins with non-protein components
 | Field | Value |
 |---|---|
 | Architecture | diffusion-based ([[wu-2026-food-enzymes]] §3.3.1, p. 9). [[kim-2026-genai-synbio]] states no architecture: it cites the AlphaFold3 paper only inside a group reference for "structure prediction algorithms" and never names the version (p. 2) |
-| Task | model interactions between enzymes and non-protein components — ligands, ions and chemical modifications — to give insight into catalytic mechanisms ([[wu-2026-food-enzymes]] §3.3.1, p. 9). In [[kim-2026-genai-synbio]] the only task given for the group is "reliable prediction of three-dimensional (3D) structures and broader biomolecular interactions" (p. 2) |
+| Task | model interactions between enzymes and non-protein components — ligands, ions and chemical modifications — to give insight into catalytic mechanisms ([[wu-2026-food-enzymes]] §3.3.1, p. 9). In [[kim-2026-genai-synbio]] the sole task given for the group (ingest observation) is "reliable prediction of three-dimensional (3D) structures and broader biomolecular interactions" (p. 2) |
 | Inputs | amino acid sequence, plus DNA, RNA and small molecules ([[wu-2026-food-enzymes]] Fig. 6a, p. 10). Not stated in [[kim-2026-genai-synbio]] |
 | Outputs | predicted complex structure ([[wu-2026-food-enzymes]] Fig. 6a, p. 10). Not stated in [[kim-2026-genai-synbio]] |
 | Training data | not stated in any of the three sources |

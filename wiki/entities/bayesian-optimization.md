@@ -95,7 +95,7 @@ multiobjective optimization" ([[guo-2026-milk-proteins]] §6.3, p. 19; Table 2, 
 
 - **Here it optimizes the enzyme, not the fermentation** — the first source in the wiki to apply it to the
   enzyme rather than the process (scan of the source pages; ingest observation). It is not, however,
-  the only source to name a surrogate: [[guo-2026-milk-proteins]] names a Gaussian-process surrogate
+  the only source to name a surrogate (ingest observation): [[guo-2026-milk-proteins]] names a Gaussian-process surrogate
   for the CHO medium case (§6.3, p. 19). Table 2 gives its application as "Iterative enzyme variant selection for thermostability,
   activity, and substrate range; efficient exploration of combinatorial mutation spaces with limited
   experimental budget", with "Gaussian process surrogate models with uncertainty quantification" as the

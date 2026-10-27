@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["Mb"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Myoglobin
@@ -24,7 +24,7 @@ role in oxygen storage in muscle tissues" and is produced by [[precision-ferment
   demonstrated functional oxygen-binding capacity and meat-like coloration properties." See
   [[codon-optimization]], [[heme-biosynthesis-pathway]].
 - Engineered [[corynebacterium-glutamicum]] reached 1140 mg/L (porcine) and 560 mg/L (bovine) "through
-  optimized heme biosynthesis pathways" — an order of magnitude above the yeast figures, though the
+  optimized heme biosynthesis pathways" — roughly an order of magnitude above the yeast figures of 85.9 and 68.9 mg/L (ingest observation), though the
   review gives no conditions for either and the bacterium offers "simplified PTMs" rather than
   equivalent ones (§2.1.3, p. 4). The porcine value comes from the HEME3-ΔhrtBA strain in shake flasks
   (§3.3.2, p. 15).

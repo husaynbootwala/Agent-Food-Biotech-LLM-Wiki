@@ -140,8 +140,9 @@ and product heterogeneity as the limits on "multiprotein coproduction" (§5, p. 
 - **Secretion, not titer, often decides cost.** Intracellular expression reaches higher titers but
   requires cell disruption; the secreted *P. pastoris* hemoglobin process "eliminates the need for cell
   disruption, substantially reduces purification complexity, and consequently lowers the overall cost of
-  industrial-scale manufacturing" (§3.2, p. 14). [[kluyveromyces-marxianus]] holds the highest reported
-  Hb titer but "requires cell disruption" (§2.1.3, p. 4).
+  industrial-scale manufacturing" (§3.2, p. 14). [[kluyveromyces-marxianus]] holds the largest of the
+  review's Hb titres, 7270 mg/L, but "requires cell disruption" (count over Table 1; ingest
+  observation) (§2.1.3, p. 8).
 - **Flavor is the unsolved sensory problem.** Microbial proteins "frequently develop distinct musty
   off-flavors that require masking or removal", and current mitigation "predominantly rel[ies] on flavor
   additives" (§4.1, p. 18). See [[off-flavor]].
@@ -345,7 +346,8 @@ undecidable: the thaumatin host and the EU approval status (see below).
 - [[curculin]]: gene-protein, sweet and sourness-modulating protein
 - [[beefy-meaty-peptide]]: gene-protein, the umami example
 - [[beta-casein]], [[alpha-s1-casein]], [[casein]]: gene-protein, structuring proteins
-- [[collagen]]: gene-protein, the highest bacterial titer in the review
+- [[collagen]]: gene-protein, the largest bacterial titre in Table 1 at 13,600 mg/L (count over
+  Table 1; ingest observation)
 - [[elastin-like-polypeptide]]: gene-protein, engineered biopolymer
 - [[lactoferrin]]: gene-protein, nutritional protein with three GRAS notices
 - [[lysozyme]]: enzyme, antimicrobial, GRAS for cheese

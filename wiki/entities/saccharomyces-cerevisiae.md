@@ -88,8 +88,9 @@ toolkit ([[guo-2026-milk-proteins]] §3.1, p. 7).
 
 - **The host for globins that do not need to be secreted.** It carries human (174.2 mg/L), porcine
   (258.2 mg/L) and bovine (203.9 mg/L) [[hemoglobin]], and porcine (85.9 mg/L) and bovine
-  (68.9 mg/L) [[myoglobin]] — an order of magnitude below [[corynebacterium-glutamicum]] for the same
-  myoglobins (§2.1.1–§2.1.2, p. 4; Table 1, p. 5).
+  (68.9 mg/L) [[myoglobin]] — roughly an order of magnitude below [[corynebacterium-glutamicum]] for
+  the same myoglobins, which Table 1 gives as 1140 and 560 mg/L (ingest observation)
+  (§2.1.1–§2.1.2, p. 4; Table 1, p. 5).
 - **The myoglobin route is cofactor engineering:** "codon-optimized porcine and bovine myoglobin
   genes under the GAL1 promoter… accomplished through δ-aminolevulinic acid supplementation and HEM1
   gene overexpression to enhance heme biosynthesis. The recombinant proteins demonstrated functional

@@ -42,14 +42,15 @@ authorized in both the United States and the European Union.
 - **European Union:** approved. "Thaumatin (E957), a sweet protein derived from fermentation, has
   already been approved for use, however, other PF-sourced sweet proteins such as brazzein and monellin
   currently lack authorization" (§4.5.2.1, p. 21). Table 2 records "Thaumatin approved" for the EU
-  (p. 21). It is therefore the only EU-approved entry in that cell; see
+  (p. 21). It is therefore the only EU-approved entry in that cell (ingest observation); see
   [[contradictions#eu-approval-status-figure-vs-table]] for what Figure 5 does with the other two.
 
 ### Where it sits among the sweet proteins
 
 Of the five sweet and taste-modifying proteins in §2.2.1, thaumatin is the most stable (eight disulfide
 bonds, thermal and pH stability) but not the most potent ([[monellin]] ∼3000×, [[brazzein]] 500–2000×,
-thaumatin 2000–3000×) and not the highest-titer ([[monellin]] 2620–2710 mg/L in the same host). Its
+thaumatin 2000–3000×) and not the highest-titer either, [[monellin]] reaching 2620–2710 mg/L in the same host
+  (ingest observation). Its
 advantage is regulatory: approval in two major jurisdictions where the others have one or none
 (synthesis of the citations above).
 

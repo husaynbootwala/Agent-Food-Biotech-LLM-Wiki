@@ -71,7 +71,7 @@ no further conditions, so `Conditions` is `not stated` except where the review g
   fine-purification step beside dialysis (Fig. 3, p. 14; image).
 - **In the review's one industrial process:** [[impossible-foods]] recovers soy leghemoglobin by
   lysis then ultrafiltration, "yield[ing] S-Hb with > 65% purity" (§2.1.1, p. 4) — the only purity
-  figure attached to a named commercial product here.
+  figure the review attaches to a named commercial product (ingest observation).
 - It belongs to the membrane family the review wants used early: "adopting membrane-based
   technologies for initial clarification, and reserving chromatography for final polishing"
   (§3.5, p. 17). See [[tangential-flow-filtration]], [[downstream-processing]].

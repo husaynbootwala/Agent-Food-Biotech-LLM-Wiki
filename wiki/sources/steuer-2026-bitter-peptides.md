@@ -11,7 +11,7 @@ venue: "npj Science of Food 10:200"
 doi: "10.1038/s41538-026-00942-0"
 article_type: "Article"
 created: 2026-10-20
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # De novo design and experimental characterization of bitter peptides
@@ -84,8 +84,8 @@ retrieved, so the underlying sequences are present in the wiki only for the 30 p
   clips worn, mouths rinsed with low-mineral bottled water between samples (§Methods, p. 6).
 - **Threshold determination:** duo-trio tests on a 1:2 dilution series in bottled water at pH 5.5 with
   trace formic acid, against a blank of the same water; GDFF was insoluble at pH 5.5 and was tested at
-  pH 6.1 instead. Each panelist's threshold is the geometric mean of the first missed and last correctly
-  identified concentration, and the reported value is the geometric mean over panelists (§Methods, p. 6).
+  pH 6.1 instead. Each panelist's threshold is defined as the geometric mean of the lowest missed and the lowest
+  correctly identified concentration, and the reported value is the geometric mean over panelists (§Methods, p. 6).
 - Ethics: approved by the ethics commission of the Technical University of Munich, Faculty for Medicine
   (reference number 449/20 S-EB), conducted per the Declaration of Helsinki (§Methods, p. 6).
 
@@ -227,7 +227,8 @@ states no process scale beyond the booth, so none is implied by that value.
 - **Fig. 2** (p. 3): four panels — the de novo peptides in BPS-1000 space, the same coloured by prediction,
   a peptide-length histogram, and radar charts of amino acid composition. Read via: visual, text-layer. No
   values printed. → [[extracted/steuer-2026-bitter-peptides/figures/fig-2.md|description]]
-- **Fig. 3** (p. 5): the confusion matrix, the only figure carrying printed numbers (15, 5, 1, 10). Read
+- **Fig. 3** (p. 5): the confusion matrix, the only one of the article's figures carrying printed
+  numbers (15, 5, 1, 10; ingest observation). Read
   via: visual (vector art, no text layer).
   → [[extracted/steuer-2026-bitter-peptides/figures/fig-3.md|description]]
 

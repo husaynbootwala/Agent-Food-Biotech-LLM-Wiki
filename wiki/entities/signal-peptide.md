@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["signal peptides", "secretion signal", "presequence"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Signal peptide
@@ -106,7 +106,7 @@ nothing.
 
 ### In [[lu-2026-microbial-proteins]]: the recurring lever (§2.1.1, p. 4; §2.5.1, p. 11; §2.5.2, p. 11; §2.6.1, p. 12; §2.6.2, pp. 12–13)
 
-- **A point mutation in one changed the best S-Hb titer:** secretory soy leghemoglobin reached
+- **A point mutation in one changed the leading S-Hb titer:** secretory soy leghemoglobin reached
   1100 mg/L in [[komagataella-phaffii]] "using a mutated α-Mat signal peptide (V50A) and optimized
   methanol feeding", before further work took it to 6000 mg/L (§2.1.1, p. 4).
 - **It is what makes a protease extracellular:** in [[escherichia-coli]], "signal peptide

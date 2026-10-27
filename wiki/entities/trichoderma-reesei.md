@@ -96,8 +96,8 @@ chassis" for [[precision-fermentation]] of milk proteins ([[guo-2026-milk-protei
 > 2025, reference list, p. 22) is titled for an industrial *Aspergillus oryzae* host. The values are
 > recorded here as the table prints them, with this caveat.
 > See [[contradictions#guo-beta-lactoglobulin-row-cited-to-aspergillus-oryzae]].
-- Human [[lactoferrin]] was produced in the first use of *T. reesei* as an expression platform for
-  that protein, with improved folding and secretion (Table 1, pp. 11–12).
+- Human [[lactoferrin]] was produced in what the table describes as the first use of *T. reesei* as
+  an expression platform for that protein, with improved folding and secretion (Table 1, pp. 11–12).
 - In the review's synthesis, *T. reesei* and [[aspergillus-niger]] are the filamentous fungi that
   yield about 1 g/L bovine β-lactoglobulin and above 1 g/L human lactoferrin (§4.1, p. 12).
 

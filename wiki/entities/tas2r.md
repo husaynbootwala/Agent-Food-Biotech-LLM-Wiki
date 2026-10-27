@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["TAS2R", "TAS2Rs", "bitter taste receptor"]
 sources: [steuer-2026-bitter-peptides]
 created: 2026-10-20
-updated: 2026-10-20
+updated: 2026-10-26
 ---
 
 # TAS2R bitter taste receptor
@@ -29,8 +29,8 @@ mediated by a subset of bitter taste receptors (TAS2Rs)"
   which the paper reads as "establishing the biological relevance of the previous receptor data"
   (§Results and discussion, p. 2; Table 1, p. 2).
 - WWW is described as "one of the most potent bitter agonists known in receptor assays"
-  (§Results and discussion, p. 2), and it had the lowest human threshold measured here
-  (Table 1, p. 2).
+  (§Results and discussion, p. 2), and it had the smallest of the human thresholds reported here, 4.13 µmol/L (count over Table 1;
+  ingest observation) (Table 1, p. 2).
 - The database that underpins the work, [[bps-1000|BPS-1000]], is said to include receptor data alongside sensory data
   (§Introduction, p. 1).
 - No individual TAS2R subtype is named anywhere in the article, so which receptors the "subset" comprises

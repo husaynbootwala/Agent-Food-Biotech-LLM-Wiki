@@ -141,8 +141,9 @@ The article gives no experimental conditions of its own. What the tables and tex
   platform for high-value, functionally defined milk protein ingredients" (§1, p. 2).
 - **Expression is no longer the main obstacle.** Yeast and filamentous fungi reach gram-per-litre titers
   for several targets (§4.1, p. 10; Table 1).
-- **Fidelity is.** The gram-per-litre casein made in *E. coli* is unphosphorylated, and the highest-titer
-  lactoferrin "carries predominantly non-native high-mannose glycans" (§4.1, p. 12).
+- **Fidelity is.** The gram-per-litre casein made in *E. coli* is unphosphorylated, and the
+  highest-titer lactoferrin — the 3.1 g/L case in Table 1 (count over Table 1; ingest observation)
+  — "carries predominantly non-native high-mannose glycans" (§4.1, p. 12).
 - **The binding constraints are downstream and at scale:** "the determinants of commercial
   viability — performance in industrial-scale, gradient-rich bioreactors, downstream removal of host
   impurities such as yeast mannans, and process economics remain comparatively neglected. These, not

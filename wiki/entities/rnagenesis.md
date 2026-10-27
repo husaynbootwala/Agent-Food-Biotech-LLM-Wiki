@@ -8,7 +8,7 @@ model_class: [GenAI, Deep Learning]
 validation: experimentally validated
 code_or_weights_available: Not stated
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # RNAGenesis
@@ -38,7 +38,8 @@ Generalist Foundation Model for Functional RNA Therapeutics" (ref. 160, p. 15) (
 
 ### In [[kim-2026-genai-synbio]] (pp. 5–6, 8; ref. 160, p. 15)
 
-- **Where it is cited.** Reference 160 is cited three times: as the first of the "generative RFMs [that]
+- **Where it is cited.** Reference 160 is cited three times (count over the article; ingest
+  observation): once among the "generative RFMs [that]
   have progressed toward de novo RNA element design" (p. 5), within the group of "GPT-style autoregressive
   frameworks [that] generate RNA sequences token by token" (p. 6), and as the "diffusion-based RFM" behind
   the gRNA result (p. 8).

@@ -6,13 +6,13 @@ aliases: ["W. anomalus"]
 sources: [li-2026-baijiu-yeasts]
 engineering_approach: [Natural isolate]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Wickerhamomyces anomalus
 
-**Definition:** A yeast that, in [[li-2026-baijiu-yeasts]], accounts for all seven of the highest
-ester-producing isolates from Fengxiang Taibai [[baijiu]] fermentation; earlier work it cites found that
+**Definition:** A yeast that, in [[li-2026-baijiu-yeasts]], is the species of all seven isolates the paper
+reports as high ester producers from Fengxiang Taibai [[baijiu]] fermentation; earlier work it cites found that
 it can "boost ethyl ester synthesis (e.g., ethyl lactate, ethyl hexanoate, ethyl acetate)" in baijiu,
 alone or in co-fermentation with *Saccharomyces cerevisiae* (§1, p. 2).
 
@@ -37,10 +37,10 @@ alone or in co-fermentation with *Saccharomyces cerevisiae* (§1, p. 2).
   production ≥ 1.16 g/L were F15D-20, F18D-18, F6D-1, F15D-28, F9D-19, F12D-39 and F12D-38, most from
   the peak-diversity phase (Days 9–15) (§3.2, p. 5; Fig. 1D, p. 6). Strain names encode the sampling day
   (e.g. F12D = Day 12) (ingest inference from the sampling scheme, §2.1, p. 2).
-- **Stress tolerance.** F12D-38 is the paper's most robust strain: high total volatiles across acetic
-  acid levels and "The most ethanol-tolerant strain", with the smallest loss at 10% ethanol; F6D-1 and
-  F18D-18 were most sensitive to 10% ethanol, and F6D-1 to 0.25% acetic acid (§3.4, p. 7; §3.5,
-  pp. 8–9).
+- **Stress tolerance.** F12D-38 is the strain the paper presents as most robust: high total volatiles
+  across acetic acid levels and "The most ethanol-tolerant strain", with the smallest loss at 10%
+  ethanol. The paper reports F6D-1 and F18D-18 as most sensitive to 10% ethanol, and F6D-1 to 0.25%
+  acetic acid (§3.4, p. 7; §3.5, pp. 8–9).
 - **Strain-specific aroma.** By hierarchical clustering: F12D-39 favours ethyl lactate and phenethyl
   alcohol; F6D-1 resembles the traditional process; F18D-18 and F12D-38 favour [[ethyl-acetate]]; F9D-19,
   F15D-28 and F15D-20 favour acetoin and acids. The authors call the pathway reasons (lactic acid

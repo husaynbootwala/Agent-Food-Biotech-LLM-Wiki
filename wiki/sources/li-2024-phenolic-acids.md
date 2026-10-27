@@ -82,7 +82,8 @@ Conditions are reported per cited study and are usually incomplete; no temperatu
 for any result in Table 2 (ingest observation).
 
 - **Cultivation modes** named in Table 2: batch, fed-batch and "growth-arrested production", the last
-  being the mode behind the two highest titres (4-HBA 36.6 g/L and PCA 82.7 g/L) (Table 2, p. 3).
+  being the mode behind the two largest titres in the table (4-HBA 36.6 g/L and PCA 82.7 g/L; count
+  over Table 2, ingest observation) (Table 2, p. 3).
 - **Scale:** `flask` where the text says shake flask (e.g. 1.3 g/L gallic acid, §4.3, p. 6; 50.2 mg/L
   caffeic acid, §5.3, p. 8); `bench` where a reactor volume is given — 1 L for salicylic acid (§4.5,
   p. 7), 2 L for cinnamic acid (§5.1, p. 7) and for 4-HPA (§6.2, p. 9), 5 L for protocatechuic acid
@@ -302,11 +303,11 @@ indirubin, naringenin, resveratrol, terephthalic acid, tannic acid, casamino aci
 - **Shared hosts, different problems.** [[escherichia-coli]], [[corynebacterium-glutamicum]],
   [[saccharomyces-cerevisiae]] and [[yarrowia-lipolytica]] already have pages from the protein sources.
   For [[corynebacterium-glutamicum]] the contrast is sharp: [[guo-2026-milk-proteins]] calls it "less
-  mature" as a protein host (§3.1.1, p. 8) while this review gives it the highest titre in its whole
-  Table 2, 82.7 g/L protocatechuic acid (Table 2, p. 3) — different products, so not a disagreement, and
+  mature" as a protein host (§3.1.1, p. 8) while this review gives it the largest titre in its whole
+  Table 2, 82.7 g/L protocatechuic acid (count over Table 2; ingest observation) (Table 2, p. 3) — different products, so not a disagreement, and
   recorded on the host page rather than in the register.
 - **No AI, by contrast with the rest of the wiki.** This is the only ingested source that engineers
-  organisms without a computational model: its optimisation is genetic and circuit-level, and the one
+  organisms without a computational model (scan of the eleven source pages; ingest observation): its optimisation is genetic and circuit-level, and the one
   gesture at computation is "enzyme mining and in silico tools" in the outlook (§8, p. 11). It is
   therefore the wiki's baseline for what classical [[metabolic-engineering]] achieves, against which
   [[wu-2026-food-enzymes]]'s AI-designed enzymes and [[kim-2026-genai-synbio]]'s generative circuits can

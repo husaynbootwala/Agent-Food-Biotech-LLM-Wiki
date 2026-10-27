@@ -916,7 +916,7 @@ _DERIVED_OK = re.compile(
     # highest" needs no label, because the citation already carries the responsibility.
     r"|\b(?:the\s+)?(?:paper|review|article|source|authors|study|table|figure|caption)\s+"
     r"(?:itself\s+)?(?:report\w*|state\w*|call\w*|describ\w*|present\w*|say\w*|name\w*|"
-    r"record\w*|claim\w*|attribut\w*|single\w*\s+out)\b"
+    r"record\w*|claim\w*|attribut\w*|single\w*\s+out|keep\w*|select\w*|choos\w*|chose)\b"
     r"|\baccording to\b|\bin the (?:review|article|paper)'s (?:own )?(?:words|terms)\b", re.I)
 
 # "the first" and "the last" are usually ordinals pointing into a list the sentence itself sets up
@@ -928,6 +928,7 @@ _DERIVED_ORDINAL = re.compile(
     r"|the\s+(?:first|last)\s+(?:is|was|are|were|gives|gave|reach\w*|gets)\b"
     r"|the\s+(?:first|last)\s+of\s+the\s+(?:two|three|four|five|six)\b"
     r"|the\s+(?:first|last)\s+(?:missed|correctly|equality|and)\b"
+    r"|the\s+(?:first|last)\s+(?:two|three|four|few)\b"
     r"|\bthe\s+(?:second|third|other)\b", re.I)
 
 # Superlatives used as fixed technical phrases rather than rankings over the corpus: a sole carbon
@@ -937,7 +938,9 @@ _DERIVED_IDIOM = re.compile(
     r"\bsole\s+(?:carbon|nitrogen|energy|phosphorus)\s+source\b"
     r"|\bthe\s+(?:lowest|highest)\s+(?:concentration|dilution|dose)\b"
     r"|\bthe\s+best\s+(?:clones?|variants?|candidates?|hits?|performing)\b"
-    r"|\bthe\s+lowest\s+(?:concentration|amount|level)\s+(?:of|at)\b", re.I)
+    r"|\bthe\s+lowest\s+(?:concentration|amount|level)\s+(?:of|at)\b"
+    r"|\b(?:except|only)\s+as\s+orders?\s+of\s+magnitude\b"
+    r"|geometric\s+mean\s+of\s+the\s+lowest\b", re.I)
 
 
 def check_derived(w):

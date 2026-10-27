@@ -39,7 +39,7 @@ names it alongside [[clean]] in a shared "functional annotation" row. The body t
 
 ### In [[shi-2026-ai-enzyme-engineering]] (Table 4, p. 10; Table 5, p. 11)
 
-- Table 4 is the only place ECNet's **architecture** is given: category "function", architecture
+- Table 4 is the only place ECNet's **architecture** is given (ingest observation): category "function", architecture
   "deep neural network", application "mapping sequence to fitness/epistasis", reference 70 (p. 10).
   Table 5 characterizes it too, but only jointly with [[clean]] and only by performance (next bullet),
   so no metric on this page belongs to ECNet alone (ingest observation).

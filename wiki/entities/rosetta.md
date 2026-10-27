@@ -72,7 +72,8 @@ point that learned models are compared against
   "sequence recovery: 52.4% on native backbones (significantly higher than Rosetta's 32.9%)" (Table 5,
   p. 11), and "ProteinMPNN-designed sequences exhibit far higher success rates in folding and expression
   compared to traditional physics-based models like Rosetta" (§3.2.1, p. 6). This is the first
-  quantified version of the comparison [[wu-2026-food-enzymes]] makes qualitatively.
+  quantified version of the comparison [[wu-2026-food-enzymes]] makes qualitatively (ingest
+  observation).
 - **But it survives as a filter.** Against [[protein-hallucination]], "the integration of physics-based
   postprocessing (e.g., Molecular Dynamics or Rosetta Energy Functions) acts as a high-fidelity filter,
   effectively pruning nonviable designs before costly experimental validation" (§6.1, p. 12) — the same

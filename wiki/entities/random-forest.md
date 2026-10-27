@@ -76,7 +76,7 @@ multiple decision trees via bootstrap aggregation, effectively mitigating overfi
 
 - One of nine regressors predicting total volatile production of [[wickerhamomyces-anomalus]] strains under
   ethanol, acetic acid and inoculum-volume conditions. RF reached R² 0.88 (± 0.04) with MAE 64661, the
-  lowest MAE of all nine, but XGBoost ([[gradient-boosting]]) was selected on mean R² and on residuals;
+  smallest of the nine MAEs (count over Fig. 6C; ingest observation), but XGBoost ([[gradient-boosting]]) was selected on mean R² and on residuals;
   RF and Extra Trees "exhibited greater dispersion" in the residual plots (§3.9, p. 14; Fig. 6C, E, H,
   p. 15).
 
