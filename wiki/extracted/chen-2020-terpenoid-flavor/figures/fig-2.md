@@ -3,7 +3,9 @@
 **Caption (verbatim):** Schematic representation of the downstream biosynthetic pathways from IPP and DMAPP. IPP and DMAPP are first condensed by prenyltransferases to form larger isoprenoid precursors, such as GPP, FPP, and GGPP. These larger precursors are transformed to terpenoids by terpene synthases or cyclases. In this review, we are mainly focused on monoterpenoids from GPP, sesquiterpenoids from FPP, and carotenoids from GGPP. Carotenoids can be further oxidized to form the apocarotenoids by CCD enzymes. Some examples of monoterpenoids, sesquiterpenoids, carotenoids, and apocarotenoids are shown. Please refer to Abbreviations Used for the full name of metabolites and enzymes.
 
 **Page:** 4 (PDF page index) · **Image file:** `fig-2.png` (embedded raster, 1594 × 786 px, exported losslessly)
-- read_via: `visual` (the schematic and its chemical structures); `text-layer` for the caption
+- read_via: visual, text-layer
+- read_via notes: the schematic and its chemical structures were read from the image; the caption comes
+  from the text layer
 
 ## What it shows
 

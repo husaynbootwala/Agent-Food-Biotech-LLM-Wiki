@@ -3,7 +3,8 @@
 **Caption (verbatim):** Table 1. Comparison of Native and Artificial Pathways to Generate Isoprenoids Precursors<sup>a</sup>
 
 **Page:** 2 (PDF page index)
-- read_via: `layout-tool` (Docling 2.140.0 table structure), every cell verified `visual` against the
+- read_via: layout-tool, visual
+- read_via notes: Docling 2.140.0 gave the table structure; every cell was then verified against the
   300 dpi render of page 2
 - tool: Docling 2.140.0, corrected by hand against the render
 

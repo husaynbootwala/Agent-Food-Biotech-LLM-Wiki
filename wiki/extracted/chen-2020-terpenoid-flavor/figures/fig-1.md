@@ -3,7 +3,8 @@
 **Caption (verbatim):** Schematic representation of the upstream biosynthetic pathways to produce the terpenoid building blocks: IPP and DMAPP. Many researchers have been focused on optimizing the two natural pathways: the mevalonate and nonmevalonate pathways. The red enzymes are the rate-limiting enzymes that have been reported in the literature so far. Recently, there are reports showing the alternative, artificial pathways to produce IPP and DMAPP from isopentenol (alternative pathway 2) and dimethylallylpentenol (alternative pathway 1), respectively. Please refer to abbreviations for the full name of metabolites and enzymes.
 
 **Page:** 2 (PDF page index) · **Image file:** `fig-1.png` (embedded raster, 1000 × 665 px, exported losslessly)
-- read_via: `visual` (the schematic); `text-layer` for the caption
+- read_via: visual, text-layer
+- read_via notes: the schematic was read from the image; the caption comes from the text layer
 
 ## What it shows
 

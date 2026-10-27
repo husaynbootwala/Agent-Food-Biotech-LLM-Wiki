@@ -15,7 +15,7 @@ references_extracted: 131
 headings_total: 15
 headings_in_fulltext: 15
 text_poor_pages: []
-open_gaps: 10
+open_gaps: 12
 ---
 
 # Extraction audit — chen-2020-terpenoid-flavor
@@ -229,5 +229,9 @@ and in each case the difference is accounted for, with no text lost:
 - **Figure vs. text, the duplicated β-copaene label**: `gaps.md` item 3. The text and Table 2 are
   unambiguous (β-copaene and cubebol), so the wiki follows them.
 - **Tool vs. tool**: no disagreement survived; see the cross-check above.
-- Items 4–10 of `gaps.md` are printing slips and omissions in the source that change nothing the wiki
-  states; they are recorded there and on the source page's Limitations.
+- Items 4–12 of `gaps.md` are printing slips and omissions in the source that change nothing the wiki
+  states; they are recorded there and on the source page's Limitations. Items 11 ("DAMPP" for DMAPP) and 12 ("trichrome" for
+  trichome) were both found while the entity pages were being written, after the extraction was first
+  committed, and are the two items added in a second `extract:` commit. Item 12 was caught by the
+  quote check of `tools/extraction_check.py`, which refused a quotation that had silently corrected
+  the source's spelling.

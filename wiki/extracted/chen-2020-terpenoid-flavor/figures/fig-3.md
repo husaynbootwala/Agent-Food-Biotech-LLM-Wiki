@@ -3,7 +3,9 @@
 **Caption (verbatim):** Illustrations of molecular biology tools used in metabolic engineering. The transcriptional, translation, and post-translational controls are mainly applied to balance and optimize biosynthetic pathways. Genomic engineering is mainly focused on improving the chassis organisms.
 
 **Page:** 4 (PDF page index) · **Image file:** `fig-3.png` (embedded raster, 1375 × 722 px, exported losslessly)
-- read_via: `visual` (the panels and their labels); `text-layer` for the caption
+- read_via: visual, text-layer
+- read_via notes: the nine panels and their labels were read from the image; the caption comes from the
+  text layer
 
 ## What it shows
 
