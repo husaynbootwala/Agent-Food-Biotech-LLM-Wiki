@@ -3,9 +3,9 @@ title: "Metabolomics"
 type: entity
 category: analytical-method
 aliases: ["metabolomic profiling", "nontargeted metabolomics", "targeted metabolomics"]
-sources: [xiao-2025-ml-omics]
+sources: [xiao-2025-ml-omics, khan-2026-water-kefir]
 created: 2026-10-22
-updated: 2026-10-22
+updated: 2026-10-27
 ---
 
 # Metabolomics
@@ -36,6 +36,26 @@ fingerprinting that characterizes a wide range of primary and secondary metaboli
   LC-MS/MS bias results; small metabolomic studies "are prone to developing models that lack
   generalizability" (§7.1, p. 17).
 
+
+### In [[khan-2026-water-kefir]]
+
+- **What it is, as the review defines it:** "Metabolomics, including volatilomics, identifies and
+  quantifies biochemical compounds using techniques, including High-Performance Liquid Chromatography
+  (HPLC), Gas Chromatography-Mass Spectrometry (GC-MS), Liquid Chromatography-Mass Spectrometry
+  (LC-MS) and Nuclear Magnetic Resonance Spectroscopy (NMR)" (§Limitations…, p. 4). See
+  [[volatilomics]].
+- **What it has found in water kefir**: "lactic and acetic acids, ethanol, acetoin, mannitol, flavour
+  compounds, vitamins, EPS, and other bioactive molecules, including novel compounds" (§Limitations…,
+  p. 4).
+- **Its stated limit is the reason the whole review exists.** "This approach alone cannot reveal which
+  microbes produce specific compounds or how their production varies as the community shifts during
+  fermentation. Hence, metabolomics data should be accompanied by metagenomics from the same samples
+  to link the metabolites with their associated taxa and ideally with metatranscriptomics data"
+  (§Limitations…, p. 4).
+- **It is also where integration is hardest**, because "across different metabolomic platforms, the
+  same chemical compounds are sometimes listed under different names and therefore may require manual
+  curation" (§Key challenges…, p. 5).
+
 ## Relationships
 
 - **uses** [[mass-spectrometry]], [[lc-ms]], [[gc-ms]], [[nmr-spectroscopy]]
@@ -46,3 +66,4 @@ fingerprinting that characterizes a wide range of primary and secondary metaboli
 
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §1, p. 2; §2.1, p. 3; §5.1, p. 10; §5.2, p. 12;
   §7.1, p. 17; Table 1, p. 6
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Limitations of single-omics approaches…, p. 4; §Key challenges…, p. 5; Table 1, p. 3; Fig. 1, p. 5

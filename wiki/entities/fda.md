@@ -3,9 +3,9 @@ title: "U.S. Food and Drug Administration"
 type: entity
 category: organization
 aliases: ["FDA"]
-sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins, khan-2026-water-kefir]
 created: 2026-10-16
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # U.S. Food and Drug Administration
@@ -38,6 +38,19 @@ framework governs food enzyme safety assessment, and as the authority behind the
 - Precision-fermented [[beta-lactoglobulin]] and [[casein]] have entered GRAS review under
   GRN No. 863, GRN No. 1056 and GRN No. 1312 (§4.2, p. 13), which this source contrasts with the
   absence of any EU authorization to date (§4.2, p. 13). See [[gras]], [[eu-novel-food-regulation]].
+
+
+### In [[khan-2026-water-kefir]]
+
+- **The US route for a microbial starter is GRAS.** "In the United States (U.S.), microbial strains
+  used in foods are regulated by the Generally Recognized as Safe (GRAS) inventory of the Food and
+  Drug Administration (FDA)" (§Regulatory and safety considerations…, p. 14) — set against the EU's
+  QPS list and novel-food regulation, which the review describes in more detail.
+- **For engineered organisms the FDA does not act alone**: it "works with the Environmental
+  Protection Agency and the U.S. Department of Agriculture to ensure genetically modified microbes
+  used in food are safe for people and the environment" (p. 15).
+- The review gives no GRAS notice, dossier or timeline for any water-kefir organism
+  (§Regulatory and safety considerations…, pp. 14–15; ingest observation).
 
 ## Agreements & Contradictions
 
@@ -75,3 +88,4 @@ Register entries that involve this page:
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1, pp. 6–7; §4.2, p. 13
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.4.2, p. 11; §4.5.2.2, pp. 21–22;
   Table 2, p. 21
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Regulatory and safety considerations…, pp. 14–15

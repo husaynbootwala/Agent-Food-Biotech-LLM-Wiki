@@ -47,6 +47,12 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   fermentation across six protein classes, from soy leghemoglobin and sweet proteins to collagen,
   enzymes and silk, with the enabling technologies, the safety and nutrition challenges, and a
   jurisdiction-by-jurisdiction account of novel-food authorization.
+- [[khan-2026-water-kefir]]: *Water kefir as a paradigm for multi-omics and genome-scale metabolic
+  modelling in fermented food* (2026). Review arguing that water kefir is simple enough to model and
+  rich enough to be worth modelling: a census of its omics studies, a roadmap for an integrated
+  multi-omics study, and a five-step workflow for designing a minimal synthetic community to replace
+  the grain inoculum. The wiki's second traditional-fermentation source, and the first to treat a
+  microbial community as the thing being designed and regulated.
 - [[li-2026-baijiu-yeasts]]: *Screening and Identification of Ester-Producing Strains From Fengxiang
   Taibai Baijiu Fermentation: Machine Learning-Assisted Evaluation Under Ethanol-Acetic Acid Co-Stress*
   (2026). 156 yeasts isolated from a baijiu fermentation; seven ester-producing *W. anomalus* strains
@@ -133,6 +139,8 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[aspergillus-oryzae]]: Filamentous host for glycosylated taste proteins (miraculin, curculin, both at 2 mg/L) and an industrial lipase.
 - [[bacillus-megaterium]]: Secretes spider silk via the Sec pathway at about 100 mg/L; secretion here relieves product toxicity, not just purification.
 - [[bacillus-subtilis]]: Bacterial production host for food enzymes and milk proteins; secretion and glycosylation constraints, a genome-reduced strain.
+- [[bifidobacterium-aquikefiri]]: Water kefir Bifidobacterium; linked to mannitol production and a member of reported SynComs.
+- [[brettanomyces-bruxellensis]]: Non-conventional water kefir yeast; a SynCom member and a hard case for GEM reconstruction.
 - [[brevibacillus-choshinensis]]: Secretes Rec1 resilin at 530 mg/L regardless of signal peptide, with column-free purification.
 - [[corynebacterium-glutamicum]]: Food-grade, endotoxin-free secretory host; has made β-lactoglobulin, but at low titer.
 - [[escherichia-coli]]: Bacterial production host for enzymes, designed DNA parts and milk proteins (αs1-casein up to 1.45 g/L); codon usage constrains inverse folding.
@@ -141,6 +149,8 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[komagataella-phaffii]]: Yeast production host (Pichia pastoris in one source); the review's highest lactoferrin and α-lactalbumin titres.
 - [[lacticaseibacillus-paracasei]]: Cheese-fermentation strain SMN-LBK; integrated metabolomics and transcriptomics of its flavour metabolism.
 - [[lactobacillus-plantarum]]: Source of the phytase gene LpPH.
+- [[liquorilactobacillus-hilgardii]]: Water kefir LAB linked by functional metagenomics to mannitol production from fructose.
+- [[liquorilactobacillus-hordei]]: Water kefir LAB whose removal from a SynCom markedly raised gluconic acid.
 - [[listeria-monocytogenes]]: Foodborne pathogen; transcriptomics under lactic acid stress found plasmid genes upregulated.
 - [[nicotiana-benthamiana]]: Plant host used as a green bioreactor; lactoferrin at 40 µg/g with antibacterial activity confirmed.
 - [[nicotiana-tabacum]]: Tobacco chloroplast expression of α-lactalbumin, including from freeze-dried chloroplasts.
@@ -150,6 +160,8 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[trichoderma-reesei]]: GRAS filamentous fungus with direct secretion; a leading high-titer chassis for β-lactoglobulin and lactoferrin.
 - [[wickerhamomyces-anomalus]]: Ester-producing baijiu yeast; seven wild isolates, F12D-38 the most stress-tolerant (+15.0% total volatiles).
 - [[yarrowia-lipolytica]]: Yeast host of the 447-variant XPR2-presignal library whose ML-decoded signal peptides raised extracellular NanoLuc activity up to 2.91-fold.
+- [[zygotorulaspora-florentina]]: Non-conventional water kefir yeast; half of a demonstrated LAB-yeast mutualism.
+- [[zymomonas-mobilis]]: Water kefir bacterium present in all nine reported SynCom designs.
 
 ### Genes & proteins
 
@@ -193,17 +205,20 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[3-hydroxybenzoic-acid]]: From chorismate via Hyg5; 2.2 g/L, and a 5.3-fold gain from a two-strain coculture.
 - [[4-hydroxybenzoic-acid]]: Typical phenolic acid; 36.6 g/L in growth-arrested C. glutamicum despite its toxicity.
 - [[4-hydroxyphenylacetic-acid]]: 25.4 g/L after plasma mutagenesis, ALE and genome shuffling; quorum sensing added 46.4%.
+- [[acetic-acid]]: One of water kefir's two major acids; functionally redundant across the community.
 - [[alpha-ionone]]: C13 apocarotenoid; 50-100 tons of raspberries per gram by extraction, 480 mg/L by fermentation.
 - [[astaxanthin]]: C40 ketocarotenoid; raised 2-fold by fusing its two modifying enzymes to a membrane transporter.
 - [[beta-carotene]]: C40 carotenoid; 33 CRISPR targets took it from 7.5 mg/L to 2 g/L, and it ruptures E. coli membranes.
 - [[beta-copaene]]: C15 sesquiterpene found by screening fungal synthases in a precursor-rich E. coli strain.
 - [[beta-farnesene]]: C15 sesquiterpene; 130 g/L in 200 000 L bioreactors, the wiki's largest terpenoid titer.
 - [[beta-ionone]]: C13 apocarotenoid from beta-carotene; CCD engineering raised it 4-fold.
+- [[biogenic-amine]]: An undesired fermentation product a designed community is specified to avoid.
 - [[bisabolol]]: C15 sesquiterpene alcohol; 9.1 g/L, with >98% recovered into vegetable oil during the run.
 - [[caffeic-acid]]: Three routes from tyrosine; cofactor recycling gave 5.5 g/L, and 7.9 g/L is the stated record.
 - [[cinnamic-acid]]: The unsubstituted hydroxycinnamic parent, made from phenylalanine by PAL.
 - [[cubebol]]: C15 sesquiterpene alcohol, 497 mg/L, drawn nowhere in its own source's figure.
 - [[deoxynivalenol]]: Mycotoxin degraded by ancestral-reconstructed enzymes.
+- [[dextran]]: The exopolysaccharide the water kefir grain matrix is built from.
 - [[dimethylallyl-pyrophosphate]]: One of the two C5 building blocks of every terpenoid; only two routes make it directly.
 - [[ethyl-acetate]]: The dominant fruity ester of Fengxiang baijiu and the unit of total esters; peaks at moderate acid and ethanol stress.
 - [[farnesyl-pyrophosphate]]: The C15 prenyl precursor, plentiful enough that sesquiterpenoids reach near-theoretical yields.
@@ -214,9 +229,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[geranyl-pyrophosphate]]: The C10 prenyl precursor whose scarcity holds back every monoterpenoid.
 - [[geranylgeranyl-pyrophosphate]]: The C20 precursor to the carotenoids; the second scarce prenyl pool.
 - [[isopentenyl-pyrophosphate]]: The other C5 building block; its accumulation is itself toxic.
+- [[lactic-acid]]: Water kefir's other major acid, and the measurable the designed communities fell short on.
 - [[limonene]]: Citrus monoterpene; inhibits yeast growth at 60 mg/L, which is why tolerance had to be evolved.
 - [[linalool]]: C10 monoterpene alcohol used in perfumery; 505 mg/L, the one titer both of its source's tables agree on.
 - [[lycopene]]: C40 carotenoid engineered five different ways; storage capacity, not flux, limits it.
+- [[mannitol]]: Sugar alcohol from fructose; the review's one worked species-to-metabolite link.
 - [[neryl-pyrophosphate]]: The cis isomer of GPP, used to build monoterpenoid routes the host cannot compete with.
 - [[p-coumaric-acid]]: Hub compound and precursor-balance showcase; 12.5 g/L once E4P and PEP were balanced.
 - [[phenylacetic-acid]]: 0.77 g/L by fermentation, 11.6 g/L by a five-enzyme whole-cell cascade.
@@ -235,6 +252,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[daqu]]: Traditional baijiu starter for saccharification and fermentation; source of the ester-producing yeasts.
 - [[dietary-fiber]]: The main dietary lever on the gut microbiota; effects depend on the individual's microbes.
 - [[lignin]]: The renewable aromatic feedstock; its released acids work far better than the depolymerized polymer.
+- [[water-kefir-grains]]: The dextran matrix and microbial consortium used as water kefir's inoculum.
 - [[whey-protein]]: The whey fraction as an ingredient: α-lactalbumin and β-lactoglobulin, hard to separate from each other.
 
 ### Food products
@@ -245,6 +263,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[milk]]: The review's most worked example of ML for spoilage, adulteration, grading and composition.
 - [[olive-oil]]: Standard authentication case: SVM for adulteration, NMR with PCA and RF for varieties.
 - [[plant-based-meat]]: Where most of these proteins end up; also the review's main microbial-safety and shelf-life case.
+- [[water-kefir]]: Plant-based fermented beverage; the review's paradigm for modelling a food community.
 - [[wine]]: Aroma (ANN), origin (GC-MS with PCA) and sensory-score (XGBoost) prediction.
 
 ### Processes
@@ -290,6 +309,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[sensory-panel]]: Twelve trained assessors; the ground truth the bitter-peptide pipeline is judged against.
 - [[t-sne]]: Dimensionality reduction used to compare whole sets of generated and natural sequences visually.
 - [[transcriptomics]]: Gene expression under diet or stress; revealed plasmid genes in acid-stressed Listeria.
+- [[volatilomics]]: Measurement of a fermentation's volatiles; the layer whose output is most species-specific.
 - [[whole-genome-sequencing]]: The cornerstone of production-strain risk assessment, and EFSA's standard method since 2025.
 
 ### Metrics
@@ -335,6 +355,8 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[biological-foundation-model]]: Self-supervised model pre-trained on biological corpora, supplying priors for generative design.
 - [[bitter-peptide]]: Peptides from protein breakdown that taste bitter; the off-flavour problem of hydrolysates.
 - [[casein-micelle]]: Phosphorylation-driven calcium phosphate assembly that recombinant caseins cannot organize unaided.
+- [[core-microbiome]]: The 13 genera shared across 69 water kefir communities, with redundancy for the major acids.
+- [[cross-feeding]]: Metabolite exchange between community members; what GEM-guided design sets out to exploit.
 - [[data-scarcity]]: Too few labelled sequences to train a generative model; named as the binding constraint by four sources, which disagree on the remedy.
 - [[deep-learning]]: Multilayer-neural-network branch of machine learning; automated feature extraction and its food, enzyme and synbio applications across four sources.
 - [[design-build-test-learn-cycle]]: Synthetic biology's iterative framework, said to be reordering into learn-design-build-test.
@@ -351,6 +373,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[gut-microbiota]]: The diet-host mediator; fibre, SCFAs and individual responses.
 - [[horizontal-gene-transfer]]: The main environmental risk of these organisms, and what the genome screens look for.
 - [[machine-learning]]: Classical ML and its deep-learning subset, the workflow, and its data and interpretability limits.
+- [[metagenome-assembled-genome]]: A genome binned from a metagenome; the evidence standard when a strain cannot be cultured.
 - [[model-based-optimization]]: Optimising against a proxy model offline, with guardrails against OOD failure.
 - [[molecular-farming]]: Producing milk proteins in plant tissue, seed or chloroplast; cheap biomass, low titer, plant-specific glycans.
 - [[multiomics-integration]]: Early, intermediate and late fusion; feature-level most accurate, decision-level most interpretable.
@@ -370,9 +393,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[safe-by-design]]: Embedding safety constraints in the generative objective rather than screening after.
 - [[sequence-function-gap]]: Structure can be predicted; catalytic activity and specificity still cannot.
 - [[stability-activity-tradeoff]]: Active-site gains often cost stability; the reason for distal-site work.
+- [[starter-culture]]: The defined inoculum industrial fermentation needs; absent for traditional foods.
 - [[synthetic-biology]]: Engineering discipline aiming at predictable, programmable control of living systems.
 - [[synthetic-gene-circuit]]: Engineered networks of sensors, processors and actuators; the level where generative AI has made least progress.
 - [[synthetic-genome]]: Genome-length designed DNA; generated in silico up to megabase scale, built and validated only at phage scale.
+- [[synthetic-microbial-community]]: A deliberately built community meant to replace an undefined traditional inoculum.
 - [[terpenoid]]: The 50 000-compound class behind most natural flavour and fragrance molecules.
 - [[transfer-learning]]: Pre-train large, fine-tune small; how a tiny taste dataset was made usable.
 - [[virtual-cell]]: Simulating an enzyme inside a whole modelled cell rather than in isolation.
@@ -422,10 +447,12 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[bayesian-optimization]]: Experiment-efficient search over fermentation media and feeding (90 runs where DoE needs 3–30 times more); also used to fine-tune food formulas.
 - [[bitterpep-gcn]]: Graph network classifying peptides bitter or not; 80% accurate against a human panel.
 - [[caclens]]: Deep multi-task graph network that mined the enzyme ZD7.
+- [[carveme]]: The one top-down GEM reconstruction tool of the nine surveyed.
 - [[cello]]: Rule-based circuit design automation that compiles Verilog specifications into genetic constructs; the pre-AI baseline.
 - [[chroma]]: Generative protein design framework with user control through structural, semantic and natural-language constraints.
 - [[classifier-free-guidance]]: Implicit conditioning (CFG) for generative protein design without an external classifier; a gradient-free route to safety constraints.
 - [[clean]]: Contrastive learning for EC-number annotation; F1 0.865 at high identity, 0.67 at 10%.
+- [[cobra-toolbox]]: The constraint-based analysis package most of the review's community tools extend.
 - [[coda]]: CNN-guided optimization platform that engineers cell-type-specific enhancers validated in human cell lines.
 - [[codonbert]]: BERT-based codon-optimization model with cross-attention; accuracy reported only in words, validation not stated.
 - [[codontransformer]]: Transformer trained across 164 species for host-specific coding-sequence generation.
@@ -446,7 +473,9 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[evo-2]]: Successor to Evo with a one-million-base context, extending genome generation to eukaryotic chromosomes.
 - [[evolvepro]]: In silico directed evolution platform that uses active learning to reach active variants in few cycles.
 - [[flow-matching]]: Generative framework paired with diffusion throughout the literature on protein and DNA design.
+- [[flux-balance-analysis]]: The commonest COBRA method; suitable for communities of up to about ten members.
 - [[foldx]]: Empirical energy function for the stability effect of mutations.
+- [[gapseq]]: Bottom-up GEM reconstruction with the most elaborate gap-filling of the nine.
 - [[gemorna]]: Multimodal transformer that designs mRNA coding sequences and UTRs, validated in vaccinated mice.
 - [[generative-adversarial-network]]: Generator-discriminator pair; the architecture behind most experimentally validated AI-designed regulatory DNA and RNA.
 - [[generative-pre-trained-transformer]]: The autoregressive, decoder-only transformer; one kind of autoregressive language model, used for protein and RNA sequence generation.
@@ -459,6 +488,10 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[icase]]: Compressibility-based ML strategy for the stability-activity trade-off.
 - [[inverse-folding]]: Mapping structures to sequences; where industrial robustness is decided.
 - [[k-means-clustering]]: Partition clustering of dietary patterns and users for diet recommendation.
+- [[metage2metabo]]: Graph-based network expansion; tolerates draft genomes, predicts fluxes less accurately.
+- [[mixomics]]: R package for multivariate integration of omics datasets.
+- [[modelseed]]: Bottom-up reconstruction tool and the database five of the nine tools build on.
+- [[mofa]]: Unsupervised statistical integration of several omics layers, with imputation.
 - [[molecular-docking]]: Structure-based simulation of enzyme–substrate binding modes and mutation effects; first step of the rational-design pipeline.
 - [[molecular-dynamics]]: Atomic-level simulation; the dynamic check that static structures lack.
 - [[nevermore]]: Multi-objective safety optimisation blueprint borrowed from ligand design.
@@ -487,6 +520,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[rnagenesis]]: Generative RNA foundation model (named only in the reference list) behind de novo structurally constrained sgRNAs validated in human cells.
 - [[rosetta]]: Physics-based suite for energy scoring, inverse folding and theozyme matching.
 - [[rosettafold]]: Structure prediction for large, multi-domain proteins.
+- [[smetana]]: Scores metabolic exchanges between community members by mixed-integer programming.
 - [[spgo]]: Generative designer of Sec-type signal peptides that beat natural ones, by region-partitioned modelling.
 - [[support-vector-machine]]: Kernel classifier and regressor; adulteration, origin and nutrient content.
 - [[thermorl]]: Hierarchical reinforcement learning for global stabilising mutations.
@@ -497,8 +531,10 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 
 ### Datasets
 
+- [[bigg]]: Model database behind CarveMe and in two other tools' database lists.
 - [[bps-1000]]: Database of 570 bitter and 423 non-bitter peptides; the source of both designed libraries.
 - [[gene-ontology]]: The annotation vocabulary supplying the conditioning labels for generative protein design.
+- [[kegg]]: Pathway and orthology database; also the unit of the water/milk kefir comparison.
 - [[protein-data-bank]]: Public protein structure archive; a data foundation for AI protein design and the source of static crystal structures used as docking input.
 - [[uniprot]]: Public protein sequence repository credited as a data foundation for AI protein design, and the source of the milk-protein sequences in a figure.
 

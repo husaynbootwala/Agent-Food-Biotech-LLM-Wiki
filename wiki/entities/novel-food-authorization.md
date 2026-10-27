@@ -3,9 +3,9 @@ title: "Novel food authorization"
 type: entity
 category: regulatory-safety
 aliases: ["novel food framework", "premarket authorization", "novel food pathway"]
-sources: [lu-2026-microbial-proteins]
+sources: [lu-2026-microbial-proteins, khan-2026-water-kefir]
 created: 2026-10-23
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Novel food authorization
@@ -77,6 +77,23 @@ philosophy the jurisdiction follows — product-based in the US, process-based i
   recommendations are "mutual recognition agreements", aligned safety-assessment frameworks and
   "transparent communication channels".
 
+
+### In [[khan-2026-water-kefir]]
+
+- **A designed starter culture is a novel food ingredient.** "In the European Union (EU), any food
+  without a significant history of consumption in the EU before May 15, 1997, is considered a novel
+  food and they are covered by regulation (EU) 2015/2283. Fermented food-associated microbial
+  cultures are regarded as a type of food ingredient, and when new starter cultures are introduced,
+  such as GSMM-guided SynComs, they will be covered by novel food regulations and require risk
+  assessments" (§Regulatory and safety considerations…, p. 14).
+- **The QPS list is the shortcut, and it is partial.** Strains already on it carry an established
+  safety status for a stated use; everything else triggers "a rigorous risk assessment … EFSA safety
+  assessments for non-QPS species are triggered by application for market authorisation for products
+  containing the strain(s)" (p. 14). See [[efsa]].
+- **Acceptance is treated as a separate hurdle from authorisation**: "in the context of fermented
+  foods, the term 'synthetic microbial community' may imply something unnatural", which the review
+  raises alongside the regulatory requirements rather than as part of them (p. 15).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -110,3 +127,4 @@ Register entries that involve this page:
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.4.1, p. 11; §3.3.3, p. 16;
   §4.5.1, p. 20; §4.5.2.1, p. 21; §4.5.2.2, pp. 21–22; §4.5.2.3, p. 22; §4.5.2.4, pp. 22–23; §4.5.3,
   p. 23; Table 2, p. 21; Fig. 5, p. 22
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Regulatory and safety considerations…, pp. 14–15

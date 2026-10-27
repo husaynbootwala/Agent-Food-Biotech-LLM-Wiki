@@ -3,9 +3,9 @@ title: "GRAS"
 type: entity
 category: regulatory-safety
 aliases: ["Generally Recognized As Safe"]
-sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering]
+sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering, khan-2026-water-kefir]
 created: 2026-10-16
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # GRAS
@@ -86,6 +86,19 @@ framework the same review discusses for AI-designed enzymes (§5.4, p. 14).
   computationally designed enzymes, as a cost that design methods must anticipate rather than a
   downstream formality (ingest inference).
 
+
+### In [[khan-2026-water-kefir]]
+
+- **It is the US counterpart of EFSA's QPS list for this purpose**: "microbial strains used in foods
+  are regulated by the Generally Recognized as Safe (GRAS) inventory of the Food and Drug
+  Administration (FDA)" (§Regulatory and safety considerations…, p. 14).
+- **The review's framing is comparative and brief.** It spends several paragraphs on the EU route —
+  QPS, its qualifications, the novel-food regulation and the WGS guidance — and one sentence on GRAS,
+  so the asymmetry in this wiki's coverage of the two routes follows the source (ingest observation).
+- **What a GRAS-type assessment would have to cover here is a community, not a strain.** The review's
+  point throughout is that a [[synthetic-microbial-community]] is several organisms at once, each
+  needing its own safety and AMR assessment (p. 14).
+
 ## Agreements & Contradictions
 
 Register entries that involve this page:
@@ -110,3 +123,4 @@ Register entries that involve this page:
   §2.2.1, pp. 8–9; §2.3.2, p. 9; §2.4.1, pp. 10–11; §2.4.2, p. 11; §2.5.1, p. 11; §2.5.2, p. 11;
   §2.5.3, p. 12; §3.2, pp. 13–15; §4.5.1, p. 20; §4.5.2.2, p. 22; Table 2, p. 21
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §5, p. 12
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Regulatory and safety considerations…, p. 14
