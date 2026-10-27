@@ -6,7 +6,7 @@ aliases: ["isoelectric point precipitation"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Isoelectric precipitation
@@ -21,8 +21,8 @@ bringing it down near pH 4.5 at about 77% purity without resolving the other tar
 | Field | Value |
 |---|---|
 | Steps or unit operations | a single precipitation step in the [[downstream-processing]] train, listed under precipitation in Fig. 2E ([[guo-2026-milk-proteins]] Fig. 2, p. 6; §3.4, p. 10); the review gives no further unit operations |
-| Key parameters | pH, set near the target's isoelectric point (pH 4.5 for [[casein]]); for the related salt and polysaccharide routes, the precipitant and the pH (hexametaphosphate; alginate at pH 3) (§3.4, p. 10) |
-| Scale | not stated (§3.4, p. 10) |
+| Key parameters | pH, set near the target's isoelectric point (pH 4.5 for [[casein]]). [[lu-2026-microbial-proteins]] groups the method with the other solubility-based bulk steps that "exploit solubility differences for rapid bulk extraction", and its two worked cases turn on the precipitant rather than pH — ammonium sulfate with dialysis for [[phycocyanin]], and ammonium sulfate with ethanol for [[resilin-like-protein]] (§3.5, p. 17; §2.6.2, pp. 12–13); for the related salt and polysaccharide routes, the precipitant and the pH (hexametaphosphate; alginate at pH 3) (§3.4, p. 10) |
+| Scale | not stated (§3.4, p. 10); not stated either for the two [[lu-2026-microbial-proteins]] cases, though the resilin one is described as a "column-free purification protocol" that replaced chromatography outright — the review's clearest such case, in a review that otherwise calls chromatography "indispensable" (§3.5, p. 17) |
 | Approach combination | n/a: the review reports the purity and recovery figures from cited studies and does not describe how any precipitation route was designed or optimized (§3.4, p. 10) |
 | Source wording | "whereas isoelectric precipitation is selective for casein, bringing it down near pH 4.5 at about 77% purity without resolving the other targets" (§3.4, p. 10) |
 | Classification rationale | `Not stated`: no optimization approach is attributed to the precipitation routes (ingest inference) |

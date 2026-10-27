@@ -19,12 +19,12 @@ agent in a wheat flour rheological system ([[wu-2026-food-enzymes]] Table 1, p. 
 | Field | Value |
 |---|---|
 | EC number | not stated |
-| Source organism | not stated (Table 1, p. 2) |
+| Source organism | not stated for the engineered variant ([[wu-2026-food-enzymes]] Table 1, p. 2); the GRAS-notified maltogenic amylase is from *Geobacillus stearothermophilus* expressed in *Escherichia coli* ([[lu-2026-microbial-proteins]] GRN No. 1097, reference list, p. 25) |
 | Mutations | V296F/K418I (Table 1, p. 2) |
 | Screening or selection method | guided by the language model [[pro-prime]]; wet-lab screening not described (Table 1, p. 2) |
 | Library size | not stated |
 | Rounds | not stated |
-| Measured improvements | 2.16-fold specific activity; optimal temperature 60 → 65 °C; > 60% residual activity after 30 min at 55–80 °C; effective at 45 ppm vs. 60 ppm wild type (Table 1, p. 2) |
+| Measured improvements | in the food matrix the variant delayed staling at a lower dose than the wild type, reducing crumb hardness and improving elasticity, which is why [[wu-2026-food-enzymes]] uses the case as evidence that designed enzymes keep their performance outside purified buffer (§1, p. 2; Table 1, p. 2). In buffer: 2.16-fold specific activity; optimal temperature 60 → 65 °C; > 60% residual activity after 30 min at 55–80 °C; effective at 45 ppm vs. 60 ppm wild type (Table 1, p. 2) |
 | Approach combination | single approach: the variant is attributed to the language model [[pro-prime]], with no second method named (Table 1, p. 2) |
 | Source wording | "Language model Pro-PRIME" (Table 1, p. 2) |
 | Classification rationale | `ML-guided engineering`: a language model proposed the variant, and the review places the case under AI-guided molecular modification rather than de novo design (ingest inference) |

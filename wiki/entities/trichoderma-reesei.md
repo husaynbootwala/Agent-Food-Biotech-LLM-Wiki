@@ -6,7 +6,7 @@ aliases: ["T. reesei"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 engineering_approach: [Heterologous expression, CRISPR/genome editing]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Trichoderma reesei
@@ -20,7 +20,7 @@ chassis" for [[precision-fermentation]] of milk proteins ([[guo-2026-milk-protei
 | Field | Value |
 |---|---|
 | Species | *Trichoderma reesei*; no strain designation is given ([[guo-2026-milk-proteins]] §3.1, p. 5) |
-| Food role | production host (secretory eukaryotic chassis) for food-grade enzyme preparations and heterologous proteins, including milk proteins (§3.1, p. 5; §4.1, p. 10) |
+| Food role | in [[lu-2026-microbial-proteins]] the body text never discusses the species: it appears only in two GRAS notices the reference list cites, for lysozyme (GRN No. 853) and an engineered triacylglycerol lipase (GRN No. 1196), so that source contributes US regulatory precedent rather than any reported performance (reference list, p. 26; §2.4.2, p. 11; §2.5.3, p. 12; ingest observation). Otherwise production host (secretory eukaryotic chassis) for food-grade enzyme preparations and heterologous proteins, including milk proteins (§3.1, p. 5; §4.1, p. 10) |
 | Parent strain | not stated (§3.1, p. 5) |
 | Genetic modifications | chromosomal integration of the foreign gene, random or site-specific, rather than plasmid-based replication (§3.1, p. 6); knockout of agsA, agsB, sph3 and uge3 by [[crispr-cas9]] to promote mycelial dispersion (§3.1, p. 6) |
 | Products | bovine [[beta-lactoglobulin]] and human [[lactoferrin]] in the review's survey (Table 1, pp. 11–12); more generally food-grade enzyme preparations and heterologous proteins (§3.1, p. 5) |

@@ -22,12 +22,12 @@ constraints on a neural network ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 1
 | Field | Value |
 |---|---|
 | Architecture | not described in the source; combined with reinforcement learning algorithms, and as constraints inside the Metabolic-Informed Neural Network (MINN) ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 18) |
-| Task | adaptive bioprocess optimisation (determining polysaccharide supplementation in kefir fermentation); biologically plausible predictions in systems biology and nutrigenomics ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 18) |
-| Inputs | not stated |
+| Task | three different uses across the sources: in [[ullah-2026-enzyme-engineering]], whole-metabolism modelling combined with "constraint-based flux balance equations, and reinforcement learning algorithms" to catch what single-enzyme optimisation misses — "metabolic burden, resource competition, and interactions between pathways" — with AI-driven flux balance analysis selecting enzyme candidates for fatty-acid production in [[yarrowia-lipolytica]] (§4.3, pp. 10–12); in [[lu-2026-microbial-proteins]], risk assessment rather than strain design, where "ecological implications are modeled through genome-scale metabolic reconstructions facilitated by COBRA/memote" (§4.4, p. 20); and adaptive bioprocess optimisation (determining polysaccharide supplementation in kefir fermentation); biologically plausible predictions in systems biology and nutrigenomics ([[xiao-2025-ml-omics]] §2.2, p. 4; §7.2, p. 18) |
+| Inputs | transcriptomic, proteomic, metabolomic and fluxomic data for the whole-metabolism models ([[ullah-2026-enzyme-engineering]] §4.3, p. 12; see [[multiomics-integration]]); not stated in the other two sources |
 | Outputs | not stated beyond "optimal polysaccharide supplementation strategies" (§2.2, p. 4) |
 | Training data | n/a (a mechanistic model; the data used by the hybrid systems are not stated) |
 | Performance | "notable improvements in the antioxidant activity and stability of probiotic consortia" in kefir, with no numbers (§2.2, p. 4) |
-| Validation details | not stated |
+| Validation details | not stated. [[lu-2026-microbial-proteins]] names the toolchain for its biosafety use and reports no model, organism, prediction or validation for it (§4.4, p. 20; ingest observation) |
 | Code or weights | not stated |
 | Source wording | "the integration of genome-scale metabolic models (GEMS) with reinforcement learning algorithms represents a shift from descriptive modeling to adaptive bioprocess optimization" (§2.2, p. 4) |
 | Classification rationale | `Constraint-based/Systems Biology` for the model itself; `Hybrid` because both uses in the source couple it to learning (reinforcement learning; the neural network in MINN) (ingest inference) |

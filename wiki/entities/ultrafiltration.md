@@ -6,7 +6,7 @@ aliases: ["UF"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Ultrafiltration
@@ -22,8 +22,8 @@ charge-based methods work better" ([[guo-2026-milk-proteins]] §3.4, p. 10).
 | Field | Value |
 |---|---|
 | Steps or unit operations | micro-/ultrafiltration for clarification, as an alternative to centrifugation for removing cells from the broth ([[guo-2026-milk-proteins]] §3.4, p. 10; Fig. 2, p. 6); cascaded ultrafiltration as a fractionation step for the whey proteins (§3.4, p. 10) |
-| Key parameters | the size difference between the species to be separated; the review gives no membrane cut-offs, pressures or stage numbers, only that the mannan range of roughly 2–242 kDa overlaps the target proteins and that [[alpha-lactalbumin]] and [[beta-lactoglobulin]] are close in size (§3.4, p. 10) |
-| Scale | not stated (§3.4, p. 10) |
+| Key parameters | membrane material in [[lu-2026-microbial-proteins]], which names "cellulose acetate membranes valued for their stability, hydrophilicity, and cost-effectiveness" (§3.5, p. 17); otherwise the size difference between the species to be separated, and the review gives no membrane cut-offs, pressures or stage numbers, only that the mannan range of roughly 2–242 kDa overlaps the target proteins and that [[alpha-lactalbumin]] and [[beta-lactoglobulin]] are close in size (§3.4, p. 10) |
+| Scale | `industrial` for the one commercial process, [[impossible-foods]] recovering soy leghemoglobin by lysis then ultrafiltration to "> 65% purity" ([[lu-2026-microbial-proteins]] §2.1.1, p. 4); not stated otherwise (§3.4, p. 10) |
 | Approach combination | n/a: the review reports the use of cascaded ultrafiltration from a cited study and does not describe how it was designed or optimized (§3.4, p. 10) |
 | Source wording | "Because mannan overlaps the proteins in size, roughly 2–242 kDa, size-based membrane separation removes it poorly, so charge-based methods work better" (§3.4, p. 10) |
 | Classification rationale | `Not stated`: no optimization approach is attributed to the filtration steps anywhere in the article (ingest inference) |

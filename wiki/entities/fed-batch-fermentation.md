@@ -6,7 +6,7 @@ aliases: ["fed-batch", "fed-batch culture"]
 sources: [xiao-2025-ml-omics, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: [ML-guided, DoE/RSM]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Fed-batch fermentation
@@ -20,8 +20,8 @@ cues" ([[xiao-2025-ml-omics]] §3, p. 5).
 | Field | Value |
 |---|---|
 | Steps or unit operations | not described beyond feeding during fermentation ([[xiao-2025-ml-omics]] §3, p. 5); in [[guo-2026-milk-proteins]], closed-loop feeding driven by on-line monitoring of a substrate, and feeding strategies optimized alongside carbon-source concentrations (§3.3, p. 10; §6.3, p. 19) |
-| Key parameters | feeding strategy, adjusted dynamically to real-time metabolic cues; outputs yeast yield and ethanol byproduct ([[xiao-2025-ml-omics]] §3, p. 5); substrate concentration held in an optimal range, plus temperature, pH and dissolved oxygen as the industrial-scale heterogeneities, and glutathione concentration and pH as the transfer-learning extension ([[guo-2026-milk-proteins]] §3.3, pp. 9–10; §6.3, p. 19) |
-| Scale | not stated in [[xiao-2025-ml-omics]] (§3, p. 5); `bench` for the one Table 1 row that names the mode, a 12-L fed-batch fermentation ([[guo-2026-milk-proteins]] Table 1, p. 11); `industrial` for the fed-batch soft-sensor work (§6.4, p. 19) |
+| Key parameters | growth rate where it is controlled at all: [[lu-2026-microbial-proteins]] reports 13,600 mg/L [[collagen]] at 0.15 h⁻¹ and 570 mg/L/h, with 0.1 and 0.25 h⁻¹ both giving lower yields and more acetate, and elsewhere gives only a feeding strategy such as methanol/glycerol 4:1 (§2.3.2, p. 9; §2.4.1, p. 10); "high-cell-density" qualifies most of its rows without a density ever being defined (ingest observation). Otherwise feeding strategy, adjusted dynamically to real-time metabolic cues; outputs yeast yield and ethanol byproduct ([[xiao-2025-ml-omics]] §3, p. 5); substrate concentration held in an optimal range, plus temperature, pH and dissolved oxygen as the industrial-scale heterogeneities, and glutathione concentration and pH as the transfer-learning extension ([[guo-2026-milk-proteins]] §3.3, pp. 9–10; §6.3, p. 19) |
+| Scale | not stated in [[xiao-2025-ml-omics]] (§3, p. 5); in [[lu-2026-microbial-proteins]] it is the default mode behind the review's larger titers, named in six Table 1 rows (pp. 6–8) whose vessels are mostly unstated; `bench` for the one Table 1 row that names the mode, a 12-L fed-batch fermentation ([[guo-2026-milk-proteins]] Table 1, p. 11); `industrial` for the fed-batch soft-sensor work (§6.4, p. 19) |
 | Approach combination | deep learning controlled the feeding, by deep reinforcement learning per the cited study's title ([[xiao-2025-ml-omics]] §3, p. 5; reference 56, p. 22). In [[guo-2026-milk-proteins]] two further routes are given: biosensor- or spectroscopy-based closed-loop control (§3.3, p. 10), and Bayesian optimization of carbon source and feeding in [[komagataella-phaffii]], extended by transfer learning (§6.3, p. 19) |
 | Source wording | "DL has been applied to optimize fed-batch fermentation processes for baker's yeast" ([[xiao-2025-ml-omics]] §3, p. 5); "12-L fed-batch fermentation 56.9 mg/L" ([[guo-2026-milk-proteins]] Table 1, p. 11); "maintaining substrate concentrations within the optimal range through closed-loop fed-batch feeding" ([[guo-2026-milk-proteins]] §3.3, p. 10) |
 | Classification rationale | `ML-guided` for the learned feeding policy in [[xiao-2025-ml-omics]] (§3, p. 5) and the Bayesian-optimization and model-predictive-control work in [[guo-2026-milk-proteins]] (§6.3, p. 19). `DoE/RSM` is added because the same source reports Bayesian optimization replacing and extending conventional design of experiments for the feeding design space, with DoE as the stated baseline (§6.3, p. 19) (ingest inference) |

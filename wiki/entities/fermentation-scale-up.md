@@ -6,7 +6,7 @@ aliases: ["scale-up"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: [Mechanistic modelling, ML-guided, Other]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Fermentation scale-up
@@ -21,8 +21,8 @@ preserved as the vessel grows (§3, p. 5).
 | Field | Value |
 |---|---|
 | Steps or unit operations | laboratory, then pilot, then industrial production ([[guo-2026-milk-proteins]] §3.3, p. 9); Fig. 2D presents the stage as bioreactor control integrated with feeding strategies and closed-loop secretion feedback for process stabilization (Fig. 2, p. 6) |
-| Key parameters | temperature, pH, substrate gradients and dissolved oxygen, which stay heterogeneous at industrial scale (§3.3, p. 9); feeding rates, aeration and agitation speed are the handles adjusted by process sensors (§3.3, p. 10) |
-| Scale | the full progression `bench` to `pilot` to `industrial` is the subject of the section (§3.3, p. 9); the review states that validation beyond the hundred-litre scale is largely missing (§4.2, p. 13) and that reported titers are "largely achieved under optimized laboratory or pilot-scale conditions" (§7, p. 19) |
+| Key parameters | pH, aeration, mixing and evaporation are what [[lu-2026-microbial-proteins]] blames for shake-flask data being "poorly predictive of fermenter performance", alongside variability in industrial media (§3.4, p. 16); its prescription is an "[e]arly transition to pilot-scale fermentation and standardized media formulations". Also temperature, substrate gradients and dissolved oxygen, which stay heterogeneous at industrial scale (§3.3, p. 9); feeding rates, aeration and agitation speed are the handles adjusted by process sensors (§3.3, p. 10) |
+| Scale | the full progression `bench` to `pilot` to `industrial` is the subject of the section (§3.3, p. 9); [[lu-2026-microbial-proteins]] has one worked ladder, [[elastin-like-polypeptide]] from 990 mg/L in shake flask to above 5000 mg/L in 5-, 200- and 500-L bioreactors (§2.3.3, p. 10), plus two smaller ones into 5-L vessels for [[silk-protein]] and [[lysozyme]], while every other result in that review stops at the vessel it was produced in (§2.4.2, p. 11; §2.6.1, p. 12; ingest observation); the review states that validation beyond the hundred-litre scale is largely missing (§4.2, p. 13) and that reported titers are "largely achieved under optimized laboratory or pilot-scale conditions" (§7, p. 19) |
 | Approach combination | robustness first (membrane and transporter engineering of the chassis, §3.3, pp. 9-10), then dynamic regulation during the run by two routes: biosensor-based genetic feedback circuits, and physical process sensors driving feeding, aeration and agitation (§3.3, p. 10); §6.4 adds machine-learning process control and CFD-metabolic modelling of the vessel (§6.4, p. 19) |
 | Source wording | "While laboratory-stage chassis strains are cultivated under tightly controlled conditions, industrial-scale bioreactors exhibit persistent heterogeneities in temperature, pH, substrate gradients, and dissolved oxygen (DO), compelling microorganisms to continuously reprogram their metabolic pathways and triggering metabolic drift" (§3.3, p. 9) |
 | Classification rationale | `Mechanistic modelling` for the CFD-metabolic modelling of impeller configuration, `ML-guided` for machine-learning process control and interpretable soft sensors (both §6.4, p. 19), and `Other` for the biosensor-based genetic feedback circuits and physical process-sensor control of §3.3 (p. 10), which the `approach` vocabulary does not name (ingest inference on the vocabulary mapping) |
