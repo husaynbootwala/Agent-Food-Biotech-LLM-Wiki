@@ -12,7 +12,8 @@ indicate higher similarity for DDSM.
 
 **Page:** 7 (PDF page index) · **Image file:** `fig-3.png` (1335 × 1557 px, embedded raster exported
 losslessly; 300 dpi at its printed size). Panel D was additionally re-rendered from the page at 600 dpi
-to read its cell labels. · **read_via:** `visual` (caption: `text-layer`)
+to read its cell labels. · - read_via: visual, text-layer
+- read_via notes: the panels were read from 300 dpi renders of the page; the caption comes from the text layer
 
 ## A — training-trajectory line plot
 X axis **Epoch**, 0–~58, ticks every 10. Y axis **Inner Distance**, ticks at 18, 19, 20, 21. Linear.

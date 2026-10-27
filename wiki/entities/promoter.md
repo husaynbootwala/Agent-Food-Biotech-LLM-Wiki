@@ -3,7 +3,7 @@ title: "Promoter"
 type: entity
 category: gene-protein
 aliases: ["promoters", "synthetic promoter"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, chen-2020-terpenoid-flavor]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, chen-2020-terpenoid-flavor, du-2024-synthetic-promoter]
 created: 2026-10-22
 updated: 2026-10-27
 ---
@@ -113,19 +113,6 @@ Further points the article makes about promoters specifically:
   promoter control", and the two *S. cerevisiae* rows combining an orthogonal NPP pathway with a
   "dynamic promoter" (Table 2, p. 3).
 
-## Quantitative Data
-
-| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
-|---|---|---|---|---|---|---|
-| Experimental success rate of [[promodgde]]-designed promoters | over 60 | % | [[escherichia-coli]]; [[saccharomyces-cerevisiae]] | not stated | success criterion, target expression strength and n not stated | [[kim-2026-genai-synbio]] p. 7 |
-| Titer of human α-lactalbumin from promoter and signal-peptide screening | 122.04 | µg/mL | [[bacillus-subtilis]]; strain not stated | not stated | promoter and signal-peptide screening; no vessel, temperature, pH or time stated | [[guo-2026-milk-proteins]] Table 1, p. 11 |
-
-## Agreements & Contradictions
-
-Register entries that involve this page:
-
-- [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
-
 ### In [[lu-2026-microbial-proteins]] (§2.1.1, p. 4; §2.2.2, p. 9; §2.4.1, p. 10; §2.5.1, p. 11; §2.5.3, p. 12; §3.3.1, p. 15)
 
 - **Promoter choice is the lever the review pulls most often**, and in this source it is usually
@@ -147,6 +134,58 @@ Register entries that involve this page:
   with ribosome binding sites, untranslated regions, terminators and regulatory proteins (§3.3.1,
   p. 15).
 
+### In [[du-2024-synthetic-promoter]]
+
+The wiki's first primary study of promoter design — the earlier sources are reviews that cite such
+work, and this one is a piece of it, by the group whose WGAN [[kim-2026-genai-synbio]] calls "a
+pioneering study" (p. 6).
+
+- **What a designed promoter has to get right, as six measurable things.** The paper proposes "a
+  structured set of criteria for effectively comparing the performance of generative models"
+  (Abstract, p. 2), and they divide cleanly: three knowledge-based — conserved −10 and −35 motifs
+  ([[sequence-logo]]), an inter-motif spacing near 17 bp, and dissimilarity from the host genome
+  ([[blast]]) — and three data-driven — [[gc-content]], [[k-mer-frequency]] and [[edit-distance]]
+  diversity. The first three encode what is known about *E. coli* promoters; the last three ask only
+  that the generated distribution match the natural one.
+- **The −10 and −35 motifs are the structure everything turns on.** "The core motifs in the −10 and
+  −35 regions are known to be the most significant features", with TATAAT at −10, and "the inter
+  motif distance between the −10 and −35 regions is typically around 17 bp for better RNA polymerase
+  binding" (p. 4). A generated promoter that reproduces the motifs but not the spacing has not
+  reproduced the part that matters.
+- **A designed promoter should *not* resemble a natural one.** "MDM-generated promoters shall be
+  distinct from natural promoters as high level of sequence resemblance will increase the likelihood
+  of homologous recombination" (p. 4) — so similarity to the host genome is a defect, checked by
+  [[blast]] and found absent (Fig. 2C, p. 5).
+- **The design target was 50 bp**, with 80, 165 and 1,000 bp benchmarks used only computationally
+  (p. 4). The *in vivo* work is entirely at 50 bp.
+- **Result:** 24 [[multinomial-diffusion-model]] designs built, 24 functional, and the paper reports 119%
+  of [[bba-j23119]] for its strongest design (p. 7). It is the one result on this page where every designed sequence was
+  measured and the reported success rate is complete rather than "over 60%"
+  ([[kim-2026-genai-synbio]] p. 7 gives the 60% figure with no denominator; ingest observation).
+- **What the construct around the promoter had to control for.** A gene insulator, RiboJ, was placed
+  between promoter and ribosome binding site "to ensure that 5′ end of every transcript are identical
+  regardless the nature and effect of synthetic promoter", and a DT5 terminator upstream "to prevent
+  the influence of upstream components"; the vector is low-copy (p15A) "to ensure that the expression
+  level of the reporter gene is not masked by the effect of gene copy numbers" (p. 7). Promoter
+  strength measured without those controls is partly a property of the context, not the promoter
+  (ingest inference, from the three stated reasons).
+
+## Quantitative Data
+
+| Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
+|---|---|---|---|---|---|---|
+| Experimental success rate of [[promodgde]]-designed promoters | over 60 | % | [[escherichia-coli]]; [[saccharomyces-cerevisiae]] | not stated | success criterion, target expression strength and n not stated | [[kim-2026-genai-synbio]] p. 7 |
+| Titer of human α-lactalbumin from promoter and signal-peptide screening | 122.04 | µg/mL | [[bacillus-subtilis]]; strain not stated | not stated | promoter and signal-peptide screening; no vessel, temperature, pH or time stated | [[guo-2026-milk-proteins]] Table 1, p. 11 |
+| Highest activity of a de-novo-generated promoter, relative to [[bba-j23119]] | 119 | % | [[escherichia-coli]] NEB 5-alpha; sfGFP on pMDM-P15A-DT5-RiboJ-B0034-SFGFP-B0015 | microplate | LB + 50 µg/mL chloramphenicol, 1:100 dilution, 8 h, 200 µl/well, triplicates, 485/510 nm over OD₆₀₀; temperature not stated | [[du-2024-synthetic-promoter]] p. 7 |
+| Functional fraction of generated promoters selected for testing | 24 / 24 (100) | % | as above | microplate | designs pre-selected by a CNN expression predictor; "functional" = above a random control at 50% GC | [[du-2024-synthetic-promoter]] p. 7 |
+| Optimal inter-motif distance between the −10 and −35 regions | around 17 | bp | [[escherichia-coli]] | not stated | background value from the cited literature (refs 29, 30), not measured here; MDM output enriched at 16–18 bp | [[du-2024-synthetic-promoter]] p. 4 |
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+
+- [[contradictions#gan-limitations-versus-proteingan-success]]: tension (within one source); status open
+
 ## Relationships
 
 - **is-a** [[cis-regulatory-element]]
@@ -167,3 +206,4 @@ Register entries that involve this page:
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.1.2, p. 4; §2.2.2, p. 9;
   §2.3.1, p. 9; §2.4.1, p. 10; §2.5.1, p. 11; §2.5.3, p. 12; §3.3.1, p. 15
 - [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Transcriptional Control, p. 5; Table 2, p. 3; Fig. 3, p. 4
+- [[du-2024-synthetic-promoter]] (`15 synthetic promoter e.coli.pdf`): Abstract, p. 2; §MDM generates sequences capturing essential biological features of high quality, pp. 4–5; §MDM-generated promoters show high in vivo validation rate, p. 7; §Analysis of sequence logos and §Analysis of inter-motif distance, p. 13; §Analysis of BLAST search outcomes, p. 14; Figs 2–4, pp. 5, 7, 8

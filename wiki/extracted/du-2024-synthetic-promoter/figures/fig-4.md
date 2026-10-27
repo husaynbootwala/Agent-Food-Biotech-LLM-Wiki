@@ -9,7 +9,8 @@ marked in gray. Data are represented as mean ± SD from triplicates. All measure
 Table S1.
 
 **Page:** 8 (PDF page index) · **Image file:** `fig-4.png` (987 × 815 px, embedded raster exported
-losslessly; 300 dpi at its printed size) · **read_via:** `visual` (caption: `text-layer`)
+losslessly; 300 dpi at its printed size) · - read_via: visual, text-layer
+- read_via notes: the panels were read from 300 dpi renders of the page; the caption comes from the text layer
 
 One panel. A bar chart with error bars, bars sorted from tallest to shortest.
 - **Y axis:** "Fold change to BBa_J23119", linear, 0.0 to about 1.3, ticks every 0.2 from 0.0 to 1.2.

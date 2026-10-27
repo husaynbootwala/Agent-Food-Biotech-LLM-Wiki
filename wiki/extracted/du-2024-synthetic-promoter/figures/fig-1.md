@@ -9,8 +9,8 @@ box represents an undetermined position. As the denoising process progresses, al
 will eventually transform into known bases.
 
 **Page:** 3 (PDF page index) · **Image file:** `fig-1.png` (1335 × 861 px, the figure's own embedded
-raster exported losslessly; 300 dpi at its printed size) · **read_via:** `visual` (caption:
-`text-layer`)
+raster exported losslessly; 300 dpi at its printed size) · - read_via: visual, text-layer
+- read_via notes: the panels were read from 300 dpi renders of the page; the caption comes from the text layer
 
 A schematic in two registers; no axes, no plotted data, no numeric values anywhere. One panel, no panel
 letters.

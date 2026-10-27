@@ -7,8 +7,8 @@ The source gives this table no number and no caption line; it is the standard Ce
 extraction. (Tables S1 and S2 are referred to in the text but are in the supplemental information,
 which is not in `raw/`; see `gaps.md`.)
 
-**Page:** 11 (PDF page index) · **read_via:** `visual` (300 dpi renders of page 11) ·
-**Tool:** PyMuPDF 1.28.2 for the render; transcribed by hand.
+**Page:** 11 (PDF page index) · - read_via: visual
+- read_via notes: transcribed by hand from 300 dpi renders of page 11 (PyMuPDF 1.28.2)
 
 The PDF text layer returns this table with its cells out of order — the SOURCE and IDENTIFIER cells of
 the "Deposited data" and "Software and algorithms" blocks are interleaved with the wrong resource names,

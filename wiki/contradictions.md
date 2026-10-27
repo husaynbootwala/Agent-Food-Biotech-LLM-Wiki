@@ -2,7 +2,7 @@
 title: "Contradictions, Tensions & Open Questions"
 type: meta
 aliases: []
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, li-2024-phenolic-acids, chen-2020-terpenoid-flavor]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, li-2024-phenolic-acids, chen-2020-terpenoid-flavor, du-2024-synthetic-promoter]
 created: 2026-10-16
 updated: 2026-10-27
 ---
@@ -34,7 +34,7 @@ found yet.
 ## gan-limitations-versus-proteingan-success
 
 - **Type:** tension (within one source)
-- **Sources:** [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]] (update only), [[kim-2026-genai-synbio]] (update only), [[shi-2026-ai-enzyme-engineering]] (update only), [[ren-2026-protein-generation]] (update only)
+- **Sources:** [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]] (update only), [[kim-2026-genai-synbio]] (update only), [[shi-2026-ai-enzyme-engineering]] (update only), [[ren-2026-protein-generation]] (update only), [[du-2024-synthetic-promoter]] (update only)
 - **Claim A:** Early continuous-space generative models, "such as generative adversarial networks[,]
   struggled with this dual requirement due to mode collapse and the inherent difficulty of modeling
   high-dimensional physical constraints", a limitation "largely overcome by the advent of diffusion models"
@@ -73,12 +73,28 @@ found yet.
   p. 9); ren builds its own generator's third module on a conditional Wasserstein GAN and benchmarks
   two further GANs (§Method, p. 5; §Comparative analysis, pp. 7–8). Both concern sequence generation,
   so neither tests wu's structure-generation claim, and the entry stands (ingest observation).
+- **Update ([[du-2024-synthetic-promoter]]):** the first source to report a GAN failing in its own
+  hands, and it does so on **sequence** generation — the half the entry's Notes offered as the
+  reconciliation. The group that published the WGAN [[kim-2026-genai-synbio]] calls "a pioneering
+  study" writes that "Previous promoter generation approach with WGAN employed Wasserstein distance,
+  gradient penalty, and residual block to address this issue, but we still encountered
+  [[mode-collapse]] during the training process, where every sequence resembled a same pattern like
+  "AAA … AAA"", adding that the phenomenon "is particularly severe in discrete data spaces, such as
+  DNA" (p. 6). The failure is measured, not anecdotal: across a 60-epoch sweep the WGAN's
+  intra-sample [[edit-distance]] is lowest and least stable, and in the published comparison it is
+  trained for 12 epochs against 100 for two diffusion models "since higher training epochs might lead
+  to mode collapse and unstable output" (p. 4; Fig. 3A, p. 7). **This does not resolve the entry** —
+  no source still tests GANs on structure generation — but it removes the reconciliation the Notes
+  proposed: mode collapse is not confined to structure-space GANs, and a GAN can succeed at a
+  sequence task (the same WGAN produced validated promoters) while being unreliable at it. The
+  honest reading across all six sources is that GAN success claims and GAN mode-collapse claims are
+  about reliability, not capability (ingest inference).
 - **Status:** open (no source yet tests GANs on structure generation directly)
 - **Pages affected:** [[proteingan]], [[de-novo-protein-design]], [[xiao-2025-ml-omics]],
   [[generative-adversarial-network]], [[kim-2026-genai-synbio]], [[promoter]], [[enhancer]],
   [[ribosome-binding-site]], [[untranslated-region]], [[rna-toehold-switch]],
   [[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]], [[proteinrg]], [[proteogan]],
-  [[oplgan]]
+  [[oplgan]], [[du-2024-synthetic-promoter]], [[mode-collapse]], [[diffusion-model]]
 
 ## allergenicity-prediction-for-de-novo-enzymes
 
@@ -959,3 +975,36 @@ found yet.
   one set of conditions, which no ingested source reports.
 - **Pages affected:** [[saccharomyces-cerevisiae]], [[product-toxicity]], [[limonene]],
   [[adaptive-laboratory-evolution]], [[chen-2020-terpenoid-flavor]], [[li-2024-phenolic-acids]]
+
+## mdm-vs-ddsm-motif-pair-count
+
+- **Type:** contradiction (within one source) (minor)
+- **Sources:** [[du-2024-synthetic-promoter]]
+- **Claim A:** "MDM outperforms WGAN on 34/36(94.4%) motif pairs and outperforms DDSM on 24/
+  36(66.7%) motif pairs (Figure 3D, also see Figures S6 and S7)"
+  ([[du-2024-synthetic-promoter]] §MDM decouples the weak signal mixing, p. 6).
+- **Claim B:** Figure 3D, the panel cited for the MDM-versus-DDSM number, is a 6 × 6 heat map in which
+  the (306, 306) cell is left white and carries no value: **35 of the 36 pairs are drawn**, and of the
+  35 labelled cells 23 are positive, 11 negative and one reads `-0.0`
+  ([[du-2024-synthetic-promoter]] Fig. 3D, p. 7; every cell transcribed in
+  [[extracted/du-2024-synthetic-promoter/figures/fig-3.md|the figure description]]).
+- **Conditions:** one simulation, so conditions are identical for both claims: 36,000 pseudo-sequences
+  of 50 bp built from six JASPAR fungal motifs (MA0266, MA0267, MA0277, MA0280, MA0300, MA0306) in all
+  36 pairs with a 13 bp spacer, 1,000 sequences per pair; MDM and DDSM trained 100 epochs each; 36,000
+  sequences sampled per model; the cell value is val(MDM) − val(DDSM), where val is the negative
+  log₂ cross-entropy between the generated and original spacer-length distributions
+  (§Simulations for decoupling mixed weak signals, p. 14; equation E2).
+- **Notes:** the text and the figure can both be right only if the undrawn cell is positive, which
+  would make 24 of 36. Nothing in the article states a value for that cell or says why it is blank; the
+  corresponding cell is also empty in the MDM and DDSM maps of Figure 3C, so it looks like a
+  systematic omission rather than a drawing error (ingest observation). The MDM-versus-WGAN figure of
+  34/36 cannot be checked at all, because its panel is Figures S6 and S7, which are in the supplemental
+  information and not in `raw/`.
+- **Why it is registered:** it changes what the wiki can state. 24/36 (66.7%) is the headline margin
+  over the closest competitor, it is carried on four pages, and the figure supports 23 of 35 rather
+  than 24 of 36. Registered as `(minor)` because the qualitative conclusion — MDM ahead of DDSM on
+  roughly two thirds of pairs — holds either way.
+- **Status:** open — resolvable only from the underlying data or the supplemental figures, neither of
+  which is in `raw/`.
+- **Pages affected:** [[multinomial-diffusion-model]], [[dirichlet-diffusion-score-model]],
+  [[du-2024-synthetic-promoter]]

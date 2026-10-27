@@ -16,7 +16,8 @@ level under the Wilcoxon signed-rank test.
 (The caption's "A)" is printed without an opening parenthesis.)
 
 **Page:** 5 (PDF page index) · **Image file:** `fig-2.png` (1569 × 1801 px, embedded raster exported
-losslessly; 300 dpi at its printed size) · **read_via:** `visual` (caption: `text-layer`)
+losslessly; 300 dpi at its printed size) · - read_via: visual, text-layer
+- read_via notes: the panels were read from 300 dpi renders of the page; the caption comes from the text layer
 
 Six panels in two columns, each column headed by a red section title.
 

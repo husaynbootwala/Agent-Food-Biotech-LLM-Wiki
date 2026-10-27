@@ -63,6 +63,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   balanced 16 058-sequence set; accuracy rises monotonically with embedding width from 93.4% to
   95.1%, and the models accept sequences with missing or nonstandard residues. The wiki's source for
   what a larger protein language model is worth on a downstream task.
+- [[du-2024-synthetic-promoter]]: *Synthetic promoter design in Escherichia coli based on
+  multinomial diffusion model* (2024). A discrete diffusion model generates 50 bp *E. coli*
+  promoters and is benchmarked against two other diffusion models and a WGAN on six criteria; 24
+  designs were built and all 24 worked, the best at 119% of BBa_J23119. The wiki's first primary
+  study of generative sequence design, and its first *in vivo* test of fully *de novo* DNA.
 - [[li-2024-phenolic-acids]]: *Recent Advances in Microbial Metabolic Engineering for Production of
   Natural Phenolic Acids* (2024). Review of microbial cell factories for the fourteen phenolic acids:
   precursor supply into the shikimate pathway, one engineered branch per acid, and dynamic regulation
@@ -169,10 +174,10 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[zymomonas-mobilis]]: Water kefir bacterium present in all nine reported SynCom designs.
 
 ### Genes & proteins
-
 - [[alpha-lactalbumin]]: Small calcium-binding whey protein; with β-lactoglobulin, the most tractable precision-fermentation target.
 - [[alpha-s1-casein]]: The calcium-sensitive casein scaffold; human and bovine forms differ in length, cysteines and phosphorylation.
 - [[aptamer]]: Short structured RNA that binds a ligand; an early target of generative RNA design.
+- [[bba-j23119]]: The strongest reported constitutive *E. coli* promoter; the denominator of every in vivo number in the MDM paper.
 - [[beefy-meaty-peptide]]: The umami example: 3160 mg/L in *B. subtilis* against 160 mg/L in *P. pastoris*.
 - [[beta-casein]]: The most abundant casein; cheap to extract, so a weak fermentation target, yet the best-compared recombinant casein.
 - [[beta-lactoglobulin]]: Lipocalin β-barrel of ruminant whey, absent from human milk; a major dairy allergen and an easy expression target.
@@ -202,7 +207,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[tas2r]]: The bitter taste receptor family whose constrained pockets motivate the short-motif hypothesis.
 - [[thaumatin]]: The only sweet protein approved in both the US and the EU; 300 mg/L in *P. pastoris*.
 - [[untranslated-region]]: Untranslated mRNA flank; 5' UTR design is one of the few well-characterized generative RNA contexts.
-
 ### Compounds & metabolites
 
 - [[1-8-cineole]]: C10 monoterpene ether; the titer its own source gives twice, as 635 and 653 mg/L.
@@ -296,7 +300,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[unfolded-protein-response]]: The ER stress-signalling pathway that limits secretion, and the engineering target that relieves it.
 
 ### Analytical methods
-
 - [[16s-rrna-gene-sequencing]]: Marker-gene profiling of gut microbes; sparse, limited taxonomic resolution.
 - [[duo-trio-test]]: Discrimination test against a reference; the procedure behind every taste threshold.
 - [[electronic-nose]]: Odour sensor array; with PCA and HCA it separated pig breeds; fused with e-tongue for flavour.
@@ -312,18 +315,20 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[nmr-spectroscopy]]: NMR metabolomics for olive-oil varieties and apple nutritional quality.
 - [[proteomics]]: Microbial protein expression under different diets; MS-based nutrient profiling.
 - [[sensory-panel]]: Twelve trained assessors; the ground truth the bitter-peptide pipeline is judged against.
+- [[sequence-logo]]: WebLogo-style conservation plot; the qualitative knowledge-based check on generated promoters.
 - [[t-sne]]: Dimensionality reduction used to compare whole sets of generated and natural sequences visually.
 - [[transcriptomics]]: Gene expression under diet or stress; revealed plasmid genes in acid-stressed Listeria.
 - [[volatilomics]]: Measurement of a fermentation's volatiles; the layer whose output is most species-specific.
 - [[whole-genome-sequencing]]: The cornerstone of production-strain risk assessment, and EFSA's standard method since 2025.
-
 ### Metrics
-
 - [[area-under-the-curve]]: AUC; the review's two AUC values are both 0.91, possibly one result reported twice.
 - [[catalytic-efficiency]]: kcat/Km and related activity measures; gains from 11% to 43.5-fold.
 - [[coefficient-of-determination]]: R2 for regression models and PERMANOVA; values from 0.5 (wine) to 0.996 (pork fat), not comparable.
+- [[edit-distance]]: Levenshtein distance, nearest-neighbour then averaged: the operational definition of sample diversity, and how mode collapse is detected.
+- [[gc-content]]: Scored as a Jensen–Shannon divergence between distributions; a marginal statistic a position-independent model passes easily.
 - [[half-life]]: The review's most-reported stability measure, always with a temperature.
 - [[isoelectric-point]]: A fidelity readout: recombinant caseins and whey proteins shift pI relative to native.
+- [[k-mer-frequency]]: 6-mer frequency correlation: the joint statistic that separates a deep generative model from a base-frequency table.
 - [[logp]]: Computed octanol–water partition coefficient; central for bitter peptides, yet it fails to separate tripeptides.
 - [[matthews-correlation-coefficient]]: Confusion-matrix summary that does not flatter a classifier on imbalanced data.
 - [[maximum-mean-discrepancy]]: Two-sample statistic testing whether generated sequences match the training distribution.
@@ -331,11 +336,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[melting-temperature]]: Tm and a thermal denaturation limit as thermostability measures; the undefined T50^10 is kept apart.
 - [[molecular-weight]]: Size axis of peptide chemical space; also the link between the two threshold units.
 - [[optimal-temperature]]: Activity optimum; both a design target and an ML prediction target.
+- [[pearson-correlation-coefficient]]: PCC; both the score of the k-mer criterion and the reported accuracy of kinetic and expression predictors.
 - [[postprandial-glucose-response]]: PPGR; identical meals vary up to 3-fold between people; gradient boosting predicts it.
 - [[shelf-life]]: Predicted by neural networks; avocado CNN error 0.92 days.
 - [[taste-recognition-threshold]]: Panel geometric mean; lower means more potent. WWW is the lowest at 4.13 micromol/L.
 - [[titer]]: Grams per litre — and the review's warning that it is an unreliable proxy for a market-ready product.
-
 ### Regulatory & safety
 
 - [[allergenicity-assessment]]: 80-residue sliding window above 35% identity, plus structure-based predictors.
@@ -354,7 +359,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[impossible-foods]]: The review's worked commercial example: *P. pastoris*, PAOX1, >65% purity, 0.8% S-Hb in the burger.
 
 ### Concepts
-
 - [[alternative-protein]]: The review's subject and its six-class taxonomy; what limits the field is integration, not yield.
 - [[biocontainment]]: Physical barriers and auxotrophic strains, against the escape of engineered production organisms.
 - [[biofoundry]]: Robotic laboratories running a closed-loop design-build-test-learn cycle without a person in it.
@@ -380,6 +384,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[horizontal-gene-transfer]]: The main environmental risk of these organisms, and what the genome screens look for.
 - [[machine-learning]]: Classical ML and its deep-learning subset, the workflow, and its data and interpretability limits.
 - [[metagenome-assembled-genome]]: A genome binned from a metagenome; the evidence standard when a strain cannot be cultured.
+- [[mode-collapse]]: The GAN failure the wiki has one first-hand account of: every sequence resembling “AAA … AAA”.
 - [[model-based-optimization]]: Optimising against a proxy model offline, with guardrails against OOD failure.
 - [[molecular-farming]]: Producing milk proteins in plant tissue, seed or chloroplast; cheap biomass, low titer, plant-specific glycans.
 - [[multiomics-integration]]: Early, intermediate and late fusion; feature-level most accurate, decision-level most interpretable.
@@ -408,7 +413,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[transfer-learning]]: Pre-train large, fine-tune small; how a tiny taste dataset was made usable.
 - [[virtual-cell]]: Simulating an enzyme inside a whole modelled cell rather than in isolation.
 - [[zero-shot-prediction]]: Ranking mutations without having measured any, using a protein language model's own scores.
-
 ### Engineering methods
 
 - [[active-site-engineering]]: Remodelling first-shell residues for affinity, steric relief or flexibility.
@@ -442,7 +446,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[site-directed-mutagenesis]]: The technique by which rational design is carried out, once structure says which residues matter.
 
 ### Computational models
-
 - [[active-learning]]: Chooses the experiments expected to be most informative, cutting wet-lab rounds in model-guided design.
 - [[adaptive-protein-tokenizer]]: Discretises 3D structure into tokens; trades local fidelity for efficiency.
 - [[algpred]]: Hybrid allergenicity predictor adding BLAST and MERCI epitope mapping to a k-NN model.
@@ -456,6 +459,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[autoencoder]]: Compresses and integrates multiomics data; flags dairy anomalies by reconstruction error.
 - [[bayesian-optimization]]: Experiment-efficient search over fermentation media and feeding (90 runs where DoE needs 3–30 times more); also used to fine-tune food formulas.
 - [[bitterpep-gcn]]: Graph network classifying peptides bitter or not; 80% accurate against a human panel.
+- [[blast]]: Alignment search used four ways across the wiki, including as a dissimilarity test that designed DNA must pass.
 - [[caclens]]: Deep multi-task graph network that mined the enzyme ZD7.
 - [[carveme]]: The one top-down GEM reconstruction tool of the nine surveyed.
 - [[cello]]: Rule-based circuit design automation that compiles Verilog specifications into genetic constructs; the pre-AI baseline.
@@ -472,6 +476,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[deepgh]]: CNN classifying glycoside hydrolases; its Grad-CAM motifs guide design.
 - [[deepseed]]: Conditional GAN that designs inducible promoters around transcription-factor binding sites.
 - [[diffusion-model]]: Deep generative family that denoises noise into designs; behind RFdiffusion, RiboDiffusion and much current structure design.
+- [[dirichlet-diffusion-score-model]]: DDSM; the closest competitor to MDM, and the one model that beats it, on GC content at 1,000 bp.
 - [[discovery-studio]]: Modelling suite behind two experimentally confirmed variants.
 - [[dlkcat]]: Deep learning predictor of turnover number from substrate structure and sequence.
 - [[ecnet]]: Sequence-to-fitness and epistasis model; present in the review's tables only.
@@ -490,6 +495,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[generative-adversarial-network]]: Generator-discriminator pair; the architecture behind most experimentally validated AI-designed regulatory DNA and RNA.
 - [[generative-pre-trained-transformer]]: The autoregressive, decoder-only transformer; one kind of autoregressive language model, used for protein and RNA sequence generation.
 - [[genome-scale-metabolic-model]]: Mechanistic model paired with reinforcement learning and in MINN; kefir claim uncited.
+- [[gpro]]: The Python package that implements MDM, the WGAN and the expression predictor; also where results that did not fit the paper live.
 - [[grace]]: Automated pipeline chaining RFdiffusion, ProteinMPNN and CLEAN.
 - [[gradient-boosting]]: XGBoost: the PPGR predictor that cut prediction error by 28%, and the baijiu-yeast model (R² 0.89) checked by fermentation.
 - [[graph-convolutional-network]]: Residues as nodes, peptide bonds as edges; the architecture of BitterPep-GCN.
@@ -504,15 +510,18 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[mofa]]: Unsupervised statistical integration of several omics layers, with imputation.
 - [[molecular-docking]]: Structure-based simulation of enzyme–substrate binding modes and mutation effects; first step of the rational-design pipeline.
 - [[molecular-dynamics]]: Atomic-level simulation; the dynamic check that static structures lack.
+- [[multinomial-diffusion-model]]: MDM; discrete diffusion over the four DNA bases with a 12-layer transformer denoiser; 24 of 24 designs functional in vivo.
 - [[nevermore]]: Multi-objective safety optimisation blueprint borrowed from ligand design.
 - [[oplgan]]: One GAN per label, 50 in all; the baseline that tests whether conditioning can be replaced by separate models.
 - [[partial-least-squares]]: PLS-DA for supervised group separation, PLSR for spectral content prediction, OPLS-DA for VIP compound selection.
 - [[plm4alg]]: Five ESM-2-plus-CNN allergenicity classifiers; accuracy rises monotonically with embedding width.
+- [[position-specific-scoring-matrix]]: PSSM/PFM; motif representation, feature embedding, and the position-independent null a generative model has to beat.
 - [[prekcat]]: Turnover-number predictor used to mine tyrosine ammonia lyases with higher activity.
 - [[principal-component-analysis]]: Linear dimensionality reduction; foundational but descriptive.
 - [[pro-prime]]: Language model credited with the maltogenic amylase variant.
 - [[progen2]]: Autoregressive protein language model; fine-tuned on CRISPR operons it generated the Cas9-like effector OpenCRISPR-1, functional in human cells.
 - [[promodgde]]: Diffusion-GAN promoter design with reinforcement learning, reporting over 60% experimental success.
+- [[promodiff]]: Continuous diffusion with a UNet; the weakest model in the comparison, and the paper's argument for discrete diffusion.
 - [[protein-language-model]]: Transformer models learning evolutionary constraints from sequence databases.
 - [[proteingan]]: GAN whose malate dehydrogenase variants were 24% active.
 - [[proteinguide]]: Exact continuous-time Markov chain guidance for generative models.
@@ -539,7 +548,6 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[utr-lm]]: 5' UTR language model predicting ribosome loading; design-guiding rather than generative.
 - [[variational-autoencoder]]: Encoder-latent-decoder generative model; named in the taxonomy but with no worked biological example.
 - [[zymctrl]]: Conditional language model for enzymes, fine-tuned to generate bitter peptides.
-
 ### Datasets
 
 - [[allergen-database]]: ALLERGOME, COMPARE, ALLERGEN ONLINE and IUIS: the curated allergen collections.
