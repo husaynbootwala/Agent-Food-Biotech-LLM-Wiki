@@ -32,23 +32,129 @@ factories whose choice imposes sequence-level constraints on enzyme design
 
 ## Key Details
 
+Nine sources, and they ask this organism to do five different jobs: fold a foreign protein, push
+carbon into a small molecule, host an AI-designed part for testing, supply the DNA that a generative
+model learns and redesigns, and donate genes to another species. Grouped by theme rather than by
+source (§6.3); every bullet cites the source it comes from.
 
-### In [[wu-2026-food-enzymes]] (§4.1, p. 12)
+### As a protein-expression host
 
-- The review's broader point: a sequence with high predicted activity may still fail if it cannot be
-  efficiently expressed, secreted or formulated, so host constraints belong in the generative objective
-  rather than downstream (§4.1, p. 12).
-- Inclusion body formation is the specific production failure named, which [[proteinmpnn]] sequences are
-  said to mitigate by optimising the folding funnel (§3.3.3, p. 11).
-- Unlike [[bacillus-subtilis]] and [[komagataella-phaffii]], *E. coli* is not named among the
-  well-characterised hosts in the safety section, so the review does not discuss its genomic safety
-  assessment (§5.2, p. 13; ingest observation).
+- **The high-titer host for anything that does not need PTMs.** It holds
+  [[lu-2026-microbial-proteins]]'s two largest values — [[collagen]] at 13,600 mg/L and
+  [[elastin-like-polypeptide]] above 5000 mg/L — and the verdict is explicit: "*E. coli* demonstrated
+  the high titers for collagen (13,600 mg/L) and ELPs (> 5000 mg/L) with robust scalability, though
+  lacking eukaryotic PTMs… Overall, *E. coli* offers superior titers and scalability for
+  nonglycosylated structural proteins, while *P. pastoris* is preferred when PTMs are required"
+  (§2.3.3, p. 10).
+- **Why it is limited for structural food proteins**, which [[guo-2026-milk-proteins]] states most
+  clearly: disulfide bonds form in the periplasm with the Dsb enzyme system, but "the periplasmic
+  folding environment is much less complex and efficient than the eukaryotic endoplasmic reticulum",
+  so complex milk proteins such as [[alpha-lactalbumin]] misfold into inclusion bodies — "a major
+  bottleneck in precision fermentation" (§3.1, p. 8).
+- **Its standing cost is downstream.** "Bacterial systems, such as *E. coli*, often accumulate target
+  proteins in the form of inclusion bodies, which necessitate complex and costly denaturation and
+  refolding procedures. In contrast, eukaryotic hosts such as fungi and algae frequently possess the
+  cellular machinery to secrete correctly folded proteins directly into the culture medium"
+  ([[lu-2026-microbial-proteins]] §3.2, p. 14). Table 1 marks most of its rows as non-secreted
+  (pp. 5–8).
+- **Solubility engineering is the recurring answer:** a thioredoxin–CalB fusion with chaperone
+  coexpression to express disulfide-bonded [[lipase]] in the cytoplasm of Origami B
+  ([[lu-2026-microbial-proteins]] §2.5.3, p. 12); SUMO fusion tags and self-shearing intein peptides
+  for [[silk-protein]] (§2.6.1, p. 12).
+- **The design-side version of the same problem:** a sequence with high predicted activity may still
+  fail if it cannot be efficiently expressed, secreted or formulated, so host constraints belong in
+  the generative objective rather than downstream ([[wu-2026-food-enzymes]] §4.1, p. 12). Inclusion
+  body formation is the specific production failure named, which [[proteinmpnn]] sequences are said to
+  mitigate by optimising the folding funnel (§3.3.3, p. 11).
+- **Growth rate as a process variable.** The collagen work is the one case in
+  [[lu-2026-microbial-proteins]] with a controlled rate: 13,600 mg/L at 0.15 h⁻¹, "while both lower
+  (0.1 h⁻¹) and higher (0.25 h⁻¹) rates resulted in reduced yields and increased acetate accumulation"
+  (§2.3.2, p. 9).
+- **Cheap feedstock works in it:** bovine αS1-casein at 1130 mg/L on "artificial wheat straw
+  hydrolysate medium" ([[lu-2026-microbial-proteins]] §2.3.1, p. 9; Table 1, p. 6) — that review's main
+  worked example of waste-derived feedstock reaching a titer. See [[precision-fermentation]].
+- **It is also the clarification test case:** the comparison of tangential-flow modalities (hollow
+  fiber, flat-sheet cassette, vibro membrane) was run on *E. coli* culture and lysate
+  ([[lu-2026-microbial-proteins]] §3.5, p. 17). See [[tangential-flow-filtration]].
 
+### Post-translational modification: what it cannot do, and one case where it did
 
-### In [[kim-2026-genai-synbio]] (pp. 3, 6, 7, 8, 9)
+- Two product-quality costs specific to milk proteins: *E. coli*-made α-lactalbumin carries an
+  extra N-terminal methionine that costs about 3.5 kcal/mol of stability (removable, and the folding
+  topology is unaffected; [[guo-2026-milk-proteins]] §5.2, p. 14), and the gram-per-litre casein it
+  produces is unphosphorylated (§4.1, p. 12). See [[phosphorylation]].
+- The counter-example is that source's most striking engineering result: coexpressing the
+  [[bacillus-subtilis]] Ser/Thr kinases PrkD or YabT reconstituted site-specific phosphorylation of
+  αs1-casein inside *E. coli*, with "PrkD cover[ing] all native phosphorylation sites, while YabT
+  covered the majority" ([[guo-2026-milk-proteins]] §5.1, pp. 13–14). See [[alpha-s1-casein]].
 
-- A second source, in which *E. coli* is the recurring validation host for AI-designed parts, not an
-  engineering target in itself:
+### As a metabolite factory
+
+- **A different kind of host.** Here *E. coli* is not asked to fold and secrete a foreign protein but to
+  push carbon through its own central metabolism into an aromatic product. It carries 17 of the 29
+  tabulated results in [[li-2024-phenolic-acids]], more than any other organism, for 12 of the fourteen
+  [[phenolic-acid]]s (count of Table 2 rows naming the organism, including one *E. coli*–*E. coli*
+  co-culture; ingest observation).
+- **It carries the same majority for a second product class:** 20 of
+  [[chen-2020-terpenoid-flavor]]'s 34 tabulated terpenoid titers, against 12 for
+  [[saccharomyces-cerevisiae]] and 2 cell-free rows (count of Table 2 rows naming the organism; ingest
+  observation) (Table 2, p. 3).
+- **The standard chassis edits.** The glucose phosphotransferase system is deleted (ptsH, ptsI, crr) and
+  uptake restored with galactose permease and a glucose facilitator plus glucokinase, because the system
+  "consumes almost 50% intracellular PEP"; pyruvate kinase genes pykA and pykF go, ppsA and tktA are
+  overexpressed, and the phenylalanine, tyrosine and tryptophan branches are cut to stop them draining
+  chorismate ([[li-2024-phenolic-acids]] §3.1, p. 2; §4.5, p. 7; Table 2, p. 3). See
+  [[shikimate-pathway]].
+- **Its best phenolic-acid results:** 12 g/L [[4-hydroxybenzoic-acid]], 11.5 g/L [[salicylic-acid]] at
+  40 % (mol/mol) yield from glucose alone, 25.4 g/L [[4-hydroxyphenylacetic-acid]] after mutagenesis and
+  genome shuffling, and 6.9 g/L [[cinnamic-acid]] ([[li-2024-phenolic-acids]] §4.1, p. 6; §4.5, p. 7;
+  §6.2, p. 9; §5.1, p. 7).
+- **Where it loses.** The two highest titres in that review were reached in
+  [[corynebacterium-glutamicum]] instead (82.7 g/L and 36.6 g/L), both in growth-arrested cells, and the
+  12.5 g/L [[p-coumaric-acid]] record in [[saccharomyces-cerevisiae]], which the review calls "highly
+  robust against the toxicity of secondary metabolites" — the property *E. coli* is not credited with
+  ([[li-2024-phenolic-acids]] §4.1–4.2, pp. 5–6; §5.2, p. 8; ingest observation).
+- **Its precursor pathway is the one it already has.** The [[methylerythritol-phosphate-pathway]] is
+  "unique to eubacteria and plant plastids", so *E. coli* engineering starts from it, while yeast work
+  starts from the [[mevalonate-pathway]] — the clearest structural difference between the two hosts in
+  [[chen-2020-terpenoid-flavor]] (§Pathway Design, p. 2).
+- **Its specific bottleneck is [[ispg]]**, found by metabolite profiling when MEC appeared in the
+  medium; overexpressing it "resulted in limited improvement" because its product HMBPP is cytotoxic
+  and the enzyme is poorly soluble ([[chen-2020-terpenoid-flavor]] §Pathway Design, p. 2).
+- **A precursor-rich *E. coli* became a discovery platform**, not just a factory: overexpressing the
+  nonmevalonate enzymes made it the strain in which the [[beta-copaene]] and [[cubebol]] synthases were
+  found ([[chen-2020-terpenoid-flavor]] §Diversification…, pp. 3–4).
+- **One point mutation moved the whole product class.** ispA S81F makes the enzyme "accumulate more GPP
+  instead of FPP", which with synthase optimization gave 1,8-cineole and linalool in one batch
+  ([[chen-2020-terpenoid-flavor]] §Translational…, p. 6). See [[prenyltransferase]].
+- **It is the harder host for [[cytochrome-p450]] work:** "functional expression of CYPs in *E. coli*
+  is difficult, because these enzymes are membrane-bound", so yeast "would be a preferred host"
+  ([[chen-2020-terpenoid-flavor]] §Diversification…, p. 5).
+- **Carotenoids physically damage it.** TEM images of carotene-overproducing cells "showed irregular
+  cell shape and ruptured cell membranes" — the finding behind [[membrane-engineering]]
+  ([[chen-2020-terpenoid-flavor]] §Genomic…, p. 8). See [[product-toxicity]].
+- **CRISPR-Cas9 made strain engineering combinatorial here**: 33 genomic targets and >100 modification
+  combinations tested, raising β-carotene from 7.5 to 212 mg/L in batch and to 2.0 g/L in fed-batch
+  ([[chen-2020-terpenoid-flavor]] §Genomic…, p. 7).
+- **Evolution and circuits, not only design.** [[li-2024-phenolic-acids]] is the only source that
+  reports these techniques applied to *E. coli* strains with results — error-prone PCR, plasma
+  mutagenesis and genome shuffling appear for no other host, and the one other source naming
+  [[adaptive-laboratory-evolution]], [[chen-2020-terpenoid-flavor]], names it as a general
+  strain-improvement means and runs its own evolution experiment in [[saccharomyces-cerevisiae]]
+  (search over the sixteen extractions; ingest observation). It also supplies the Lux and Esa
+  [[quorum-sensing]] circuits that gave the 4-HPA strains their [[dynamic-regulation]]
+  ([[li-2024-phenolic-acids]] §3.1, p. 2; §6.2, p. 9; §7, p. 10).
+- **One case at pathway level, without numbers:** "ML-driven promoter engineering along with enzyme
+  engineering has increased the production of lycopene and isobutanol in E. coli by allowing
+  simultaneous optimization of gene expression and enzyme kinetics" — [[ullah-2026-enzyme-engineering]]'s
+  evidence that AI enzyme engineering "has already become an integral part of the pathway level
+  synthetic biology approach" (§4.3, p. 12). No titer, yield, strain or condition is given for the
+  lycopene or isobutanol result (ingest observation). See [[synthetic-biology]], [[promoter]].
+
+### As the validation host for AI-designed parts
+
+- In [[kim-2026-genai-synbio]] *E. coli* is the recurring validation host for AI-designed parts, not an
+  engineering target in itself (pp. 3, 6, 7, 8, 9):
   - transcriptional repressors and activators designed with Rosetta plus DL modules, "experimentally
     validated in Escherichia coli (E. coli)" (p. 3);
   - a Wasserstein GAN "trained on native E. coli promoters to generate synthetic variants with tunable
@@ -60,120 +166,19 @@ factories whose choice imposes sequence-level constraints on enzyme design
   - de novo [[rna-toehold-switch]]es that "outperformed training-set sequences when tested in E. coli"
     (p. 8);
   - the host for the 16 viable designed phages (p. 9).
-- The article gives no strain designation, medium, temperature or induction condition for any of these
-  `(ingest observation)`.
+- That article gives no strain designation, medium, temperature or induction condition for any of these
+  (ingest observation).
 - It also notes the limit this implies for the field: "most circuit-level advances have focused on
   transcriptional circuits validated in bacterial and yeast systems, while expansion into mammalian
-  synthetic biology and post-transcriptional networks represents the next frontier" (p. 9).
+  synthetic biology and post-transcriptional networks represents the next frontier"
+  ([[kim-2026-genai-synbio]] p. 9).
 
+### When its own DNA is the design target
 
-### In [[guo-2026-milk-proteins]] (§3.1, p. 8; §4.1, p. 12; §5.1, pp. 13–14; §5.2, p. 14)
-
-- A third source, which gives the clearest statement of why this host is both used and limited for
-  **structural** food proteins rather than enzymes: disulfide bonds form in the periplasm with the Dsb
-  enzyme system, but "the periplasmic folding environment is much less complex and efficient than the
-  eukaryotic endoplasmic reticulum", so complex milk proteins such as [[alpha-lactalbumin]] misfold into
-  inclusion bodies — "a major bottleneck in precision fermentation" (§3.1, p. 8).
-- Two further product-quality costs specific to milk proteins: *E. coli*-made α-lactalbumin carries an
-  extra N-terminal methionine that costs about 3.5 kcal/mol of stability (removable, and the folding
-  topology is unaffected; §5.2, p. 14), and the gram-per-litre casein it produces is unphosphorylated
-  (§4.1, p. 12). See [[phosphorylation]].
-- The counter-example is this source's most striking engineering result: coexpressing the
-  [[bacillus-subtilis]] Ser/Thr kinases PrkD or YabT reconstituted site-specific phosphorylation of
-  αs1-casein inside *E. coli*, with "PrkD cover[ing] all native phosphorylation sites, while YabT covered
-  the majority" (§5.1, pp. 13–14). See [[alpha-s1-casein]].
-- Its biosafety limit for food is stated plainly: although engineered strains "themselves are nontoxic,
-  their Gram-negative bacterial nature means that their products are often accompanied by endotoxin
-  contamination", so downstream processing "usually requires cell disruption and complex purification to
-  meet food-grade safety standards" (§3.1, p. 8). See [[downstream-processing]].
-
-### In [[lu-2026-microbial-proteins]] (§2.1.3, p. 4; §2.3.1–§2.6.1, pp. 9–13; §3.2, p. 14; §3.5, p. 17; Table 1, pp. 5–8)
-
-- **The high-titer host for anything that does not need PTMs.** It holds this review's two largest
-  values — [[collagen]] at 13,600 mg/L and [[elastin-like-polypeptide]] above 5000 mg/L — and the
-  verdict is explicit: "*E. coli* demonstrated the high titers for collagen (13,600 mg/L) and ELPs
-  (> 5000 mg/L) with robust scalability, though lacking eukaryotic PTMs… Overall, *E. coli* offers
-  superior titers and scalability for nonglycosylated structural proteins, while *P. pastoris* is
-  preferred when PTMs are required" (§2.3.3, p. 10).
-- **Its standing cost is downstream.** "Bacterial systems, such as *E. coli*, often accumulate target
-  proteins in the form of inclusion bodies, which necessitate complex and costly denaturation and
-  refolding procedures. In contrast, eukaryotic hosts such as fungi and algae frequently possess the
-  cellular machinery to secrete correctly folded proteins directly into the culture medium" (§3.2,
-  p. 14). Table 1 marks most of its rows as non-secreted (pp. 5–8).
-- **Solubility engineering is the recurring answer:** a thioredoxin–CalB fusion with chaperone
-  coexpression to express disulfide-bonded [[lipase]] in the cytoplasm of Origami B (§2.5.3, p. 12);
-  SUMO fusion tags and self-shearing intein peptides for [[silk-protein]] (§2.6.1, p. 12).
-- **Growth rate as a process variable.** The collagen work is the one case in the review with a
-  controlled rate: 13,600 mg/L at 0.15 h⁻¹, "while both lower (0.1 h⁻¹) and higher (0.25 h⁻¹) rates
-  resulted in reduced yields and increased acetate accumulation" (§2.3.2, p. 9).
-- **Cheap feedstock works in it:** bovine αS1-casein at 1130 mg/L on "artificial wheat straw
-  hydrolysate medium" (§2.3.1, p. 9; Table 1, p. 6) — the review's main worked example of
-  waste-derived feedstock reaching a titer. See [[precision-fermentation]].
-- **It is also the clarification test case:** the comparison of tangential-flow modalities (hollow
-  fiber, flat-sheet cassette, vibro membrane) was run on *E. coli* culture and lysate (§3.5, p. 17).
-  See [[tangential-flow-filtration]].
-- Recombinant [[collagen]] produced in this host holds US GRAS approval (GRAS Notice (GRN) No. 1171),
-  the notice naming *E. coli* K-12 S9188 (§2.3.2, p. 9; reference list, p. 26). See [[gras]].
-
-### In [[li-2024-phenolic-acids]] (§3, pp. 2–5; §4–§7, pp. 5–10; Table 2, p. 3)
-
-- **A different kind of host.** Here *E. coli* is not asked to fold and secrete a foreign protein but to
-  push carbon through its own central metabolism into an aromatic product. It carries 17 of the 29
-  tabulated results, more than any other organism, for 12 of the fourteen [[phenolic-acid]]s
-  (count of Table 2 rows naming the organism, including one *E. coli*–*E. coli* co-culture;
-  ingest observation).
-- **The standard chassis edits.** The glucose phosphotransferase system is deleted (ptsH, ptsI, crr) and
-  uptake restored with galactose permease and a glucose facilitator plus glucokinase, because the system
-  "consumes almost 50% intracellular PEP"; pyruvate kinase genes pykA and pykF go, ppsA and tktA are
-  overexpressed, and the phenylalanine, tyrosine and tryptophan branches are cut to stop them draining
-  chorismate (§3.1, p. 2; §4.5, p. 7; Table 2, p. 3). See [[shikimate-pathway]].
-- **Its best results:** 12 g/L [[4-hydroxybenzoic-acid]], 11.5 g/L [[salicylic-acid]] at 40 % (mol/mol)
-  yield from glucose alone, 25.4 g/L [[4-hydroxyphenylacetic-acid]] after mutagenesis and genome
-  shuffling, and 6.9 g/L [[cinnamic-acid]] (§4.1, p. 6; §4.5, p. 7; §6.2, p. 9; §5.1, p. 7).
-- **Where it loses.** The two highest titres in the review were reached in
-  [[corynebacterium-glutamicum]] instead (82.7 g/L and 36.6 g/L), both in growth-arrested cells, and the
-  12.5 g/L [[p-coumaric-acid]] record in [[saccharomyces-cerevisiae]], which the review calls "highly
-  robust against the toxicity of secondary metabolites" — the property *E. coli* is not credited with
-  (§4.1–4.2, pp. 5–6; §5.2, p. 8; ingest observation).
-- **Evolution and circuits, not only design.** This is the only source in the wiki that reports
-  [[adaptive-laboratory-evolution]], error-prone PCR, plasma mutagenesis and genome shuffling in this
-  host (the phrase appears in one of the eleven extractions; ingest observation), and the Lux and Esa
-  [[quorum-sensing]] circuits that gave the 4-HPA strains their
-  [[dynamic-regulation]] (§3.1, p. 2; §6.2, p. 9; §7, p. 10).
-
-### In [[chen-2020-terpenoid-flavor]] (§Pathway Design, p. 2; §Translational…, pp. 6–7; §Genomic…, pp. 7–8; Table 2, p. 3)
-
-- **A metabolite host again, for a second product class.** It carries 20 of this review's 34 tabulated
-  terpenoid titers, against 12 for [[saccharomyces-cerevisiae]] and 2 cell-free rows (count of Table 2
-  rows naming the organism; ingest observation) (Table 2, p. 3).
-- **Its precursor pathway is the one it already has.** The [[methylerythritol-phosphate-pathway]] is
-  "unique to eubacteria and plant plastids", so *E. coli* engineering starts from it, while yeast work
-  starts from the [[mevalonate-pathway]] — the clearest structural difference between the two hosts in
-  this review (§Pathway Design, p. 2).
-- **Its specific bottleneck is [[ispg]]**, found by metabolite profiling when MEC appeared in the
-  medium; overexpressing it "resulted in limited improvement" because its product HMBPP is cytotoxic
-  and the enzyme is poorly soluble (§Pathway Design, p. 2).
-- **A precursor-rich *E. coli* became a discovery platform**, not just a factory: overexpressing the
-  nonmevalonate enzymes made it the strain in which the [[beta-copaene]] and [[cubebol]] synthases were
-  found (§Diversification…, pp. 3–4).
-- **One point mutation moved the whole product class.** ispA S81F makes the enzyme "accumulate more GPP
-  instead of FPP", which with synthase optimization gave 1,8-cineole and linalool in one batch
-  (§Translational…, p. 6). See [[prenyltransferase]].
-- **It is the harder host for [[cytochrome-p450]] work:** "functional expression of CYPs in *E. coli*
-  is difficult, because these enzymes are membrane-bound", so yeast "would be a preferred host"
-  (§Diversification…, p. 5).
-- **Carotenoids physically damage it.** TEM images of carotene-overproducing cells "showed irregular
-  cell shape and ruptured cell membranes" — the finding behind [[membrane-engineering]] (§Genomic…,
-  p. 8). See [[product-toxicity]].
-- **CRISPR-Cas9 made strain engineering combinatorial here**: 33 genomic targets and >100 modification
-  combinations tested, raising β-carotene from 7.5 to 212 mg/L in batch and to 2.0 g/L in fed-batch
-  (§Genomic…, p. 7).
-
-### In [[du-2024-synthetic-promoter]] (pp. 3–4, 7, 13–16)
-
-The one source on this page that designs *E. coli*'s own regulatory DNA rather than expressing
-something foreign in it (of the eight others, seven introduce heterologous genes or pathways into it and
-[[yin-2024-dcpf1-glutamicum]] uses it only as a cloning host and gene donor; ingest observation).
+[[du-2024-synthetic-promoter]] is the one source on this page that designs *E. coli*'s own regulatory
+DNA rather than expressing something foreign in it (of the eight others, seven introduce heterologous
+genes or pathways into it and [[yin-2024-dcpf1-glutamicum]] uses it only as a cloning host and gene
+donor; ingest observation). Citations below are to that source (pp. 3–4, 7, 13–16).
 
 - **Two roles, two strains.** K12 MG1655 supplies the data — 14,098 50 bp σ70 promoters with dRNA-seq
   expression levels, and 13,972 165 bp upstream regions — and is the genome the designs are checked
@@ -197,19 +202,11 @@ something foreign in it (of the eight others, seven introduce heterologous genes
 - **Result:** 24 of 24 designs functional, best at 119% of [[bba-j23119]] (p. 7). See
   [[multinomial-diffusion-model]].
 
-### In [[ullah-2026-enzyme-engineering]] (§4.3, p. 12)
+### As a parts supplier and cloning host
 
-- **One case, at pathway level:** "ML-driven promoter engineering along with enzyme engineering has
-  increased the production of lycopene and isobutanol in E. coli by allowing simultaneous optimization
-  of gene expression and enzyme kinetics" — the review's evidence that AI enzyme engineering "has
-  already become an integral part of the pathway level synthetic biology approach" (§4.3, p. 12).
-- No titer, yield, strain or condition is given for the lycopene or isobutanol result (ingest
-  observation). See [[synthetic-biology]], [[promoter]].
-
-### In [[yin-2024-dcpf1-glutamicum]] (§1, p. 2; §3.1, p. 4; Tables 1–2, pp. 2–3)
-
-Not a chassis here at all, and that is what makes the appearance worth recording: *E. coli* is a
-**parts supplier** and a precedent.
+In [[yin-2024-dcpf1-glutamicum]] it is not a chassis at all, and that is what makes the appearance
+worth recording: *E. coli* is a **parts supplier** and a precedent (§1, p. 2; §3.1, p. 4; Tables 1–2,
+pp. 2–3).
 
 - **Two parts come out of its genome and go into [[corynebacterium-glutamicum]]:** [[soxs]], the
   324 bp transcription activator that was the one of five dCpf1 fusions strong in both directions
@@ -217,10 +214,24 @@ Not a chassis here at all, and that is what makes the appearance worth recording
   *aroG*^S180^ (§3.3, p. 7).
 - **It is the cloning host**, DH5α, for every plasmid in the study (Table 2, p. 3).
 - **And it is the precedent for the method:** CRISPRa "has resolved this issue and has been
-  successfully applied in *Escherichia coli* and yeast" (§1, p. 2) — the work this paper is porting
+  successfully applied in *Escherichia coli* and yeast" (§1, p. 2) — the work that paper is porting
   into a different organism.
 - **Nothing was produced in it.** No titer, no fermentation, no strain engineering; the organism
   contributes genes and prior art (ingest observation).
+
+### Food-grade status, endotoxin and safety
+
+- Its biosafety limit for food is stated plainly: although engineered strains "themselves are nontoxic,
+  their Gram-negative bacterial nature means that their products are often accompanied by endotoxin
+  contamination", so downstream processing "usually requires cell disruption and complex purification to
+  meet food-grade safety standards" ([[guo-2026-milk-proteins]] §3.1, p. 8). See
+  [[downstream-processing]].
+- Recombinant [[collagen]] produced in this host nonetheless holds US GRAS approval (GRAS Notice (GRN)
+  No. 1171), the notice naming *E. coli* K-12 S9188 ([[lu-2026-microbial-proteins]] §2.3.2, p. 9;
+  reference list, p. 26). See [[gras]].
+- Unlike [[bacillus-subtilis]] and [[komagataella-phaffii]], *E. coli* is not named among the
+  well-characterised hosts in [[wu-2026-food-enzymes]]'s safety section, so that review does not
+  discuss its genomic safety assessment (§5.2, p. 13; ingest observation).
 
 ## Quantitative Data
 

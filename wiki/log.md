@@ -1020,3 +1020,54 @@ where it links the species to mannitol (p. 2) and *Lentilactobacillus hilgardii*
   Nothing else in either entry was altered, and neither was retargeted to the new page: at the time
   they were written the page did not have the new name.
 - verified: lint 0 errors, 0 warnings.
+
+## [2026-10-27] update | Regroup the five hub pages by theme (§6.3)
+Five entity pages had passed the five-source hub threshold and were still organised by source, each new
+source appending its own `### In [[slug]]` subsection. §6.3 requires them to be regrouped by theme when
+a page passes 5 sources, "in the same edit"; three of them passed it during earlier batches and the
+regroup was never done. Flagged after the 2026-10-26 batch and carried out here on its own branch,
+`change/hub-pages-by-theme`, as §10.4 requires for a `refactor`.
+
+| page | sources | themes now |
+|---|---|---|
+| [[escherichia-coli]] | 9 | 7 |
+| [[saccharomyces-cerevisiae]] | 7 | 8 |
+| [[transformer]] | 7 | 6 |
+| [[generative-adversarial-network]] | 6 | 5 |
+| [[convolutional-neural-network]] | 6 | 5 |
+
+- **Themes are the jobs the sources put the thing to**, not a fixed scheme. [[escherichia-coli]] is split
+  by what the organism is asked to do — protein host, post-translational modification, metabolite
+  factory, validation host for AI-designed parts, the organism whose own DNA is designed, parts supplier
+  and cloning host, food-grade status; [[convolutional-neural-network]] by the network's role — images
+  and spectra, sequence classifier, the predictor that steers a generator, a component inside a larger
+  model, capacity and deployment.
+- **Nothing sourced was dropped.** Every bullet kept its text, its quotations and its locators, and
+  gained an explicit `[[slug]]` where it had been relying on the subsection heading for attribution
+  (§6.3). Verified three ways: a link, quotation and locator diff of each page's old and new Key Details
+  block; a content-word multiset comparison against the committed version, whose only differences are
+  the connective sentences that were rewritten; and `tools/extraction_check.py` over all fourteen
+  sources these pages cite, which re-checks every quotation on them against the extraction — 0 errors.
+- **Four stale or unsupported claims were found while re-reading and corrected.** They are the same
+  class the §8.7 review keeps turning up, and they were only visible once the per-source walls came
+  down: [[transformer]] said "All four sources agree on what attention contributes" on a page with seven
+  (now rewritten for all seven, keeping the alphabet-and-task enumeration); [[escherichia-coli]] claimed
+  [[li-2024-phenolic-acids]] was "the only source in the wiki" to report
+  [[adaptive-laboratory-evolution]] in that host "(the phrase appears in one of the eleven
+  extractions)" — the corpus is sixteen now and the phrase is in five, so the claim was re-derived
+  against all of them and narrowed to what holds, noting that [[chen-2020-terpenoid-flavor]] names ALE
+  generically and runs its own evolution experiment in [[saccharomyces-cerevisiae]];
+  [[generative-adversarial-network]] gained and then lost an unlabelled superlative of mine ("the
+  strongest record of experimentally validated designs on this wiki"), which lint's `derived` check
+  caught and which is replaced by what the two sources actually say; and the
+  [[convolutional-neural-network]] regroup briefly dropped a [[generative-adversarial-network]] link,
+  which the link diff caught.
+- **Not changed:** Profile tables, Quantitative Data tables, Relationships, Sources, frontmatter other
+  than `updated`, and the register. The `## Sources` sections still carry each source's full locator
+  range, including the two ranges that only ever appeared in a subsection heading
+  ([[kim-2026-genai-synbio]] p. 1 and [[ren-2026-protein-generation]] pp. 4–5 on [[transformer]]).
+- **Still by source elsewhere:** pages at or below five sources keep per-source subsections, which §6.3
+  allows. The next page to cross the threshold will need the same treatment at ingest time rather than
+  in arrears.
+- verified: lint 0 errors, 0 warnings; `extraction_check.py` 0 errors on all fourteen sources cited by
+  these pages.

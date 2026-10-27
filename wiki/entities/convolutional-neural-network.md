@@ -35,30 +35,53 @@ and chromatograms, by utilizing convolutional layers that effectively capture lo
 
 ## Key Details
 
-### In [[xiao-2025-ml-omics]]
+Six sources use CNNs for five different jobs. Grouped by job rather than by source (§6.3); every
+bullet cites the source it comes from.
+
+### On images and spectra
 
 - **Food images:** CNNs on RGB images identify food types by extracting "texture, shape, and color"; they
   assess vegetables, meat and seafood, and with spectral data predict internal qualities such as sugar
-  content and acidity (§4.2, p. 8; Table 2, p. 9).
+  content and acidity ([[xiao-2025-ml-omics]] §4.2, p. 8; Table 2, p. 9).
 - **Shelf life:** CNNs classified avocado ripening stages across three storage conditions (88.8 % accuracy,
   0.92-day shelf-life error) (§3, p. 5); FT-NIR spectroscopy with a residual network (ResNet) estimated
-  shelf life of edible mushrooms (§3, p. 5) ([[shelf-life]]).
+  shelf life of edible mushrooms ([[xiao-2025-ml-omics]] §3, p. 5) ([[shelf-life]]).
 - **Quality control:** CNNs and ANNs "automate defect identification and freshness assessment" (§5.2,
-  p. 11); CNN-based computer vision quantifies lesion expansion for crop disease diagnosis (§5.2, p. 11).
+  p. 11); CNN-based computer vision quantifies lesion expansion for crop disease diagnosis
+  ([[xiao-2025-ml-omics]] §5.2, p. 11).
 - **Metabolomics:** a combined SVM and CNN model graded Gastrodiae rhizoma by phenolic glycoside markers
-  (§4.2, p. 8) — but Table 1 calls it SVM and GNNs; see [[contradictions#gastrodia-grading-model-description]].
+  ([[xiao-2025-ml-omics]] §4.2, p. 8) — but Table 1 calls it SVM and GNNs; see
+  [[contradictions#gastrodia-grading-model-description]].
 
-### In [[wu-2026-food-enzymes]]
+This is the only theme on the page whose input is not a biological sequence: [[xiao-2025-ml-omics]] is
+the page's one food-analysis source, and the other five all feed the network sequence data (scan of
+the six sources' uses; ingest observation).
+
+### As a sequence classifier
 
 - The enzyme classifier [[deepgh]] is "a CNN designed to classify glycoside hydrolases", whose Grad-CAM
   attributions identify catalytically important motifs ([[wu-2026-food-enzymes]] §2.3.2, pp. 5–6; the
   sentence introducing CNNs is on p. 5 and the Grad-CAM continuation on p. 6).
+- **In [[du-2024-plm4alg]] it is the classifier head on a frozen pLM embedding**, and the architecture
+  is given in full: Conv1D → MaxPooling1D → Flatten → Dense → a 2-unit output layer (Fig. 1b, p. 2).
+  Four hyperparameters were tuned — "filter size, kernel size, and stride in the convolutional layer,
+  and units in the first dense layer" — of which "units in the first dense layer played a dominate role
+  in improving the final model performance" ([[du-2024-plm4alg]] §Performance…, p. 6).
+- **Using it at all is presented as novel for that task**: "to the best of our knowledge, deep
+  learning methods such as CNN have not been used in allergenicity prediction until now, which
+  contributed to the observed improvement in performance" ([[du-2024-plm4alg]] §Comparison…, p. 6).
+- **Why a convolution over an embedding vector**: it "allows to extract more patterns from the
+  embeddings", against the multilayer perceptron the ESM papers recommend ([[du-2024-plm4alg]]
+  §Comparison…, p. 7).
 
+### As the predictor that steers a generator
 
-### In [[kim-2026-genai-synbio]] (pp. 5, 7)
+In this role the CNN is not the designer but the fitness predictor. It scores candidates, and a
+[[generative-adversarial-network]] or an optimizer maximizes that score — a different division of
+labour from the two themes above, where the network's own output is the answer (synthesis of the
+citations in this subsection).
 
-- A third source, in which CNNs appear in one specific role: the *fitness predictor* that steers a
-  generative model, not the generator itself.
+- Three cases in [[kim-2026-genai-synbio]] (pp. 5, 7):
   - "Riley et al. integrated a convolutional neural network (CNN)-based activity predictor with a
     generative adversarial network (GAN)-based generator to design bacterial regulatory RNA sequences,
     including RBSs that achieved targeted experimental outputs" (p. 5).
@@ -67,73 +90,58 @@ and chromatograms, by utilizing convolutional layers that effectively capture lo
     that enhanced translation of a gene-editing enzyme in human cells" (p. 5).
   - [[coda]] builds "on CNN-based sequence-to-transcriptional efficiency prediction derived from MPRA
     datasets" before applying evolutionary, probabilistic and gradient-based optimization (p. 7).
-- This is a different division of labour from the earlier sources, where CNNs are used directly as
-  predictors of a property; here they supply the objective that a [[generative-adversarial-network]] or an
-  optimizer maximizes (synthesis of the citations above).
+- **[[du-2024-synthetic-promoter]] gives the same role in full detail** — the regressor that decided
+  which generated promoters were worth building (§Predictor training process, p. 13). Four 1D
+  convolutional layers, "the same kernel size of 5, stride of 1, padding size of 2, and the output
+  channels are 100, 200, 200, and 10, respectively. After each convolutional layer, a batch
+  normalization layer was employed, followed by a rectified linear unit (RELU) nonlinearity. The
+  outputs are finally down-sampled using a max-pooling layer, flattened, and then passed through a
+  linear fully connected neural network to obtain a single value output" (p. 13). Unlike the classifier
+  in [[du-2024-plm4alg]], this one regresses to one number.
+- **Training settings:** batch 64, 200 epochs, learning rate 1e-5, checkpoints every 20 epochs, early
+  stopping after 50 epochs without an improvement in [[pearson-correlation-coefficient]]; data are
+  11,000 deduplicated 50 bp sequences split 0.56 : 0.24 : 0.2 ([[du-2024-synthetic-promoter]] p. 13).
+- **Its accuracy is asserted, not reported.** The model "primarily aligns with that of Wang et al.,
+  with a slight improvements in model architecture but the same Pearson correlation value on the 50 bp
+  *E. coli* benchmark" — and neither value is printed; comparisons against other predictors are
+  referred to the [[gpro]] package wiki, which is not in `raw/` ([[du-2024-synthetic-promoter]] p. 13;
+  ingest observation).
+- **Where it is said to work.** "This model is particularly suitable for short sequences (50, 80, 165
+  bp) and exhibits excellent performance" ([[du-2024-synthetic-promoter]] p. 13) — no claim is made at
+  1,000 bp.
+- **It is the reason that paper's *in vivo* result reads the way it does.** The 24 promoters built were
+  those the CNN predicted would be strongly expressed, and the four negative controls were those it
+  predicted would be weak; both predictions held ([[du-2024-synthetic-promoter]] p. 7). The 100%
+  functional rate therefore belongs to the generator-plus-predictor pipeline, not to the generator
+  alone (ingest inference, from the selection procedure described on p. 7).
 
-### In [[shi-2026-ai-enzyme-engineering]] (§4.1, p. 9; §4.2, p. 9; §5.4, p. 12)
+### As a component inside a larger model
 
-- **As a component of a kinetic predictor:** [[dlkcat]] "utilizes a GNN-based architecture to encode
+- **Inside a kinetic predictor:** [[dlkcat]] "utilizes a GNN-based architecture to encode
   substrate structures, which are then integrated with protein sequence features via a convolutional
-  neural network (CNN) to predict turnover numbers (kcat)" (§4.1, p. 9); Table 4 records the
-  architecture as a "CNN/GNN hybrid" (p. 10).
+  neural network (CNN) to predict turnover numbers (kcat)" ([[shi-2026-ai-enzyme-engineering]] §4.1,
+  p. 9); Table 4 records the architecture as a "CNN/GNN hybrid" (p. 10).
 - **At genome scale:** [[evo]] uses "a long-context convolutional architecture to model the interplay
-  between DNA, RNA, and proteins" (§4.2, p. 9).
-- **As the edge-deployable architecture for [[biofoundry|biofoundries]].** This is the review's most
-  unusual claim for CNNs: "real-time control of bioreactors and on-site enzymatic sensing require
-  energy-efficient CNN and LSTM frameworks", and CNNs "can be co-optimized using hardware offset binary
-  coding (OBC) techniques, such as the COMET framework, which leverages bit-width asymmetry to enable
-  deployment on low-power edge devices without sacrificing accuracy" (§5.4, p. 12). The hardware detail
-  is outside this wiki's topic and is recorded here only as the stated motivation (ingest observation).
+  between DNA, RNA, and proteins" ([[shi-2026-ai-enzyme-engineering]] §4.2, p. 9).
 
+### Capacity, data size and deployment
 
-### In [[du-2024-plm4alg]]
-
-- **It is the classifier head on a frozen pLM embedding**, and the architecture is given in full:
-  Conv1D → MaxPooling1D → Flatten → Dense → a 2-unit output layer (Fig. 1b, p. 2). Four
-  hyperparameters were tuned — "filter size, kernel size, and stride in the convolutional layer, and
-  units in the first dense layer" — of which "units in the first dense layer played a dominate role
-  in improving the final model performance" (§Performance…, p. 6).
-- **Using it at all is presented as novel for this task**: "to the best of our knowledge, deep
-  learning methods such as CNN have not been used in allergenicity prediction until now, which
-  contributed to the observed improvement in performance" (§Comparison…, p. 6).
-- **Why a convolution over an embedding vector**: it "allows to extract more patterns from the
-  embeddings", against the multilayer perceptron the ESM papers recommend (§Comparison…, p. 7).
 - **The argument for depth is about where the field is going, not where it is**: "deep learning
   methods generally have higher model complexity than traditional ML modeling methods. As allergy
   research gains increasing attention, it is anticipated that the data set sizes will continuously
   grow in the future. Consequently, deep learning methods are expected to be extensively exploited"
-  (§Comparison…, p. 6).
-- **Model capacity has to be matched to data size**, which the paper states as the limit on going
+  ([[du-2024-plm4alg]] §Comparison…, p. 6).
+- **Model capacity has to be matched to data size**, which the same paper states as the limit on going
   wider: "although a higher output dimension contains more information, it also requires more
   parameters to fit the feature space. Consequently, a sufficiently large data set size is
-  necessary" (§Performance…, p. 6).
-
-### In [[du-2024-synthetic-promoter]] (§Predictor training process, p. 13)
-
-A CNN in its least glamorous and most load-bearing role: the regressor that decided which generated
-promoters were worth building.
-
-- **Architecture, in full.** Four 1D convolutional layers, "the same kernel size of 5, stride of 1,
-  padding size of 2, and the output channels are 100, 200, 200, and 10, respectively. After each
-  convolutional layer, a batch normalization layer was employed, followed by a rectified linear unit
-  (RELU) nonlinearity. The outputs are finally down-sampled using a max-pooling layer, flattened, and
-  then passed through a linear fully connected neural network to obtain a single value output" (p. 13).
-  Unlike the classifier in [[du-2024-plm4alg]], this one regresses to one number.
-- **Training settings:** batch 64, 200 epochs, learning rate 1e-5, checkpoints every 20 epochs, early
-  stopping after 50 epochs without an improvement in [[pearson-correlation-coefficient]]; data are
-  11,000 deduplicated 50 bp sequences split 0.56 : 0.24 : 0.2 (p. 13).
-- **Its accuracy is asserted, not reported.** The model "primarily aligns with that of Wang et al.,
-  with a slight improvements in model architecture but the same Pearson correlation value on the 50 bp
-  *E. coli* benchmark" — and neither value is printed; comparisons against other predictors are
-  referred to the [[gpro]] package wiki, which is not in `raw/` (p. 13; ingest observation).
-- **Where it is said to work.** "This model is particularly suitable for short sequences (50, 80, 165
-  bp) and exhibits excellent performance" (p. 13) — no claim is made at 1,000 bp.
-- **It is the reason the *in vivo* result reads the way it does.** The 24 promoters built were those
-  the CNN predicted would be strongly expressed, and the four negative controls were those it predicted
-  would be weak; both predictions held (p. 7). The 100% functional rate therefore belongs to the
-  generator-plus-predictor pipeline, not to the generator alone (ingest inference, from the selection
-  procedure described on p. 7).
+  necessary" ([[du-2024-plm4alg]] §Performance…, p. 6).
+- **Cheap enough to run at the edge**, which is the most unusual claim any source makes for CNNs:
+  "real-time control of bioreactors and on-site enzymatic sensing require energy-efficient CNN and LSTM
+  frameworks", and CNNs "can be co-optimized using hardware offset binary coding (OBC) techniques, such
+  as the COMET framework, which leverages bit-width asymmetry to enable deployment on low-power edge
+  devices without sacrificing accuracy" ([[shi-2026-ai-enzyme-engineering]] §5.4, p. 12, on
+  [[biofoundry|biofoundries]]). The hardware detail is outside this wiki's topic and is recorded here
+  only as the stated motivation (ingest observation).
 
 ## Quantitative Data
 
