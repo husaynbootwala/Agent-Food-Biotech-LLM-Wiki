@@ -209,6 +209,12 @@ No figure in this article prints a data value, so every number above comes from 
   allergenicity" (§Introduction, pp. 1–2) — but no allergenicity measurement or assessment appears
   anywhere in the paper. See [[allergenicity-assessment]].
 
+- **Further within-source problems** (ingest observation), all in
+  [[extracted/ren-2026-protein-generation/gaps.md|gaps]]: the lower attention map of Fig. 4b has its
+  colour-bar tick labels clipped at the figure's right edge, so the top of that scale cannot be read
+  (item 2); p. 6 prints "Figure 5 show the general analysis result", kept verbatim (item 13); and
+  reference 19 is printed without a year or journal volume (item 14).
+
 ## Entities
 
 - [[proteinrg]]: computational-model, the model introduced here

@@ -11,7 +11,7 @@ venue: "Journal of Agricultural and Food Chemistry 73, 29998−30025"
 doi: "10.1021/acs.jafc.5c08522"
 article_type: "Review"
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Recent Advances in Integrating Machine Learning with Omics Approaches in Food Science and Nutrition Research
@@ -232,8 +232,9 @@ scheme or experimental conditions behind it. `in silico` marks a computational e
   - the rice cultivar is "Daohuaxiang" in the text and "Donghua Xiang" in Table 2, for the same reference
     ([[contradictions#rice-cultivar-name-text-versus-table-2]]);
   - several citations on p. 4 do not match their claims; Table 3's references and one cell are unclear; the
-    avocado study is credited to "Pedro et al.", which matches no listed first author; the article calls
-    itself a Review, a Perspective and an Account.
+    avocado study is credited to "Pedro et al.", which matches no listed first author (item 8); and the
+    article calls itself a Review, a Perspective and an Account, the wiki following the journal's label
+    (item 9).
 - **Scope note:** most of the review concerns food analysis and human nutrition; food biotechnology in the
   narrower sense appears only in the fermentation examples (ingest observation).
 

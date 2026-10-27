@@ -267,6 +267,12 @@ Found during ingest:
   carries no enzymatic meaning; the paper does not discuss what this implies for the generator's learned
   association (ingest observation).
 
+- **Within-source problems** (ingest observation), all in
+  [[extracted/steuer-2026-bitter-peptides/gaps.md|gaps]]: both threshold column headers of Table 1 carry
+  a superscript "1" whose footnote text is printed nowhere in the article (item 3); VAEQ has a µmol/L
+  threshold of 1059 in Table 2 but an empty mg/L cell, confirmed legible at 300 dpi, with no reason given
+  (item 4); and reference 17, for [[zymctrl]], is printed without a year or page numbers (item 11).
+
 ## Entities
 
 - [[bitterpep-gcn]]: computational-model, the classifier under test, applied to both libraries

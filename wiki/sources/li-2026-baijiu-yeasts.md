@@ -268,6 +268,18 @@ not say so for each number (ingest inference). Ranges are the triplicate ranges 
   (item 14); "4-pinene" (item 15); an undefined "ester ratio" (item 16).
 - **Not in `raw/`:** the supplement and the data (gaps items 1–3).
 
+- **Further within-source problems** (ingest observation), all in
+  [[extracted/li-2026-baijiu-yeasts/gaps.md|gaps]]: the ester threshold for the seven top producers is
+  given as "> 1.15 g/L" in the abstract and conclusion but "≥ 1.16 g/L" in §3.2 (item 8); the conclusion
+  makes strain claims the results do not show, naming F15D-20 and F12D-39 for medium- and long-chain
+  esters where §3.10 names only the first and F12D-39 was not among the validated strains (item 17); the
+  ethyl-acetate ranking says "followed by F6D-1" and then cites "higher ethyl acetate levels in F18D-18
+  and F12D-38", with no F18D-18 value printed (item 18); several figure captions describe axes the panels
+  do not carry, and Fig. 6's caption cites panels D–I for a comparison shown in panel C (item 20); Fig. 5
+  carries a stray clipped "10(" in the panel A-1 margin (item 21); and single glyphs in the Fig. 3/4
+  labels are at the limit of legibility in the raster, though every row and column is identifiable from
+  its position (item 22).
+
 ## Entities
 
 - [[wickerhamomyces-anomalus]]: organism-strain, the seven isolates studied (natural isolates)

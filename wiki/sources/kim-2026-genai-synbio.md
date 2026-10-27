@@ -254,6 +254,12 @@ Found during ingest:
   rendering, so it is the article's own error and is reproduced verbatim in the extraction
   `(ingest observation)`.
 
+- **Within-source problems** (ingest observation), all in
+  [[extracted/kim-2026-genai-synbio/gaps.md|gaps]]: the PDF outline disagrees with the printed headings,
+  three bookmarks naming sections differently (item 1); SELEX is expanded with "eponential" for
+  "exponential" on p. 5, the slip noted above (item 2); and ELAVL1 and SRSF1 appear only inside Fig. 3B,
+  with no context, citation or claim anywhere in the body or caption (item 3).
+
 ## Entities
 
 - [[generative-ai]]: concept, the subject of the perspective

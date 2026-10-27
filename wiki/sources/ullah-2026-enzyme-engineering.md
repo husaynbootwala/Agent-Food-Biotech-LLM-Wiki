@@ -199,6 +199,13 @@ comparable with one another (§7.7; ingest observation).
   printed twice (item 10); AlphaFold and RaptorX joined into one subject in §3.4 (item 11); and §3.2
   calling directed evolution an in-silico technique (item 12).
 
+- **Two further within-source problems** (ingest observation), in
+  [[extracted/ullah-2026-enzyme-engineering/gaps.md|gaps]]: the era ranges of the field's history
+  (1970s−1980s through 2015−present) are printed only inside Figure 1, with the text giving no dates for
+  these transitions and citing nothing for them (item 8); and Table 2 classifies "GANs & Variational
+  Autoencoders (VAEs)" as "ML/Fitness" although that row describes de novo sequence generation and the
+  text groups both with generative models (item 9).
+
 ## Entities
 
 - [[semi-rational-design]], [[site-directed-mutagenesis]], [[error-prone-pcr]], [[dna-shuffling]],

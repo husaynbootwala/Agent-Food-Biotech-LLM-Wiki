@@ -261,7 +261,8 @@ Found during ingest:
 - Several figures name tools that the body text never mentions (Fig. 2: MAFFT, MUSCLE, ClustalO, WebLogo,
   GRASP, Ancescon, PAML, MEGA 11, Kingfisher; Fig. 4: PROSS, VMD; Fig. 5: MOE, SYBYL-X, Vina, LIGSITE, PAR-3D,
   molsoft, fpocket). The figures are broader than the text; this is not a conflict (ingest observation).
-- Table 3 attributes the [[discovery-studio]] docking study of Wang et al. (2021) to "Glutaminase", while
+- ([[extracted/wu-2026-food-enzymes/gaps.md|gaps]] item 3) Table 3 attributes the [[discovery-studio]] docking study of Wang et al. (2021) to
+  "Glutaminase", while
   §3.2.1 (p. 9) attributes the same reference to glutamine transaminase TGm1, i.e. [[transglutaminase]]
   (Table 3, p. 7; §3.2.1, p. 9; ingest observation).
 
@@ -273,7 +274,8 @@ Found during ingest:
 > application is recorded on [[transglutaminase]] and only with a caveat on [[glutaminase]].
 > See [[contradictions#wu-wang-2021-glutaminase-versus-transglutaminase]].
 
-- §3.2 cites Schrödinger Glide to Goodsell et al. (1996), the AutoDock paper, while Table 3 cites it to
+- ([[extracted/wu-2026-food-enzymes/gaps.md|gaps]] item 4) §3.2 cites Schrödinger Glide to Goodsell et al. (1996), the AutoDock paper, while
+  Table 3 cites it to
   Friesner et al. (2004), Glide's own paper in the reference list (§3.2, p. 8; Table 3, p. 7; p. 16;
   ingest observation). A citation slip with no effect on any claim; see
   [[contradictions#wu-glide-cited-to-autodock-paper]] and [[molecular-docking]].
@@ -281,6 +283,11 @@ Found during ingest:
   "DISULFIND" (§3.1.2, p. 8); Fig. 8's tiered-assessment pyramid runs apex-down while §5.4 (p. 14) lists the
   same four steps bottom-up; and figure typos ("Ancestral Squence Reconstruction", "Residuse", "Function
   Protein") (ingest observation).
+
+- **Two image-level losses** (ingest observation), in [[extracted/wu-2026-food-enzymes/gaps.md|gaps]]: the illustrative amino-acid
+  strings drawn in Figs. 1, 2, 3, 7 and 8 are decorative sequence art, not data, and were not
+  transcribed (item 1); and the two residue labels on the hydrophobic-interaction cartoon of Fig. 4's
+  top-right inset are illegible even at 400 dpi, so that pair is recorded as unread (item 2).
 
 ## Entities
 

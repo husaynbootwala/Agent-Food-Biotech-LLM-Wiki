@@ -282,6 +282,16 @@ Found during ingest:
 > Moreno-Paz et al. the p-coumaric-acid study in yeast (reference list, pp. 22–23).
 > See [[contradictions#guo-plasmid-yield-cited-to-p-coumaric-study]].
 
+- **Within-source problems** (ingest observation), all in
+  [[extracted/guo-2026-milk-proteins/gaps.md|gaps]]: the text's lactoferrin band of 2.8–3.5 g/L has no
+  counterpart in Table 1, which gives the same two studies as 3.1 and 2.8 g/L (item 1); two Table 1 cells
+  are blank in print, an Expression level and an Engineering strategy (item 2); the same protein is
+  capitalised two ways in adjacent rows (item 3); the cost figures carry no date, currency basis or scope
+  (item 5); Figure 1 carries per-residue annotation its caption does not describe, and orange diamond
+  markers the legend never defines (items 6, 10); §2.3 ends in an incomplete sentence (item 7); §6.4
+  prints "socaiwuft sensors" where "soft" is meant (item 8); and Figures 2–5 carry small naming and
+  spelling defects, including "Codon Transformer" for CodonTransformer (item 11).
+
 ## Entities
 
 - [[precision-fermentation]]: process, the subject of the review

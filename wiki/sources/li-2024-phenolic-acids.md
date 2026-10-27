@@ -254,6 +254,11 @@ pH or time for any row, and 14 of its titer or yield cells are blank
   in the opening of its subsection, but no sensory, stability or food-matrix data appear anywhere in the
   review; its evidence is titres in fermenters.
 
+- **A printing slip in Table 2's caption** (ingest observation): it reads
+  "Production of Natural Phenolic Acids in Metabolic Engineering Microbial", with no noun after
+  "Microbial", where the abstract and §1 use "microbial cell factories"; kept verbatim in the extraction
+  ([[extracted/li-2024-phenolic-acids/gaps.md|gaps]] item 1).
+
 ## Entities
 
 - [[phenolic-acid]]: concept, the compound class the review is about

@@ -41,7 +41,7 @@ and the regulatory landscape (§4.5, Table 2, pp. 20–23).
 
 Everything quantitative in it is second-hand from the cited primary studies; the review reports no
 experiment of its own and states no data availability
-([[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] 9–10). The whole article was read, including all
+([[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] items 9–10). The whole article was read, including all
 five figures, both tables and the back matter. The file holds 29 pages while its own footers number them
 "*N* of 30"; nothing readable is missing, but a 30th page of the published article is not in `raw/`
 (gaps 1).
@@ -96,7 +96,7 @@ substantively:
 
 The review gives a host and a titer for almost every result and little else; temperature, pH, medium and
 duration are absent except where noted below
-([[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] 9).
+([[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] item 9).
 
 - **`bench`** — the scale of most headline titers, where a vessel size is given: 5-L bioreactor for
   brazzein in *P. pastoris* (§2.2.1, p. 9), for porcine lactoferrin (§2.4.1, p. 11), for human lysozyme
@@ -330,6 +330,15 @@ Found during ingest, and recorded in [[extracted/lu-2026-microbial-proteins/gaps
 
 Two further findings are in the register rather than here, because each leaves a wiki statement
 undecidable: the thaumatin host and the EU approval status (see below).
+
+- **Further within-source problems** (ingest observation), all in
+  [[extracted/lu-2026-microbial-proteins/gaps.md|gaps]]: the file holds 29 pages while its own footers
+  number them "*N* of 30", with the reference list ending cleanly and no section missing (item 1); four
+  Table 1 rows — human, porcine and bovine hemoglobin and bovine myoglobin — have an empty strategy cell
+  in print (item 5); the article carries no data-availability statement at all, its back matter holding
+  only Author Contributions, Acknowledgments and Conflicts of Interest (item 10); and it contains
+  typographical slips recorded so a reader does not take them for extraction errors, among them
+  "a indusial high-level production" for "industrial" in §2.5.1 (item 13).
 
 ## Entities
 
