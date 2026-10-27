@@ -1,0 +1,7 @@
+pretrained model name,number of layers,number of parameters,output dimensions
+esm2_t48_15B_UR50D a,48,15 billion,5120
+esm2_t36_3B_UR50D,36,3 billion,2560
+esm2_t33_650M_UR50D,33,650 million,1280
+esm2_t30_150M_UR50D,30,150 million,640
+esm2_t12_35M_UR50D,12,35 million,480
+esm2_t6_8M_UR50D,6,8 million,320

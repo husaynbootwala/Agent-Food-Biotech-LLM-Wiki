@@ -862,3 +862,13 @@ Found by the quote check of `tools/extraction_check.py` after the entity pages w
 - **Five dangling hyphens closed up in Tables 2 and 4**: "large- scale", "multi- omics", "database- based", "meta- omics" (×2) and "microbe- microbe", each a line break the rotated-table rebuild had preserved as a space.
 - Four quotations on entity pages were also corrected rather than the extraction: they had dropped reference superscripts that sit inside the quoted span ("Flux Balance Analysis (FBA)122", "such as MOFA67"), and one presented a table row as a run-on quotation. These are page fixes, committed with the pages.
 - verified: `extraction_check.py` 0 errors; `lint.py --only extracted` 0 errors.
+
+## [2026-10-27] extract | pLM4Alg: Protein Language Model-Based Predictors for Allergenic Proteins and Peptides
+- source: du-2024-plm4alg (`14 pLM4alg allergenic proteins.pdf`)
+- raw/ baseline: recorded in the `update` entry of 2026-10-26 that opened this batch; unchanged.
+- tools: body text PyMuPDF 1.28.2 via `tools/extract.py`, which handled this source well; tables Docling 2.140.0, whose structure matched the 300 dpi renders of pp. 4–5 cell for cell; figures PyMuPDF lossless raster export (both are embedded rasters); equations transcribed from a 400 dpi crop of p. 4, the text layer returning their operators detached from their operands. No OCR needed.
+- coverage: pages 9/9; figures 2/2; tables 2/2; equations 4/4 (all unnumbered); references 45 (numbered 1–45, no gaps); headings 17/17
+- image coverage: true page count 9; pages rendered: 1–5 at 200 and 300 dpi, plus a 400 dpi crop of p. 4 for the equation block; 3 embedded rasters exported losslessly, of which 2 are the figures and 1 is the ACS cover artwork (inspected, no article content, not kept); both figures read panel by panel; unreadable: none
+- corrections to the draft: 17 headings reconstructed from the PDF's fonts after the draft found 3; six hyphen decisions overridden (position-specific, high-dimensional, IgE-mediated ×2, self-constructed, free-access had been glued); the four evaluation equations added, which the draft counted but could not read; and the cell text of both tables removed from `fulltext.md` (366 and 2697 characters), §8.1.1 keeping tables in `tables/` only.
+- gaps: 6, see extracted/du-2024-plm4alg/gaps.md. The notable ones are a printed MCC formula whose last denominator factor is a product where the standard definition has a sum (item 1), and Supporting Information cited but not in `raw/` (item 6).
+- verified: `tools/extraction_check.py` 0 errors; `lint.py --only extracted,raw` 0 errors.
