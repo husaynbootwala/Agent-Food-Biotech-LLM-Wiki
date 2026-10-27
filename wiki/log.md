@@ -1071,3 +1071,23 @@ regroup was never done. Flagged after the 2026-10-26 batch and carried out here 
   in arrears.
 - verified: lint 0 errors, 0 warnings; `extraction_check.py` 0 errors on all fourteen sources cited by
   these pages.
+
+## [2026-10-27] update | Correct the heredoc note in CLAUDE.md §3 (schema change)
+Proposed to the user and approved (§8.6 step 1). §3's practical note said "Long multi-line shell
+heredocs containing quotes can fail to parse". The remedy it gave was right; the diagnosis was wrong,
+and the wording implied that a quote-free heredoc is safe at any size.
+- **What was tested.** Two commands failed this way during the batch and the hub regroup. The first was
+  rebuilt from the file on disk and run through `bash` unchanged: it wrote all 8235 bytes without
+  error, so the shell and the content are not at fault — the command text was altered before the shell
+  saw it, losing the heredoc opener, after which the shell read the body as code and stopped at the
+  apostrophe in "paper's". Tested individually and all passing: heredocs as such, apostrophes, double
+  quotes, unicode (§ — ’ ₆₀₀), backticks, Windows backslash paths in the body, two heredocs in one
+  command, and a 110-line heredoc followed by a second one — the same shape and line count as the
+  command that failed. The one variable left is payload size, which was not pinned down further.
+- **What §3 now says:** keep long payloads out of the command string and have the command name a file
+  instead (`python script.py`, `git commit -F msg.txt`); short heredocs are fine. A second note records
+  that Bash and PowerShell syntax do not mix — a PowerShell here-string (`@'…'@`) sent to the Bash tool
+  is what put `@` on the subject line of commit `0b19993`.
+- No skill, `tools/lint.py` or `.claude/settings.json` change was needed, and no wiki page is affected
+  (§8.6 step 4): the note governs how commands are issued, not what pages contain.
+- verified: lint 0 errors, 0 warnings.
