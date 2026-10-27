@@ -640,3 +640,12 @@ Approved by the user as the first tier of a prevention plan drawn up from the fu
 - verified: `locators` 0; `tools/extraction_check.py` quote check 0 errors across all eleven sources; lint 0 errors.
 - remaining (not fixed, with reason): 142 `derived` and 20 `profile-sources` findings from the new and tightened checks, left for the user to schedule — they are work on the pages' own claims rather than defects with a known fix, and the `derived` set needs a judgement per claim (verify and label, or drop). 220 `units`, false positives as before; retiring that check is the open proposal in the previous entry.
 - raw/ integrity result: clean; all eleven files match their baselines.
+
+## [2026-10-26] update | `units` moved out of the default lint set
+
+- Approved by the user. `units` is now in a new `OPT_IN` set in `tools/lint.py`: the check still exists and still works, but no longer runs unless named with `--only units`.
+- Evidence for the change: 219-220 findings on four consecutive full-wiki lints with no true positive among them, while making up more than half of all warning volume. Every sample reduced to the same kinds - GRAS notice and reference numbers, patents, bare counts, dimensionless ratios, model versions, thin-space-separated digits, day ranges. The check cannot distinguish a measured magnitude missing its unit from a number that correctly has none, because that needs to know what the number refers to. Quantitative tables, where §7.7 makes units mandatory, are covered by `quant`, which is exact rather than heuristic.
+- Why opt-in rather than deleted: the capability costs nothing to keep and may be worth one targeted pass if that question is ever asked. Deleting it would also lose the heuristic table of unit-like tokens, which took effort to build.
+- Effect: default warnings fall from 382 to 162 (`derived` 142, `profile-sources` 20), so the remaining warnings are now mostly real work. This matters because the whole point of adding `derived` was to surface real findings, and burying 142 of them under 220 known false positives would have wasted the change.
+- `wiki-lint` gains an Opt-in checks paragraph, the rationale on the `units` entry, and an instruction to measure and propose a move here when a check keeps producing worthless findings, rather than leaving it to be ignored.
+- verified: default run 0 errors, 162 warnings; `--only units` still reports its 220.

@@ -18,8 +18,14 @@ with the results and anything left unfixed (with reasons).
 - `--summary` prints counts only. `--only raw,broken-link` runs selected checks. `--strict` treats
   warnings as failures.
 - Exit codes: `0` = no errors, `1` = errors, `2` = setup problem.
-- `uncited` and `units` are heuristic, and the warnings need judgment: review those findings rather
-  than "fixing" them mechanically. Some checks can't be scripted at all; see the judgment checks below.
+- `uncited`, `locators` and `derived` are heuristic, and the warnings need judgment: review those
+  findings rather than "fixing" them mechanically. Some checks can't be scripted at all; see the
+  judgment checks below.
+- **Opt-in checks** (in `OPT_IN` in the script) exist but don't run by default, because their
+  false-positive rate is high enough that including them teaches a reader to skip the whole warning
+  category. Run one deliberately with `--only <name>`. Currently just `units`; see below for why.
+  When a check's findings turn out to be worthless run after run, measure that and propose moving it
+  here (§8.6) rather than leaving it to be ignored.
 
 **Maintaining the script:**
 - When this section's checks change, update `tools/lint.py` to match. Each check is one `check_<name>`
@@ -81,9 +87,15 @@ with the results and anything left unfixed (with reasons).
   - `image-coverage`: every source has a `- image coverage` log line (§8.1.2). Missing means an
     image-reading pass is due.
   - `uncited`: "Key Details" bullet blocks with no locator and no §7.5 label (heuristic).
-  - `units`: numbers in the prose of Overview, Key Contributions, Results/Main Claims and Key Details
-    with no unit after them (heuristic; years, locators, citations, counts followed by a noun, mutations,
-    EC numbers and strain designations are skipped). Tables are covered by `quant`.
+  - `units` (**opt-in, does not run by default**): numbers in the prose of Overview, Key Contributions,
+    Results/Main Claims and Key Details with no unit after them (heuristic; years, locators, citations,
+    counts followed by a noun, mutations, EC numbers and strain designations are skipped). Tables are
+    covered by `quant`, which is exact. Moved out of the default set on 2026-10-26 with the user's
+    approval: it reported 219–220 findings on four consecutive full-wiki lints with no true positive
+    among them, and made up more than half of all warning volume. The check cannot tell a measured
+    magnitude missing its unit from a number that correctly has none — a GRAS notice or reference
+    number, a patent, a count, a ratio, a model version, a page range — because that needs to know what
+    the number refers to. Run it with `--only units` if that specific question is ever worth asking.
   - `extracted-orphan`: an extraction folder with no source page yet (normal between the extract and
     ingest steps; a problem if it persists).
   - `profile-sources`: an entity page with a required Profile and two or more sources whose Profile

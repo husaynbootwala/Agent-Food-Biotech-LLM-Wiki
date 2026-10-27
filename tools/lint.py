@@ -56,7 +56,8 @@ CHECKS (severity in brackets; the wiki-lint skill, section 8.4, lists the same c
   stale             [warning] pages named in a contradictions entry don't link to it; entries lacking Status
   image-coverage    [warning] a source has no ingest/update log entry with an "- image coverage" line
   uncited           [warning] "Key Details" bullet blocks with no locator and no ingest label (heuristic)
-  units             [warning] numbers in prose sections with no unit after them (heuristic)
+  units             [opt-in]  numbers in prose sections with no unit after them (heuristic; does not
+                              run by default, see OPT_IN — use `--only units`)
   extracted-orphan  [warning] an extraction folder with no source page (yet)
   profile-sources   [warning] a multi-source entity page whose Profile never cites one of its sources
                              (the Profile and classification were not updated when that source merged)
@@ -1060,6 +1061,18 @@ CHECKS = {
     "derived": (check_derived, "warning"),
 }
 
+# Checks that exist but do not run by default, because their false-positive rate is high enough that
+# including them trains a reader to skip the whole warning category. Run one deliberately with
+# `--only <name>` when its specific question is being asked. Retired from the default set, with the
+# user's approval, on 2026-10-26:
+#   units  219-220 findings on four consecutive full-wiki lints with no true positive among them, and
+#          more than half of all warning volume. It cannot distinguish a measured magnitude missing
+#          its unit from a number that correctly has none (a GRAS notice or reference number, a
+#          patent, a count, a ratio, a model version, a page range), because that needs to know what
+#          the number refers to. Quantitative tables, where units are mandatory, are covered by
+#          `quant`, which is exact.
+OPT_IN = {"units"}
+
 
 def main():
     ap = argparse.ArgumentParser(description="Lint an LLM wiki against CLAUDE.md.")
@@ -1071,7 +1084,7 @@ def main():
     args = ap.parse_args()
 
     w = Wiki(args.root)
-    selected = args.only.split(",") if args.only else list(CHECKS)
+    selected = args.only.split(",") if args.only else [c for c in CHECKS if c not in OPT_IN]
     unknown = [c for c in selected if c not in CHECKS]
     if unknown:
         sys.exit(f"unknown check(s): {unknown}. Available: {', '.join(CHECKS)}")
