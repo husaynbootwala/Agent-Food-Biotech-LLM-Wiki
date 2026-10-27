@@ -91,6 +91,10 @@ lives" in CLAUDE.md §8 says which file holds a section. The hard rules in CLAUD
     `python tools/extraction_check.py <slug>` once more — now that the pages exist, its quote check
     compares every quotation on them against the extraction (§8.1.4). Log both.
 
+    A clean lint is necessary and not sufficient: the checks test what can be tested mechanically. When
+    the batch is finished, review the pages it touched (§8.7 in `wiki-lint`) before the merge — that is
+    where the derived claims, the merged Profiles and the cross-source comparisons get judged.
+
 #### 8.1.1 Extraction layer (lossless; one folder per source)
 The goal is that **nothing in the source is lost**: every paragraph, caption, footnote, table cell,
 figure panel, equation, reference and appendix exists in `EXTRACTION_DIR/<source-slug>/`. Work in the

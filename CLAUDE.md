@@ -249,7 +249,7 @@ Load the matching skill before starting a job. Before writing or editing any pag
 | First run: set up a new wiki | `wiki-init` |
 | Add a source from `raw/` (extraction, then pages) | `wiki-ingest` (always, before reading the source) |
 | Answer a question | `wiki-query` |
-| Check the wiki | `wiki-lint` (also after every ingest or structural change) |
+| Check the wiki | `wiki-lint` (also after every ingest or structural change, including the §8.7 review of the pages a batch touched) |
 | `raw/` changes, schema changes, deleting or merging pages | `wiki-maintenance` |
 | Any git command | `wiki-version-control` (only when `VERSION_CONTROL` is `git-github`) |
 
@@ -263,7 +263,7 @@ Load the matching skill before starting a job. Before writing or editing any pag
 | §8.1 Ingest (§8.1.1 extraction layer, §8.1.2 image protocol, §8.1.3 tools, §8.1.4 text fidelity), §9 Definition of done | `wiki-ingest` |
 | §8.2 raw/ changes, §8.5 index and register upkeep, §8.6 schema changes and page removal | `wiki-maintenance` |
 | §8.3 Query | `wiki-query` |
-| §8.4 Lint | `wiki-lint` |
+| §8.4 Lint, §8.7 reviewing the pages a batch touched | `wiki-lint` |
 | §10.1–§10.7 Version control | `wiki-version-control` |
 
 If a skill is missing, say so and ask the user. Don't improvise its procedure.

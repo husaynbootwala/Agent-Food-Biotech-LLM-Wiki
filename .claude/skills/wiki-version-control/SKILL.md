@@ -330,6 +330,12 @@ Git for Windows runs the hook with its bundled shell, so it works on Windows, ma
    git diff --stat main...ingest/batch-<date>
    ```
    Show the user the per-source totals and the batch total, and run a full lint.
+
+   **Then review the pages the batch touched, not the whole wiki** (§8.7 in `wiki-lint`). The list is
+   `git diff --name-only main...ingest/batch-<date> -- wiki/entities wiki/sources`. Defects cluster
+   there: of the ~125 found by the full-wiki review of 2026-10-26, every stale Profile and every
+   miscount was on a page that batch had touched. A per-batch review costs roughly a fifth of a full
+   sweep and catches the same classes while they are still cheap to fix.
 6. **Merge into main** on approval, keeping every commit of the batch visible as one unit:
    ```
    git switch main

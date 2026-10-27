@@ -164,3 +164,43 @@ with the results and anything left unfixed (with reasons).
 
 When lint finds duplicate or empty files, check their sizes and contents. Empty viewer-created stubs
 may be deleted with user approval (§8.6, `wiki-maintenance`). A non-empty duplicate needs a merge decision from the user.
+
+---
+
+### 8.7 Reviewing the pages a batch touched
+Run this after every ingest batch, between the batch review and the merge (§10.4 step 5). It is the
+judgment pass the script cannot do, scoped to where defects actually are.
+
+**Why scoped and not whole-wiki.** The full-wiki review of 2026-10-26 read all 358 pages with nine
+agents and found ~125 defects. Every stale Profile and every miscount among them sat on a page that the
+most recent batch had touched. A per-batch pass costs roughly a fifth as much and catches the same
+classes while the source is still fresh in context. Do a whole-wiki sweep only after a schema change
+that alters what pages must contain, or when a check is added that has never run against the corpus.
+
+**Scope:** `git diff --name-only main...ingest/batch-<date> -- wiki/entities wiki/sources`, plus
+`wiki/contradictions.md` and `wiki/index.md` if either changed.
+
+**What to look for,** in rough order of how often it has been wrong:
+
+1. **Derived claims** — every count, ranking and uniqueness claim the batch added or touched. Verify it
+   against the table or section it is drawn from, then check it carries its basis and a §7.5 label
+   (§7.5; lint `derived`, `counts`). This has been the largest defect class every time.
+2. **Profiles of merged pages** — for each page the batch added a source to, read every Profile row
+   against that source. The row work is what gets skipped (§8.1 step 4; lint `profile-sources`).
+3. **Locators in quotations the batch added**, especially where a paragraph spans a page break: the
+   citation must name the page carrying the quoted words, not the page the paragraph starts on
+   (lint `locators`).
+4. **Disagreement with earlier sources** — for each touched page with more than one source, decide
+   explicitly between agreement, tension and not-comparable (§8.1 step 5, §7.4). Silence is the default
+   outcome when this is skipped, and four tensions reached the wiki that way.
+5. The judgment checks above (duplicate entities under two names, classification against Profile
+   evidence, cross-source numbers without their conditions, de-facto person pages).
+
+**Delegating it.** Splitting the pages across read-only reviewer agents works, with two cautions learned
+on 2026-10-26: give each agent a slice small enough to finish, because two of nine were interrupted
+mid-slice and their pages had to be reassigned; and **verify every finding yourself against the
+extraction before editing**, because reports came back with claims that were wrong in both directions.
+A finding that only a human or a check can settle should be reported, not fixed.
+
+**Record** the result as a `lint` entry: what was found and fixed, what was left and why, and which
+pages were read in full.
