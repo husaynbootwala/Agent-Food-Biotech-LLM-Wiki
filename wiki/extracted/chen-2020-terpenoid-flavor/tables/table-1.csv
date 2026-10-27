@@ -1,0 +1,8 @@
+,native pathway - nonmevalonate,native pathway - mevalonate,artificial pathway - alternative pathway 1,artificial pathway - alternative pathway 2
+starting central carbon metabolites,pyruvate and G3P,acetyl-coA,acetyl-coA,isopentenol
+no. of enzymatic steps,7,6,8,2
+initial isoprenyl precursor,IPP and DMAPP,IPP,DMAPP,IPP
+carbon efficiency,0.83,0.83,0.83,1
+ATP balance,−3 ATP,−3 ATP,−2 ATP,−2 ATP
+redox balance,−3 NAD(P)H,−2 NAD(P)H,−2 NAD(P)H,0
+special cofactor requirement,[4Fe-4S],CoA,CoA,
