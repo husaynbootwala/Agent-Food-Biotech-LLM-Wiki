@@ -2,9 +2,9 @@
 title: "Contradictions, Tensions & Open Questions"
 type: meta
 aliases: []
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, li-2024-phenolic-acids, chen-2020-terpenoid-flavor]
 created: 2026-10-16
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Contradictions, Tensions & Open Questions
@@ -905,3 +905,57 @@ found yet.
 - **Pages affected:** [[data-scarcity]], [[active-learning]], [[transfer-learning]],
   [[ren-2026-protein-generation]], [[shi-2026-ai-enzyme-engineering]],
   [[ullah-2026-enzyme-engineering]], [[kim-2026-genai-synbio]]
+
+## cineole-titer-text-vs-table-chen-2020
+- **Type:** contradiction (within one source)
+- **Sources:** [[chen-2020-terpenoid-flavor]]
+- **Claim A:** the body text reports "a total of 635 mg/L 1,8-cineole and 505 mg/L linalool were
+  produced in a batch process, respectively" ([[chen-2020-terpenoid-flavor]] §Translational and
+  Post-Translational Control…, p. 6).
+- **Claim B:** Table 2's 1,8-cineole row gives **653 mg/L**
+  ([[chen-2020-terpenoid-flavor]] Table 2, p. 3).
+- **Conditions:** the same study is cited in both places (reference 87), the same host
+  ([[escherichia-coli]]) and the same strategy — raising [[geranyl-pyrophosphate]] via ispA S81F and
+  increasing cineole synthase copy number. The text adds "batch process"; Table 2 adds the carbon
+  source (glucose) and states no conditions at all. The companion [[linalool]] figure, 505 mg/L,
+  agrees in both places, so the disagreement is confined to this one value.
+- **Notes:** the two figures are digit transpositions of each other, which makes a typesetting slip the
+  likeliest explanation, but the review gives no way to decide which is printed correctly and the wiki
+  does not guess (ingest observation). Both values are therefore recorded, each with its own locator,
+  on [[1-8-cineole]], [[geranyl-pyrophosphate]], [[prenyltransferase]] and [[escherichia-coli]]. It is
+  registered rather than left in `gaps.md` because it changes a number the wiki reports (§7.4). Also
+  [[extracted/chen-2020-terpenoid-flavor/gaps.md|gaps]] item 1.
+- **Status:** open — resolvable only against reference 87 itself, which is not in `raw/`.
+- **Pages affected:** [[1-8-cineole]], [[geranyl-pyrophosphate]], [[prenyltransferase]],
+  [[escherichia-coli]], [[chen-2020-terpenoid-flavor]]
+
+## yeast-robustness-to-product-toxicity
+- **Type:** tension
+- **Sources:** [[li-2024-phenolic-acids]], [[chen-2020-terpenoid-flavor]]
+- **Claim A:** [[saccharomyces-cerevisiae]] is chosen as a host because it "is highly robust against
+  the toxicity of secondary metabolites and exhibits superior expression of membrane-bound cytochrome
+  P450 oxidases" ([[li-2024-phenolic-acids]] §5.2, p. 8).
+- **Claim B:** the same species has its growth inhibited by [[limonene]] at 60 mg/L, and tolerance had
+  to be built rather than assumed: "after adapting *S. cerevisiae* to limonene through 200-generations
+  of evolution, fitness of *S. cerevisiae* improved by 9-fold"
+  ([[chen-2020-terpenoid-flavor]] §Genomic and Strain Optimization, p. 7).
+- **Conditions:** different compound classes and different measurements. Claim A is a qualitative
+  reason for host choice, given without a concentration, in a review of [[phenolic-acid]]s; the same
+  review nevertheless reports [[vanillin]] significantly affecting growth of this species at 0.5 g/L
+  (§4.5, p. 7). Claim B is a stated growth-inhibition threshold for a monoterpene, 60 mg/L — roughly
+  an order of magnitude below the vanillin figure, and three to four orders below the titers both
+  reviews report for this host. Neither source states temperature, medium or growth phase for its
+  toxicity claim.
+- **Notes:** not a contradiction: monoterpenes are membrane-active antimicrobials and phenolic acids
+  are not, so robustness toward one class says nothing about the other (ingest inference). It is
+  registered as a tension because the wiki carries the robustness claim as a reason for choosing this
+  host, and a reader applying it to terpenoids would be misled — [[chen-2020-terpenoid-flavor]] treats
+  tolerance as something to be evolved, and reaches for [[adaptive-laboratory-evolution]] exactly where
+  the phenolic acid review reaches for [[dynamic-regulation]]. The two reviews **agree** on the other
+  half of claim A, the superior expression of [[cytochrome-p450]] enzymes in this host
+  ([[chen-2020-terpenoid-flavor]] §Diversification of Terpenoid Structures, p. 4); that agreement is
+  recorded on the host page and needs no register entry.
+- **Status:** open — a direct comparison would need both compound classes tested in one strain under
+  one set of conditions, which no ingested source reports.
+- **Pages affected:** [[saccharomyces-cerevisiae]], [[product-toxicity]], [[limonene]],
+  [[adaptive-laboratory-evolution]], [[chen-2020-terpenoid-flavor]], [[li-2024-phenolic-acids]]

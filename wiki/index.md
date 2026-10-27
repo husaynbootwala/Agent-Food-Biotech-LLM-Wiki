@@ -4,7 +4,7 @@ type: meta
 aliases: ["catalog"]
 sources: []
 created: 2026-10-16
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Wiki Index
@@ -17,6 +17,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[contradictions]]: Register of contradictions, tensions and open questions between sources.
 
 ## Sources
+- [[chen-2020-terpenoid-flavor]]: *Metabolic Engineering Strategies for Sustainable Terpenoid Flavor
+  and Fragrance Synthesis* (2020). Review of how E. coli and S. cerevisiae are engineered to make
+  flavour and fragrance terpenoids: four routes to the C5 precursors compared on energetics, then
+  transcriptional, translational and genomic tools, then 34 published titers. The wiki's earliest
+  source, and its second without a computational model.
 - [[xiao-2025-ml-omics]]: *Recent Advances in Integrating Machine Learning with Omics Approaches in Food
   Science and Nutrition Research* (2025). Review of classical and deep ML on omics data for food composition,
   quality, safety, flavour and personalised nutrition, with a guide to data-quality and interpretability problems.
@@ -50,8 +55,8 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[li-2024-phenolic-acids]]: *Recent Advances in Microbial Metabolic Engineering for Production of
   Natural Phenolic Acids* (2024). Review of microbial cell factories for the fourteen phenolic acids:
   precursor supply into the shikimate pathway, one engineered branch per acid, and dynamic regulation
-  against product toxicity. The wiki's first source on small-molecule production, and its only one that
-  engineers organisms without a computational model.
+  against product toxicity. The wiki's first source on small-molecule production, and one of two that
+  engineer organisms without a computational model.
 - [[shi-2026-ai-enzyme-engineering]]: *Artificial Intelligence-Driven Enzyme Engineering from Structural
   Prediction to De Novo Design* (2026). Review of AI across prediction, redesign and de novo design of
   enzymes, with seventeen engineered cases and a benchmark table. Its thesis is the decoupling of
@@ -80,9 +85,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[beta-galactosidase]]: Engineered for galactooligosaccharide production; 4.8-fold kcat/Km and 47.9% GOS yield.
 - [[beta-glucosidase]]: Bgl3A, redesigned for substrate affinity; catalytic efficiency up 1.4-2.3-fold.
 - [[carbonyl-reductase]]: Transition-zone redesign (EaSDR6) that improved thermal stability and activity together.
+- [[carotenoid-cleavage-dioxygenase]]: Cleaves carotenoids to the C13 ionones; the limiting step for apocarotenoids in both platform hosts.
 - [[cellobiose-2-epimerase]]: Flexible loop exchange widened the active-site entrance (variants RmC and StC).
 - [[cellulase]]: Target of ML discovery (MCIC) and of optimal pH and temperature prediction.
 - [[chymosin]]: The cheese protease, expressed in *P. pastoris* under methanol-free glycolytic promoters; its titer is printed only as `N.D.`
+- [[cytochrome-p450]]: Oxidizes inert terpene skeletons; hard to express in E. coli, so yeast is preferred.
 - [[d-amino-acid-oxidase]]: Ancestral sequence reconstruction raised both half-life and melting temperature.
 - [[dahp-synthase]]: The feedback-controlled entry step of the shikimate pathway; AroG S180F raised shikimate 85%.
 - [[deoxynivalenol-degrading-enzyme]]: Ancestral Anc216 and its mutant Anc216_M5, 16.3 degrees C gain in T50.
@@ -94,6 +101,8 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[glycoside-hydrolase]]: Classified by the CNN DeepGH, whose motif attributions then guided mutant design.
 - [[glycosyltransferase]]: Ancestral UGTAn85 for green biocatalysis; GT1 enzymes as ML discovery targets.
 - [[halide-methyltransferase]]: Engineered by dynamic cross-correlation network analysis of distal sites.
+- [[hmg-coa-reductase]]: The reductase step of the mevalonate pathway, and one of its four rate-limiting enzymes.
+- [[ispg]]: The [4Fe-4S] bottleneck of the nonmevalonate pathway; its product HMBPP is cytotoxic.
 - [[l-rhamnose-isomerase]]: Rare-sugar (D-allose) synthesis; loop redesign gave 5.7-fold longer half-life at 75 °C.
 - [[lipase]]: Deep-learning annotation target, disulfide-engineering case, and MD test case.
 - [[lysozyme]]: Antimicrobial enzyme reaching 2340 mg/L in *P. pastoris*; GRAS, but still labelled "egg white lysozyme" for allergen reasons.
@@ -107,10 +116,12 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[pet-hydrolase]]: 400+ candidates found in metagenomes by ML-guided discovery, over 200 validated active.
 - [[phenylalanine-ammonia-lyase]]: PAL, the phenylalanine-branch counterpart; 6.9 g/L cinnamic acid.
 - [[phytase]]: LpPH from L. plantarum; disulfide engineering raised the optimum by 15 degrees C.
+- [[prenyltransferase]]: Condenses IPP and DMAPP into GPP, FPP and GGPP, so it sets the product class.
 - [[protease]]: Structure-guided variant M84 for high-acid fruit systems; 85 to 92 degrees C.
 - [[protein-glutaminase]]: Engineered for soy protein in plant-based meat by simulating high-pressure food processing; 4.28-fold specific activity.
 - [[pullulanase]]: G692M from three stability predictors; Tm up 3.8 degrees C, half-life 2.1-fold.
 - [[superoxide-dismutase]]: Food antioxidant; consensus design doubled its half-life at 80 °C.
+- [[terpene-synthase]]: Cyclizes prenyl precursors into terpenes; low activity and unpredictable from sequence.
 - [[transglutaminase]]: TGm1 from S. mobaraensis; the E28T variant gained 23.7% activity.
 - [[tyrosine-ammonia-lyase]]: TAL, the gateway from tyrosine to p-coumaric acid and the hydroxycinnamic family.
 - [[xylanase]]: Ancestral TmxN3 (half-life 55 to 330 min at 100 degrees C) and disulfide-engineered rMxylcd.
@@ -177,17 +188,36 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 
 ### Compounds & metabolites
 
+- [[1-8-cineole]]: C10 monoterpene ether; the titer its own source gives twice, as 635 and 653 mg/L.
 - [[3-4-dihydroxyphenylacetic-acid]]: Reached from 4-HPA by HpaBC; 1.86 g/L, still too low for industry.
 - [[3-hydroxybenzoic-acid]]: From chorismate via Hyg5; 2.2 g/L, and a 5.3-fold gain from a two-strain coculture.
 - [[4-hydroxybenzoic-acid]]: Typical phenolic acid; 36.6 g/L in growth-arrested C. glutamicum despite its toxicity.
 - [[4-hydroxyphenylacetic-acid]]: 25.4 g/L after plasma mutagenesis, ALE and genome shuffling; quorum sensing added 46.4%.
+- [[alpha-ionone]]: C13 apocarotenoid; 50-100 tons of raspberries per gram by extraction, 480 mg/L by fermentation.
+- [[astaxanthin]]: C40 ketocarotenoid; raised 2-fold by fusing its two modifying enzymes to a membrane transporter.
+- [[beta-carotene]]: C40 carotenoid; 33 CRISPR targets took it from 7.5 mg/L to 2 g/L, and it ruptures E. coli membranes.
+- [[beta-copaene]]: C15 sesquiterpene found by screening fungal synthases in a precursor-rich E. coli strain.
+- [[beta-farnesene]]: C15 sesquiterpene; 130 g/L in 200 000 L bioreactors, the wiki's largest terpenoid titer.
+- [[beta-ionone]]: C13 apocarotenoid from beta-carotene; CCD engineering raised it 4-fold.
+- [[bisabolol]]: C15 sesquiterpene alcohol; 9.1 g/L, with >98% recovered into vegetable oil during the run.
 - [[caffeic-acid]]: Three routes from tyrosine; cofactor recycling gave 5.5 g/L, and 7.9 g/L is the stated record.
 - [[cinnamic-acid]]: The unsubstituted hydroxycinnamic parent, made from phenylalanine by PAL.
+- [[cubebol]]: C15 sesquiterpene alcohol, 497 mg/L, drawn nowhere in its own source's figure.
 - [[deoxynivalenol]]: Mycotoxin degraded by ancestral-reconstructed enzymes.
+- [[dimethylallyl-pyrophosphate]]: One of the two C5 building blocks of every terpenoid; only two routes make it directly.
 - [[ethyl-acetate]]: The dominant fruity ester of Fengxiang baijiu and the unit of total esters; peaks at moderate acid and ethanol stress.
+- [[farnesyl-pyrophosphate]]: The C15 prenyl precursor, plentiful enough that sesquiterpenoids reach near-theoretical yields.
 - [[ferulic-acid]]: The only precursor for vanillin that EU and US rules accept as nature-identical; SAM-limited.
 - [[gallic-acid]]: From protocatechuic acid by a PobA double variant; 1.3 g/L de novo.
 - [[gentisate]]: The least-developed member; 365 mg/L from a P. chlororaphis strain.
+- [[geraniol]]: C10 monoterpene alcohol; nine natural synthases differ more than tenfold in the titer they give.
+- [[geranyl-pyrophosphate]]: The C10 prenyl precursor whose scarcity holds back every monoterpenoid.
+- [[geranylgeranyl-pyrophosphate]]: The C20 precursor to the carotenoids; the second scarce prenyl pool.
+- [[isopentenyl-pyrophosphate]]: The other C5 building block; its accumulation is itself toxic.
+- [[limonene]]: Citrus monoterpene; inhibits yeast growth at 60 mg/L, which is why tolerance had to be evolved.
+- [[linalool]]: C10 monoterpene alcohol used in perfumery; 505 mg/L, the one titer both of its source's tables agree on.
+- [[lycopene]]: C40 carotenoid engineered five different ways; storage capacity, not flux, limits it.
+- [[neryl-pyrophosphate]]: The cis isomer of GPP, used to build monoterpenoid routes the host cannot compete with.
 - [[p-coumaric-acid]]: Hub compound and precursor-balance showcase; 12.5 g/L once E4P and PEP were balanced.
 - [[phenylacetic-acid]]: 0.77 g/L by fermentation, 11.6 g/L by a five-enzyme whole-cell cascade.
 - [[protocatechuic-acid]]: The review's best-produced compound, 82.7 g/L in growth-arrested C. glutamicum.
@@ -196,7 +226,9 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[short-chain-fatty-acid]]: Acetic, propionic and butyric acids from microbial fibre fermentation; low in diabetes.
 - [[vanillic-acid]]: Flavour ingredient and vanillin precursor; over 95% yield from ferulic acid by deleting vanAB.
 - [[vanillin]]: 20,000 tons a year; toxic to yeast at 0.5 g/L, tolerated at 25 g/L as its glucoside.
+- [[viridiflorol]]: C15 sesquiterpene; 25.7 g/L at 0.22 g/g glucose, the one near-theoretical yield in its source.
 - [[zearalenone]]: Mycotoxin degraded by ZD7, with its metabolite alpha-ZOL.
+- [[zeaxanthin]]: C40 xanthophyll; doubled by letting FPP-responsive promoters balance its own pathway.
 
 ### Substrates & ingredients
 
@@ -221,6 +253,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[downstream-processing]]: Recovery from a crowded broth; 45%–92% of production cost, and mostly documented only in patents.
 - [[fed-batch-fermentation]]: Fermentation with substrate feeding; ML- and Bayesian-optimised feeding; one Table 1 milk-protein row (12 L) names the mode.
 - [[fermentation-scale-up]]: Laboratory to industrial, where gradients in oxygen, substrate, pH and temperature drive metabolic drift.
+- [[in-situ-product-recovery]]: An organic overlay that captures a volatile product as it is secreted, relieving toxicity.
 - [[ion-exchange-chromatography]]: Charge-based capture; high purity for lactoferrin, poor recovery for the rest.
 - [[isoelectric-precipitation]]: Cheap casein-selective recovery near pH 4.5, trading purity for cost.
 - [[precision-fermentation]]: Expressing a milk protein in a microbial or fungal host to get a molecularly identical product.
@@ -231,6 +264,9 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 ### Pathways
 
 - [[heme-biosynthesis-pathway]]: The most-engineered pathway in the wiki: every globin titer turns on heme supply and loss.
+- [[isoprenoid-alcohol-pathway]]: Two artificial routes that phosphorylate a fed alcohol; the most carbon-efficient and the least sustainable.
+- [[methylerythritol-phosphate-pathway]]: The bacterial route to both C5 precursors; will not transplant into yeast.
+- [[mevalonate-pathway]]: The eukaryotic route from acetyl-coA to IPP, and the one that transplants well.
 - [[pentose-phosphate-pathway]]: Supplies erythrose-4-phosphate; a heterologous phosphoketolase diverts more flux to it.
 - [[shikimate-pathway]]: Where every phenolic acid starts; its PEP and E4P supply and its feedback controls are the targets.
 - [[unfolded-protein-response]]: The ER stress-signalling pathway that limits secretion, and the engineering target that relieves it.
@@ -326,6 +362,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[phosphorylation]]: The Ser/Thr modification behind casein's calcium binding, absent in microbial hosts until kinases are coexpressed.
 - [[physics-informed-machine-learning]]: Putting pH, ionic strength and solvation into the model, so designs survive real food matrices.
 - [[post-translational-modification]]: The review's organizing idea: sequence fidelity is necessary but not sufficient for function.
+- [[product-toxicity]]: When the cell factory's own product harms it; four distinct remedies, one per product type.
 - [[protein-binder]]: Designed proteins and minibinders that engage a chosen target; the most experimentally validated class of de novo design.
 - [[quorum-sensing]]: Cell-density switches used as timers, turning production on once the culture is dense.
 - [[regeneration-learning]]: Generate an easier intermediate representation first, then the hard high-dimensional target.
@@ -336,6 +373,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[synthetic-biology]]: Engineering discipline aiming at predictable, programmable control of living systems.
 - [[synthetic-gene-circuit]]: Engineered networks of sensors, processors and actuators; the level where generative AI has made least progress.
 - [[synthetic-genome]]: Genome-length designed DNA; generated in silico up to megabase scale, built and validated only at phage scale.
+- [[terpenoid]]: The 50 000-compound class behind most natural flavour and fragrance molecules.
 - [[transfer-learning]]: Pre-train large, fine-tune small; how a tiny taste dataset was made usable.
 - [[virtual-cell]]: Simulating an enzyme inside a whole modelled cell rather than in isolation.
 - [[zero-shot-prediction]]: Ranking mutations without having measured any, using a protein language model's own scores.
@@ -355,12 +393,16 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[disulfide-bond-engineering]]: Adding covalent bridges to reduce unfolded-state entropy.
 - [[dna-shuffling]]: Recombining beneficial mutations from several sequences into one, the recombination half of directed evolution.
 - [[dynamic-regulation]]: Biosensor and quorum-sensing circuits that separate growth from production in time.
+- [[enzyme-fusion]]: Joining pathway enzymes, or anchoring them to membranes, so intermediates pass directly.
 - [[error-prone-pcr]]: The standard way of generating random mutations for directed evolution.
 - [[glycoengineering]]: Rebuilding a yeast host's glycosylation toward the human pattern, by knockout and by added glycosyltransferases.
 - [[high-throughput-screening]]: Microplates, fluorescence reporters and liquid handling; the assay side that makes random libraries usable.
+- [[lipid-engineering]]: Creating lipid droplets so a hydrophobic product has somewhere to go.
+- [[membrane-engineering]]: Expanding or destabilizing membranes to store or export carotenoids.
 - [[metabolic-engineering]]: Redesigning central metabolism and pathway branches to overproduce a metabolite.
 - [[mlde]]: ML-guided directed evolution: a model, not chance, proposes the variants; up to 42-fold reported in pharmaceutical synthesis.
 - [[multicopy-integration]]: Raising gene dosage, always paired with folding capacity because the secretory pathway saturates.
+- [[multidimensional-heuristic-process]]: A stepwise search over many pathway genes when exhaustive combination is impossible.
 - [[protein-hallucination]]: Holistic design coupling structure and sequence to invent new proteins.
 - [[protein-inpainting]]: Rebuilding masked backbone regions around predefined motifs to create functional scaffolds.
 - [[rational-design]]: Design from sequence and structural analysis; the review's organising method.

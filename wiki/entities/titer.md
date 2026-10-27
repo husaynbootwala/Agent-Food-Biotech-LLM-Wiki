@@ -3,9 +3,9 @@ title: "Titer"
 type: entity
 category: metric
 aliases: ["expression level", "titre"]
-sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins, chen-2020-terpenoid-flavor]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-27
 ---
 
 # Titer
@@ -66,6 +66,27 @@ alone is thus an unreliable proxy for a market-ready product" (§4.1, p. 12).
 - [[lactoferrin]] is the exception to the economics rather than to the titer: scarce in milk, expensive
   to extract and high-priced, "so even at a moderate titer it is the target most likely to pay off
   through precision fermentation" (§4.2, p. 13).
+
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **It is one leg of a three-part target the review uses throughout**: "high titers, rates, and yields
+  (TRYs)", the phrase appearing in the abstract, the introduction and the outlook
+  (Abstract, p. 1; §INTRODUCTION, p. 1; §OUTLOOK, p. 8).
+- **The review's own table reports titer almost alone.** Of the 34 rows of Table 2, every one gives a
+  titer and none gives a temperature, pH, medium, process mode or duration; three give no carbon source
+  either (count over Table 2; ingest observation) (Table 2, p. 3;
+  [[extracted/chen-2020-terpenoid-flavor/gaps.md|gaps]] item 10). Titers from it therefore cannot be
+  compared with one another (§7.7).
+- **Two rows are not whole-cell titers at all** — the cell-free limonene and sabinene results — and one
+  is reported "in organic layer" rather than in broth, so the quantity measured differs between rows
+  carrying the same unit (Table 2, p. 3; ingest observation).
+- **The review itself says titer is the wrong sole measure.** "Only a handful of reports demonstrated
+  production yields anywhere near the theoretical yields of terpenoid compounds", and its one
+  near-theoretical case is reported as a carbon yield, 0.22 g-viridiflorol/g-glucose, alongside the
+  titer range 25.7−30 g/L (§OUTLOOK, p. 8). See [[viridiflorol]].
+- **Its largest titer comes with its one stated vessel** (ranking and count over all 34 Table 2 rows and the body text; ingest observation): >130 g/L [[beta-farnesene]] in 200 000 L
+  bioreactors (§Genomic…, p. 7) — the one row in the review that can be placed on an industrial scale.
 
 ## Quantitative Data
 
@@ -160,3 +181,4 @@ Register entries that involve this page:
   Table 1, pp. 11-12; §4.2, pp. 12–13; §6.1, p. 18; §7, p. 19
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.4, p. 16; §5, p. 23; Table 1,
   pp. 5–8
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): Abstract, p. 1; §INTRODUCTION, p. 1; §Genomic and Strain Optimization, p. 7; §OUTLOOK, p. 8; Table 2, p. 3

@@ -3,9 +3,9 @@ title: "CRISPR-Cas9"
 type: entity
 category: engineering-method
 aliases: ["CRISPR", "CRISPR/Cas9", "Cas9"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering, chen-2020-terpenoid-flavor]
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # CRISPR-Cas9
@@ -72,6 +72,27 @@ generative design, in four places.
 > Editing". The editing method is the same either way; only the host organism is in doubt.
 > See [[contradictions#guo-crispr-knockouts-cited-to-aspergillus-niger]].
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **What it replaced.** "Traditionally, modifying a host's genome involved the use of selection markers,
+  which has limited multiplex efficiency and the ability to integrate long sequences into the genome";
+  CRISPR-Cas lets researchers "carry out scar-free, multiplexed genomic modifications and examine their
+  combinatorial effects" (§Genomic and Strain Optimization, p. 7).
+- **Its capacity, quantified**: an optimized system could "knock out 12 kb gene, integrate 8 kb gene
+  into the genome, and introduce mutations in up to three genes simultaneously" (§Genomic…, p. 7).
+- **What that capacity bought**: "the molecular tool enabled the authors to systematically test 33
+  genomic targets and >100 combinations of genome modifications", improving [[beta-carotene]] from
+  7.5 to 212 mg/L in batch and to 2.0 g/L in fed-batch (§Genomic…, p. 7). The point the review draws is
+  combinatorial rather than mechanistic: the edit is no longer the bottleneck, the search is.
+- **A trifunctional variant beat single-gene edits.** CRISPR-AID used "three orthogonal CRISPR proteins
+  to control transcriptional activation, transcriptional interference, and gene deletion"; overexpressing
+  a rate-limiting enzyme, down-regulating a competing essential gene and deleting a stress-responsive
+  regulator at once "led to higher improvement in the β-carotene production than modulating one gene at
+  a time" in [[saccharomyces-cerevisiae]] (§Genomic…, p. 7).
+- Table 2 credits one result to it directly: 2 g/L β-carotene in [[escherichia-coli]], printed as
+  "Crispr-cas9 genome editing" (Table 2, p. 3).
+
 ## Agreements & Contradictions
 
 Register entries that involve this page:
@@ -135,3 +156,4 @@ Register entries that involve this page:
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.5.2, p. 11; §3.3.1, p. 15; §3.3.2,
   pp. 15–16; §3.3.3, p. 16
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.3, p. 12
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Genomic and Strain Optimization, p. 7; Table 2, p. 3

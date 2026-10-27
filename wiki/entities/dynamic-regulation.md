@@ -3,9 +3,9 @@ title: "Dynamic regulation"
 type: entity
 category: engineering-method
 aliases: ["dynamic regulatory circuit", "autoregulatory system"]
-sources: [li-2024-phenolic-acids]
+sources: [li-2024-phenolic-acids, chen-2020-terpenoid-flavor]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-27
 ---
 
 # Dynamic regulation
@@ -51,6 +51,30 @@ reports on the application of dynamic regulation strategies for the biosynthesis
 points to "multilevel circuits" integrating DNA-, RNA- and protein-level tools as the next step (§7,
 pp. 9–10).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **The problem it solves is combinatorial cost.** Static promoters "often require constructing many
+  combinations of gene constructs to identify the optimal transcription levels. An intelligent way is to
+  design dynamic promoters that respond to an intracellular metabolic state" (§Transcriptional Control,
+  p. 5).
+- **The intermediate is the signal.** Using a whole-genome transcript assay, Dahl and co-workers
+  "identified FPP-responsive promoters, PrstA and PgadE, that would enhance or suppress gene expressions
+  with FPP accumulation, respectively. When the upstream mevalonate pathway enzymes are controlled by
+  PgadE and the downstream sesquiterpene synthase is controlled by PrstA, the biosynthetic pathway was
+  seen to be well balanced with no FPP detected" (§Transcriptional Control, p. 5). See
+  [[farnesyl-pyrophosphate]].
+- **The transferred result**: "by using a similar strategy, [[zeaxanthin]] concentration produced by
+  *E. coli* was increased 2-fold" (p. 5), and Table 2 credits its 722.46 mg/L zeaxanthin row to
+  "dynamic promoter control" (p. 3).
+- **A second dynamic mechanism is named**: ergosterol-repressed promoters in
+  [[saccharomyces-cerevisiae]] that "repress gene expression when ergosterol accumulates. It creates a
+  feed-back control loop at transcriptional level" (p. 5). See [[feedback-inhibition]].
+- **And a light-driven one**: the blue-light transcription factor EL222, drawn in Fig. 3 switching
+  between a dark and a blue-light state on DNA (Fig. 3, p. 4).
+- The absence of detected FPP is the review's criterion for a balanced pathway — a negative measurement
+  rather than a titer (ingest observation).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -59,6 +83,7 @@ pp. 9–10).
 | 4-HPA increase from the Esa quorum-sensing circuit | 46.4 | % | [[escherichia-coli]] | not stated | dynamic control by cell density | [[li-2024-phenolic-acids]] §7, p. 10 |
 | Biodiesel yield gain from a fatty-acid/acyl-CoA biosensor circuit | 3 | -fold | not stated | not stated | transcriptional activation and inhibition | [[li-2024-phenolic-acids]] §7, p. 9 |
 | myo-Inositol; glucaric acid increase from Esa circuits | 5.5; 4 | -fold | not stated | not stated | flux split between glycolysis and the shikimate pathway | [[li-2024-phenolic-acids]] §7, p. 9 |
+| Zeaxanthin increase from FPP-responsive dynamic promoters | 2 | -fold | [[escherichia-coli]]; strain not stated | not stated | PrstA and PgadE on down- and upstream modules | [[chen-2020-terpenoid-flavor]] §Transcriptional Control, p. 5 |
 
 ## Relationships
 
@@ -73,3 +98,4 @@ pp. 9–10).
 
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §4.2, p. 6; §6.2, p. 9;
   §7, pp. 9–10; Fig. 3, p. 9; Fig. 4, p. 10
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Transcriptional Control, p. 5; Table 2, p. 3; Fig. 3, p. 4

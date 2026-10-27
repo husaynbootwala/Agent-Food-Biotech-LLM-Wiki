@@ -3,9 +3,9 @@ title: "Promoter"
 type: entity
 category: gene-protein
 aliases: ["promoters", "synthetic promoter"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, chen-2020-terpenoid-flavor]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-27
 ---
 
 # Promoter
@@ -93,6 +93,26 @@ Further points the article makes about promoters specifically:
   promoter systems for *K. phaffii* (§3.1, p. 7) and cellulose-independent strong promoter systems for
   *T. reesei* (§3.1, p. 6).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **Three kinds of promoter, drawn as three distinct tools**: a library of static promoters of graded
+  strength, transcription-factor control (the blue-light-responsive EL222 system), and dynamic
+  promoters that respond to a metabolite (Fig. 3, top row, p. 4).
+- **The case against static libraries is combinatorial.** They "often require constructing many
+  combinations of gene constructs to identify the optimal transcription levels", and the pathways here
+  run to a dozen enzymatic steps, so "it is nearly impossible to fine-tune all the genes
+  simultaneously with high resolution" (§Transcriptional Control, p. 5). See
+  [[multidimensional-heuristic-process]].
+- **The dynamic answer, with its numbers**: the FPP-responsive PrstA and PgadE pair, which balanced a
+  sesquiterpene pathway until "no FPP detected" and raised [[zeaxanthin]] 2-fold
+  (§Transcriptional Control, p. 5). See [[dynamic-regulation]].
+- **Ergosterol-repressed promoters** are the yeast example of the same idea, creating "a feed-back
+  control loop at transcriptional level" (p. 5).
+- Table 2 attributes three results to promoter-level control: 722.46 mg/L zeaxanthin by "dynamic
+  promoter control", and the two *S. cerevisiae* rows combining an orthogonal NPP pathway with a
+  "dynamic promoter" (Table 2, p. 3).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -146,3 +166,4 @@ Register entries that involve this page:
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1, pp. 5–8; Table 1, p. 11
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.1.2, p. 4; §2.2.2, p. 9;
   §2.3.1, p. 9; §2.4.1, p. 10; §2.5.1, p. 11; §2.5.3, p. 12; §3.3.1, p. 15
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Transcriptional Control, p. 5; Table 2, p. 3; Fig. 3, p. 4

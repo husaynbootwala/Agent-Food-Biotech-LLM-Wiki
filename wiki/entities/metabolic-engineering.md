@@ -3,9 +3,9 @@ title: "Metabolic engineering"
 type: entity
 category: engineering-method
 aliases: ["microbial cell factory engineering"]
-sources: [li-2024-phenolic-acids]
+sources: [li-2024-phenolic-acids, chen-2020-terpenoid-flavor]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-27
 ---
 
 # Metabolic engineering
@@ -52,6 +52,29 @@ two highest titres in the review, 82.7 g/L [[protocatechuic-acid]] and 36.6 g/L
 convert (Table 2, p. 3; §4.1–4.2, pp. 5–6). The review does not comment on this pattern (ingest
 observation).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **Its own definition of the discipline**, and the review's organizing claim: metabolic engineering
+  "applies genetic engineering tools to modulate existing and heterologous pathways in living cells
+  (cell factories) to overproduce chemicals and pharmaceutical products with high titers, rates, and
+  yields (TRYs)". What the field has learned is that "achieving high TRYs for commercial production is
+  more than simply overexpressing the pathway enzymes. The desirable metabolic flux needs to be
+  harmonized with cell growth in order to maximize the overall productivity" (§INTRODUCTION, p. 1).
+- **A three-tier toolbox**, drawn as such: transcriptional control, translational and
+  post-translational control, and genomic engineering, the first two "mainly applied to balance and
+  optimize biosynthetic pathways" and the third "mainly focused on improving the chassis organisms"
+  (Fig. 3 caption, p. 4). See [[dynamic-regulation]], [[enzyme-fusion]], [[crispr-cas9]].
+- **Pathway choice is treated as a design decision with an energetic answer**, not an inherited one:
+  four routes to the same two C5 precursors are scored on steps, carbon efficiency, ATP and redox
+  balance (Table 1, p. 2). See [[mevalonate-pathway]], [[isoprenoid-alcohol-pathway]].
+- **Its declared limits.** "Media optimization and bioprocess optimization, which are complementary to
+  the genetic engineering effort, are not the focus of this review" (p. 2) — which is why none of the
+  review's 34 tabulated titers carries a temperature, pH, medium or mode (ingest observation).
+- **What it says is still missing** (§OUTLOOK, p. 8): screening throughput for non-coloured products,
+  yields near theoretical for anything but C15 sesquiterpenoids, and strain stability at scale, where
+  "strain stability and heterogeneity often leads to significantly reduced productivity".
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -76,3 +99,4 @@ observation).
 
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §1, p. 1; §3, pp. 2–5;
   §4–§6, pp. 5–9; §7, pp. 9–10; §8, pp. 10–11; Table 2, p. 3
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §INTRODUCTION, p. 1; §Pathway Design, p. 2; §OUTLOOK, p. 8; Table 1, p. 2; Fig. 3, p. 4

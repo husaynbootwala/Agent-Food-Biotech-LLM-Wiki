@@ -3,9 +3,9 @@ title: "Sequence-function gap"
 type: entity
 category: concept
 aliases: ["sequence-function gap", "functional gap"]
-sources: [shi-2026-ai-enzyme-engineering]
+sources: [shi-2026-ai-enzyme-engineering, chen-2020-terpenoid-flavor]
 created: 2026-10-25
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Sequence-function gap
@@ -62,6 +62,29 @@ specificity remains difficult due to the dynamic and transient nature of transit
   terms of kcat and Km", which the review attributes to active-site preorganization and second-shell
   residue effects (§3.3, pp. 6–7).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **A 2020 statement of the gap, from the enzyme class where it is widest.** Terpene synthases are
+  "amazingly polyvalent enzymes which transform the same substrate to largely different products";
+  "certain similarity of the binding pocket is expected such as the aspartate rich (DDxxD) region, and
+  yet a minor mutation near the active site can result in a totally different product being formed.
+  This renders functional assignment of terpene synthases, a daunting task and limiting the possibility
+  of in silico screening to find the best enzymes until such time as the fine details of
+  structure−function relationships have been clearly established" (§Diversification of Terpenoid
+  Structures, p. 3).
+- **The prediction attempt is reported with its limit**: "a computer-aided predictive framework has
+  been established to predict the activity of terpene synthases, although the scope is limited to
+  several successful cases" (p. 3). No model is named, no benchmark given (ingest observation).
+- **The workaround is experimental throughput, not better models.** Because function cannot be
+  predicted, the review's answer is to build a precursor-rich host and screen candidates in it —
+  which is how the [[beta-copaene]], [[cubebol]] and [[viridiflorol]] synthases were found
+  (§Diversification…, pp. 3–4). See [[terpene-synthase]].
+- **It is the wiki's earliest source on this gap, and the one that answers it with screening rather
+  than with a model** (comparison over the twelve source pages; ingest observation). Its remedy is to
+  build a host rich in precursor and test candidate enzymes in it, where the later sources on this
+  page answer the same problem with learned sequence representations.
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -88,3 +111,4 @@ specificity remains difficult due to the dynamic and transient nature of transit
 
 - [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §1, p. 2; §2.2, pp. 3–4;
   §3.3, pp. 6–7; §4.6, p. 10; §5.1, p. 11
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Diversification of Terpenoid Structures, pp. 3–4

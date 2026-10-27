@@ -3,9 +3,9 @@ title: "Design-build-test-learn cycle"
 type: entity
 category: concept
 aliases: ["DBTL", "DBTL cycle", "LDBT", "learn-design-build-test"]
-sources: [kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering]
+sources: [kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, chen-2020-terpenoid-flavor]
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Design-build-test-learn cycle
@@ -80,6 +80,21 @@ Where [[shi-2026-ai-enzyme-engineering]] reports how often a design works, this 
 little of the space had to be searched; the two sets of numbers measure different things and are not
 comparable (ingest observation).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **Named once, in the outlook, and as something screening throughput is holding back**:
+  "High-throughput (HT) assays are very important to speed-up the design-build-test-learn cycle"
+  (§OUTLOOK, p. 8). The constraint it identifies is the *test* step, not design or build.
+- **The automation context is stated**: "many laboratories are venturing into automated biofounderies
+  to assist strain constructions and screening" (§OUTLOOK, p. 8; the spelling is the source's). See
+  [[biofoundry]].
+- **What the review describes everywhere else is a hand-guided search, not a closed loop** — the
+  [[multidimensional-heuristic-process]], "iterative strain engineering" testing 33 genomic targets,
+  and ">30 strain improvement steps" for the β-farnesene strain (§Transcriptional Control, p. 5;
+  §Genomic…, p. 7). No model, objective function or automated decision step appears in any of them
+  (ingest observation).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -106,3 +121,4 @@ comparable (ingest observation).
 - [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §1, pp. 1–3; §4, p. 9; §6.3.1, pp. 12–13
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §1, p. 2; §2.1, p. 3;
   §3.5, pp. 7–8; §4.3, pp. 10–12; Fig. 6, p. 10
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Transcriptional Control, p. 5; §Genomic and Strain Optimization, p. 7; §OUTLOOK, p. 8

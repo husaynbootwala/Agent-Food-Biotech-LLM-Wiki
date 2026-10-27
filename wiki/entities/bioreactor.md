@@ -3,9 +3,9 @@ title: "Bioreactor"
 type: entity
 category: equipment
 aliases: ["fermenter", "fermentor"]
-sources: [guo-2026-milk-proteins]
+sources: [guo-2026-milk-proteins, chen-2020-terpenoid-flavor]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-27
 ---
 
 # Bioreactor
@@ -87,6 +87,21 @@ roughly 100 L is "largely missing" (§4.2, p. 13). Bench titers in this wiki sho
 as industrial performance `(ingest observation)`. Because the article states the limitation itself, this
 is recorded here rather than as a register entry.
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **The one vessel size in the review is also its largest result**: ">130 g/L β-farnesene production in
+  200 000 L industrial bioreactors" (§Genomic and Strain Optimization, p. 7). No other result in the
+  article names a volume, and Table 2 names none at all (ingest observation).
+- **Bioreactors are where the review expects the next problem to appear**: "during scale-up, strain
+  stability and heterogeneity often leads to significantly reduced productivity", and the proposed
+  response is "population analysis and reverse engineering of robust evolved strains in the
+  bioreactors" — treating the vessel as a selective environment rather than a container
+  (§OUTLOOK, p. 8). See [[fermentation-scale-up]].
+- **Cell-free systems are offered as the alternative to a reactor full of cells**: 27 purified enzymes
+  producing >15 g/L monoterpenes in 5 days, which "completely decouple[s] cell growth from production"
+  (§Genomic…, p. 8).
+
 ## Quantitative Data
 
 Every value below is reported by the review second-hand from a cited primary study; the review
@@ -133,3 +148,4 @@ Register entries that involve this page:
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1.1, p. 8; §3.3, pp. 9–10;
   §4.1, p. 12; §4.2, p. 13; §6.4, p. 19; Table 1, pp. 11–12; Table 2, pp. 17–18;
   reference list, pp. 22–23
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Genomic and Strain Optimization, pp. 7–8; §OUTLOOK, p. 8

@@ -11,7 +11,7 @@ venue: "Journal of Agricultural and Food Chemistry 72, 4538−4551"
 doi: "10.1021/acs.jafc.3c07658"
 article_type: "Review"
 created: 2026-10-25
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Recent Advances in Microbial Metabolic Engineering for Production of Natural Phenolic Acids
@@ -311,15 +311,29 @@ indirubin, naringenin, resveratrol, terephthalic acid, tannic acid, casamino aci
   mature" as a protein host (§3.1.1, p. 8) while this review gives it the largest titre in its whole
   Table 2, 82.7 g/L protocatechuic acid (count over Table 2; ingest observation) (Table 2, p. 3) — different products, so not a disagreement, and
   recorded on the host page rather than in the register.
-- **No AI, by contrast with the rest of the wiki.** This is the only ingested source that engineers
-  organisms without a computational model (scan of the eleven source pages; ingest observation): its optimisation is genetic and circuit-level, and the one
-  gesture at computation is "enzyme mining and in silico tools" in the outlook (§8, p. 11). It is
-  therefore the wiki's baseline for what classical [[metabolic-engineering]] achieves, against which
-  [[wu-2026-food-enzymes]]'s AI-designed enzymes and [[kim-2026-genai-synbio]]'s generative circuits can
-  be read.
+- **No AI, by contrast with most of the wiki.** This review engineers organisms without a
+  computational model: its optimisation is genetic and circuit-level, and the one gesture at
+  computation is "enzyme mining and in silico tools" in the outlook (§8, p. 11). It is **one of two**
+  such sources, with [[chen-2020-terpenoid-flavor]], which names only an unidentified "computer-aided
+  predictive framework" for terpene synthases, a [[genome-scale-metabolic-model]] review cited rather
+  than used, and one [[principal-component-analysis]] of proteomics (scan of the twelve source pages;
+  ingest observation). Together the two are the wiki's baseline for what classical
+  [[metabolic-engineering]] achieves, against which [[wu-2026-food-enzymes]]'s AI-designed enzymes and
+  [[kim-2026-genai-synbio]]'s generative circuits can be read.
+  *(Until 2026-10-27 this bullet claimed that no other ingested source was like it in this respect;
+  [[chen-2020-terpenoid-flavor]]
+  falsified that on ingest, and the claim has been corrected rather than removed.)*
 - **Non-rational methods agree with [[wu-2026-food-enzymes]].** Both end by recommending
   [[directed-evolution]]-style and evolutionary methods — here error-prone PCR, ARTP mutagenesis,
   [[adaptive-laboratory-evolution]] and genome shuffling (§6.2, p. 9; §8, p. 11) — as the complement to
   rational design, from opposite starting points (pathway engineering vs. enzyme engineering).
+- **A close methodological kin arrived later.** [[chen-2020-terpenoid-flavor]] reviews the same
+  kind of work for [[terpenoid]]s — pathway engineering in *E. coli* and yeast for flavour-relevant
+  metabolites, organised the same way from precursor supply to dynamic control, and ending with the
+  same recommendation of non-rational methods. The binding constraint differs: here it is
+  [[product-toxicity]] and cofactor supply, there it is precursor availability and, for carotenoids,
+  storage capacity. The two also differ on how tolerant [[saccharomyces-cerevisiae]] is of its own
+  products; see [[contradictions#yeast-robustness-to-product-toxicity]].
 - **Register entries involving this source:**
-  [[contradictions#c-glutamicum-maturity-milk-versus-globins]].
+  [[contradictions#c-glutamicum-maturity-milk-versus-globins]],
+  [[contradictions#yeast-robustness-to-product-toxicity]].
