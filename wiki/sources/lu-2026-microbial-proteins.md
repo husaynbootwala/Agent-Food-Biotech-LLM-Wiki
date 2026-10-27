@@ -406,8 +406,10 @@ ANVISA, UK FSA, FSSAI, Codex Alimentarius Commission, FAO, WHO.
 
 ## Relation to Other Sources
 
-This is the fifth source and the one that sits closest to the wiki's centre of gravity: it shares
-subject matter with three of the four earlier sources without repeating any of them.
+This is the sixth source and the one that sits closest to the wiki's centre of gravity: it shares
+subject matter with four of the five earlier sources without repeating any of them — the exception is
+[[steuer-2026-bitter-peptides]], which this review does not touch (count over the ingest order in
+[[log]]; ingest observation).
 
 - **[[guo-2026-milk-proteins]]** is the nearest neighbour. Both are 2026 reviews in *Comprehensive
   Reviews in Food Science and Food Safety* on precision-fermented proteins, and both treat

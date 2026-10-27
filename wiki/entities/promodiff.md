@@ -42,7 +42,8 @@ source argue the difference is not diffusion but *discrete* diffusion.
   poor result is read as evidence for the former: "directly utilizing discrete diffusion models may be
   more suitable for DNA sequences, compared to transferring the continuous diffusion models to discrete
   space" (p. 5).
-- **It appears in only one of the six criteria.** PromoDiff is in the inter-motif comparison (Fig. 2B)
+- **It appears in only one of the six criteria** (count over the six comparisons the paper runs, named
+  in this bullet; ingest observation)**.** PromoDiff is in the inter-motif comparison (Fig. 2B)
   and is listed among the models whose pretrained weights were used for that comparison (p. 13); it was
   dropped before GC content, 6-mer frequency, diversity, robustness and the decoupling simulation
   (p. 4). The conclusion about continuous diffusion therefore rests on one knowledge-based metric

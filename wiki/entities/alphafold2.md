@@ -39,7 +39,8 @@ optimisation ([[wu-2026-food-enzymes]] §3.3.1, p. 9).
 
 - Applications named in food enzymes: 4,6-α-glucanotransferase, [[amidase]] and complex synthases
   (§3.3.1, p. 9).
-- It is the structure source for two of the five Table 1 cases, [[protease]] M84 and [[pectin-lyase]]
+- It is the structure source for two of the five Table 1 cases (count over the table; ingest
+  observation), [[protease]] M84 and [[pectin-lyase]]
   S514D/S538E (Table 1, p. 2).
 - The review's qualification: static prediction often fails to capture cryptic binding pockets or the
   conformational flexibility needed for substrate entry, so predicted structures are best used as starting

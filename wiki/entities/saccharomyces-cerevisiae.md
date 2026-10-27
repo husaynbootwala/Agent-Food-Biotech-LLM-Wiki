@@ -174,7 +174,8 @@ Grouped by theme rather than by source (§6.3); every bullet cites the source it
 
 [[du-2024-synthetic-promoter]] is the one source on this page that does no yeast experiment at all
 (every other names a strain, a product or a measurement in this organism; ingest observation).
-*S. cerevisiae* enters as **data**: two of the four benchmarks a generative DNA model is measured on
+*S. cerevisiae* enters as **data**: two of the four benchmarks (count over the benchmark set the source
+lists; ingest observation) a generative DNA model is measured on
 (pp. 4–5; §Comparisons of GC content and §Comparisons of k-mer frequency, p. 14).
 
 - **The two yeast benchmarks.** 102,954 80 bp core promoter sequences, taken from a dataset of more

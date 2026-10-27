@@ -76,7 +76,8 @@ checked ([[extracted/du-2024-synthetic-promoter/gaps.md|gaps]] item 1).
 - **Organisms and strains:** [[escherichia-coli]] — K12 MG1655 as the source of the two promoter
   benchmarks and the BLAST reference genome (p. 4), and NEB 5-alpha as the cloning and assay host
   (§Construction of recombinant plasmid, p. 15). [[saccharomyces-cerevisiae]] — only as the source of
-  two of the four computational benchmarks (80 bp core promoters and 1,000 bp regulatory sequences,
+  two of the four computational benchmarks (count over the four the paper defines; ingest observation:
+  80 bp core promoters and 1,000 bp regulatory sequences,
   p. 4); no yeast experiment was done.
 - **Enzymes and proteins:** none engineered. sfGFP is the reporter, measured at excitation 485 nm and
   emission 510 nm (§Intensity measurement, p. 15).

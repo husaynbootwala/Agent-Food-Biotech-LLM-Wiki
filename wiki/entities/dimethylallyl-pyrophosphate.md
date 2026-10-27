@@ -18,7 +18,8 @@ updated: 2026-10-27
 
 ### In [[chen-2020-terpenoid-flavor]]
 
-- **Only two of the four routes deliver it directly** (Table 1, p. 2; Fig. 1, p. 2): the
+- **Only two of the four routes deliver it directly** (count over the four route columns of Table 1,
+  p. 2; Fig. 1, p. 2; ingest observation): the
   [[methylerythritol-phosphate-pathway]], whose final IspG/IspH step yields IPP and DMAPP together, and
   artificial alternative pathway 1, which phosphorylates fed dimethylallyl alcohol (DMAA) through ThiM
   and IPK. The [[mevalonate-pathway]] and alternative pathway 2 yield IPP only, so DMAPP must come from
