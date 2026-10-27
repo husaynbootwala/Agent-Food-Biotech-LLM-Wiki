@@ -2,11 +2,11 @@
 title: "Tangential flow filtration"
 type: entity
 category: process
-aliases: ["TFF", "vibro membrane filtration", "hollow fiber filtration"]
+aliases: ["TFF"]
 sources: [lu-2026-microbial-proteins]
 approach: [Empirical/trial-and-error]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Tangential flow filtration

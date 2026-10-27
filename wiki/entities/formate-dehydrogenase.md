@@ -4,7 +4,7 @@ type: entity
 category: enzyme
 aliases: []
 sources: [wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering]
-engineering_approach: [Rational design, Semi-rational design]
+engineering_approach: [Rational design]
 created: 2026-10-16
 updated: 2026-10-26
 ---
@@ -29,7 +29,7 @@ bioelectrocatalysis (Table 2, p. 7).
 | Measured improvements | enzymatic activity 11% above wild type ([[wu-2026-food-enzymes]] §3.2.2, p. 9); "19.4-fold enhancement in kcat/Km; extended half-life" for the flexible-loop case ([[shi-2026-ai-enzyme-engineering]] Table 2, p. 7) |
 | Approach combination | [[wu-2026-food-enzymes]]: model, dock, then substitute one identified residue (§3.2.2, p. 9). [[shi-2026-ai-enzyme-engineering]]: locate flexible loops by B-factor, then redesign them (Table 2, p. 7). The two are separate studies on the same enzyme, with different targets — the active site against the loops (ingest observation) |
 | Source wording | "used homology modeling and molecular docking to analyze formate dehydrogenase and pinpoint residues influencing substrate binding" (§3.2.2, p. 9) |
-| Classification rationale | `Rational design`: one position changed on an explicit steric rationale (ingest inference) |
+| Classification rationale | `Rational design`: one position changed on an explicit steric rationale ([[wu-2026-food-enzymes]] §3.2.2, p. 9), and [[shi-2026-ai-enzyme-engineering]] records the same case as "rational redesign of flexible loops (B-factor analysis)" (Table 2, p. 7). Neither source reports a library, a screen or an evolution round, so no semi-rational or evolutionary value applies (ingest inference) |
 
 ## Key Details
 

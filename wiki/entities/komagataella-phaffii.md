@@ -6,7 +6,7 @@ aliases: ["Pichia pastoris", "P. pastoris"]
 sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
 engineering_approach: [Heterologous expression, CRISPR/genome editing, Rational metabolic engineering]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Komagataella phaffii
@@ -20,7 +20,7 @@ cell factory and as a well-characterised host whose genomic safety regulators sc
 | Field | Value |
 |---|---|
 | Species | *Komagataella phaffii*. [[wu-2026-food-enzymes]] and [[lu-2026-microbial-proteins]] use the older name *Pichia pastoris* throughout ([[wu-2026-food-enzymes]] §4.1, p. 12; [[lu-2026-microbial-proteins]] §2.1.1, p. 4); [[guo-2026-milk-proteins]] uses the current binomial (§3.1, p. 6) |
-| Food role | production host (microbial cell factory) for heterologously expressed food enzymes ([[wu-2026-food-enzymes]] §4.1, p. 12); "the most widely used eukaryotic expression system" and the default milk-protein chassis ([[guo-2026-milk-proteins]] §3.1, p. 6; Table 1, pp. 11–12); in [[lu-2026-microbial-proteins]] the dominant host across every protein class, named in 13 of the 29 Table 1 rows and "a particularly versatile platform capable of supporting glycosylation while maintaining high-density fermentation capacity" (§3.2, p. 14; Table 1, pp. 5–8) |
+| Food role | production host (microbial cell factory) for heterologously expressed food enzymes ([[wu-2026-food-enzymes]] §4.1, p. 12); "the most widely used eukaryotic expression system" and the default milk-protein chassis ([[guo-2026-milk-proteins]] §3.1, p. 6; Table 1, pp. 11–12); in [[lu-2026-microbial-proteins]] the dominant host across every protein class, named in 16 of the 29 Table 1 rows and "a particularly versatile platform capable of supporting glycosylation while maintaining high-density fermentation capacity" (§3.2, p. 14; Table 1, pp. 5–8) |
 | Parent strain | mostly not stated. Named strains: GS115 for [[beefy-meaty-peptide]] and [[collagen]], KM71H for [[lysozyme]] ([[lu-2026-microbial-proteins]] §2.2.2, p. 9; §2.3.2, p. 9; §2.4.2, p. 11); none in [[wu-2026-food-enzymes]] (§4.1, p. 12) or [[guo-2026-milk-proteins]] (Table 1, pp. 11–12) |
 | Genetic modifications | [[wu-2026-food-enzymes]] discusses the host generically (§5.2, p. 13). [[guo-2026-milk-proteins]] records cassette and secretion engineering — PDI coexpression, a glucose-inducible system, signal-peptide screening with coexpressed kinases — plus CRISPR/Cas9 seamless knockout and multigene integration (§3.1, p. 6; Table 1, pp. 11–12). [[lu-2026-microbial-proteins]] adds KU70 deletion to raise homologous recombination, integration of eight heme biosynthesis genes, [[multicopy-integration]] (double-copy S-Hb, six-copy lysozyme, multicopy thaumatin and amylase) and [[chaperone-coexpression]] (Hac1p; Pdi1 and Ero1; 31 chaperones and 11 vesicle transport factors) (§2.1.1, p. 4; §2.4.2, p. 11; §2.5.2, p. 11; §3.3.2, p. 15). See [[crispr-cas9]] |
 | Products | food enzymes, none named ([[wu-2026-food-enzymes]] §5.2, p. 13); human [[alpha-lactalbumin]], human and porcine [[lactoferrin]] ([[guo-2026-milk-proteins]] Table 1, pp. 11–12); and, in [[lu-2026-microbial-proteins]], [[soy-leghemoglobin]], *Vigna angularis* and *Vitreoscilla* [[hemoglobin]], [[thaumatin]], [[monellin]], [[brazzein]], [[beefy-meaty-peptide]], [[beta-casein]], [[collagen]], [[lactoferrin]], [[lysozyme]], [[chymosin]], [[protease]], [[alpha-amylase]] and [[lipase]] (Table 1, pp. 5–8). Titres in Quantitative Data |
@@ -80,7 +80,7 @@ cell factory and as a well-characterised host whose genomic safety regulators sc
 
 ### In [[lu-2026-microbial-proteins]] (§2.1.1–§2.6.1, pp. 4–13; §3.2, p. 14; §3.3.2, p. 15; Table 1, pp. 5–8)
 
-- **The default host of the whole review.** It is named for 13 of the 29 Table 1 rows, across every
+- **The default host of the whole review.** It is named for 16 of the 29 Table 1 rows, across every
   one of the six protein classes, and each class summary ends by recommending it for some part of the
   problem: "an industrially validated host, achieving high-yield secretory production of heme
   proteins (up to 6000 mg/L) with FDA approval and commercial success" (§2.1.3, p. 4); "the preferred

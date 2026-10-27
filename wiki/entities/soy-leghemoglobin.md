@@ -5,14 +5,15 @@ category: gene-protein
 aliases: ["S-Hb", "soybean hemoglobin", "soybean leghemoglobin", "LegH"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Soy leghemoglobin
 
 **Definition:** The plant [[hemoglobin]] used to give plant-based meat its meat-like colour and flavour,
 and the most widely authorized precision-fermentation [[alternative-protein]] in the review: it is the
-only product approved in five of the six jurisdictions its regulatory table covers
+only product approved in four of the six jurisdictions its regulatory table covers — pending in the EU
+and not named in the India row (count of Table 2; ingest observation) —
 ([[lu-2026-microbial-proteins]] §2.1.1, p. 4; Table 2, p. 21).
 
 ## Key Details
@@ -22,7 +23,7 @@ only product approved in five of the six jurisdictions its regulatory table cove
 - **Highest reported titer, intracellular:** 7270 mg/L in [[kluyveromyces-marxianus]], with a heme
   content of 66.32 mg/L, reached "through the integration of heme biosynthesis modules via yeast
   artificial chromosomes and the deletion of genes of lsc1 and ssn3". It "requires cell disruption"
-  (§2.1.3, p. 4).
+  (§2.1.3, p. 8).
 - **Highest reported titer, secreted:** 6000 mg/L in [[komagataella-phaffii]]. Secretory production
   first reached 1100 mg/L "using a mutated α-Mat signal peptide (V50A) and optimized methanol feeding",
   then 6000 mg/L "via the μ-STAT strategy and double-copy integration". See [[signal-peptide]],
@@ -96,6 +97,6 @@ Register entries that involve this page:
 
 ## Sources
 
-- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.1.3, p. 4;
+- [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.1.3, p. 8;
   §3.3.2, p. 15; §4.5.2.1, p. 21; §4.5.2.2, p. 22; §4.5.2.3, p. 22; §4.5.2.4, pp. 22–23; Table 1, p. 5;
   Table 2, p. 21; Fig. 5, p. 22

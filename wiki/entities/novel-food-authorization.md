@@ -5,7 +5,7 @@ category: regulatory-safety
 aliases: ["novel food framework", "premarket authorization", "novel food pathway"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Novel food authorization
@@ -92,6 +92,7 @@ Register entries that involve this page:
 
 - [[contradictions#eu-approval-status-figure-vs-table]]: contradiction (within one source); status open
 - [[contradictions#us-casein-approval-pending-versus-granted]]: contradiction (within one source); status open
+- [[contradictions#thaumatin-eu-authorization-versus-no-pf-protein-authorized]]: tension; status open
 
 ## Relationships
 

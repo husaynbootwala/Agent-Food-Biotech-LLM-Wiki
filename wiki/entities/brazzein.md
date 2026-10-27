@@ -5,7 +5,7 @@ category: gene-protein
 aliases: []
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Brazzein
@@ -32,7 +32,7 @@ sweeteners" ([[lu-2026-microbial-proteins]] §2.2.1, p. 8).
 - **United States:** GRAS, "GRAS Notice (GRN) No. 1142[,] in 2024 for use in beverages, candies, and
   baked goods" (§2.2.1, p. 9). Oobli's GRAS "No Questions" letters for brazzein and monellin were "the
   first approval of PF sweet proteins" (§4.5.2.2, p. 22). The GRAS notice names
-  [[komagataella-phaffii]] as the production organism (reference list, p. 26). See [[gras]].
+  [[komagataella-phaffii]] as the production organism (reference list, p. 25). See [[gras]].
 - **European Union:** not authorized; named with [[monellin]] among the sweet proteins that "currently
   lack authorization" (§4.5.2.1, p. 21).
 

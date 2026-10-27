@@ -41,7 +41,7 @@ of the paper's keywords, as "small sample size" (Keywords, p. 1).
 - **It also sets the benchmark design.** The paper could not compare models on its own two datasets:
   "Since these methods are designed for protein sequence data with large sample sizes, they are not
   suitable for the Lysozyme and MDH datasets used in our analysis, as the sample sizes of these two
-  datasets are too small for these existing methods to be effective" (§Comparative analysis, p. 7).
+  datasets are too small for these existing methods to be effective" (§Comparative analysis, p. 8).
 - **A second kind of scarcity is named in the limitations:** for many families at once, "the GO
   annotations database must contain a substantial number of labels to facilitate effective embedding
   and classification" (§Conclusion, p. 11).
@@ -99,7 +99,19 @@ purpose ([[kim-2026-genai-synbio]]).
 | Unique full-length hexon sequences in UniProtKB | 711 | sequences | n/a (database) | in silico | cited as the motivating example | [[ren-2026-protein-generation]] §Introduction, p. 1 |
 | Sequence space screened by active learning | less than 1 | % | n/a | in silico | identification of high-performance variants | [[shi-2026-ai-enzyme-engineering]] §5.1, p. 11 |
 | Unique full-length lysozyme sequences in UniProtKB | ∼2650 | sequences | n/a (database) | in silico | 1163 lysozyme C and 1490 lysozyme G; some lack keywords | [[ren-2026-protein-generation]] §Introduction, pp. 1–2 |
-| Benchmark set needed instead: sequences; GO labels | 157 890; 50 | sequences; labels | n/a | in silico | the lysozyme and MDH sets were too small for the baselines | [[ren-2026-protein-generation]] §Comparative analysis, p. 7 |
+| Benchmark set needed instead: sequences; GO labels | 157 890; 50 | sequences; labels | n/a | in silico | the lysozyme and MDH sets were too small for the baselines | [[ren-2026-protein-generation]] §Comparative analysis, p. 8 |
+
+> [!tension] One diagnosis, four remedies
+> [[ren-2026-protein-generation]], [[shi-2026-ai-enzyme-engineering]],
+> [[ullah-2026-enzyme-engineering]] and [[kim-2026-genai-synbio]] all name data rather than
+> architecture as the binding constraint, and each proposes a different remedy.
+> See [[contradictions#data-versus-architecture-remedy-divergence]].
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#data-versus-architecture-remedy-divergence]]: tension; status open
+
 
 ## Relationships
 
@@ -118,7 +130,7 @@ purpose ([[kim-2026-genai-synbio]]).
 ## Sources
 
 - [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): Abstract, p. 1; Keywords, p. 1;
-  §Introduction, pp. 1–2; §Datasets, p. 2; §Method, p. 2; §Comparative analysis, p. 7;
+  §Introduction, pp. 1–2; §Datasets, p. 2; §Method, p. 2; §Comparative analysis, p. 8;
   §Conclusion, p. 11; §Key Points, p. 11
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): p. 10
 - [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §1, pp. 1–3; §5.1, p. 11

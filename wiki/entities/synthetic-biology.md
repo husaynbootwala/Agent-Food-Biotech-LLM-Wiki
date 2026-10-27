@@ -43,7 +43,8 @@ programmable control over living systems by designing and engineering biological
   systems, while expansion into mammalian synthetic biology and post-transcriptional networks represents
   the next frontier" (p. 9).
 - Scope note for this wiki: the article contains no food, fermentation or food-safety material, and
-  explicitly excludes metabolic engineering and pathway design, which are the parts of synthetic biology
+  states that metabolic engineering, pathway design and retrobiosynthesis "are not the focus of this
+  perspective", which are the parts of synthetic biology
   closest to food production (§Introduction, p. 1) `(ingest observation)`.
 
 ### In [[li-2024-phenolic-acids]]

@@ -6,7 +6,7 @@ aliases: []
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 approach: [Empirical/trial-and-error, ML-guided]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Precision fermentation
@@ -21,8 +21,8 @@ relevant, recruiting host post-translational modification machinery (§1, p. 2).
 
 | Field | Value |
 |---|---|
-| Steps or unit operations | host chassis selection, expression cassette design, expression regulation, fermentation scale-up, downstream purification ([[guo-2026-milk-proteins]] §3, p. 6). [[lu-2026-microbial-proteins]] gives the same chain as five numbered stages — feedstock, host, metabolic engineering and gene editing, fermentation and medium optimization, separation and purification — and argues that they are interdependent rather than sequential (§3, pp. 13–18; Fig. 3, p. 14) |
-| Key parameters | codon usage, translational dynamics, secretory trafficking, folding quality control, host metabolic load ([[guo-2026-milk-proteins]] §3, p. 6). [[lu-2026-microbial-proteins]] adds the fermentation-side list: carbon and nitrogen source, trace elements as cofactors (Mg²⁺, Fe²⁺, Zn²⁺), pH, temperature, dissolved oxygen and agitation speed, against the outcomes titer, yield and productivity (§3.4, p. 16) |
+| Steps or unit operations | host chassis selection, expression cassette design, expression regulation, fermentation scale-up, downstream purification ([[guo-2026-milk-proteins]] §3, p. 5). [[lu-2026-microbial-proteins]] gives the same chain as five numbered stages — feedstock, host, metabolic engineering and gene editing, fermentation and medium optimization, separation and purification — and argues that they are interdependent rather than sequential (§3, pp. 13–18; Fig. 3, p. 14) |
+| Key parameters | codon usage, translational dynamics, secretory trafficking, folding quality control, host metabolic load ([[guo-2026-milk-proteins]] §6, p. 15). [[lu-2026-microbial-proteins]] adds the fermentation-side list: carbon and nitrogen source, trace elements as cofactors (Mg²⁺, Fe²⁺, Zn²⁺), pH, temperature, dissolved oxygen and agitation speed, against the outcomes titer, yield and productivity (§3.4, p. 16) |
 | Scale | `bench` for the titers of [[guo-2026-milk-proteins]] Table 1, each from a laboratory bioreactor whose volume the row states (Table 1, pp. 11–12); `flask` to `bench` across [[lu-2026-microbial-proteins]] Table 1, which mostly states no scale at all, with 200-L and 500-L runs reported once for [[elastin-like-polypeptide]] (§2.3.3, p. 10; Table 1, pp. 5–8) |
 | Approach combination | the review frames conventional optimization as "iterative trial-and-error" and positions AI as a different framework, with design of experiments integrated with machine learning for medium and feeding optimization (§6, p. 15; §6.3, p. 19); Table 1 reflects strain, signal-peptide and feeding optimization rather than model-driven design (§4.1, p. 12) |
 | Source wording | "By engineering microbial or fungal hosts to express the milk protein itself, it yields a product molecularly identical to its animal-derived counterpart" (§1, p. 2) |
@@ -164,6 +164,13 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 | Titer threshold for cost-efficiency | above roughly 50 | g/L | not stated | not stated | not stated | [[guo-2026-milk-proteins]] §4.2, p. 12 |
 | Cost of recombinant (precision-fermented) protein | about $210–310 | per kg | not stated | not stated | not stated | [[guo-2026-milk-proteins]] §4.2, pp. 12–13 |
 | Cost of conventionally produced milk proteins | roughly $15–25 | per kg | n/a (dairy milk proteins) | not stated | not stated | [[guo-2026-milk-proteins]] §4.2, p. 13 |
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#inverse-folding-redesign-versus-molecular-identity]]: tension; status open
+- [[contradictions#thaumatin-eu-authorization-versus-no-pf-protein-authorized]]: tension; status open
+
 
 ## Relationships
 

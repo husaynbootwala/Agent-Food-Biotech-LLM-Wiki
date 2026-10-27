@@ -71,7 +71,7 @@ prediction to complexes of proteins with non-protein components
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
 | pLDDT, reported for AlphaFold2/AlphaFold3 jointly | >90 | dimensionless | n/a (model benchmark) | in silico | high confidence for 60−80% of residues | [[shi-2026-ai-enzyme-engineering]] Table 5, p. 11 |
-| Experimental success rate, reported jointly | ∼90 | % | n/a (soluble proteins) | in silico | method not stated | [[shi-2026-ai-enzyme-engineering]] Table 5, p. 11 |
+| Experimental success rate, reported jointly | ∼90 | % | n/a (soluble proteins) | in vitro | Table 5's "experimental success rate (reported)" column; assay not stated | [[shi-2026-ai-enzyme-engineering]] Table 5, p. 11 |
 
 Both rows are shared with [[alphafold2]] and are not attributable to AlphaFold3 alone (ingest
 observation).

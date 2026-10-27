@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["E957"]
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Thaumatin
@@ -13,7 +13,7 @@ updated: 2026-10-23
 **Definition:** A sweet-tasting protein from *Thaumatococcus daniellii*: "a 207-amino-acid protein
 (∼22 kilodaltons [kDa]) stabilized by eight disulfide bonds, conferring exceptional thermal and pH
 stability", with "a sweetness potency 2000–3000 times that of sucrose"
-([[lu-2026-microbial-proteins]] §2.2.1, p. 8). It is the only sweet protein in the review that is
+([[lu-2026-microbial-proteins]] §2.2.1, p. 8). It is, by Table 2, the only sweet protein in the review that is
 authorized in both the United States and the European Union.
 
 ## Key Details
@@ -68,6 +68,7 @@ advantage is regulatory: approval in two major jurisdictions where the others ha
 Register entries that involve this page:
 
 - [[contradictions#thaumatin-host-awamori-vs-oryzae]]: contradiction (within one source); status open
+- [[contradictions#thaumatin-eu-authorization-versus-no-pf-protein-authorized]]: tension; status open
 
 ## Relationships
 

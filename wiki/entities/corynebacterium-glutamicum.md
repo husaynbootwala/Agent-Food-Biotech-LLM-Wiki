@@ -4,9 +4,9 @@ type: entity
 category: organism-strain
 aliases: ["C. glutamicum"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2024-phenolic-acids]
-engineering_approach: [Heterologous expression, Rational metabolic engineering, CRISPR/genome editing, Adaptive laboratory evolution]
+engineering_approach: [Heterologous expression, Rational metabolic engineering, CRISPR/genome editing]
 created: 2026-10-22
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Corynebacterium glutamicum
@@ -28,7 +28,7 @@ achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins
 | Products | amino acids (industrially) and secreted recombinant [[beta-lactoglobulin]], level not given ([[guo-2026-milk-proteins]] §3.1.1, p. 8); clover [[hemoglobin]] 1120 mg/L, porcine [[myoglobin]] 1140 mg/L, bovine myoglobin 560 mg/L and [[soy-leghemoglobin]] 1100 mg/L ([[lu-2026-microbial-proteins]] Table 1, p. 5; §3.3.2, p. 15); and the metabolites [[protocatechuic-acid]] 82.7 g/L, [[4-hydroxybenzoic-acid]] 36.6 and 19 g/L, [[3-hydroxybenzoic-acid]] and shikimate ([[li-2024-phenolic-acids]] §4.1, p. 6; §4.2, p. 6; §4.6, p. 7; Table 2, p. 3). Titres in Quantitative Data |
 | Approach combination | the two sources describe different programmes in the same host. Milk proteins: express the foreign gene, then fix secretion by screening synthetic signal-peptide libraries ([[guo-2026-milk-proteins]] §3.1.1, p. 8). Globins: rebuild the cofactor supply first — precursor, flux, an alternative heme route and deletion of hrtBA — then express the globin, for a 90.75-fold heme increase ([[lu-2026-microbial-proteins]] §3.3.2, p. 15). Metabolites: free the precursor by replacing phosphotransferase uptake, relieve [[feedback-inhibition]], integrate the whole branch into the genome, then run the conversion in growth-arrested cells ([[li-2024-phenolic-acids]] §3.1, p. 2; §4.1–4.2, pp. 5–6) |
 | Source wording | "a food-grade, endotoxin-free organism long used industrially for amino-acid production, is increasingly developed as a secretory host for recombinant proteins" ([[guo-2026-milk-proteins]] §3.1.1, p. 8); "*C. glutamicum*, a GRAS bacterium, achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins]] §2.1.3, p. 8); "Another promising platform is *C. glutamicum*, in which glucose transport was controlled by PTS and myo-inositol transporters" ([[li-2024-phenolic-acids]] §3.1, p. 2) |
-| Classification rationale | `Heterologous expression` covers both sources. `Rational metabolic engineering` and `CRISPR/genome editing` are added for [[lu-2026-microbial-proteins]], which describes multimodule heme-pathway redesign and CRISPR/Cas9 engineering in this host (§3.3.2, p. 15) (ingest inference). `Adaptive laboratory evolution` is added for [[li-2024-phenolic-acids]], which names ALE as the step that restores growth after phosphotransferase-system deletion in the hosts it engineers this way (§3.1, p. 2) |
+| Classification rationale | `Heterologous expression` covers both sources. `Rational metabolic engineering` and `CRISPR/genome editing` are added for [[lu-2026-microbial-proteins]], which describes multimodule heme-pathway redesign and CRISPR/Cas9 engineering in this host (§3.3.2, p. 15) (ingest inference). `Adaptive laboratory evolution` is **not** claimed: [[li-2024-phenolic-acids]] names ALE only for *E. coli* after phosphotransferase-system deletion, while the *C. glutamicum* strain in the same paragraph (P25) was built by deleting *ptsI* and *iolR* with no evolution step (§3.1, p. 2; ingest observation) |
 | Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[li-2024-phenolic-acids]] |
 
 ## Key Details
@@ -51,7 +51,7 @@ achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins
   capacity and lower carbon and land footprint make them important directions for next-generation
   milk protein precision fermentation (§3.1.1, p. 8).
 
-### As a hemoprotein chassis ([[lu-2026-microbial-proteins]] §2.1.1–§2.1.3, p. 4; §3.3.2, p. 15)
+### As a hemoprotein chassis ([[lu-2026-microbial-proteins]] §2.1.1, p. 4; §2.1.3, p. 8; §3.3.2, p. 15)
 
 - This source treats the host as proven for one protein class rather than emerging: it supplies four
   globin titers, three of which are above 1 g/L, and its summary of the coloring-protein class gives
@@ -65,7 +65,7 @@ achieved promising Hb titers with simplified PTMs" ([[lu-2026-microbial-proteins
   native proteins" (§3.3.2, p. 15).
 - "Simplified PTMs" is given as an advantage here, not a limitation: the globins need heme, not
   glycosylation, so a bacterium loses nothing by lacking eukaryotic modification machinery (ingest
-  inference from §2.1.3, p. 4 and §3.2, pp. 13–15).
+  inference from §2.1.3, p. 8 and §3.2, pp. 13–15).
 
 > [!tension] How capable a host is it?
 > [[guo-2026-milk-proteins]] names low target titer and high native protein secretion as the
@@ -144,6 +144,6 @@ Register entries that involve this page:
 
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3.1.1, p. 8
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.1.1, p. 4; §2.1.2, p. 4;
-  §2.1.3, p. 4; §3.2, pp. 13–15; §3.3.2, p. 15; Table 1, p. 5
+  §2.1.3, p. 8; §3.2, pp. 13–15; §3.3.2, p. 15; Table 1, p. 5
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §3.1, p. 2; §3.2, p. 4;
   §3.3, p. 5; §4.1, p. 6; §4.2, p. 6; §4.6, p. 7; §5.1, p. 7; Table 2, p. 3

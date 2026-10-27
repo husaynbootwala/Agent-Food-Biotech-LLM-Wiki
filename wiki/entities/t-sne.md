@@ -1,9 +1,12 @@
 ---
 title: "t-SNE"
 type: entity
-category: analytical-method
+category: computational-model
 aliases: ["t-distributed stochastic neighbor embedding"]
 sources: [ren-2026-protein-generation]
+model_class: [Statistical]
+validation: computational only
+code_or_weights_available: code only
 created: 2026-10-26
 updated: 2026-10-26
 ---
@@ -13,6 +16,21 @@ updated: 2026-10-26
 **Definition:** A dimensionality-reduction technique used here to compare whole sets of sequences
 visually: in [[ren-2026-protein-generation]] it is the 2D level of the three-level evaluation, "at the
 2D level through t-SNE distribution analysis [29]" (§Results, p. 5).
+
+## Profile
+
+| Field | Value |
+|---|---|
+| Architecture | non-linear dimensionality reduction by t-distributed stochastic neighbour embedding; no architecture beyond the algorithm is described, and the implementation is "the scikit-learn t-SNE package with its default settings" ([[ren-2026-protein-generation]] §Results, p. 5) |
+| Task | reduce high-dimensional sequence embeddings to two dimensions so that whole sets of natural and generated sequences can be compared visually — the 2D level of the paper's three-level evaluation (§Results, p. 5) |
+| Inputs | 480-dimensional [[esm|ESM-2]] embeddings of protein sequences (§Results, p. 5) |
+| Outputs | a two-component embedding plotted as a scatter of natural against generated sequences; no printed data values, both axes dimensionless (Figs. 3a, 5a) |
+| Training data | n/a (an unsupervised method fitted to each set of embeddings) |
+| Performance | not reported as a number: the method supports a qualitative verdict that the generated distribution "closely resembles that of the real sequences" (§Lysozyme sequences, p. 5) |
+| Validation details | computational only; it is a visual check, whose numerical counterpart in the same paper is [[maximum-mean-discrepancy]] (§Evaluation metrics, p. 2; ingest inference) |
+| Code or weights | `code only`: the paper names the scikit-learn implementation and its settings but deposits nothing of its own (§Results, p. 5) |
+| Source wording | "at the 2D level through t-SNE distribution analysis [29]" (§Results, p. 5); "we employ the t-SNE technique, utilizing the scikit-learn t-SNE package with its default settings" (§Results, p. 5) |
+| Classification rationale | `Statistical`: an unsupervised projection algorithm with no learned parameters carried between datasets, filed as [[principal-component-analysis]] and [[k-means-clustering]] are. Recategorised from `analytical-method` to `computational-model` because §0 reserves `analytical-method` for laboratory or sensory measurement, while this is an algorithm used for analysis (ingest inference) |
 
 ## Key Details
 

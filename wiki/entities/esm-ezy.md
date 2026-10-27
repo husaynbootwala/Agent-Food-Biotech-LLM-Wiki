@@ -8,13 +8,15 @@ model_class: [Deep Learning]
 validation: Not stated
 code_or_weights_available: Not stated
 created: 2026-10-16
-updated: 2026-10-16
+updated: 2026-10-26
 ---
 
 # ESM-Ezy
 
 **Definition:** A discovery pipeline built on the protein language model ESM-1b, used to find novel
-asparaginases with improved performance ([[wu-2026-food-enzymes]] §2.3.2, p. 6; Table 2, p. 5).
+asparaginases with improved performance ([[wu-2026-food-enzymes]] §2.3.2, p. 6; Table 2, p. 5). The
+review's own reference list titles the cited study for multicopper oxidases instead (References, p. 18;
+see the callout below).
 
 ## Profile
 
@@ -41,6 +43,19 @@ asparaginases with improved performance ([[wu-2026-food-enzymes]] §2.3.2, p. 6;
   (Table 2, p. 5).
 - The review gives no accuracy, yield or experimental confirmation for this case, in contrast to the ACE
   model beside it (ingest observation).
+
+> [!contradiction] Asparaginases in the text, multicopper oxidases in the reference
+> [[wu-2026-food-enzymes]] says in its text and Table 2 that ESM-Ezy discovers "novel asparaginases"
+> (§2.3.2, p. 6; Table 2, p. 5), while its own reference list titles the cited study "mining of novel
+> multicopper oxidases with superior properties" (References, p. 18). The wiki follows the text and
+> table, which is what the review asserts about the tool.
+> See [[contradictions#esm-ezy-target-text-versus-reference-title]].
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#esm-ezy-target-text-versus-reference-title]]: contradiction (within one source); status open
+
 
 ## Relationships
 

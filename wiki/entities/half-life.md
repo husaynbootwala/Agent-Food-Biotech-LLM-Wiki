@@ -19,7 +19,8 @@ frequently reported stability measure ([[wu-2026-food-enzymes]] §2.1, p. 3; §3
 
 - It is the one stability measure the review usually reports with its temperature, which makes it the most
   interpretable of the three (ingest observation).
-- Reported values span two orders of magnitude in fold-change, from 2.1-fold ([[pullulanase]] at 70 °C) to
+- Reported values span more than an order of magnitude in fold-change (a 26-fold span; ingest
+  observation), from 2.1-fold ([[pullulanase]] at 70 °C) to
   55.1-fold ([[glutaminase]] at 60 °C) (§3.1.1, p. 7; §2.1, p. 3).
 - Only [[xylanase]] TmxN3 is given in absolute units: 55 min to 330 min at 100 °C (Table 1, p. 2).
 - Because each case uses a different temperature, the fold-changes cannot be compared directly across
@@ -29,7 +30,7 @@ frequently reported stability measure ([[wu-2026-food-enzymes]] §2.1, p. 3; §3
 
 ### In [[shi-2026-ai-enzyme-engineering]] (§3.1.3, pp. 5–6; §3.4.1, p. 7; §3.5.1, pp. 8–9; Table 2, p. 7)
 
-- **The largest half-life gains in this wiki come from this review's Table 2** (p. 7): 137.6-fold for
+- **The largest half-life gains in this wiki come from this review's Table 2** (p. 7; different enzymes and assay temperatures from the [[wu-2026-food-enzymes]] figures below, so not directly comparable, §7.7): 137.6-fold for
   [[xylanase]] xynAm1 at 50 °C, 20.7-fold for [[nattokinase]], 5.7-fold for
   [[l-rhamnose-isomerase]] at 75 °C, a doubling for [[superoxide-dismutase]] at 80 °C and 1.23-fold for
   [[protein-glutaminase]].
@@ -52,11 +53,11 @@ frequently reported stability measure ([[wu-2026-food-enzymes]] §2.1, p. 3; §3
 | Half-life gain, xylanase rMxylcd | > 5 | -fold increase | not stated | in vitro | 80 °C | [[wu-2026-food-enzymes]] §3.1.2, p. 8 |
 | Half-life gain, nattokinase F50C-N109C | 2.50 | -fold increase | not stated | in vitro | 55 °C | [[wu-2026-food-enzymes]] §3.1.2, p. 8 |
 | Half-life gain, pullulanase G692M | 2.1 | -fold increase | not stated | in vitro | 70 °C | [[wu-2026-food-enzymes]] §3.1.1, p. 7 |
-| Half-life increase (xylanase xynAm1) | 137.6 | -fold | xylanase xynAm1 | in vitro | at 50 °C | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
-| Half-life increase (nattokinase) | 20.7 | -fold | nattokinase | in vitro | temperature not stated | [[shi-2026-ai-enzyme-engineering]] §3.4.1, p. 7; Table 2, p. 7 |
-| Half-life increase (L-rhamnose isomerase) | 5.7 | -fold | L-rhamnose isomerase | in vitro | at 75 °C | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
-| Half-life increase (CuZnSOD) | doubled | -fold | CuZnSOD | in vitro | at 80 °C | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
-| Half-life increase (protein-glutaminase) | 1.23 | -fold | protein-glutaminase | in vitro | temperature not stated | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
+| Half-life increase (xylanase xynAm1) | 137.6 | -fold | not stated (shi Table 2 gives no host) | in vitro | at 50 °C | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
+| Half-life increase (nattokinase) | 20.7 | -fold | not stated (shi Table 2 gives no host) | in vitro | temperature not stated | [[shi-2026-ai-enzyme-engineering]] §3.4.1, p. 7; Table 2, p. 7 |
+| Half-life increase (L-rhamnose isomerase) | 5.7 | -fold | not stated (shi Table 2 gives no host) | in vitro | at 75 °C | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
+| Half-life increase (CuZnSOD) | doubled | -fold | not stated (shi Table 2 gives no host) | in vitro | at 80 °C | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
+| Half-life increase (protein-glutaminase) | 1.23 | -fold | not stated (shi Table 2 gives no host) | in vitro | temperature not stated | [[shi-2026-ai-enzyme-engineering]] Table 2, p. 7 |
 | Operational half-life extension, AI-driven global redesign | up to 20 | -fold | not stated | not stated | single redesign cycle | [[shi-2026-ai-enzyme-engineering]] §3.5.1, pp. 8–9 |
 
 ## Relationships

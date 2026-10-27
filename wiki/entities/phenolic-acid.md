@@ -5,7 +5,7 @@ category: concept
 aliases: ["phenolic acids"]
 sources: [li-2024-phenolic-acids]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Phenolic acid
@@ -51,7 +51,7 @@ methoxy and hydroxy groups" on a shared skeleton:
   pp. 2–5).
 - **Cofactor supply**, chiefly [[s-adenosylmethionine]] for the methylated members (§5.4, p. 8).
 - **Unknown pathways.** "numerous phenolic acids and derivatives still cannot be biosynthesized by
-  engineered microbes" (§8, p. 10).
+  engineered microbes" (§8, pp. 10–11).
 
 ### Food relevance as the review states it
 

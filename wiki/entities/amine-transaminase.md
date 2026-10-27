@@ -6,12 +6,12 @@ aliases: ["AtATA", "BmATA", "α-amine transaminase"]
 sources: [shi-2026-ai-enzyme-engineering]
 engineering_approach: [Semi-rational design, ML-guided engineering]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Amine transaminase
 
-**Definition:** The enzyme family behind two of the review's fourteen cases: AtATA, tuned by
+**Definition:** The enzyme family behind two of the review's seventeen Table 2 cases: AtATA, tuned by
 coevolutionary analysis to "break the trade-off between activity toward bulky substrates and structural
 stability", and BmATA, whose conversion rate was raised "from 4% to 95%" by ML-guided site selection and
 disulfide design ([[shi-2026-ai-enzyme-engineering]] §3.4.2, pp. 7–8; Table 2, p. 7).

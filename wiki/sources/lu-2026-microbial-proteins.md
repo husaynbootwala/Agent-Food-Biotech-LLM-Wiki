@@ -11,7 +11,7 @@ venue: "Comprehensive Reviews in Food Science and Food Safety 25:e70584"
 doi: "10.1111/1541-4337.70584"
 article_type: "Comprehensive review"
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Microbial Production of Alternative Proteins for Food Applications: Advances, Industrial Challenges, and Regulatory Status
@@ -51,8 +51,9 @@ five figures, both tables and the back matter. The file holds 29 pages while its
 - A six-class taxonomy of precision-fermentation alternative proteins — coloring, flavoring and taste,
   structuring and texturizing, nutritional and functional, processing and enabling, and special
   functional proteins — with the applications mapped onto each class (§2, p. 3; Fig. 2, p. 3).
-- A collected comparison of reported titers, hosts, secretion mode and production strategy for 29
-  protein/host combinations (Table 1, pp. 5–8), which is the densest quantitative content in the review.
+- A collected comparison of reported titers, hosts, secretion mode and production strategy over 29
+  Table 1 rows (pp. 5–8), each naming one to three hosts, which carries the densest quantitative content
+  in the review (ingest observation).
 - A per-class host verdict: *P. pastoris* for sweet-tasting and nutritional proteins and for
   PTM-dependent targets, *E. coli* for non-glycosylated structural proteins, *B. subtilis* for umami
   peptides and amylases, with the trade-offs named each time (§2.1–§2.6, pp. 4–13).
@@ -70,7 +71,7 @@ five figures, both tables and the back matter. The file holds 29 pages while its
 This is a review; it reports others' results and runs no experiment of its own. What it covers
 substantively:
 
-- **Organisms and strains:** [[komagataella-phaffii]] (the dominant host, named for 13 of the 29 Table 1
+- **Organisms and strains:** [[komagataella-phaffii]] (the dominant host, named for 16 of the 29 Table 1
   rows), [[escherichia-coli]], [[bacillus-subtilis]], [[saccharomyces-cerevisiae]],
   [[corynebacterium-glutamicum]], [[kluyveromyces-marxianus]], [[kluyveromyces-lactis]],
   [[aspergillus-oryzae]], [[aspergillus-niger]], [[bacillus-megaterium]],
@@ -122,8 +123,9 @@ host comparison. §3 is the technology chain: feedstock (§3.1), host (§3.2), m
 gene editing (§3.3), fermentation and medium optimization (§3.4), separation and purification (§3.5),
 and their interdependence (§3.6). §4 is the obstacle course: technological (§4.1), nutritional (§4.2),
 safety and toxicity (§4.3), biosafety and societal acceptance (§4.4) and regulation (§4.5). §5 concludes
-that the binding constraint is not titer but the inability to coproduce several protein classes in one
-chassis.
+that translation "remains fundamentally constrained by biological and process-level complexity rather
+than by protein yield alone", naming intracellular resource allocation, folding and secretion capacity
+and product heterogeneity as the limits on "multiprotein coproduction" (§5, p. 23).
 
 ## Main Claims
 
@@ -276,7 +278,7 @@ going to agricultural irrigation.
 
 ![[extracted/lu-2026-microbial-proteins/figures/fig-3.png]]
 
-Figure 3 is the one the rest of the review hangs on: §3's five subsections are its five sectors, in
+Figure 3 is the one the rest of the review hangs on (ingest observation): §3's five subsections are its five sectors, in
 order.
 
 ## Limitations & Open Questions
@@ -309,7 +311,7 @@ Found during ingest, and recorded in [[extracted/lu-2026-microbial-proteins/gaps
 - **Units are mixed and undefined** (ingest observation). mg/L, U/mL, U/mg and nmol/g DCW all appear in
   the Titers column, sometimes within one row, and no activity unit is defined anywhere (gaps 8).
 - **Table 1's protease row omits the study the text cites for its own number** (ingest observation): the
-  12,870 mg/L value is attributed in §2.5.1 (p. 13) to Ma et al. 2016, while the table's reference cell
+  12,870 mg/L value is attributed in §2.5.1 (p. 11) to Ma et al. 2016, while the table's reference cell
   names only Zhu et al. 2016, whose result is the *E. coli* value in the same row (gaps 4).
 - **Four Table 1 rows have an empty strategy cell, and several give one secretion value for two hosts**
   (ingest observation), so it cannot be read off the table which host a value belongs to (gaps 5–6).
@@ -419,7 +421,8 @@ subject matter with three of the four earlier sources without repeating any of t
   structure-guided ML enzyme-engineering case (§3.3.1, p. 15) in a single paragraph, and otherwise treat
   optimization as [[response-surface-methodology]] and [[artificial-neural-network]] work on
   fermentation parameters (§3.4, p. 16). The two sit at different layers rather than disagreeing: Kim et
-  al. explicitly exclude metabolic engineering and bioprocess from their scope, and Lu et al. are almost
+  al. state that metabolic engineering, pathway design and retrobiosynthesis "are not the focus of this
+perspective" (p. 1), and Lu et al. are almost
   entirely about those. They converge on one point without citing each other — that laboratory
   performance does not carry over. Kim et al. locate the failure in validation ("high model scores often
   correlate poorly with in vitro or in vivo performance", p. 10); Lu et al. locate it in scale and
@@ -429,7 +432,10 @@ subject matter with three of the four earlier sources without repeating any of t
   [[efsa]] and [[fda]] all gain jurisdiction-by-jurisdiction content here that no earlier source
   supplies.
 
-- **Register entries involving this source:** [[contradictions#thaumatin-host-awamori-vs-oryzae]],
+- **Register entries involving this source:**
+  [[contradictions#thaumatin-eu-authorization-versus-no-pf-protein-authorized]],
+  [[contradictions#allergenicity-prediction-for-de-novo-enzymes]],
+  [[contradictions#thaumatin-host-awamori-vs-oryzae]],
   [[contradictions#eu-approval-status-figure-vs-table]],
   [[contradictions#c-glutamicum-maturity-milk-versus-globins]],
   [[contradictions#us-casein-approval-pending-versus-granted]]   (auto-maintained, §8.1 step 8)

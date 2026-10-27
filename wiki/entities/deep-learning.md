@@ -52,7 +52,7 @@ hierarchical features directly from raw sequences" ([[wu-2026-food-enzymes]] §2
   to intuitively comprehend", e.g. when predicting [[shelf-life]] (§7.2, p. 18); see
   [[explainable-ai]].
 
-### In [[wu-2026-food-enzymes]] (§1, p. 2; §2.3.1–§2.3.2, pp. 5–6; Fig. 3, p. 6; §3.3.3, p. 11; §4, p. 12)
+### In [[wu-2026-food-enzymes]] (§1, p. 2; §2.3.1–§2.3.2, pp. 5–6; Fig. 3, p. 5; §3.3.3, p. 11; §4, p. 12)
 
 - **The shift from feature engineering:** early enzyme classifiers ([[support-vector-machine]]s,
   [[random-forest]]s, decision trees) worked on manually engineered features and "inherently struggle to
@@ -64,7 +64,7 @@ hierarchical features directly from raw sequences" ([[wu-2026-food-enzymes]] §2
   patterns" (example [[deepgh]]); for long-range dependencies the field "has increasingly adopted PLMs
   based on transformer architecture" ([[protein-language-model]], [[transformer]]) (§2.3.2, pp. 5–6).
   Fig. 3 shows the "Evolution of sequence-to-function models from traditional ML to advanced DL and PLMs"
-  (Fig. 3, p. 6).
+  (Fig. 3, p. 5).
 - "Unlike traditional regression models that interpolate within known data, emerging deep learning
   architectures, particularly protein language models (PLMs) and diffusion models, can extract
   high-dimensional latent features from evolutionary data" (§1, p. 2); see [[diffusion-model]].
@@ -155,7 +155,7 @@ hierarchical features directly from raw sequences" ([[wu-2026-food-enzymes]] §2
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): Abstract, p. 1; §2.1, p. 3; §2.2, p. 4; §3, p. 5;
   §4.2, pp. 7–10; Table 2, p. 9; Table 3, p. 11; §5.2, p. 12; §6.1, p. 14; §6.2, p. 16; §7.2, p. 18
 - [[wu-2026-food-enzymes]] (`From evolution to rational design.pdf`): §1, p. 2; §2.3.1, p. 5; §2.3.2,
-  pp. 5–6; Fig. 3, p. 6; §3.3.3, p. 11; §4, p. 12; §4.1, p. 12
+  pp. 5–6; Fig. 3, p. 5; §3.3.3, p. 11; §4, p. 12; §4.1, p. 12
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): §Introduction, p. 1; pp. 2–3, 7–8
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §6, pp. 15–16; §6.1, pp. 16, 18;
   §6.2, p. 18; §6.3, p. 19

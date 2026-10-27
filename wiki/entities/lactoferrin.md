@@ -5,7 +5,7 @@ category: gene-protein
 aliases: ["LF", "bLF", "hLF"]
 sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Lactoferrin
@@ -169,7 +169,7 @@ nothing.
 | Titer of the methanol-induction comparator | 87 | mg/L | [[komagataella-phaffii]] | not stated | conventional methanol induction | [[guo-2026-milk-proteins]] Table 1, pp. 11–12 |
 | Titer gain over methanol induction | more than 30 | fold | [[komagataella-phaffii]] | bench | 5-L bioreactor vs methanol-induction comparator | [[guo-2026-milk-proteins]] Table 1, pp. 11–12 |
 | Yield of human lactoferrin in *N. benthamiana* | 40 | µg/g | [[nicotiana-benthamiana]] | not stated | plant expression; basis of the per-gram figure not stated | [[guo-2026-milk-proteins]] Table 1, pp. 11–12 |
-| Titer of human lactoferrin | 3.1 | g/L | [[komagataella-phaffii]] | bench | 3-L bioreactor; signal-peptide screening and coexpressed protein kinases | [[guo-2026-milk-proteins]] Table 1, pp. 11–12 |
+| Titer of human lactoferrin (different primary study from the 1200 mg/L row above: L. Wang, Li, et al. 2024 against Jiang et al. 2008 / Cui et al. 2022, and a stated 3-L vessel against an unstated scale, so the two are not a disagreement) | 3.1 | g/L | [[komagataella-phaffii]] | bench | 3-L bioreactor; signal-peptide screening and coexpressed protein kinases | [[guo-2026-milk-proteins]] Table 1, pp. 11–12 |
 | Titer of human lactoferrin | 1.349 | g/L | [[trichoderma-reesei]] | bench | 5-L bioreactor; first *T. reesei* LF platform | [[guo-2026-milk-proteins]] Table 1, pp. 11–12 |
 | Titer of human lactoferrin | 1.02 | g/L | [[aspergillus-niger]] | bench | 5-L fermenter; filamentous-fungal expression | [[guo-2026-milk-proteins]] Table 1, pp. 11–12 |
 | Lactoferrin titer range stated in the text | 2.8–3.5 | g/L | [[komagataella-phaffii]] | bench | 3-L and 5-L bioreactors; upper bound not supported by Table 1 | [[guo-2026-milk-proteins]] §4.1, pp. 10–12 |

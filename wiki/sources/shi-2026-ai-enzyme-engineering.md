@@ -11,7 +11,7 @@ venue: "Journal of Agricultural and Food Chemistry 74, 9975−9990"
 doi: "10.1021/acs.jafc.6c01781"
 article_type: "Review"
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Artificial Intelligence-Driven Enzyme Engineering from Structural Prediction to De Novo Design
@@ -36,7 +36,7 @@ shift "from a stochastic search of sequence space to a data-driven, predictive, 
 (§1, p. 1).
 
 Its structure is prediction (§2), design (§3), algorithms (§4), challenges (§5) and outlook (§6), with
-five summary tables: redesign against de novo design (Table 1), fourteen engineered-enzyme cases with
+five summary tables: redesign against de novo design (Table 1), seventeen engineered-enzyme cases with
 their numbers (Table 2), four methodologies with their limitations (Table 3), thirteen tools by category
 (Table 4) and quantitative benchmarks for five tool classes (Table 5).
 
@@ -51,7 +51,7 @@ supplementary material and no data repository, so nothing it refers to is outsid
   low (often <5%)" (§4.6, p. 10; Table 5, p. 11). For food and agriculture the review draws the explicit
   conclusion that "while AI can now reliably 'scaffold' a potential enzyme, the transition from in silico
   folding to in vitro catalysis still requires extensive experimental directed evolution" (§4.6, p. 10).
-- **A fourteen-case comparison table** of engineered enzymes with objective, strategy and measured gain,
+- **A seventeen-case comparison table** of engineered enzymes with objective, strategy and measured gain,
   several of them food processes ([[extracted/shi-2026-ai-enzyme-engineering/tables/table-2.md|Table 2]],
   p. 7).
 - **A dynamics-first account of the [[stability-activity-tradeoff]]:** rigidification is reframed as a
@@ -106,7 +106,7 @@ A review; it reports others' results and runs no experiments.
 2. **Design (§3, pp. 5–9).** Redesign — the [[stability-activity-tradeoff]], flexible regions,
    [[consensus-sequence-design]] and [[ancestral-sequence-reconstruction]] — against de novo design —
    [[diffusion-model]]s, scaffolding and inpainting, [[generative-adversarial-network]]s — then the
-   fourteen industrial cases and the trends read from them.
+   seventeen industrial cases and the trends read from them.
 3. **Algorithms (§4, pp. 9–10).** [[graph-neural-network]]s, [[protein-language-model]]s and attention,
    generative models, contrastive learning, integrated workflows, and a benchmark comparison.
 4. **Challenges (§5, pp. 10–12).** The data bottleneck and the sequence-function gap, interpretability,
@@ -159,7 +159,7 @@ A review; it reports others' results and runs no experiments.
 |---|---|---|---|---|---|---|
 | Sequence space of a 200-residue protein | 20²⁰⁰ | sequences | n/a | in silico | stated as exceeding the number of atoms in the observable universe | §1, p. 1 |
 | pLDDT of AlphaFold2/AlphaFold3 structures | >90 | dimensionless | n/a | in silico | high confidence for 60−80 % of residues | Table 5, p. 11 |
-| Experimental success rate, AlphaFold2/3 | ∼90 | % | n/a (soluble proteins) | in silico | as reported in Table 5 | Table 5, p. 11 |
+| Experimental success rate, AlphaFold2/3 | ∼90 | % | n/a (soluble proteins) | in vitro | Table 5's "experimental success rate (reported)" column; assay not stated | Table 5, p. 11 |
 | DLKcat/PreKcat correlation; error | Pearson's r 0.71; RMSE 1.06 | dimensionless | n/a | in silico | test set | Table 5, p. 11 |
 | DLKcat coverage expansion; correlation for mutants | 5 % to 80 %; r 0.94 | % ; dimensionless | n/a | in silico | enzyme mutants | Table 5, p. 11 |
 | CLEAN F1 score at >50 % identity; at 10 % identity | 0.865; 0.67 | dimensionless | n/a | in silico | identity-split benchmarks | Table 5, p. 11 |
@@ -210,7 +210,7 @@ Values are copied as printed, including the review's minus-like dash in ranges. 
   visual, text-layer. → [[extracted/shi-2026-ai-enzyme-engineering/figures/fig-4.md|description]]
 - **Table 1** (p. 6): redesign against de novo design, six dimensions.
   → [[extracted/shi-2026-ai-enzyme-engineering/tables/table-1.md|Table 1]]
-- **Table 2** (p. 7): fourteen engineered-enzyme cases with objective, strategy and measured gain.
+- **Table 2** (p. 7): seventeen engineered-enzyme cases with objective, strategy and measured gain.
   → [[extracted/shi-2026-ai-enzyme-engineering/tables/table-2.md|Table 2]]
 - **Table 3** (p. 8): four methodologies with advantage and limitation.
   → [[extracted/shi-2026-ai-enzyme-engineering/tables/table-3.md|Table 3]]
@@ -299,4 +299,9 @@ block-circulant matrices, CRISPR-based in vivo engineering, Vibegron, GABA, D-al
 - **Against [[li-2024-phenolic-acids]]** it is the methodological opposite: that review engineers
   pathways in cells with no computational model at all, this one engineers single catalysts almost
   entirely in silico. Neither reports a fermentation titer for the other's kind of target.
-- **Register entries involving this source:** none.
+- **Register entries involving this source:**
+  [[contradictions#ai-tm-gain-claim-versus-reported-values]],
+  [[contradictions#gan-limitations-versus-proteingan-success]],
+  [[contradictions#maturity-of-de-novo-protein-design]],
+  [[contradictions#alphafold2-docking-and-affinity-claim]],
+  [[contradictions#data-versus-architecture-remedy-divergence]].

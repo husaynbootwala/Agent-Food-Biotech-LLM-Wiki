@@ -6,7 +6,7 @@ aliases: ["B. megaterium"]
 sources: [lu-2026-microbial-proteins]
 engineering_approach: [Heterologous expression]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Bacillus megaterium
@@ -38,7 +38,9 @@ performance" ([[lu-2026-microbial-proteins]] §2.6.1, p. 12).
 - **The medium did more than the genetics.** Amino-acid supplementation raised production by 135% —
   the largest medium-only gain reported anywhere in the review (§2.6.1, p. 12).
 - **Low titer, by design of the comparison.** At ~100 mg/L it is an order of magnitude below the
-  [[escherichia-coli]] spidroin figures (up to 1112.2 mg/L), and the review's summary accepts the
+  [[escherichia-coli]] spidroin figures (up to 1112.2 mg/L, reached in 5-L fermenters with metal-ion
+  supplementation and feeding optimisation; the flask-scale *E. coli* figure in the same study is
+  218.9 mg/L, so the scales differ, §7.7), and the review's summary accepts the
   split: "*E. coli* offers superior titers for structural proteins, while… *B. megaterium* enabled
   secretory production (100 mg/L) with reduced toxicity, simplifying downstream processing" (§2.6.2,
   p. 13).

@@ -22,7 +22,7 @@ turns over its substrate ([[wu-2026-food-enzymes]] §2.3.2, p. 6).
 - The review reports it in several forms — kcat/Km, "catalytic efficiency", "enzyme activity",
   "specific activity" and "catalytic activity" — without stating assay conditions for most cases, so the
   values below are not directly comparable (ingest observation).
-- Reported gains, largest to smallest: [[glutamic-acid-decarboxylase]] 43.5-fold;
+- Reported gains: [[glutamic-acid-decarboxylase]] 43.5-fold;
   [[amidase]] 6.2-fold; [[nattokinase]] specific activity 2.37-fold and 1.66-fold;
   [[maltogenic-amylase]] specific activity 2.16-fold; [[xylanase]] TmxN3 1.7-fold;
   [[beta-glucosidase]] 1.4–2.3-fold; [[transglutaminase]] +23.7%;
@@ -42,9 +42,10 @@ turns over its substrate ([[wu-2026-food-enzymes]] §2.3.2, p. 6).
   ones in terms of kcat and Km" (§3.3, pp. 6–7).
 - **The largest single gain in the review** is a 358-fold kcat/Km enhancement for [[ene-reductase]] by
   pocket reshaping, with the stereoselectivity inverted (§3.4.2, pp. 7–8; Table 2, p. 7); AI-driven
-  global redesign is claimed to improve catalytic efficiency "by over 40-fold" in one cycle (§3.5.1,
+  global redesign is claimed to improve catalytic efficiency "by over 40-fold" (the source's "single
+  cycle" qualifier attaches to the Tm gain, not to this figure; ingest observation) (§3.5.1,
   pp. 8–9).
-- Table 2 (p. 7) reports kcat/Km gains for four enzymes without buffer, pH, temperature or substrate
+- Table 2 (p. 7) reports kcat/Km gains for three enzymes without buffer, pH, temperature or substrate
   concentration, so they cannot be compared with each other or with values from other sources
   (ingest observation).
 

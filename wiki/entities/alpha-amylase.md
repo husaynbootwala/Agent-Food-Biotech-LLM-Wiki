@@ -6,7 +6,7 @@ aliases: ["alpha-amylase", "amylase"]
 sources: [lu-2026-microbial-proteins]
 engineering_approach: [Natural/unengineered]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # α-Amylase
@@ -54,7 +54,7 @@ globally, with thermostable variants being particularly valuable for industrial 
 by the FDA, such as GRAS Notice (GRN) No. 1097 and GRAS Notice (GRN) No. 1011, confirming their safety
 for use in food processes" (§2.5.2, p. 11). GRN 1011 covers an α-amylase from *Thermoactinomyces
 vulgaris* expressed in *Bacillus subtilis* strain AR-651, and GRN 1097 a maltogenic α-amylase from
-*Geobacillus stearothermophilus* expressed in *E. coli* (reference list, p. 26). Table 2 lists "Amylase
+*Geobacillus stearothermophilus* expressed in *E. coli* (reference list, p. 25). Table 2 lists "Amylase
 approved" for the United States (p. 21). See [[gras]], [[maltogenic-amylase]].
 
 ## Quantitative Data

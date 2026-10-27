@@ -22,7 +22,7 @@ generative models with [[active-learning]], generating highly active mutants in 
 | Field | Value |
 |---|---|
 | Architecture | not stated as an architecture in either source. [[kim-2026-genai-synbio]] describes a platform that integrates PLM-based generative models with an active-learning loop for "model-guided exploration and iterative optimization" (p. 4); [[guo-2026-milk-proteins]] calls it "a few-shot active-learning framework combining protein language models with activity predictors" (Table 2, pp. 17–18) |
-| Task | in silico [[directed-evolution]]: context-specific protein engineering, i.e. proposing mutants and selecting which experiments to run ([[kim-2026-genai-synbio]] p. 4); answering the bottleneck "Inefficient search of sequence space for active, well-folded variants" ([[guo-2026-milk-proteins]] Table 2, pp. 17–18); "rapid in silico directed evolution, nominating high-fitness variants by navigating the complex fitness landscape of enzymes" ([[shi-2026-ai-enzyme-engineering]] §4.2, p. 9), and, in that review's argument, the polishing step applied after de novo design (§3.3, p. 7) |
+| Task | in silico [[directed-evolution]]: context-specific protein engineering, i.e. proposing mutants and selecting which experiments to run ([[kim-2026-genai-synbio]] p. 4); answering the bottleneck "Inefficient search of sequence space for active, well-folded variants" ([[guo-2026-milk-proteins]] Table 2, pp. 17–18); "rapid in silico directed evolution, nominating high-fitness variants by navigating the complex fitness landscape of enzymes" ([[shi-2026-ai-enzyme-engineering]] §4.2, p. 9), and, in that review's argument, the polishing step applied after de novo design (§3.3, p. 6) |
 | Inputs | not stated in either source; implicitly a target protein and the measured activities fed back each cycle ([[kim-2026-genai-synbio]] p. 4; [[guo-2026-milk-proteins]] §6.4, p. 19) (ingest inference) |
 | Outputs | "highly active mutants" proposed with minimal evolutionary cycles, plus the choice of experiments expected to yield maximal information gain ([[kim-2026-genai-synbio]] p. 4); an improved target property ([[guo-2026-milk-proteins]] §6.4, p. 19) |
 | Training data | not stated in either source; [[kim-2026-genai-synbio]] says only that the generative component is PLM-based, and PLMs are pretrained on massive unlabeled datasets (pp. 3–4) |
@@ -77,12 +77,12 @@ generative models with [[active-learning]], generating highly active mutants in 
 |---|---|---|---|---|---|---|
 | Rounds of in silico evolution to improve a target property | about four | rounds | not stated | in silico | "few-shot active learning"; target property, protein and selection criterion not stated | [[guo-2026-milk-proteins]] §6.4, p. 19 |
 
-### In [[shi-2026-ai-enzyme-engineering]] (§3.3, p. 7; §4.2, p. 9; Table 4, p. 10)
+### In [[shi-2026-ai-enzyme-engineering]] (§3.3, p. 6; §4.2, p. 9; Table 4, p. 10)
 
 - **A third framing, as the fix for generative design's weakness.** This review's argument is that de
   novo platforms produce foldable but rarely catalytic scaffolds, so "a hybrid approach is emerging:
   using de novo methods to create the 'starting point' scaffold and then applying AI-guided DE (e.g.,
-  EVOLVEpro) to reach industrial-grade performance" (§3.3, p. 7). See [[rfdiffusion]],
+  EVOLVEpro) to reach industrial-grade performance" (§3.3, p. 6). See [[rfdiffusion]],
   [[de-novo-protein-design]].
 - **The mechanism is PLM-based fitness navigation:** "EVOLVEpro utilizes PLMs to perform rapid in silico
   directed evolution, nominating high-fitness variants by navigating the complex fitness landscape of
@@ -109,5 +109,5 @@ generative models with [[active-learning]], generating highly active mutants in 
 
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 3–4; p. 8; ref. 109, p. 14
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §6.4, p. 19; Table 2, pp. 17–18
-- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.3, p. 7; §4.2, p. 9;
+- [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §3.3, p. 6; §4.2, p. 9;
   Table 4, p. 10

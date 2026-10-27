@@ -5,7 +5,7 @@ category: gene-protein
 aliases: []
 sources: [lu-2026-microbial-proteins]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Miraculin
@@ -21,7 +21,9 @@ successfully produced in *Aspergillus oryzae* at 2 mg/L while maintaining its pH
   eaten with it, which is why the review records that pH-dependent activity survived recombinant
   production (§2.2.1, p. 9).
 - **Titer is the problem.** At 2 mg/L it is, with [[curculin]], the lowest-titer protein in the whole
-  review — three orders of magnitude below [[monellin]] in [[komagataella-phaffii]]. The review's own
+  review — three orders of magnitude below [[monellin]] in [[komagataella-phaffii]] (both the ranking
+  and the order-of-magnitude comparison are counts over Table 1, not statements of the review;
+  ingest observation). The review's own
   verdict on the host: "*Aspergillus* species are suited for glycosylated proteins like miraculin but
   yield low titers (2 mg/L)" (§2.2.2, p. 9).
 - Glycosylation is the reason the filamentous fungus is used at all: the review calls *Aspergillus*

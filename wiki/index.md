@@ -54,7 +54,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   engineers organisms without a computational model.
 - [[shi-2026-ai-enzyme-engineering]]: *Artificial Intelligence-Driven Enzyme Engineering from Structural
   Prediction to De Novo Design* (2026). Review of AI across prediction, redesign and de novo design of
-  enzymes, with fourteen engineered cases and a benchmark table. Its thesis is the decoupling of
+  enzymes, with seventeen engineered cases and a benchmark table. Its thesis is the decoupling of
   structural accuracy from functional realization: folding succeeds, catalysis does not.
 - [[ullah-2026-enzyme-engineering]]: *Enzyme Engineering: From Classical Strategies to AI-Driven
   Biocatalyst Design* (2026). Review setting the classical methods beside the AI ones, with a six-strategy

@@ -8,7 +8,7 @@ model_class: [Deep Learning]
 validation: computational only
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Artificial neural network (ANN, DNN)
@@ -49,7 +49,7 @@ high-dimensional data sets through hierarchical feature abstraction" (§5.3, p. 
 - **Safety and quality:** ANNs on metabolomics for rapid pathogen identification (Table 1, p. 6); neural
   networks predict bacterial growth under varying conditions and subclinical mastitis from milk data (§5.2,
   p. 12) ([[milk]]); "Neural networks, in particular, have shown strong performance in forecasting shelf
-  life" (§3, p. 6) ([[shelf-life]]).
+  life" (§3, p. 5) ([[shelf-life]]).
 - **Nutrition:** MLPs with lipidomics on fat intake and cardiovascular risk (§6.1, p. 14); DNNs on gut
   microbiome and metabolite data to identify metabolic biomarkers of chronic disease (§6.2, p. 15); DNNs on
   WGS/WES data for tumour subtypes (Table 1, p. 6).
@@ -115,7 +115,7 @@ high-dimensional data sets through hierarchical feature abstraction" (§5.3, p. 
 
 ## Sources
 
-- [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): Abstract, p. 1; §2.1, p. 3; §3, p. 6; §4.2,
+- [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): Abstract, p. 1; §2.1, p. 3; §3, p. 5; §4.2,
   pp. 7–8; §5.1–5.3, pp. 10–13; §6.1, p. 14; §6.2, p. 15; §7.2, p. 18; Table 1, p. 6; Table 2, p. 9;
   Table 3, p. 11
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): §AI-guided design of synthetic biological modules and

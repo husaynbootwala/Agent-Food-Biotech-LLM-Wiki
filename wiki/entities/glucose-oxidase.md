@@ -6,7 +6,7 @@ aliases: []
 sources: [shi-2026-ai-enzyme-engineering]
 engineering_approach: [Rational design, Directed evolution]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-26
 ---
 
 # Glucose oxidase
@@ -34,9 +34,9 @@ efficiency" ([[shi-2026-ai-enzyme-engineering]] Table 2, p. 7).
 
 ### In [[shi-2026-ai-enzyme-engineering]] (Table 2, p. 7)
 
-- **It is one of the two Table 2 rows naming a food application**, with [[superoxide-dismutase]] and
+- **It is one of the three Table 2 rows naming a food application**, with [[superoxide-dismutase]] and
   [[protein-glutaminase]]: "biosensing and food manufacturing" (Table 2, p. 7).
-- **It is also the only row whose strategy is not AI-driven.** The strategy cell names classical
+- **It is also one of several rows whose strategy names no model or algorithm.** The strategy cell names classical
   [[rational-design]] and [[directed-evolution]] with no model or algorithm, which sits oddly in a table
   captioned "Comparative Analysis of AI-Driven and Computational Enzyme Engineering Cases" (Table 2,
   p. 7; ingest observation).

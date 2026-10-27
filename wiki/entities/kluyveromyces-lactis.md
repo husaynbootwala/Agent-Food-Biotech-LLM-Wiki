@@ -6,7 +6,7 @@ aliases: ["K. lactis"]
 sources: [lu-2026-microbial-proteins]
 engineering_approach: [Heterologous expression]
 created: 2026-10-23
-updated: 2026-10-23
+updated: 2026-10-26
 ---
 
 # Kluyveromyces lactis
@@ -31,7 +31,9 @@ safety" ([[lu-2026-microbial-proteins]] §2.2.1, p. 8; §3.2, p. 13).
 ## Key Details
 
 - The 107 mg/L brazzein titer is roughly a sixth of what [[komagataella-phaffii]] reached for the same
-  protein (639.11 mg/L in 5-L bioreactors), and the review's verdict for the class follows: "*P.
+  protein (639.11 mg/L in 5-L bioreactors against medium optimization at a scale this review leaves
+  unstated, so the conditions differ and the ratio is not a like-for-like comparison, §7.7), and the
+  review's verdict for the class follows: "*P.
   pastoris* is the preferred host for sweet-tasting proteins" (§2.2.2, p. 9). Table 1 records the
   *K. lactis* product as non-secreted and the *P. pastoris* product as secreted (p. 5), which is part
   of the same gap.
