@@ -652,15 +652,6 @@ Approved by the user as the first tier of a prevention plan drawn up from the fu
 
 ## [2026-10-26] lint | The 20 `profile-sources` findings re-derived
 
-- found and fixed: all 20 findings from the tightened `profile-sources` check, across 18 pages. Each was a page where a later source had been merged into Key Details without the Profile rows being re-derived with it — the defect the check now catches by ignoring the `Sources reviewed` row. Ten of the pages were fixed by hand this morning; these 18 are the ones the nine-agent review missed, found by the script.
-- For each, the omitted source now appears in the descriptive rows it actually bears on, not just in `Sources reviewed`. The substantive additions:
-  - [[alphafold2]]: [[ullah-2026-enzyme-engineering]] puts it at the *end* of the de novo pipeline as the validation step scoring designs "by pLDDT score and RMSD from RFdiffusion targets", where the earlier sources have it at the start; [[ren-2026-protein-generation]] uses it only as the 3D level of a three-level evaluation, and its comparison is prediction against prediction with no solved structure.
-  - [[genome-scale-metabolic-model]]: three different uses now stated — whole-metabolism modelling with flux balance and reinforcement learning ([[ullah-2026-enzyme-engineering]]), biosafety risk assessment via COBRA/memote ([[lu-2026-microbial-proteins]]), and bioprocess optimisation ([[xiao-2025-ml-omics]]).
-  - [[rosettafold]]: [[ullah-2026-enzyme-engineering]] is the only source that describes its architecture (a three-track network) and the only one to use its embeddings for stability prediction.
-  - [[maltogenic-amylase]]: `Source organism` was `not stated`, although the page already carried GRN No. 1097 naming *Geobacillus stearothermophilus* expressed in *E. coli*; the food-matrix result (staling delayed at a lower dose) is now in `Measured improvements` rather than only in Key Details.
-  - [[ultrafiltration]]: `Scale` was `not stated`, although the page carried the [[impossible-foods]] industrial process at "> 65
-## [2026-10-26] lint | The 20 `profile-sources` findings re-derived
-
 - found and fixed: all 20 findings from the tightened `profile-sources` check, across 18 pages. Each was a page where a later source had been merged into Key Details without the Profile rows being re-derived with it — the defect the check now catches by ignoring the `Sources reviewed` row. Ten such pages were fixed by hand this morning from the review's own findings; these 18 are the ones the nine-agent review missed and the script found.
 - For each, the omitted source now appears in the descriptive rows it actually bears on, not only in `Sources reviewed`. The substantive additions:
   - [[alphafold2]]: [[ullah-2026-enzyme-engineering]] puts it at the *end* of the de novo pipeline, as the validation step scoring designs "by pLDDT score and RMSD from RFdiffusion targets", where the earlier sources have it at the start; [[ren-2026-protein-generation]] uses it only as the 3D level of a three-level evaluation, and its comparison is prediction against prediction, with no solved structure entering anywhere.
@@ -1091,3 +1082,12 @@ and the wording implied that a quote-free heredoc is safe at any size.
 - No skill, `tools/lint.py` or `.claude/settings.json` change was needed, and no wiki page is affected
   (§8.6 step 4): the note governs how commands are issued, not what pages contain.
 - verified: lint 0 errors, 0 warnings.
+
+## [2026-10-27] update | A duplicate log entry removed, with the user's explicit approval
+The QC review of this date found `## [2026-10-26] lint | The 20 `profile-sources` findings re-derived` recorded **twice**, as two consecutive entries with the same date and title but different bodies. The second is an expanded rewrite of the first: the same operation was logged, then logged again more fully, during the session of 2026-10-26. The log is append-only, so until now it held two records of one operation.
+
+- **What was removed:** the first (shorter, 1973-byte) of the two. The second is kept unchanged, in place.
+- **Why this is an edit to a past entry rather than an appended correction.** §6.4 forbids editing past entries except where the user explicitly approves a specific edit, and requires the approval to be recorded here. The user approved removing the duplicate on 2026-10-27. An appended correction was the alternative but would have left both entries standing, so a reader would still have had to work out which of the two to believe.
+- **Verified a superset before removing anything.** The two bodies were compared bullet by bullet, keyed on the page each bullet concerns. Every item in the removed entry appears in the one kept; the kept entry has six further items the removed one lacked — [[rfdiffusion]], [[trichoderma-reesei]], the list of other pages touched, the `verified:` line, the `remaining (not fixed)` line naming the 142 `derived` findings, and the raw/ integrity result. Nothing recorded only in the removed entry was lost.
+- **Not a content change:** no wiki page, extraction file or register entry was touched, and the operation the entry describes is unaffected.
+- verified: one occurrence of the title remains; the file shrank by exactly the 1973 bytes of the removed entry and is otherwise byte-identical; lint 0 errors and 0 warnings.
