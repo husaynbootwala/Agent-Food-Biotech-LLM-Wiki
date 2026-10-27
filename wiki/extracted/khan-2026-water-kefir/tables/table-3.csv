@@ -1,0 +1,10 @@
+Tool,Underlying Approach,Genome Annotation,Gap-filling,Community modelling,Database,Reference
+Pathway Tools,Bottom-up,No,"Yes, via MetaFlux module",Yes,Metacyc212,213
+ModelSEED,Bottom-up,"Yes, via RAST214",Yes,Not directly,ModelSEED215,216
+ModelSEED 2.0 (available through KBase),Bottom-up,"Yes, via RAST214","Yes, highly conservative and limited by organism-specific templates",Not directly,ModelSEED215,217
+CarveMe,Top-down,No,Yes,Yes,BIGG218,117
+gapseq,Bottom-up,No,"Yes, using network and sequence homology to reference database and proprietary Linear Programming-based algorithm",Yes,"Own databases, built on UniProt219 and TCDB220 as well as the ModelSEED database215",107
+RAVEN Toolbox 2.0,Bottom-up,No,Yes,No,MetaCyc212 and KEGG221,222
+Merlin 4.0,Bottom-up,"Yes, via plugins","Yes, via plugins",Not directly,"KEGG221, ModelSEED215, UniProtKB163, TCDB220",223
+Reconstructor,Bottom-up,No,"Yes, via parsimonious flux balance analysis (pFBA)224",Not directly,Modified ModelSEED215 database,225
+AuReMe,Bottom-up,"Yes, via Pathway Tools outputs","Yes, via Meneco108","Yes, via Metage2Metabo126","BiGG218, ModelSEED215, MetaCyc212, KEGG221",226
