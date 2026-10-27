@@ -161,8 +161,12 @@ The wiki is used to:
   the user's approval, so they are not reinstalled every session. Never install system-wide without
   asking the user. The tools for reading sources are listed in `wiki-ingest`.
 - **Practical notes:**
-  - Long multi-line shell heredocs containing quotes can fail to parse. Write non-trivial scripts to a
-    file in the scratchpad and run the file.
+  - **Keep long payloads out of the command string.** A large command can lose its heredoc opener in
+    transit; the shell then reads the body as code and fails on the first apostrophe, whatever the
+    content, so quote-free text is no safer. Write scripts, page content and commit messages to a
+    scratchpad file and name it in the command (`python script.py`, `git commit -F msg.txt`). Short
+    heredocs are fine, but don't mix shells: a PowerShell here-string (`@'…'@`) sent to Bash becomes
+    part of the argument.
   - Read large text files in chunks.
   - Use UTF-8 for all reads and writes.
 - **Dates:** get the current date from the system (`date`) before writing it anywhere. Never assume it.
