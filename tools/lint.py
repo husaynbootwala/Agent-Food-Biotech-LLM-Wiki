@@ -880,9 +880,56 @@ def check_profile_sources(w):
         if len(srcs) < 2:
             continue
         prof = section(w.text[k][f["_end"]:], "Profile") or ""
+        # The 'Sources reviewed' row only records that a source was weighed; it is not evidence that
+        # the descriptive rows were re-derived with it, which is what section 5.5 asks for. Counting
+        # it let a Profile that had never been rewritten pass this check.
+        prof = "\n".join(ln for ln in prof.splitlines()
+                         if not re.match(r"\s*\|\s*Sources reviewed\s*\|", ln, re.I))
         cited = {t for t, _ in links(prof)}
         out += [f"{k}: Profile never cites [[{s}]], one of the page's sources (re-derive the Profile rows "
                 f"and classification with it, then list it in the 'Sources reviewed' row)" for s in srcs if s not in cited]
+    return out
+
+
+# A ranking, uniqueness or count claim in the page's own voice: something the agent worked out over
+# the corpus rather than copied from a source, so nothing in the extraction layer can confirm it.
+# "the most <adjective>" is left out unless the adjective is a corpus word, because "the most potent
+# peptide" is usually a source's finding while "the most restrictive of the four" is the agent's.
+_DERIVED = re.compile(
+    r"\b(?:the\s+(?:only|first|last|sole)\b"
+    r"|the\s+(?:most|least)\s+(?:restrictive|developed|repeated|complete|detailed|frequent\w*\s+report"
+    r"|widely\s+used\s+in\s+this|common\s+in\s+this)"
+    r"|the\s+(?:highest|lowest|largest|smallest|biggest|best|worst|weakest|strongest|densest)\b"
+    r"|(?:more|fewer|less)\s+than\s+any\b"
+    r"|\border(?:s)?\s+of\s+magnitude\b"
+    r"|\b\d+\s+of\s+(?:the\s+)?\d+\s+(?:Table|rows?|tabulated|jurisdiction|of\s+the)\b)", re.I)
+
+# Accounted for when the sentence carries a section 7.5 label (anywhere, including inside a longer
+# parenthetical) or says what it was derived from.
+_DERIVED_OK = re.compile(
+    r"background, not from sources|ingest observation|ingest inference|synthesis"
+    r"|\bcount (?:of|over)\b|\bby Table\b|\branking\b", re.I)
+
+
+def check_derived(w):
+    """Rankings, uniqueness claims and counts in a page's own voice carry a section 7.5 label or say
+    what they were derived from. These are the statements the agent computes rather than copies, so
+    the extraction layer cannot confirm them, and a wrong one reads exactly like a sourced fact."""
+    out = []
+    for k, f in w.fm.items():
+        if not f or f.get("type") not in ("entity", "source"):
+            continue
+        # Strip quoted spans from the whole body first: a superlative inside a quotation is the
+        # source's claim. Stripping after sentence-splitting leaves half-quotes that look like prose.
+        body = re.sub(r'"[^"]*"', " … ", w.text[k][f["_end"]:])
+        for raw in re.split(r"(?<=[.!?])\s+(?=[A-Z(\[*-])|\n", body):
+            flat = re.sub(r"\s+", " ", raw).strip()
+            if not flat or flat.startswith(("|", "> ", "- [[contradictions")):
+                continue                       # table rows are governed by `quant`; callouts quote
+            m = _DERIVED.search(flat)
+            if m and not _DERIVED_OK.search(flat):
+                out.append(f"{k}: derived claim \"{m.group(0)}\" with no §7.5 label or stated basis: "
+                           f"…{flat[max(0, m.start() - 40):m.start() + 70]}…")
     return out
 
 
@@ -933,9 +980,11 @@ def check_locators(w):
     for k, f in w.fm.items():
         if not f or f.get("type") not in ("entity", "source"):
             continue
-        body = w.text[k][f["_end"]:]
+        # Pages are hard-wrapped, so most quotations and their citations span a line break: scanning
+        # the raw text sees only the minority that fit on one line (58% were invisible before this).
+        body = re.sub(r"\s+", " ", w.text[k][f["_end"]:])
         own = [k] if f.get("type") == "source" else as_list(f.get("sources"))
-        for m in re.finditer(r'"([^"\n]{25,600})"', body):
+        for m in re.finditer(r'"([^"]{25,600})"', body):
             q = m.group(1)
             if q != q.strip() or q[0] in ",.;:)" or len(re.findall(r"[a-z]{3,}", q)) < 4:
                 continue
@@ -1008,6 +1057,7 @@ CHECKS = {
     "extracted-orphan": (check_extracted_orphan, "warning"),
     "profile-sources": (check_profile_sources, "warning"),
     "locators": (check_locators, "warning"),
+    "derived": (check_derived, "warning"),
 }
 
 

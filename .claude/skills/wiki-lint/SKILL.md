@@ -28,6 +28,15 @@ with the results and anything left unfixed (with reasons).
   Never hardcode a category, field or vocabulary value in the script.
 - Test a changed check against a scratchpad copy of the project with a deliberately injected fault
   (`--root <copy>`). Never inject faults into the real project.
+- **Also test it against a real known-bad tree**, which is stronger than an injected fault because it
+  shows whether the check fires on defects the wiki actually produced. Export one with
+  `git archive <commit-before-the-fixes> | tar -x -C <scratchpad>/prefix`, run `--root` against it and
+  against `HEAD`, and confirm the check fires on the former and is quiet on the latter. The commit
+  before `lint: full-wiki quality review fixes` (2026-10-26) carries ~125 confirmed defects across the
+  classes that review found, so it is the corpus to use. Note that PNGs come out of `git archive` as
+  Git LFS pointer files, so `extracted` reports a couple of errors on such a tree; ignore those.
+- A check that reports 0 on the known-bad tree is not passing, it is blind. Three checks were blind
+  this way until 2026-10-26 (`locators`, `profile-sources`, and `stale` through being a warning).
 - Log script changes as `update` entries.
 - With version control on, `tools/pre-commit` (§10.3) reads the raw-check
   messages ("CHANGED since baseline", "missing from raw/", "no raw/ baseline", "not in the log
@@ -78,13 +87,25 @@ with the results and anything left unfixed (with reasons).
   - `extracted-orphan`: an extraction folder with no source page yet (normal between the extract and
     ingest steps; a problem if it persists).
   - `profile-sources`: an entity page with a required Profile and two or more sources whose Profile
-    never cites one of them by `[[slug]]`, not even in the `Sources reviewed` row (§5.5). It means a
+    never cites one of them by `[[slug]]` in a **descriptive** row (§5.5). It means a
     later source was merged into Key Details without updating the Profile rows and the classification
     (§8.1 step 4). Re-derive both from all sources, then add the slug to `Sources reviewed`.
+    The `Sources reviewed` row is excluded from the match on purpose: it records only that a source was
+    weighed, so counting it let a Profile that had never been rewritten pass. Before that exclusion
+    (2026-10-26) the check reported 0 on a tree carrying 34 un-re-derived Profiles.
   - `locators`: a quotation followed directly by a `p. N` locator is not on that page of its source's
     `fulltext.md`, judged by the page markers (heuristic; quotations from tables and figures, and those
     not found in `fulltext.md`, are left to `tools/extraction_check.py`). Check the page marker and
-    correct the locator, including in the register.
+    correct the locator, including in the register. The check scans the page with whitespace collapsed:
+    pages are hard-wrapped, so most quotations and their citations span a line break, and before
+    2026-10-26 the check saw only the 42% that fit on one line and reported nothing.
+  - `derived`: a ranking, uniqueness claim or count in the page's own voice with no §7.5 label and no
+    stated basis (`count over Table 1`, `by Table 2`). These are the statements the agent computes
+    rather than copies, so nothing in the extraction layer can confirm them, and a wrong one reads
+    exactly like a sourced fact — the 2026-10-26 review found this the single largest class of defect.
+    Either verify the claim and label it with its basis, or drop it. Quotations, table rows and
+    callouts are exempt, because there the claim belongs to a source. Heuristic: expect false
+    positives where a source's own superlative sits outside quotation marks.
 
 **Judgment checks the script can't make** (do these during every lint):
 - The same entity under two different names (including old species names and trade names): merge into
