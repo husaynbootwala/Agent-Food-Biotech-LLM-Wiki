@@ -58,6 +58,11 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   (2026). 156 yeasts isolated from a baijiu fermentation; seven ester-producing *W. anomalus* strains
   profiled under ethanol, acetic acid and inoculum stress; an XGBoost model (R² 0.89) ranks strains and
   picks a 14%–16% inoculum. The wiki's first traditional-fermentation source.
+- [[du-2024-plm4alg]]: *pLM4Alg: Protein Language Model-Based Predictors for Allergenic Proteins and
+  Peptides* (2024). Five allergenicity classifiers pairing ESM-2 embeddings with a small CNN, on a
+  balanced 16 058-sequence set; accuracy rises monotonically with embedding width from 93.4% to
+  95.1%, and the models accept sequences with missing or nonstandard residues. The wiki's source for
+  what a larger protein language model is worth on a downstream task.
 - [[li-2024-phenolic-acids]]: *Recent Advances in Microbial Metabolic Engineering for Production of
   Natural Phenolic Acids* (2024). Review of microbial cell factories for the fourteen phenolic acids:
   precursor supply into the shikimate pathway, one engineered branch per acid, and dynamic regulation
@@ -320,6 +325,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[half-life]]: The review's most-reported stability measure, always with a temperature.
 - [[isoelectric-point]]: A fidelity readout: recombinant caseins and whey proteins shift pI relative to native.
 - [[logp]]: Computed octanol–water partition coefficient; central for bitter peptides, yet it fails to separate tripeptides.
+- [[matthews-correlation-coefficient]]: Confusion-matrix summary that does not flatter a classifier on imbalanced data.
 - [[maximum-mean-discrepancy]]: Two-sample statistic testing whether generated sequences match the training distribution.
 - [[mean-reciprocal-rank]]: Whether a conditional model's output really matches the label it was given.
 - [[melting-temperature]]: Tm and a thermal denaturation limit as thermostability measures; the undefined T50^10 is kept apart.
@@ -439,6 +445,10 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 
 - [[active-learning]]: Chooses the experiments expected to be most informative, cutting wet-lab rounds in model-guided design.
 - [[adaptive-protein-tokenizer]]: Discretises 3D structure into tokens; trades local fidelity for efficiency.
+- [[algpred]]: Hybrid allergenicity predictor adding BLAST and MERCI epitope mapping to a k-NN model.
+- [[allergenfp]]: 2014 allergenicity predictor, the lowest-scoring comparator with a full metric row.
+- [[allerstat]]: 2023 predictor on a 1:8 imbalanced set; a respectable AUC beside a poor MCC.
+- [[allertop]]: 2014 allergenicity predictor; one of two beaten by pLM4Alg on its own data set.
 - [[alphafold2]]: Structure prediction; the starting point for two of the five Table 1 cases.
 - [[alphafold3]]: Diffusion-based prediction extended to ligands, ions and modifications.
 - [[alphatraj]]: Subpocket analysis of pocket correlation, stability and survival time during relaxation.
@@ -497,6 +507,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[nevermore]]: Multi-objective safety optimisation blueprint borrowed from ligand design.
 - [[oplgan]]: One GAN per label, 50 in all; the baseline that tests whether conditioning can be replaced by separate models.
 - [[partial-least-squares]]: PLS-DA for supervised group separation, PLSR for spectral content prediction, OPLS-DA for VIP compound selection.
+- [[plm4alg]]: Five ESM-2-plus-CNN allergenicity classifiers; accuracy rises monotonically with embedding width.
 - [[prekcat]]: Turnover-number predictor used to mine tyrosine ammonia lyases with higher activity.
 - [[principal-component-analysis]]: Linear dimensionality reduction; foundational but descriptive.
 - [[pro-prime]]: Language model credited with the maltogenic amylase variant.
@@ -531,6 +542,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 
 ### Datasets
 
+- [[allergen-database]]: ALLERGOME, COMPARE, ALLERGEN ONLINE and IUIS: the curated allergen collections.
 - [[bigg]]: Model database behind CarveMe and in two other tools' database lists.
 - [[bps-1000]]: Database of 570 bitter and 423 non-bitter peptides; the source of both designed libraries.
 - [[gene-ontology]]: The annotation vocabulary supplying the conditioning labels for generative protein design.

@@ -3,12 +3,12 @@ title: "ESM (Evolutionary Scale Modeling)"
 type: entity
 category: computational-model
 aliases: ["ESM", "Evolutionary Scale Modeling", "ESM series", "ESM-3", "ESM3"]
-sources: [kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, ren-2026-protein-generation]
+sources: [kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, ren-2026-protein-generation, du-2024-plm4alg]
 model_class: [Deep Learning, GenAI]
 validation: computational only
 code_or_weights_available: Not stated
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # ESM (Evolutionary Scale Modeling)
@@ -21,17 +21,17 @@ integrated sequence, structure, and function representations" ([[kim-2026-genai-
 
 | Field | Value |
 |---|---|
-| Architecture | bidirectional transformer encoders (BERTs) with masked language modeling (MLM) objectives; ESM-3 additionally integrates sequence, structure and function representations. No layer counts, parameter counts or other detail are given ([[kim-2026-genai-synbio]] p. 3). [[shi-2026-ai-enzyme-engineering]] agrees on the multimodality — "ESM3 is a multimodal generative language model that reasons over sequence, structure, and function simultaneously" — and adds no architectural detail either (§4.2, p. 9) |
+| Architecture | bidirectional transformer encoders (BERTs) with masked language modeling (MLM) objectives — [[du-2024-plm4alg]] adds the sizes of the ESM-2 family, from 6 layers and 8 million parameters (320 output dimensions) to 48 layers and 15 billion (5120) (Table 1, p. 4); ESM-3 additionally integrates sequence, structure and function representations. No layer counts, parameter counts or other detail are given ([[kim-2026-genai-synbio]] p. 3). [[shi-2026-ai-enzyme-engineering]] agrees on the multimodality — "ESM3 is a multimodal generative language model that reasons over sequence, structure, and function simultaneously" — and adds no architectural detail either (§4.2, p. 9) |
 | Task | for the series: recovering masked amino acids, i.e. learning representations of protein sequences; for ESM-3: generative modeling as well ([[kim-2026-genai-synbio]] p. 3). [[shi-2026-ai-enzyme-engineering]] adds two further uses: zero-shot inference of functional perturbations where labelled kinetic data are scarce (§2.2, p. 3) and generation of "bright fluorescent proteins with low sequence identity to known templates" (§4.2, p. 9) |
 | Inputs | amino acid sequences (masked during pretraining); for ESM-3, integrated sequence, structure and function representations ([[kim-2026-genai-synbio]] p. 3; [[shi-2026-ai-enzyme-engineering]] §4.2, p. 9) |
 | Outputs | recovered amino acids and learned representations; ESM-3 additionally generates ([[kim-2026-genai-synbio]] p. 3) — in [[shi-2026-ai-enzyme-engineering]], generated proteins satisfying "complex functional prompts, such as designing a pocket that activates a specific fluorophore while maintaining global thermostability" (§5.3, p. 11) |
-| Training data | not stated beyond the general statement that PLMs are pretrained "on massive unlabeled datasets" ([[kim-2026-genai-synbio]] p. 3); [[shi-2026-ai-enzyme-engineering]] says only that PLMs use "self-supervised learning on massive unlabeled data sets" (§2.2, p. 3). [[ren-2026-protein-generation]] is the one source that quantifies it, for ESM-2: "pretrained with 15 billion parameters on a dataset comprising over 60 million protein sequences from the UniRef50 database" (§Method, p. 4). Compatible with [[ullah-2026-enzyme-engineering]]'s "650M−15B params" for the ESMFold/ESM-2 entry, which gives the family's range where this gives one model's size (Table 2, p. 11; ingest observation) |
-| Performance | no benchmark or metric is reported for any ESM model by [[kim-2026-genai-synbio]] (p. 3); [[shi-2026-ai-enzyme-engineering]] gives only the claim of "simulating 500 million years of evolution" (§4.2, p. 9), which is a scale rather than a performance figure (ingest observation). [[ren-2026-protein-generation]] reports a negative result instead: fine-tuning ESM-2 "does not significantly affect the quality of the generated sequences" (§Discussion, p. 10) |
-| Validation details | not stated by [[kim-2026-genai-synbio]] (p. 3) or [[shi-2026-ai-enzyme-engineering]] (§4.2, p. 9); neither describes an experiment testing an ESM model. `computational only` follows [[ren-2026-protein-generation]], which uses ESM-2 throughout and validates only in silico — t-SNE of its 480D embeddings and predicted structures, with no protein expressed (§Results, p. 5; §Conclusion, p. 11) |
-| Code or weights | not stated in any of the four sources. [[shi-2026-ai-enzyme-engineering]] states the hardware instead: running ESM-3 on a 400-residue protein "typically requires a high-end consumer GPU (e.g., NVIDIA RTX 3090/4090 with 24 GB VRAM)" (§4.6, p. 10) |
+| Training data | **named for the first time by [[du-2024-plm4alg]]**: ESM-2 was pretrained on "a data set (UR50/D 2021_04 …) containing 48 million sequences", about 2% of them shorter than 50 residues, and containing nonstandard amino acids ([BOUZ]) (§Pretrained pLMs…, p. 5). Otherwise not stated beyond the general statement that PLMs are pretrained "on massive unlabeled datasets" ([[kim-2026-genai-synbio]] p. 3); [[shi-2026-ai-enzyme-engineering]] says only that PLMs use "self-supervised learning on massive unlabeled data sets" (§2.2, p. 3). [[ren-2026-protein-generation]] is the one source that quantifies it, for ESM-2: "pretrained with 15 billion parameters on a dataset comprising over 60 million protein sequences from the UniRef50 database" (§Method, p. 4). Compatible with [[ullah-2026-enzyme-engineering]]'s "650M−15B params" for the ESMFold/ESM-2 entry, which gives the family's range where this gives one model's size (Table 2, p. 11; ingest observation) |
+| Performance | **[[du-2024-plm4alg]] is the only source that benchmarks ESM models against each other**: used as frozen encoders for an allergenicity classifier, five ESM-2 releases give 93.4 ± 0.3% to 95.1 ± 0.4% accuracy, rising monotonically with output dimension from 320 to 2560 (Table 2, p. 5). No benchmark or metric is reported for any ESM model by [[kim-2026-genai-synbio]] (p. 3); [[shi-2026-ai-enzyme-engineering]] gives only the claim of "simulating 500 million years of evolution" (§4.2, p. 9), which is a scale rather than a performance figure (ingest observation). [[ren-2026-protein-generation]] reports a negative result instead: fine-tuning ESM-2 "does not significantly affect the quality of the generated sequences" (§Discussion, p. 10) |
+| Validation details | computational only in [[du-2024-plm4alg]], over ten random 8:2 splits of a 16 058-sequence set (§Performance…, p. 6). Not stated by [[kim-2026-genai-synbio]] (p. 3) or [[shi-2026-ai-enzyme-engineering]] (§4.2, p. 9); neither describes an experiment testing an ESM model. `computational only` follows [[ren-2026-protein-generation]], which uses ESM-2 throughout and validates only in silico — t-SNE of its 480D embeddings and predicted structures, with no protein expressed (§Results, p. 5; §Conclusion, p. 11) |
+| Code or weights | not stated in any of the five sources; [[du-2024-plm4alg]] names the six public ESM-2 releases by identifier and parameter count (Table 1, p. 4) but no licence or repository. [[shi-2026-ai-enzyme-engineering]] states the hardware instead: running ESM-3 on a 400-residue protein "typically requires a high-end consumer GPU (e.g., NVIDIA RTX 3090/4090 with 24 GB VRAM)" (§4.6, p. 10) |
 | Source wording | "Common pretraining strategies include bidirectional transformer encoders (BERTs) with masked language modeling (MLM) objectives that learn to recover masked amino acids. … Representative examples include Meta’s Evolutionary Scale Modeling (ESM) series, … with ESM-3 supporting generative modeling through integrated sequence, structure, and function representations." (p. 3) |
 | Classification rationale | `Deep Learning`: the series is presented as masked-language-model transformer encoders, i.e. learned representation models; `GenAI` is added because [[kim-2026-genai-synbio]] says ESM-3 supports generative modeling (p. 3) and [[shi-2026-ai-enzyme-engineering]] calls ESM3 "a multimodal generative language model" (§4.2, p. 9) (ingest inference) |
-| Sources reviewed | [[kim-2026-genai-synbio]], [[shi-2026-ai-enzyme-engineering]], [[ullah-2026-enzyme-engineering]], [[ren-2026-protein-generation]] |
+| Sources reviewed | [[kim-2026-genai-synbio]], [[shi-2026-ai-enzyme-engineering]], [[ullah-2026-enzyme-engineering]], [[ren-2026-protein-generation]], [[du-2024-plm4alg]] |
 
 ## Key Details
 
@@ -121,6 +121,36 @@ integrated sequence, structure, and function representations" ([[kim-2026-genai-
   of fine-tuning the ESM-2 model during the latent feature extraction stage to further enhance
   performance" (§Conclusion, p. 11).
 
+
+### In [[du-2024-plm4alg]]
+
+- **This is the wiki's one source that varies ESM model size and reports what it buys.** Five ESM-2
+  releases were used as frozen encoders — esm2_t36_3B_UR50D (2560 output dimensions),
+  esm2_t33_650M_UR50D (1280), esm2_t30_150M_UR50D (640), esm2_t12_35M_UR50D (480) and
+  esm2_t6_8M_UR50D (320) — and accuracy rose monotonically with width, 93.4% to 95.1% (Table 1,
+  p. 4; Table 2, p. 5). See [[plm4alg]].
+- **The explanation offered is information retention**: "a positive correlation between overall
+  performance and output dimension was observed … This can be attributed to the higher output
+  dimension and the greater amount of contained information in the larger pretrained pLMs"; the pLM
+  "can map the full input space to a lower dimension, while striving to retain as much meaningful
+  information as possible" (§Performance…, p. 6).
+- **Size has a hard cost.** The sixth release, esm2_t48_15B_UR50D at 5120 dimensions, "was not
+  selected because of the excessive computation demands in sequence embeddings" (Table 1 footnote,
+  p. 4), and sequences above 900 residues exceeded "80 GB RAM and 40 GB GPU memory" (§Comparison…,
+  p. 7).
+- **What it was pretrained on, as this source states it**: "a data set (UR50/D 2021_04 …) containing
+  48 million sequences", of which "around 2%" are shorter than 50 residues — which the authors use to
+  argue the model can handle short peptides (§Pretrained pLMs…, p. 5).
+- **Two capabilities follow from the pretraining, not from this paper's additions**: the data set
+  "contains nonstandard amino acids ([BOUZ])", so "the resulting ESM-2 pLMs have the ability to
+  encode protein sequences with these residues", and "even if a given sequence has absent residues at
+  a few positions, ESM-2 pLMs can still encode the sequence because of its inherent capacity from the
+  masked language model strategy" (§Pretrained pLMs…, p. 5).
+- **How the embedding is reduced**: ESM-2's final hidden state is an *n*×*dim* matrix, and "an average
+  pooling operation is conducted to generate a 1*dim feature to represent the original sequences,
+  thus allowing sequences with varying lengths to be unified to the same length" (§Pretrained pLMs…,
+  p. 5).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -161,3 +191,4 @@ consistent but not the same quantity (ingest observation).
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.1, pp. 9–10; Table 1, p. 4; Table 2, p. 11
 - [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Method, pp. 2–4; §Results, p. 5;
   §Lysozyme sequences, p. 5; §Discussion, p. 10; §Conclusion, p. 11
+- [[du-2024-plm4alg]] (`14 pLM4alg allergenic proteins.pdf`): §Pretrained pLMs in Sequence Embeddings, p. 5; §Performance of pLMs-Based Models, p. 6; §Comparison…, p. 7; Tables 1–2, pp. 4–5; Fig. 1b, p. 2

@@ -3,12 +3,12 @@ title: "Protein language model"
 type: entity
 category: computational-model
 aliases: ["PLM", "PLMs"]
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering, ren-2026-protein-generation]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering, ren-2026-protein-generation, du-2024-plm4alg]
 model_class: [Deep Learning, GenAI]
 validation: both
 code_or_weights_available: Not stated
 created: 2026-10-16
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Protein language model
@@ -24,14 +24,14 @@ physicochemical patterns from large sequence databases by self-supervised learni
 | Architecture | [[transformer]], built on multi-head self-attention, which [[wu-2026-food-enzymes]] calls "the core of this architecture" (§2.3.2, p. 6). [[kim-2026-genai-synbio]] distinguishes three pretraining architectures: bidirectional transformer encoders with masked language modelling, autoregressive GPT-style decoders, and discrete diffusion-based PLMs (pp. 3–4). [[steuer-2026-bitter-peptides]] describes [[zymctrl]]'s "internal transformer architecture, specifically its attention mechanism" (§Results and discussion, p. 2) |
 | Task | represent sequences as embeddings for downstream classification, regression and discovery, and supply generation and inverse folding in later sections; [[shi-2026-ai-enzyme-engineering]] and [[ren-2026-protein-generation]] both frame the class as the remedy for [[data-scarcity]] — pre-training on unlabelled sequence then transferring, so that models "infer functional perturbations via zero-shot" prediction (shi §2.2, p. 3) or fine-tune on "a smaller set of labeled data" (ren §Introduction, p. 2) ([[wu-2026-food-enzymes]] §2.3.2, p. 6; §3.3.3, p. 11); conditional generation of short taste-active peptides ([[steuer-2026-bitter-peptides]] §Methods, p. 5); sequence-based de novo protein design, zero-shot scoring and in silico directed evolution ([[kim-2026-genai-synbio]] pp. 3–4) |
 | Inputs | raw amino acid sequences, without manual labelling ([[wu-2026-food-enzymes]] §2.3.2, p. 6); "massive unlabeled datasets", and for [[esm]]-3 integrated sequence, structure and function representations ([[kim-2026-genai-synbio]] pp. 3–4); a dataset label as the generation condition ([[steuer-2026-bitter-peptides]] §Methods, p. 5) |
-| Outputs | high-dimensional embedding vectors encoding latent structural and functional information ([[wu-2026-food-enzymes]] §2.3.2, p. 6); generated amino acid sequences — "coherent, functional sequences" from autoregressive PLMs ([[kim-2026-genai-synbio]] p. 4) and 161 unique peptides from [[zymctrl]] ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2) |
+| Outputs | high-dimensional embedding vectors encoding latent structural and functional information ([[wu-2026-food-enzymes]] §2.3.2, p. 6). [[du-2024-plm4alg]] states the shape: an *n*×*dim* last hidden state, average-pooled to one 1×*dim* vector, "thus allowing sequences with varying lengths to be unified to the same length" (§Pretrained pLMs…, p. 5); generated amino acid sequences — "coherent, functional sequences" from autoregressive PLMs ([[kim-2026-genai-synbio]] p. 4) and 161 unique peptides from [[zymctrl]] ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2) |
 | Training data | "large-scale databases such as UniRef50" ([[wu-2026-food-enzymes]] §2.3.2, p. 6); "massive unlabeled datasets", not named ([[kim-2026-genai-synbio]] p. 3); BRENDA enzyme sequences for pre-training, then a curated bitter-peptide dataset for fine-tuning ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2) |
-| Performance | reported through applications, not for the class. [[wu-2026-food-enzymes]]: the ACE model reached 91% accuracy and an F1-score of 93% on acidophilic proteins (§2.3.2, p. 6). [[steuer-2026-bitter-peptides]]: the classifier-plus-sensory pipeline reached 80 % accuracy (§Results and discussion, pp. 2, 5). [[kim-2026-genai-synbio]] gives no number for any PLM (pp. 3–4) |
-| Validation details | both. [[wu-2026-food-enzymes]]: classifier metrics are computational, while [[maltogenic-amylase]] V296F/K418I ([[pro-prime]]) and [[esm-ezy]]-discovered asparaginases were tested experimentally (Table 1, p. 2; Table 2, p. 5). [[steuer-2026-bitter-peptides]]: generated peptides were synthesized and assessed by an expert human sensory panel (§Results and discussion, p. 2). [[kim-2026-genai-synbio]]: [[progen2]] fine-tuned on CRISPR operons generated Cas9-like effectors that "functioned effectively in human cells" (p. 8), while it also states that PLM "application to synthetic biological systems remains limited" (p. 4) |
-| Code or weights | not stated in any of the five sources |
+| Performance | reported through applications, not for the class. [[du-2024-plm4alg]] gives the clearest size-performance reading in the wiki: five ESM-2 encoders of increasing width give 93.4–95.1% accuracy on allergenicity classification, monotonically (Table 2, p. 5). [[wu-2026-food-enzymes]]: the ACE model reached 91% accuracy and an F1-score of 93% on acidophilic proteins (§2.3.2, p. 6). [[steuer-2026-bitter-peptides]]: the classifier-plus-sensory pipeline reached 80 % accuracy (§Results and discussion, pp. 2, 5). [[kim-2026-genai-synbio]] gives no number for any PLM (pp. 3–4) |
+| Validation details | both. [[du-2024-plm4alg]] is computational only — ten random 8:2 splits, no laboratory test of any prediction (§Performance…, p. 6). [[wu-2026-food-enzymes]]: classifier metrics are computational, while [[maltogenic-amylase]] V296F/K418I ([[pro-prime]]) and [[esm-ezy]]-discovered asparaginases were tested experimentally (Table 1, p. 2; Table 2, p. 5). [[steuer-2026-bitter-peptides]]: generated peptides were synthesized and assessed by an expert human sensory panel (§Results and discussion, p. 2). [[kim-2026-genai-synbio]]: [[progen2]] fine-tuned on CRISPR operons generated Cas9-like effectors that "functioned effectively in human cells" (p. 8), while it also states that PLM "application to synthetic biological systems remains limited" (p. 4) |
+| Code or weights | not stated in any of the six sources; [[du-2024-plm4alg]] releases its own pLM-based models as a web server only (§Web Server Development, p. 4) |
 | Source wording | "the field has increasingly adopted PLMs based on transformer architecture … PLMs capture implicit evolutionary constraints and physicochemical patterns through self-supervised learning on large-scale databases such as UniRef50" ([[wu-2026-food-enzymes]] §2.3.2, p. 6). "Through pretraining on massive unlabeled datasets, PLMs capture physicochemical, structural, functional, and evolutionary information encoded in amino acid sequences" ([[kim-2026-genai-synbio]] p. 3). "ZymCTRL enables the generation of peptides that follow a learned probability distribution that reflects the desired properties present in a given dataset" ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2) |
 | Classification rationale | `Deep Learning` for the representation-learning role that dominates [[wu-2026-food-enzymes]] §2.3 (pp. 5–6), and `GenAI` because [[wu-2026-food-enzymes]] counts PLMs among the generative tools of de novo design (§1, p. 2; Fig. 1, p. 3), [[steuer-2026-bitter-peptides]] uses one to sample de novo sequences (§Methods, p. 5) and [[kim-2026-genai-synbio]] devotes its PLM section to generation (pp. 3–4) (ingest inference). `validation: both` because sensory, expression and human-cell results exist alongside purely computational classifier metrics (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
-| Sources reviewed | [[wu-2026-food-enzymes]], [[steuer-2026-bitter-peptides]], [[kim-2026-genai-synbio]], [[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]] |
+| Sources reviewed | [[wu-2026-food-enzymes]], [[steuer-2026-bitter-peptides]], [[kim-2026-genai-synbio]], [[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]], [[du-2024-plm4alg]] |
 
 ## Key Details
 
@@ -149,6 +149,33 @@ physicochemical patterns from large sequence databases by self-supervised learni
   already carrying the functional information, "potentially offering a broader perspective than that
   provided by GO annotations alone" (§Discussion, p. 10).
 
+
+### In [[du-2024-plm4alg]]
+
+- **The claim this paper makes for them is first-use on a task**: "recently, pretrained protein
+  language models (pLMs) have successfully predicted protein structure and function. However, to our
+  best knowledge, they have not been used for predicting allergenic proteins/peptides" (Abstract,
+  p. 1).
+- **Why they beat hand-designed descriptors here, in the paper's terms.** Global descriptors lose
+  order: "a tripeptide 'ALL' encoded by AAC would be indistinguishable from the tripeptide 'LLA'",
+  and in one cited study "pure machine learning models only achieved 84% accuracy with AAC as the
+  descriptor". Local descriptors face the opposite problem, "challenges in unifying the feature
+  dimension of the embeddings". A pLM solves both at once, because it "could capture more feature
+  information at both the residue-wise and the contextual levels" and still returns a fixed-width
+  vector (§Pretrained pLMs…, p. 5).
+- **The distinguishing test the paper offers**: similar sequences such as "'ALL' and 'LLA', 'AAL' and
+  'ALLA', 'ALLERGY' and 'ALLERGG'" are encoded distinctly, "avoiding highly similar or identical
+  feature matrixes/vectors" (§Pretrained pLMs…, p. 5).
+- **A pLM embedding is a global descriptor too, but a learned one**: "the representation of a
+  sequence generated by ESM-2 pLM can be considered a global descriptor of the sequence"
+  (§Pretrained pLMs…, p. 5).
+- **The head on top was chosen against the pLM papers' own recommendation**: "in the original pLM
+  papers, a multilayer perceptron (MLP) was suggested and used in downstream tasks. In this study, we
+  introduced a convolutional layer before the dense layers by employing CNN, which allows to extract
+  more patterns from the embeddings" (§Comparison…, p. 7). See [[convolutional-neural-network]].
+- Three families are named — ProtTrans, [[esm]] and UniRep — of which only ESM-2 is used
+  (§INTRODUCTION, p. 2).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -176,3 +203,4 @@ physicochemical patterns from large sequence databases by self-supervised learni
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): pp. 3–4
 - [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, p. 2;
   §Method, p. 4; §Discussion, p. 10; Fig. 7, p. 10
+- [[du-2024-plm4alg]] (`14 pLM4alg allergenic proteins.pdf`): Abstract, p. 1; §INTRODUCTION, p. 2; §Pretrained pLMs in Sequence Embeddings, p. 5; §Comparison…, p. 7
