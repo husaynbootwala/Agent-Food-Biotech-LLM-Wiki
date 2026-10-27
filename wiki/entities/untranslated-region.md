@@ -3,9 +3,9 @@ title: "Untranslated region"
 type: entity
 category: gene-protein
 aliases: ["UTR", "UTRs", "5' UTR", "3' UTR"]
-sources: [kim-2026-genai-synbio, lu-2026-microbial-proteins]
+sources: [kim-2026-genai-synbio, lu-2026-microbial-proteins, chen-2020-terpenoid-flavor]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-27
 ---
 
 # Untranslated region
@@ -50,6 +50,22 @@ the yellow ends of a linear gene model, labelled "5′UTR" and "3′UTR", inside
 - No UTR sequences, expression values or ribosome-loading numbers are given; only the fragment lengths
   below `(ingest observation)`.
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **The 5′ UTR is treated as a separate control point from the RBS**, and the two are varied together:
+  Fig. 3 labels the panel "RBS and 5′ UTR library" (Fig. 3, p. 4).
+- **Its effect is not only on initiation rate.** "The 5′ untranslated region (UTR) between promoter and
+  RBS seems to have other influences" beyond the near-linear RBS-strength relationship
+  (§Translational and Post-Translational Control…, p. 6).
+- **In yeast it acts through structure**: "studies have demonstrated that engineering the mRNA
+  secondary structure around the 5′ UTR regions in *S. cerevisiae* is effective to reduce protein
+  translation" (§Translational…, p. 6) — used here to turn expression down rather than up, which is
+  what pathway balancing needs.
+- **It does give one measured result**: "The 5′ UTR regions of Dxs, Idi, and β-carotene biosynthetic
+  enzymes were systematically optimized, resulting in 13-fold increase in β-carotene yield"
+  (§Translational…, p. 6). No sequence and no design tool is given anywhere (ingest observation).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -86,3 +102,4 @@ Register entries that involve this page:
 
 - [[kim-2026-genai-synbio]] (`GenAI for synbio.pdf`): Figs. 3B and 3C, p. 4; pp. 5–6
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.3.1, p. 15
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Translational and Post-Translational Control…, p. 6; Fig. 3, p. 4

@@ -1,0 +1,9 @@
+strains,relevant characteristics,reference
+E. coli DH5α,host for cloning,lab stock
+C. glutamicum ATCC 13032,"ATCC 13032, wild-type strain",lab stock
+C. glutamicum ATCC 13032::rfp::gfp,the gfp and rfp expression cassettes were inserted into the chromosome of strain ATCC 13032,14
+C. glutamicum ATCC 13032 SER,gene sdaA was knocked out on the chromosome of strain ATCC 13032,lab stock
+SYY-01 to SYY-11,ATCC 13032 carried plasmids pdCpf1-07 and pcrRNA-03 to 13,this study
+SYY-12 to SYY-17,ATCC 13032 carried plasmids pdCpf1-SoxS and pcrRNA-14 to 19,this study
+SER-01 to SER-07,ATCC 13032 carried plasmids pdCpf1-07 and pcrRNA-20 to pcrRNA-26,this study
+SER-08 to SER-12,ATCC 13032 carried plasmids pdCpf1-SoxS and pcrRNA-27 to 31,this study

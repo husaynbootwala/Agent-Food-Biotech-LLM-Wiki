@@ -3,9 +3,9 @@ title: "High-throughput screening"
 type: entity
 category: engineering-method
 aliases: ["HTS"]
-sources: [ullah-2026-enzyme-engineering]
+sources: [ullah-2026-enzyme-engineering, chen-2020-terpenoid-flavor]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # High-throughput screening
@@ -42,6 +42,25 @@ automated liquid-handling systems" ([[ullah-2026-enzyme-engineering]] §2.4, p. 
 - The review's framing is that semirational design exists partly to avoid this cost, since restricting
   the search "reduce[s] the experimental burden" (§2.3, p. 5; ingest observation).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **It is named as the field's rate-limiting step, not as a solved tool.** "High-throughput (HT) assays
+  are very important to speed-up the design-build-test-learn cycle. Currently, very few flavor and
+  fragrance terpenoids can be detected in a high-throughput manner. As a result, most proof-of-concept
+  HT strategies are limited to products such as colored carotenoids that can be easily screened"
+  (§OUTLOOK, p. 8).
+- **Table 2 does not show that limit biting.** The colour-screenable [[lycopene]] has five rows and
+  [[beta-carotene]] three, but the volatile [[limonene]] also has five and [[geraniol]] three, so the
+  pattern the assay argument would predict is not visible in the table (count of Table 2 rows by
+  product; ingest observation).
+- **The proposed way out is a sensor, not a faster instrument**: "innovations such as
+  compound-specific biosensors can address the challenge and enable metabolic engineers to embrace the
+  full potential of HT strain engineering" (§OUTLOOK, p. 8).
+- **Where screening was affordable, it paid well**: 9 geraniol synthases compared (>10-fold spread in
+  titer), and CrtE, CrtB and CrtI homologues from 9, 5 and 7 hosts (§Translational…, p. 6). See
+  [[terpene-synthase]].
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -61,3 +80,4 @@ automated liquid-handling systems" ([[ullah-2026-enzyme-engineering]] §2.4, p. 
 
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §2.2, p. 5; §2.3, p. 5;
   §2.4, p. 5; §3.1, p. 6; §5, p. 12; Table 1, p. 4
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Translational and Post-Translational Control…, p. 6; §OUTLOOK, p. 8

@@ -3,10 +3,10 @@ title: "Fermentation scale-up"
 type: entity
 category: process
 aliases: ["scale-up"]
-sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins, chen-2020-terpenoid-flavor, khan-2026-water-kefir]
 approach: [Mechanistic modelling, ML-guided, Other]
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Fermentation scale-up
@@ -21,12 +21,12 @@ preserved as the vessel grows (§3, p. 5).
 | Field | Value |
 |---|---|
 | Steps or unit operations | laboratory, then pilot, then industrial production ([[guo-2026-milk-proteins]] §3.3, p. 9); Fig. 2D presents the stage as bioreactor control integrated with feeding strategies and closed-loop secretion feedback for process stabilization (Fig. 2, p. 6) |
-| Key parameters | pH, aeration, mixing and evaporation are what [[lu-2026-microbial-proteins]] blames for shake-flask data being "poorly predictive of fermenter performance", alongside variability in industrial media (§3.4, p. 16); its prescription is an "[e]arly transition to pilot-scale fermentation and standardized media formulations". Also temperature, substrate gradients and dissolved oxygen, which stay heterogeneous at industrial scale (§3.3, p. 9); feeding rates, aeration and agitation speed are the handles adjusted by process sensors (§3.3, p. 10) |
-| Scale | the full progression `bench` to `pilot` to `industrial` is the subject of the section (§3.3, p. 9); [[lu-2026-microbial-proteins]] has one worked ladder, [[elastin-like-polypeptide]] from 990 mg/L in shake flask to above 5000 mg/L in 5-, 200- and 500-L bioreactors (§2.3.3, p. 10), plus two smaller ones into 5-L vessels for [[silk-protein]] and [[lysozyme]], while every other result in that review stops at the vessel it was produced in (§2.4.2, p. 11; §2.6.1, p. 12; ingest observation); the review states that validation beyond the hundred-litre scale is largely missing (§4.2, p. 13) and that reported titers are "largely achieved under optimized laboratory or pilot-scale conditions" (§7, p. 19) |
-| Approach combination | robustness first (membrane and transporter engineering of the chassis, §3.3, pp. 9-10), then dynamic regulation during the run by two routes: biosensor-based genetic feedback circuits, and physical process sensors driving feeding, aeration and agitation (§3.3, p. 10); §6.4 adds machine-learning process control and CFD-metabolic modelling of the vessel (§6.4, p. 19) |
+| Key parameters | **the inoculum itself** is what [[khan-2026-water-kefir]] blames: water kefir grain composition varies with geographical origin and substrate, and grain-to-grain differences shape "the succession dynamics and metabolic output (e.g., organic acid profile, ethanol levels and volatile profiles), even under similar fermentation conditions" (§A roadmap…, p. 4); ethanol content is the one parameter it names as regulated (§Regulatory…, p. 15). **Strain stability and population heterogeneity** are what [[chen-2020-terpenoid-flavor]] blames, where the other two sources blame the physical environment: "during scale-up, strain stability and heterogeneity often leads to significantly reduced productivity" (§OUTLOOK, p. 8). pH, aeration, mixing and evaporation are what [[lu-2026-microbial-proteins]] blames for shake-flask data being "poorly predictive of fermenter performance", alongside variability in industrial media (§3.4, p. 16); its prescription is an "[e]arly transition to pilot-scale fermentation and standardized media formulations". Also temperature, substrate gradients and dissolved oxygen, which stay heterogeneous at industrial scale (§3.3, p. 9); feeding rates, aeration and agitation speed are the handles adjusted by process sensors (§3.3, p. 10) |
+| Scale | `industrial` for the one scaled result in [[chen-2020-terpenoid-flavor]], >130 g/L [[beta-farnesene]] in 200 000 L bioreactors (§Genomic…, p. 7), which is also the only vessel size anywhere in that review. `not stated` throughout [[khan-2026-water-kefir]], which names no vessel, volume or batch size anywhere and whose only scale words are "lab-scale fermentation" in the validation step of its workflow (Fig. 2, p. 12). The full progression `bench` to `pilot` to `industrial` is the subject of the section (§3.3, p. 9); [[lu-2026-microbial-proteins]] has one worked ladder, [[elastin-like-polypeptide]] from 990 mg/L in shake flask to above 5000 mg/L in 5-, 200- and 500-L bioreactors (§2.3.3, p. 10), plus two smaller ones into 5-L vessels for [[silk-protein]] and [[lysozyme]], while every other result in that review stops at the vessel it was produced in (§2.4.2, p. 11; §2.6.1, p. 12; ingest observation); the review states that validation beyond the hundred-litre scale is largely missing (§4.2, p. 13) and that reported titers are "largely achieved under optimized laboratory or pilot-scale conditions" (§7, p. 19) |
+| Approach combination | [[khan-2026-water-kefir]] proposes a third order again, and the most radical: replace the inoculum. Rather than controlling the process or evolving the strain, it designs a defined community from [[genome-scale-metabolic-model]]s so that "robust, substrate-specific defined communities" carry the reproducibility (§Challenges…, p. 13). [[chen-2020-terpenoid-flavor]] proposes a different order from the other two: evolve robust strains in the bioreactor itself and reverse-engineer them afterwards — "population analysis and reverse engineering of robust evolved strains in the bioreactors will provide valuable insights to overcome genetic heterogeneity" — rather than designing robustness in beforehand (§OUTLOOK, p. 8). [[guo-2026-milk-proteins]] puts robustness first (membrane and transporter engineering of the chassis, §3.3, pp. 9-10), then dynamic regulation during the run by two routes: biosensor-based genetic feedback circuits, and physical process sensors driving feeding, aeration and agitation (§3.3, p. 10); §6.4 adds machine-learning process control and CFD-metabolic modelling of the vessel (§6.4, p. 19) |
 | Source wording | "While laboratory-stage chassis strains are cultivated under tightly controlled conditions, industrial-scale bioreactors exhibit persistent heterogeneities in temperature, pH, substrate gradients, and dissolved oxygen (DO), compelling microorganisms to continuously reprogram their metabolic pathways and triggering metabolic drift" (§3.3, p. 9) |
-| Classification rationale | `Mechanistic modelling` for the CFD-metabolic modelling of impeller configuration, `ML-guided` for machine-learning process control and interpretable soft sensors (both §6.4, p. 19), and `Other` for the biosensor-based genetic feedback circuits and physical process-sensor control of §3.3 (p. 10), which the `approach` vocabulary does not name (ingest inference on the vocabulary mapping) |
-| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
+| Classification rationale | [[chen-2020-terpenoid-flavor]] supports none of the values: it names the scale-up problem and an evolutionary response but no optimization method, model or experimental design (§OUTLOOK, p. 8). [[khan-2026-water-kefir]] adds `Mechanistic modelling`, since its proposed route to reproducible scale-up is constraint-based metabolic modelling of the community rather than process optimisation (§§Steps 3–4, p. 9). From [[guo-2026-milk-proteins]]: `Mechanistic modelling` for the CFD-metabolic modelling of impeller configuration, `ML-guided` for machine-learning process control and interpretable soft sensors (both §6.4, p. 19), and `Other` for the biosensor-based genetic feedback circuits and physical process-sensor control of §3.3 (p. 10), which the `approach` vocabulary does not name (ingest inference on the vocabulary mapping) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[chen-2020-terpenoid-flavor]], [[khan-2026-water-kefir]] |
 
 ## Key Details
 
@@ -126,6 +126,47 @@ preserved as the vessel grows (§3, p. 5).
 - Every other result in the review stops at the vessel it was produced in, and most state no scale at
   all (ingest observation; [[extracted/lu-2026-microbial-proteins/gaps.md|gaps]] item 9).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **The review's closing problem, stated as an observed loss, not a risk**: "During scale-up, strain
+  stability and heterogeneity often leads to significantly reduced productivity" (§OUTLOOK, p. 8).
+- **Its proposed remedy is analytical rather than procedural**: "strain stability is improving and
+  population analysis and reverse engineering of robust evolved strains in the bioreactors will
+  provide valuable insights to overcome genetic heterogeneity in industrial fermentations" — the same
+  evolve-then-sequence logic used for tolerance (§OUTLOOK, p. 8). See
+  [[adaptive-laboratory-evolution]].
+- **What it asks of a strain is framed as a property to select for**: "fermentation friendly" strains
+  "able to better withstand the inherent stress of large-scale fermentation" (§OUTLOOK, p. 9).
+- **One result in the review is at industrial scale**: >130 g/L [[beta-farnesene]] in 200 000 L
+  bioreactors, after >30 strain improvement steps (§Genomic…, p. 7). Every other row of Table 2 states
+  no vessel or volume (ingest observation).
+- **Downstream economics are named as a co-constraint**: lignocellulose revalorization "can further
+  improve the process economics though care needs to be taken to not gain in feedstock costs at the
+  expense of additional downstream processing requirements with these less defined substrates", and
+  "innovations in downstream processes need to be implemented early with bioprocess development"
+  (§OUTLOOK, p. 8). See [[downstream-processing]].
+
+
+### In [[khan-2026-water-kefir]]
+
+- **The problem stated for a traditional food**, rather than for a production strain: "reproducible
+  industrial scale production of these traditional fermented foods remains a challenge. The lack of
+  defined starter cultures and optimised fermentation parameters often leads to inconsistent
+  production across fermentation cycles in the industrial setting" (§Introduction, p. 2).
+- **Its cause here is the inoculum, not the vessel.** Water kefir grain composition varies with
+  geographical origin and substrate, and grain-to-grain differences shape "the succession dynamics
+  and metabolic output (e.g., organic acid profile, ethanol levels and volatile profiles), even under
+  similar fermentation conditions" (§A roadmap…, p. 4). See [[water-kefir-grains]].
+- **The proposed remedy is a designed community** rather than tighter process control: a
+  [[synthetic-microbial-community]] built from [[genome-scale-metabolic-model]]s, giving "robust,
+  substrate-specific defined communities with the potential to enhance industrial scalability"
+  (§Challenges…, p. 12).
+- **Ethanol is the regulatory variable at scale**: "another important regulatory consideration for
+  most fermented beverages is ethanol content. Producers must comply with applicable national or
+  regional legislation" (§Regulatory and safety considerations…, p. 15).
+- No vessel, volume or batch size appears anywhere in the review (ingest observation).
+
 ## Quantitative Data
 
 Every value below is reported second-hand by this review from a cited primary study; the review states
@@ -142,6 +183,7 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 | Increase in plasmid yield under machine-learning process control | 71 | % | not stated (the text names no organism; see the callout below) | not stated | at 50 L; no medium, feeding or baseline detail given | [[guo-2026-milk-proteins]] §6.4, p. 19 |
 | Vessel volume of that plasmid-yield result | 50 | L | not stated | not stated | not stated | [[guo-2026-milk-proteins]] §6.4, p. 19 |
 | Increase in product titer over two design-build-test-learn cycles | 68 | % | not stated (the text names no organism; see the callout below) | not stated | two DBTL cycles; vessel volume not stated | [[guo-2026-milk-proteins]] §6.4, p. 19 |
+| β-Farnesene titer at production scale | more than 130 | g/L | [[saccharomyces-cerevisiae]]; strain not stated | industrial | 200 000 L bioreactors; >30 strain improvement steps; glucose | [[chen-2020-terpenoid-flavor]] §Genomic…, p. 7; Table 2, p. 3 |
 
 > [!contradiction] Which study gave which number
 > The text credits the 71% plasmid-yield gain to Moreno-Paz et al. 2024 and the 68% DBTL titer gain to
@@ -171,3 +213,5 @@ Register entries that involve this page:
   §3.3, pp. 9-10; §4.2, p. 13; §6.4, p. 19; §7, p. 19; reference list, pp. 22-23
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.3.3, p. 10; §2.4.2, p. 11; §2.6.1,
   p. 12; §3.4, p. 16
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Genomic and Strain Optimization, p. 7; §OUTLOOK, p. 8
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Introduction, p. 2; §A roadmap…, p. 4; §Challenges…, p. 13; §Regulatory and safety considerations…, p. 15

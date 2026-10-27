@@ -3,9 +3,9 @@ title: "Multiomics integration"
 type: entity
 category: concept
 aliases: ["multiomics", "multi-omics integration", "data fusion"]
-sources: [xiao-2025-ml-omics]
+sources: [xiao-2025-ml-omics, khan-2026-water-kefir]
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-27
 ---
 
 # Multiomics integration
@@ -37,6 +37,34 @@ sources through various fusion strategies" ([[xiao-2025-ml-omics]] §4.2, p. 8).
   or interventional study designs" remains a challenge (§2.2, p. 4); multidimensional data integration is one
   of the four challenges in Fig. 3 (p. 14).
 
+
+### In [[khan-2026-water-kefir]]
+
+- **Three integration strategies, named and distinguished** (§A roadmap…, p. 4): *sequence- or
+  genome-centric* integration maps metatranscriptomics and metaproteomics onto metagenomics; *data
+  fusion* links different layers statistically, with network-based integration as its example, "where
+  nodes represent the biological features such as genes, proteins, and metabolites, and edges
+  represent the coordinated changes"; and *knowledge-based* integration "maps different meta-omics
+  data onto known metabolic pathways to model community function in-silico".
+- **A survey of 12 tools** with their omics types, advantages and limitations
+  ([[extracted/khan-2026-water-kefir/tables/table-2.md|Table 2]], p. 6). [[mofa]] and [[mixomics]]
+  are the two the review puts on the face of its framework (Fig. 1, p. 5).
+- **The obstacles are specific and mostly about reference data.** Compositional rather than absolute
+  abundance, which "can also complicate the statistical analysis and mislead the interpretation";
+  sparsity and missing values across layers; and above all that "many microbial genes, proteins, and
+  metabolites of traditional fermented food communities like those of WK are not well characterized
+  to date and are underrepresented in publicly available databases" (§Key challenges…, pp. 4–5).
+- **Naming is a practical barrier**: "across different metabolomic platforms, the same chemical
+  compounds are sometimes listed under different names and therefore may require manual curation to
+  allow comparisons between datasets", and taxonomic profilers such as MetaPhlAn 4 and Kraken 2
+  "rely on different classification strategies and databases, and delivers variable taxonomic
+  assignments" (§Key challenges…, p. 5).
+- **Co-extraction is the recommended design**: "simultaneous co-extraction of biomolecules from the
+  same samples ensures consistency across omics datasets and reduces the chance of missing data",
+  using biphasic solvent systems (§Key challenges…, pp. 4–5).
+- **For this food it has not been done.** "To our knowledge, a multi-omics analysis combining all
+  meta-omics approaches has not yet been applied to WK" (§Limitations…, p. 4).
+
 ## Relationships
 
 - **uses** [[metabolomics]], [[metagenomics]], [[transcriptomics]], [[proteomics]], [[genomics]]
@@ -47,3 +75,4 @@ sources through various fusion strategies" ([[xiao-2025-ml-omics]] §4.2, p. 8).
 
 - [[xiao-2025-ml-omics]] (`ML with omics in Food.pdf`): §2.2, p. 4; §4.2, p. 8; §7.2, p. 19; Table 1, p. 6;
   Table 3, p. 11; Fig. 3, p. 14
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Limitations of single-omics approaches…, p. 4; §A roadmap…, p. 4; §Key challenges…, pp. 4–5; Table 2, p. 6; Fig. 1, p. 5

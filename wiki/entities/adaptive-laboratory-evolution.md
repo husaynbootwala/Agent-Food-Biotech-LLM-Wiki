@@ -3,9 +3,9 @@ title: "Adaptive laboratory evolution"
 type: entity
 category: engineering-method
 aliases: ["ALE", "adaptive evolution"]
-sources: [li-2024-phenolic-acids]
+sources: [li-2024-phenolic-acids, chen-2020-terpenoid-flavor]
 created: 2026-10-25
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Adaptive laboratory evolution
@@ -39,11 +39,40 @@ important additions to rational engineering methods in metabolic engineering"
 The review reports no evolution conditions anywhere: no generations, passages, selection pressure or
 population size is given for any ALE result (ingest observation).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **Used where the target is unknown, not where it is known.** "Random mutagenesis and adaptive
+  laboratory evolution (ALE) are complementary means to quickly identify the desirable genotype
+  modifications", the complement to the rational "push-and-pull" target selection described just
+  before it (§Genomic and Strain Optimization, p. 7).
+- **Its stated best use is tolerance.** "One great application of ALE is to improve strain tolerance
+  toward compound toxicity" — the problem rational design cannot localize, because the damage is
+  distributed (§Genomic…, p. 7). See [[product-toxicity]].
+- **The worked example, with its reverse engineering.** [[limonene]] inhibits
+  [[saccharomyces-cerevisiae]] at 60 mg/L; "after adapting *S. cerevisiae* to limonene through
+  200-generations of evolution, fitness of *S. cerevisiae* improved by 9-fold. Reverse engineering
+  through sequencing and gain or loss-of-function testing showed that truncating Tcb3p protein,
+  involving lipid transport, was attributed to the improvement in fitness." In [[escherichia-coli]] the
+  equivalent was "a mutation in ahpC, coding alkyl hydroperoxidase" (§Genomic…, p. 7).
+- **The lesson drawn is that evolution is a discovery method**: the causal mutation is found afterwards
+  by sequencing, and it was not one a designer would have proposed — a lipid-transport protein for a
+  membrane-active monoterpene (ingest inference).
+- **Tools exist to speed it up**: "several high-throughput molecular biological tools have been
+  developed, such as MAGE and CRMAGE, to accelerate the genomic evolution process" (§Genomic…, p. 7).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
 | 4-HPA titer of mutant GS-2-4 | 25.4 | g/L | [[escherichia-coli]] GS-2-4 | bench | 2 L reactor; ARTP mutagenesis, ALE and genome shuffling combined; generations not stated | [[li-2024-phenolic-acids]] §6.2, p. 9 |
+| Fitness improvement after 200 generations of evolution to limonene | 9 | -fold | [[saccharomyces-cerevisiae]]; strain not stated | not stated | Tcb3p truncation identified by reverse engineering | [[chen-2020-terpenoid-flavor]] §Genomic…, p. 7 |
+
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#yeast-robustness-to-product-toxicity]]: tension; status open
 
 ## Relationships
 
@@ -58,3 +87,4 @@ population size is given for any ALE result (ingest observation).
 
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §3.1, p. 2; §4.1, p. 6;
   §6.2, p. 9; §8, p. 11
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Genomic and Strain Optimization, p. 7

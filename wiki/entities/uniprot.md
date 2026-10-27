@@ -3,9 +3,9 @@ title: "UniProt"
 type: entity
 category: dataset
 aliases: ["Universal Protein knowledgebase", "UniProtKB"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, wu-2026-food-enzymes, ren-2026-protein-generation]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, wu-2026-food-enzymes, ren-2026-protein-generation, khan-2026-water-kefir]
 created: 2026-10-23
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # UniProt
@@ -71,6 +71,21 @@ updated: 2026-10-26
   ESM-2 was "pretrained with 15 billion parameters on a dataset comprising over 60 million protein
   sequences from the UniRef50 database" (§Method, p. 4). See [[esm]].
 
+
+### In [[khan-2026-water-kefir]]
+
+- **It is a reference database behind the reconstruction tools**, named in Table 3 as the base of
+  [[gapseq]]'s own databases ("Own databases, built on UniProt and TCDB as well as the ModelSEED
+  database") and among Merlin 4.0's (UniProtKB) (Table 3, p. 9).
+- **Its curated subset is the review's recommended remedy for bad annotation**: "the use of less
+  rapid annotation tools for functional annotation of predicted proteins, in combination with manual
+  curation and possibly using curated databases like SwissProt, can improve the quality of GEMs in
+  such cases" (§Challenges…, p. 13).
+- **The underlying problem is coverage, not quality.** Fermented-food taxa "are not well
+  characterized to date and are underrepresented in publicly available databases", which is why the
+  review also proposes "development of a sample-specific custom database for WK" (§Key challenges…,
+  p. 5).
+
 ## Relationships
 
 - **used-by** [[protein-language-model]]s and de novo protein design workflows, as the data foundation
@@ -90,3 +105,4 @@ updated: 2026-10-26
   p. 13 (ToxProt); reference list, p. 16
 - [[ren-2026-protein-generation]] (`11 data scarcity in LLMs.pdf`): §Introduction, pp. 1–2;
   §Datasets, p. 2; §Method, p. 4
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Key challenges…, p. 5; §Challenges…, p. 13; Table 3, p. 9

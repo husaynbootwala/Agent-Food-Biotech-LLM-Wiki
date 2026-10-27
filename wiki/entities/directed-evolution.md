@@ -3,9 +3,9 @@ title: "Directed evolution"
 type: entity
 category: engineering-method
 aliases: ["DE"]
-sources: [wu-2026-food-enzymes, kim-2026-genai-synbio, lu-2026-microbial-proteins, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering]
+sources: [wu-2026-food-enzymes, kim-2026-genai-synbio, lu-2026-microbial-proteins, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, chen-2020-terpenoid-flavor]
 created: 2026-10-16
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Directed evolution
@@ -111,6 +111,22 @@ The 0.1−1 % per-round figure and [[shi-2026-ai-enzyme-engineering]]'s 20²⁰�
 not competing numbers: one measures the hit rate of a round, the other the size of the space being
 sampled (ingest observation).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **Drawn as a tool, named nowhere in the text.** Figure 3's "Enzyme engineering and screening" panel
+  shows protein structures around a circular arrow labelled `Directed evolution` (Fig. 3, p. 4), but no
+  body paragraph describes a directed-evolution campaign, library or selection on any terpenoid enzyme
+  (ingest observation).
+- **What the text does instead is screen natural diversity and make single designed substitutions**:
+  9 geraniol synthases compared across hosts, CrtE/CrtB/CrtI homologues from 9, 5 and 7 hosts, and the
+  point mutations ispA S81F, ClLimS H570Y and SpSabS H561F (§Translational and Post-Translational
+  Control…, p. 6). See [[terpene-synthase]] and [[prenyltransferase]].
+- **At strain level the equivalent is [[adaptive-laboratory-evolution]]**, which the review does
+  describe in full — 200 generations under limonene, with the causal mutation found by sequencing
+  afterwards (§Genomic…, p. 7). The division is consistent: evolution for whole-cell properties such
+  as tolerance, design for single enzymes (ingest inference).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -137,3 +153,4 @@ sampled (ingest observation).
   §4.2, p. 9; Table 1, p. 6
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §2.2, pp. 3–5; §2.5, p. 5;
   Table 1, p. 4
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Translational and Post-Translational Control…, p. 6; §Genomic and Strain Optimization, p. 7; Fig. 3, p. 4

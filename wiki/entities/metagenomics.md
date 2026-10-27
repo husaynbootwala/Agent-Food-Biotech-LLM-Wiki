@@ -3,9 +3,9 @@ title: "Metagenomics"
 type: entity
 category: analytical-method
 aliases: ["metagenomic sequencing"]
-sources: [xiao-2025-ml-omics, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering]
+sources: [xiao-2025-ml-omics, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering, khan-2026-water-kefir]
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Metagenomics
@@ -56,6 +56,26 @@ updated: 2026-10-26
 - **Representative applications:** "Novel PETases from environmental metagenomes; thermophilic glycoside
   hydrolases from hot-spring eDNA; new amine oxidases" (Table 1, p. 4). See [[pet-hydrolase]].
 
+
+### In [[khan-2026-water-kefir]]
+
+- **It is the layer with the longest record for this food.** "The first shotgun metagenomics study of
+  WK was conducted in 2019, which analysed microbial composition in both the liquid and grain
+  fractions at 24-h and 72-h timepoints of fermentation"; since then it has been used for comparative
+  bacterial and fungal composition, temporal dynamics, and the discovery of novel species "some of
+  which were subsequently isolated through targeted cultivation" (§Insights from omics studies,
+  p. 2). Five of the nine studies in Table 1 use it (count of Table 1 rows; ingest observation).
+- **Its functional analysis produced the review's two most useful ecological findings**: that "most
+  WK-associated species are auxotrophic for at least one essential amino acid, indicating a high
+  potential for metabolic [[cross-feeding]]", and the species-to-metabolite links for [[mannitol]]
+  and glycerol (§Insights from omics studies, p. 2).
+- **Its standing weakness is what it counts.** It "can overestimate taxa due to the detection of DNA
+  from dead cells", and it measures relative rather than absolute abundance unless combined with
+  qPCR, plate counts, flow cytometry or a synthetic DNA spike-in (§Key challenges…, pp. 4–5).
+- **It is the input to the design workflow**: candidate strains are isolated from the grains and
+  sequenced, and MAGs from metagenomes "can guide the targeted isolation of newly discovered
+  strains" (§Challenges…, p. 13; Fig. 2, p. 12). See [[metagenome-assembled-genome]].
+
 ## Relationships
 
 - **contrasts-with** [[directed-evolution]] and [[de-novo-protein-design]] as the third way of
@@ -73,3 +93,4 @@ updated: 2026-10-26
   Table 3, p. 11
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §4.4, p. 20
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): Table 1, p. 4
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Insights from omics studies, p. 2; §Key challenges…, pp. 4–5; §Challenges…, p. 13; Table 1, p. 3; Figs. 1–2, pp. 5, 12

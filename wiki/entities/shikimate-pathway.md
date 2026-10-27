@@ -3,9 +3,9 @@ title: "Shikimate pathway"
 type: entity
 category: pathway
 aliases: ["shikimate biosynthesis module"]
-sources: [li-2024-phenolic-acids]
+sources: [li-2024-phenolic-acids, yin-2024-dcpf1-glutamicum]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-27
 ---
 
 # Shikimate pathway
@@ -52,6 +52,29 @@ through prephenate and tyrosine or phenylalanine to the hydroxycinnamic and hydr
   expression of the aroF, aroG, and aroL genes", and TrpR, "the 108-amino-acid [protein that] represses
   the expression of the trpEDCBA operon and the aroH and aroL genes".
 
+### In [[yin-2024-dcpf1-glutamicum]] (§3.3, pp. 7–8; Fig. 3a, p. 6)
+
+The second source on this page, and the first to engineer the pathway by **transcription** rather than
+by deletion and overexpression. It also names the steps in a form the earlier review does not: the
+figure draws aroG^fbr^ → DAHP → (*aroB*) → DHQ → (*aroD*) → DHS → (*aroE*) → **[[shikimic-acid]]**, and
+then *aroK* → S3P → Phe/Tyr/Trp, with the aromatic amino acids feeding back on aroG^fbr^.
+
+- **All four pathway genes were activated at once** — *aroG*, *aroB*, *aroD*, *aroE* — "comprising the
+  synthesis pathway of SA … concurrently activated using the same strategy" (§3.3, p. 7), which is
+  something transcriptional activation makes cheap and plasmid overexpression does not (ingest
+  inference).
+- **The exit was closed rather than deleted.** *aroK*, the shikimate kinase that carries shikimate on
+  toward the aromatic amino acids, was repressed, and the paper's verdict is that it is "the most
+  critical gene affecting the efficient production of SA" — 4.75-fold on its own, against 2.28–3.33
+  for the three precursor-side genes (§3.3, p. 7).
+- **The precursor side** is the familiar one: PEP protected by repressing *ptsH* and *pyk*, E4P raised
+  by activating *tkt* and *iolP* (§3.3, p. 7; Fig. 3a). See [[pentose-phosphate-pathway]].
+- **Feedback relief** is supplied the same way the earlier source does it, by a feedback-resistant
+  [[dahp-synthase]] on a plasmid — written here *aroG*^S180^ against the earlier AroG^S180F^; see
+  [[contradictions#arog-feedback-resistant-allele-designation]].
+- **Combined, 27-fold** over the parent, with no titer reported
+  ([[extracted/yin-2024-dcpf1-glutamicum/gaps.md|gaps]] item 2).
+
 ## Quantitative Data
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
@@ -63,6 +86,11 @@ through prephenate and tyrosine or phenylalanine to the hydroxycinnamic and hydr
 | Shikimate increase from feedback-resistant AroG^S180F | 85 | % | [[corynebacterium-glutamicum]] | not stated | multicopy plasmid pCRB237 | [[li-2024-phenolic-acids]] §3.3, p. 5 |
 | Indirubin increase from TrpR inactivation (strain IND2) | up to 12.5 | % | not stated | flask | shake flasks | [[li-2024-phenolic-acids]] §3.3, p. 5 |
 | TyrR; TrpR protein length | 513; 108 | amino acids | [[escherichia-coli]] | not stated | as stated | [[li-2024-phenolic-acids]] §3.3, p. 5 |
+
+## Agreements & Contradictions
+
+Register entries that involve this page:
+- [[contradictions#arog-feedback-resistant-allele-designation]]: contradiction (minor); status open
 
 ## Relationships
 
@@ -77,3 +105,4 @@ through prephenate and tyrosine or phenylalanine to the hydroxycinnamic and hydr
 
 - [[li-2024-phenolic-acids]] (`08 metabolic engineering phenolic acids.pdf`): §3, pp. 2–5; §3.1, p. 2;
   §3.2, p. 4; §3.3, p. 5; Fig. 1, p. 4; Fig. 2, p. 5
+- [[yin-2024-dcpf1-glutamicum]] (`16 rewiring metabolic flux crispr.pdf`): §3.3. Metabolic Pathway Modulation for SA Production…, pp. 7–8; Fig. 3, p. 6; Table 1, p. 2

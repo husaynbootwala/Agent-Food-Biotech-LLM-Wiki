@@ -3,9 +3,9 @@ title: "CRISPR-Cas9"
 type: entity
 category: engineering-method
 aliases: ["CRISPR", "CRISPR/Cas9", "Cas9"]
-sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering]
+sources: [kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, ullah-2026-enzyme-engineering, chen-2020-terpenoid-flavor, yin-2024-dcpf1-glutamicum]
 created: 2026-10-22
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # CRISPR-Cas9
@@ -72,13 +72,57 @@ generative design, in four places.
 > Editing". The editing method is the same either way; only the host organism is in doubt.
 > See [[contradictions#guo-crispr-knockouts-cited-to-aspergillus-niger]].
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **What it replaced.** "Traditionally, modifying a host's genome involved the use of selection markers,
+  which has limited multiplex efficiency and the ability to integrate long sequences into the genome";
+  CRISPR-Cas lets researchers "carry out scar-free, multiplexed genomic modifications and examine their
+  combinatorial effects" (§Genomic and Strain Optimization, p. 7).
+- **Its capacity, quantified**: an optimized system could "knock out 12 kb gene, integrate 8 kb gene
+  into the genome, and introduce mutations in up to three genes simultaneously" (§Genomic…, p. 7).
+- **What that capacity bought**: "the molecular tool enabled the authors to systematically test 33
+  genomic targets and >100 combinations of genome modifications", improving [[beta-carotene]] from
+  7.5 to 212 mg/L in batch and to 2.0 g/L in fed-batch (§Genomic…, p. 7). The point the review draws is
+  combinatorial rather than mechanistic: the edit is no longer the bottleneck, the search is.
+- **A trifunctional variant beat single-gene edits.** CRISPR-AID used "three orthogonal CRISPR proteins
+  to control transcriptional activation, transcriptional interference, and gene deletion"; overexpressing
+  a rate-limiting enzyme, down-regulating a competing essential gene and deleting a stress-responsive
+  regulator at once "led to higher improvement in the β-carotene production than modulating one gene at
+  a time" in [[saccharomyces-cerevisiae]] (§Genomic…, p. 7).
+- Table 2 credits one result to it directly: 2 g/L β-carotene in [[escherichia-coli]], printed as
+  "Crispr-cas9 genome editing" (Table 2, p. 3).
+
+### In [[yin-2024-dcpf1-glutamicum]] (§1, p. 2)
+
+The one source on this page that uses CRISPR **without cutting anything**, and the one that states a
+reason for choosing an effector other than Cas9 (the other five name Cas9 or dCas9 without comparing
+effectors; ingest observation).
+
+- **The incumbent, as this source frames it:** "Among the various CRISPR systems, Cas9 is the most
+  commonly used effector protein", and in *C. glutamicum* "an efficient CRISPR/Cas9-assisted genomic
+  editing system was constructed and applied to delete over 10 genes of *C. glutamicum* ATCC 13032
+  with a 95% success rate".
+- **dCas9 is named with its mutations:** the CRISPRi systems this paper improves on rest on "the dCas9
+  protein, which lacks cleavage activity but retains DNA binding capacity owing to two mutations of
+  D10A and H840A at RuvC1 and HNH nuclease domains, respectively". The same trick is applied here to
+  [[cas12a]] instead, with D917A and E1006A in its RuvC domain.
+- **The reason given for leaving Cas9** is entirely about the guide RNA: Cpf1 "possesses both DNase and
+  RNase activities, allowing it to process pre-crRNA arrays into mature crRNAs independently and uses
+  crRNA alone as a guide rather than tracrRNA", and "the direct repeat sequence of Cpf1 crRNA(∼20 nt)
+  is much shorter than the handle sequence of Cas9 crRNA (∼60 nt), which makes synthesis and assembly
+  of the Cpf1 crRNA array cheaper and easier". For a paper that regulates ten genes at once from one
+  array, that is the deciding property (ingest inference, from the array construction in Table 1 read
+  against this passage).
+- See [[crispr-transcriptional-regulation]] for what the dead enzyme is then used to do.
+
 ## Agreements & Contradictions
 
 Register entries that involve this page:
 
 - [[contradictions#guo-crispr-knockouts-cited-to-aspergillus-niger]]: contradiction (within one source); status open
 
-### In [[lu-2026-microbial-proteins]] (§3.3.2, pp. 15–16; §3.3.3, p. 16; §2.5.2, p. 11)
+### In [[lu-2026-microbial-proteins]] (§3.3.2, pp. 15–16; §3.3.3, p. 1; §2.5.2, p. 11)
 
 - **Four production strains in this review were built with it**, all on the
   [[heme-biosynthesis-pathway]]: KU70 deletion in [[komagataella-phaffii]] "substantially increased
@@ -135,3 +179,5 @@ Register entries that involve this page:
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §2.5.2, p. 11; §3.3.1, p. 15; §3.3.2,
   pp. 15–16; §3.3.3, p. 16
 - [[ullah-2026-enzyme-engineering]] (`10 AI driven biocatalyst design.pdf`): §4.3, p. 12
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Genomic and Strain Optimization, p. 7; Table 2, p. 3
+- [[yin-2024-dcpf1-glutamicum]] (`16 rewiring metabolic flux crispr.pdf`): §1. INTRODUCTION, p. 2

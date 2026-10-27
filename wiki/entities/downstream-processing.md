@@ -3,10 +3,10 @@ title: "Downstream processing"
 type: entity
 category: process
 aliases: ["downstream separation and purification"]
-sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [guo-2026-milk-proteins, lu-2026-microbial-proteins, chen-2020-terpenoid-flavor]
 approach: Not stated
 created: 2026-10-22
-updated: 2026-10-23
+updated: 2026-10-27
 ---
 
 # Downstream processing
@@ -24,11 +24,11 @@ acids, exopolysaccharides, leftover media, small-molecule metabolites and flavou
 |---|---|
 | Steps or unit operations | "A typical train then runs from clarification to a capture step, one or more polishing steps, and finally concentration and drying" ([[guo-2026-milk-proteins]] §3.4, p. 10). [[lu-2026-microbial-proteins]] gives the same train in three named stages: "pretreatment (cell disruption, solid–liquid separation), crude isolation (precipitation, dialysis, ultrafiltration), and fine purification via chromatography (ion exchange, affinity, size exclusion, hydrophobic interaction…)", with SDS-PAGE, HPLC, mass spectrometry or enzymatic assays to check the result (§3.5, pp. 16–17) |
 | Key parameters | where the protein sits (secreted or intracellular), the impurity load of the broth — in yeast systems dominated by mannans at 52%–66% of dry matter — and the purity-versus-recovery trade-off of each route, with recovery "reported far less consistently than purity" (§3.4, p. 10) |
-| Scale | `not stated` for the compared purification routes: the review gives purity and recovery figures without a vessel, batch size or scale for any of them; `pilot` for the monolithic lactoferrin ion-exchange process, which the review calls pilot-scale; the review adds that "most of the few pilot- or industrial-scale purification schemes on record appear only in patents rather than in the open literature" (§3.4, p. 10) |
-| Approach combination | n/a in [[guo-2026-milk-proteins]], which compares published routes (§5, p. 15). [[lu-2026-microbial-proteins]] recommends an architecture rather than an optimization: "adopting membrane-based technologies for initial clarification, and reserving chromatography for final polishing", with upstream strain engineering used to cut by-product formation before any of it (§3.5, p. 17) |
-| Source wording | "These steps are not a minor tail on the process: across recombinant milk protein routes, downstream operations have been put at 45%–92% of total production cost" (§3.4, p. 10) |
-| Classification rationale | `Not stated`: no optimization approach is attributed to the downstream routes. §6 does map downstream impurities to spectral process analytical technology and impurity-risk models (§6, p. 16), but presents them as a computational entry point rather than as how the reported processes were developed (ingest inference) |
-| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]] |
+| Scale | `not stated` throughout [[chen-2020-terpenoid-flavor]], whose one downstream-attributed result (400 mg/L α-ionone, Table 2, p. 3) and whose organic-overlay recovery carry no vessel or volume. `not stated` likewise for the compared purification routes: the review gives purity and recovery figures without a vessel, batch size or scale for any of them; `pilot` for the monolithic lactoferrin ion-exchange process, which the review calls pilot-scale; the review adds that "most of the few pilot- or industrial-scale purification schemes on record appear only in patents rather than in the open literature" (§3.4, p. 10) |
+| Approach combination | n/a in [[guo-2026-milk-proteins]], which compares published routes (§5, p. 15). [[chen-2020-terpenoid-flavor]] adds a third pattern for a different product class: for volatile terpenoids the recovery step is folded into the fermentation as an organic overlay rather than run after it, so there is no separate train at all (§Genomic…, p. 8). [[lu-2026-microbial-proteins]] recommends an architecture rather than an optimization: "adopting membrane-based technologies for initial clarification, and reserving chromatography for final polishing", with upstream strain engineering used to cut by-product formation before any of it (§3.5, p. 17) |
+| Source wording | "These steps are not a minor tail on the process: across recombinant milk protein routes, downstream operations have been put at 45%–92% of total production cost" ([[guo-2026-milk-proteins]] §3.4, p. 10); "Innovations in downstream processes need to be implemented early with bioprocess development" ([[chen-2020-terpenoid-flavor]] §OUTLOOK, p. 8) |
+| Classification rationale | `Not stated`, unchanged by [[chen-2020-terpenoid-flavor]], which describes downstream development as a strategy (one Table 2 row) and as a timing principle but attributes no optimization method to it (Table 2, p. 3; §OUTLOOK, p. 8). No optimization approach is attributed to the downstream routes in the other sources either. §6 does map downstream impurities to spectral process analytical technology and impurity-risk models (§6, p. 16), but presents them as a computational entry point rather than as how the reported processes were developed (ingest inference) |
+| Sources reviewed | [[guo-2026-milk-proteins]], [[lu-2026-microbial-proteins]], [[chen-2020-terpenoid-flavor]] |
 
 ## Key Details
 
@@ -115,6 +115,20 @@ acids, exopolysaccharides, leftover media, small-molecule metabolites and flavou
   strategies. Each protein–host combination requires bespoke development due to variations in
   physicochemical properties, increasing costs, and timelines" (§3.5, p. 17).
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **Its timing is the review's point**: "innovations in downstream processes need to be implemented
+  early with bioprocess development" (§OUTLOOK, p. 8), rather than designed after a strain is fixed.
+- **It can carry a result by itself.** Table 2's second α-ionone row, 400 mg/L in
+  [[escherichia-coli]], records its entire strategy as "downstream development" — the only row in the
+  table whose strategy lies outside the cell (Table 2, p. 3; ingest observation).
+- **For volatile terpenoids it merges with the fermentation.** An organic overlay captures the product
+  as it is secreted, which both recovers it and relieves toxicity; vegetable oils extracted ">98%
+  (−)-α-bisabolol from fermentation broth" (§Genomic…, p. 8). See [[in-situ-product-recovery]].
+- **A feedstock warning with a downstream cause**: lignocellulose revalorization risks "additional
+  downstream processing requirements with these less defined substrates" (§OUTLOOK, p. 8).
+
 ## Quantitative Data
 
 Every value below is reported second-hand by this review from a cited primary study; the review states
@@ -149,3 +163,4 @@ no further conditions, so `Conditions` is `not stated` except where the review g
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §3, p. 5; Fig. 2, p. 6;
   §3.4, p. 10; §4.1, p. 12; §4.2, p. 13; §6, p. 16; §7, p. 19
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §3.5, pp. 16–17
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §Genomic and Strain Optimization, p. 8; §OUTLOOK, p. 8; Table 2, p. 3

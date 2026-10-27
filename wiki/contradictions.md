@@ -2,9 +2,9 @@
 title: "Contradictions, Tensions & Open Questions"
 type: meta
 aliases: []
-sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering]
+sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, xiao-2025-ml-omics, kim-2026-genai-synbio, guo-2026-milk-proteins, lu-2026-microbial-proteins, li-2026-baijiu-yeasts, ren-2026-protein-generation, shi-2026-ai-enzyme-engineering, ullah-2026-enzyme-engineering, li-2024-phenolic-acids, chen-2020-terpenoid-flavor, du-2024-synthetic-promoter, yin-2024-dcpf1-glutamicum]
 created: 2026-10-16
-updated: 2026-10-26
+updated: 2026-10-27
 ---
 
 # Contradictions, Tensions & Open Questions
@@ -23,18 +23,20 @@ change no wiki statement, such as a citation pointing at the wrong reference for
 are kept in the source's `gaps.md` and on its source page instead (`wiki-page-format` §7.4). Entries
 made before that date stay as they were.
 
-With eleven sources ingested, seven entries span sources, all tensions rather than contradictions
+With sixteen sources ingested, nine entries span sources
 (gan-limitations-versus-proteingan-success, alphafold2-docking-and-affinity-claim,
 bitter-peptide-classifier-accuracy, scope-of-generative-design-parts-versus-pathways,
 maturity-of-de-novo-protein-design, inverse-folding-redesign-versus-molecular-identity,
-c-glutamicum-maturity-milk-versus-globins); every other
-entry is within one source or an open question a source states. No cross-source contradiction has been
-found yet.
+c-glutamicum-maturity-milk-versus-globins, yeast-robustness-to-product-toxicity,
+arog-feedback-resistant-allele-designation); every other entry is within one source or an open
+question a source states. Eight of the nine are tensions; the ninth,
+arog-feedback-resistant-allele-designation, is the first cross-source **contradiction** — two sources
+give the same enzyme allele two different designations.
 
 ## gan-limitations-versus-proteingan-success
 
 - **Type:** tension (within one source)
-- **Sources:** [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]] (update only), [[kim-2026-genai-synbio]] (update only), [[shi-2026-ai-enzyme-engineering]] (update only), [[ren-2026-protein-generation]] (update only)
+- **Sources:** [[wu-2026-food-enzymes]], [[xiao-2025-ml-omics]] (update only), [[kim-2026-genai-synbio]] (update only), [[shi-2026-ai-enzyme-engineering]] (update only), [[ren-2026-protein-generation]] (update only), [[du-2024-synthetic-promoter]] (update only)
 - **Claim A:** Early continuous-space generative models, "such as generative adversarial networks[,]
   struggled with this dual requirement due to mode collapse and the inherent difficulty of modeling
   high-dimensional physical constraints", a limitation "largely overcome by the advent of diffusion models"
@@ -73,12 +75,28 @@ found yet.
   p. 9); ren builds its own generator's third module on a conditional Wasserstein GAN and benchmarks
   two further GANs (§Method, p. 5; §Comparative analysis, pp. 7–8). Both concern sequence generation,
   so neither tests wu's structure-generation claim, and the entry stands (ingest observation).
+- **Update ([[du-2024-synthetic-promoter]]):** the first source to report a GAN failing in its own
+  hands, and it does so on **sequence** generation — the half the entry's Notes offered as the
+  reconciliation. The group that published the WGAN [[kim-2026-genai-synbio]] calls "a pioneering
+  study" writes that "Previous promoter generation approach with WGAN employed Wasserstein distance,
+  gradient penalty, and residual block to address this issue, but we still encountered
+  [[mode-collapse]] during the training process, where every sequence resembled a same pattern like
+  "AAA … AAA"", adding that the phenomenon "is particularly severe in discrete data spaces, such as
+  DNA" (p. 6). The failure is measured, not anecdotal: across a 60-epoch sweep the WGAN's
+  intra-sample [[edit-distance]] is lowest and least stable, and in the published comparison it is
+  trained for 12 epochs against 100 for two diffusion models "since higher training epochs might lead
+  to mode collapse and unstable output" (p. 4; Fig. 3A, p. 7). **This does not resolve the entry** —
+  no source still tests GANs on structure generation — but it removes the reconciliation the Notes
+  proposed: mode collapse is not confined to structure-space GANs, and a GAN can succeed at a
+  sequence task (the same WGAN produced validated promoters) while being unreliable at it. The
+  honest reading across all six sources is that GAN success claims and GAN mode-collapse claims are
+  about reliability, not capability (ingest inference).
 - **Status:** open (no source yet tests GANs on structure generation directly)
 - **Pages affected:** [[proteingan]], [[de-novo-protein-design]], [[xiao-2025-ml-omics]],
   [[generative-adversarial-network]], [[kim-2026-genai-synbio]], [[promoter]], [[enhancer]],
   [[ribosome-binding-site]], [[untranslated-region]], [[rna-toehold-switch]],
   [[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]], [[proteinrg]], [[proteogan]],
-  [[oplgan]]
+  [[oplgan]], [[du-2024-synthetic-promoter]], [[mode-collapse]], [[diffusion-model]]
 
 ## allergenicity-prediction-for-de-novo-enzymes
 
@@ -905,3 +923,123 @@ found yet.
 - **Pages affected:** [[data-scarcity]], [[active-learning]], [[transfer-learning]],
   [[ren-2026-protein-generation]], [[shi-2026-ai-enzyme-engineering]],
   [[ullah-2026-enzyme-engineering]], [[kim-2026-genai-synbio]]
+
+## cineole-titer-text-vs-table-chen-2020
+- **Type:** contradiction (within one source)
+- **Sources:** [[chen-2020-terpenoid-flavor]]
+- **Claim A:** the body text reports "a total of 635 mg/L 1,8-cineole and 505 mg/L linalool were
+  produced in a batch process, respectively" ([[chen-2020-terpenoid-flavor]] §Translational and
+  Post-Translational Control…, p. 6).
+- **Claim B:** Table 2's 1,8-cineole row gives **653 mg/L**
+  ([[chen-2020-terpenoid-flavor]] Table 2, p. 3).
+- **Conditions:** the same study is cited in both places (reference 87), the same host
+  ([[escherichia-coli]]) and the same strategy — raising [[geranyl-pyrophosphate]] via ispA S81F and
+  increasing cineole synthase copy number. The text adds "batch process"; Table 2 adds the carbon
+  source (glucose) and states no conditions at all. The companion [[linalool]] figure, 505 mg/L,
+  agrees in both places, so the disagreement is confined to this one value.
+- **Notes:** the two figures are digit transpositions of each other, which makes a typesetting slip the
+  likeliest explanation, but the review gives no way to decide which is printed correctly and the wiki
+  does not guess (ingest observation). Both values are therefore recorded, each with its own locator,
+  on [[1-8-cineole]], [[geranyl-pyrophosphate]], [[prenyltransferase]] and [[escherichia-coli]]. It is
+  registered rather than left in `gaps.md` because it changes a number the wiki reports (§7.4). Also
+  [[extracted/chen-2020-terpenoid-flavor/gaps.md|gaps]] item 1.
+- **Status:** open — resolvable only against reference 87 itself, which is not in `raw/`.
+- **Pages affected:** [[1-8-cineole]], [[geranyl-pyrophosphate]], [[prenyltransferase]],
+  [[escherichia-coli]], [[chen-2020-terpenoid-flavor]]
+
+## yeast-robustness-to-product-toxicity
+- **Type:** tension
+- **Sources:** [[li-2024-phenolic-acids]], [[chen-2020-terpenoid-flavor]]
+- **Claim A:** [[saccharomyces-cerevisiae]] is chosen as a host because it "is highly robust against
+  the toxicity of secondary metabolites and exhibits superior expression of membrane-bound cytochrome
+  P450 oxidases" ([[li-2024-phenolic-acids]] §5.2, p. 8).
+- **Claim B:** the same species has its growth inhibited by [[limonene]] at 60 mg/L, and tolerance had
+  to be built rather than assumed: "after adapting *S. cerevisiae* to limonene through 200-generations
+  of evolution, fitness of *S. cerevisiae* improved by 9-fold"
+  ([[chen-2020-terpenoid-flavor]] §Genomic and Strain Optimization, p. 7).
+- **Conditions:** different compound classes and different measurements. Claim A is a qualitative
+  reason for host choice, given without a concentration, in a review of [[phenolic-acid]]s; the same
+  review nevertheless reports [[vanillin]] significantly affecting growth of this species at 0.5 g/L
+  (§4.5, p. 7). Claim B is a stated growth-inhibition threshold for a monoterpene, 60 mg/L — roughly
+  an order of magnitude below the vanillin figure, and three to four orders below the titers both
+  reviews report for this host. Neither source states temperature, medium or growth phase for its
+  toxicity claim.
+- **Notes:** not a contradiction: monoterpenes are membrane-active antimicrobials and phenolic acids
+  are not, so robustness toward one class says nothing about the other (ingest inference). It is
+  registered as a tension because the wiki carries the robustness claim as a reason for choosing this
+  host, and a reader applying it to terpenoids would be misled — [[chen-2020-terpenoid-flavor]] treats
+  tolerance as something to be evolved, and reaches for [[adaptive-laboratory-evolution]] exactly where
+  the phenolic acid review reaches for [[dynamic-regulation]]. The two reviews **agree** on the other
+  half of claim A, the superior expression of [[cytochrome-p450]] enzymes in this host
+  ([[chen-2020-terpenoid-flavor]] §Diversification of Terpenoid Structures, p. 4); that agreement is
+  recorded on the host page and needs no register entry.
+- **Status:** open — a direct comparison would need both compound classes tested in one strain under
+  one set of conditions, which no ingested source reports.
+- **Pages affected:** [[saccharomyces-cerevisiae]], [[product-toxicity]], [[limonene]],
+  [[adaptive-laboratory-evolution]], [[chen-2020-terpenoid-flavor]], [[li-2024-phenolic-acids]]
+
+## mdm-vs-ddsm-motif-pair-count
+
+- **Type:** contradiction (within one source) (minor)
+- **Sources:** [[du-2024-synthetic-promoter]]
+- **Claim A:** "MDM outperforms WGAN on 34/36(94.4%) motif pairs and outperforms DDSM on 24/
+  36(66.7%) motif pairs (Figure 3D, also see Figures S6 and S7)"
+  ([[du-2024-synthetic-promoter]] §MDM decouples the weak signal mixing, p. 6).
+- **Claim B:** Figure 3D, the panel cited for the MDM-versus-DDSM number, is a 6 × 6 heat map in which
+  the (306, 306) cell is left white and carries no value: **35 of the 36 pairs are drawn**, and of the
+  35 labelled cells 23 are positive, 11 negative and one reads `-0.0`
+  ([[du-2024-synthetic-promoter]] Fig. 3D, p. 7; every cell transcribed in
+  [[extracted/du-2024-synthetic-promoter/figures/fig-3.md|the figure description]]).
+- **Conditions:** one simulation, so conditions are identical for both claims: 36,000 pseudo-sequences
+  of 50 bp built from six JASPAR fungal motifs (MA0266, MA0267, MA0277, MA0280, MA0300, MA0306) in all
+  36 pairs with a 13 bp spacer, 1,000 sequences per pair; MDM and DDSM trained 100 epochs each; 36,000
+  sequences sampled per model; the cell value is val(MDM) − val(DDSM), where val is the negative
+  log₂ cross-entropy between the generated and original spacer-length distributions
+  (§Simulations for decoupling mixed weak signals, p. 14; equation E2).
+- **Notes:** the text and the figure can both be right only if the undrawn cell is positive, which
+  would make 24 of 36. Nothing in the article states a value for that cell or says why it is blank; nothing
+  in the article accounts for the blank, and the figure description records no value for it
+  ([[extracted/du-2024-synthetic-promoter/figures/fig-3.md|the figure description]]; ingest
+  observation). The MDM-versus-WGAN figure of
+  34/36 cannot be checked at all, because its panel is Figures S6 and S7, which are in the supplemental
+  information and not in `raw/`.
+- **Why it is registered:** it changes what the wiki can state. 24/36 (66.7%) is the headline margin
+  over the closest competitor, it is carried on four pages, and the figure supports 23 of 35 rather
+  than 24 of 36. Registered as `(minor)` because the qualitative conclusion — MDM ahead of DDSM on
+  roughly two thirds of pairs — holds either way.
+- **Status:** open — resolvable only from the underlying data or the supplemental figures, neither of
+  which is in `raw/`.
+- **Pages affected:** [[multinomial-diffusion-model]], [[dirichlet-diffusion-score-model]],
+  [[du-2024-synthetic-promoter]]
+
+## arog-feedback-resistant-allele-designation
+
+- **Type:** contradiction (minor)
+- **Sources:** [[li-2024-phenolic-acids]], [[yin-2024-dcpf1-glutamicum]]
+- **Claim A:** the feedback-resistant [[dahp-synthase]] allele is **AroG^S180F^**. The review lists
+  it among the feedback-resistant AroG variants "including D146N, S180F and P150L", and reports that
+  AroG^S180F^ on multicopy plasmid pCRB237 "resulted in an 85% increase in shikimate production" in
+  *C. glutamicum* ([[li-2024-phenolic-acids]] §3.3, p. 5).
+- **Claim B:** the allele is ***aroG*^S180^**: "a feedback-resistant DAHP synthase encoded by the gene
+  *aroG*^S180^ from *E. coli* was introduced to improve the yield of SA further"
+  ([[yin-2024-dcpf1-glutamicum]] §3.3, p. 7). Checked against a 450 dpi render of page 7: the
+  superscript reads S180, with no F.
+- **Conditions:** the two describe the same intervention in the same host for the same product — a
+  feedback-resistant *E. coli* AroG expressed from a plasmid in *C. glutamicum* to raise shikimate —
+  so there is no difference in organism, scale or purpose to explain the difference in name. The
+  numbers attached are not comparable: an 85% increase over an unstated baseline in one, and a
+  12.33-fold increase that also includes CRISPRa of the chromosomal copy in the other.
+- **Notes:** a point mutation is named by the residue, its position and the substitution, so "S180"
+  without a substituting residue is an incomplete designation, and "S180F" is the form that appears in
+  the literature the review cites. The likely reading is that [[yin-2024-dcpf1-glutamicum]] dropped
+  the F, but **neither source states the other's form**, and nothing in either lets the wiki decide
+  that they are the same allele rather than two mutations at the same position (ingest inference).
+- **Why it is registered:** the wiki carries a mutation designation. [[dahp-synthase]]'s Variants table
+  has a row for AroG^S180F^ with a measured change attached, and a second source now attaches a second
+  measured change to a differently named allele. Registered as `(minor)` because both sources agree on
+  everything that matters biologically — the enzyme, the position, the feedback resistance, the host
+  and the effect.
+- **Status:** open — resolvable only from the primary papers each source cites, neither of which is in
+  `raw/`.
+- **Pages affected:** [[dahp-synthase]], [[shikimic-acid]], [[shikimate-pathway]],
+  [[corynebacterium-glutamicum]], [[li-2024-phenolic-acids]], [[yin-2024-dcpf1-glutamicum]]

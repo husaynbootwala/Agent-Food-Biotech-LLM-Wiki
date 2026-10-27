@@ -3,9 +3,9 @@ title: "European Food Safety Authority"
 type: entity
 category: organization
 aliases: ["EFSA"]
-sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins]
+sources: [wu-2026-food-enzymes, guo-2026-milk-proteins, lu-2026-microbial-proteins, khan-2026-water-kefir]
 created: 2026-10-16
-updated: 2026-10-23
+updated: 2026-10-27
 ---
 
 # European Food Safety Authority
@@ -46,6 +46,44 @@ de novo designed enzymes ([[wu-2026-food-enzymes]] §5.2, p. 13; §5.4, p. 14).
   above).
 - EFSA safety opinions are also cited as the step preceding EU authorization of the human milk
   oligosaccharides that the review offers as a precedent (§4.2, p. 13).
+
+
+### In [[khan-2026-water-kefir]]
+
+- **The QPS list is the gate the review puts first for a designed community** (the order is the review's own, §Regulatory and safety considerations…, p. 14). EFSA "maintains a Qualified Presumption
+  of Safety (QPS) list of microbes that have well-documented scientific evidence for safe use in food
+  or feed. Therefore, the first step is to determine whether strains included in the SynComs have an
+  established safety status in the QPS list for the intended use case" (§Regulatory and safety
+  considerations…, p. 14).
+- **QPS status is conditional, not a blanket clearance.** "Some species on the QPS list are approved
+  for the use during food fermentations on the condition that they are removed from the final food
+  product ('production strains'), and others are approved for animal feedstuffs but not foods
+  destined for human consumption. Even if a species is QPS-listed, it must generally be free of
+  acquired antimicrobial resistance (AMR) to clinically relevant antimicrobials. Some species carry
+  additional qualifications, for example, requirements for the absence of viable cells in the final
+  product or demonstration of no toxigenic activity" (p. 14).
+- **How much of a water-kefir community is already covered.** "Currently, more than 100 species hold
+  EFSA's QPS status. WK-associated species on the list include LAB such as
+  [[lacticaseibacillus-paracasei]], *Lentilactobacillus diolivorans*, *[[lentilactobacillus-hilgardii|Lentilactobacillus hilgardii]]*,
+  *Leuconostoc citreum*, *Leuconostoc mesenteroides*, *Leuconostoc pseudomesenteroides*, and
+  *Oenococcus oeni*; yeasts such as *Hanseniaspora uvarum*, *Saccharomyces bayanus*,
+  [[saccharomyces-cerevisiae]], and *Schizosaccharomyces pombe*; and, among AAB, only a few species,
+  with *Gluconobacter oxydans* being the only QPS-listed representatives from WK" (p. 14). The acetic
+  acid bacteria are the thin part of the list, and they are a named part of the consortium.
+- **For anything off the list, whole-genome sequencing is the route.** EFSA "provides detailed
+  guidance for the WGS analysis of microorganisms intentionally used in the food chain", under which
+  "WGS data must be evaluated for the presence of genes encoding known virulence factors, toxins,
+  invasion or adhesion factors, metabolic pathways relevant to toxigenicity, and antimicrobial
+  resistance (AMR) to clinically relevant antimicrobials" (p. 14).
+- **Intrinsic AMR is tolerated, acquired AMR is not**: "EFSA guidelines specify that intrinsic AMR
+  genes (those naturally occurring and non-transferable) are generally acceptable for food use", and
+  telling the two apart "requires in-depth bioinformatics analysis" (p. 14). See
+  [[horizontal-gene-transfer]].
+- **The novel-food route applies to the culture itself**: in the EU "any food without a significant
+  history of consumption in the EU before May 15, 1997, is considered a novel food … Fermented
+  food-associated microbial cultures are regarded as a type of food ingredient, and when new starter
+  cultures are introduced, such as GSMM-guided SynComs, they will be covered by novel food
+  regulations and require risk assessments" (p. 14).
 
 ## Agreements & Contradictions
 
@@ -93,3 +131,4 @@ Register entries that involve this page:
 - [[guo-2026-milk-proteins]] (`rational design milk proteins.pdf`): §4.2, p. 13
 - [[lu-2026-microbial-proteins]] (`alternative proteins for food.pdf`): §4.5.1, p. 20; §4.5.2.1, pp. 20–21;
   Table 2, p. 21
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Regulatory and safety considerations…, pp. 14–15

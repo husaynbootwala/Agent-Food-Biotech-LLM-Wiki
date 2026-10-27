@@ -3,9 +3,9 @@ title: "Biofoundry"
 type: entity
 category: concept
 aliases: ["autonomous biofoundry", "biofoundries"]
-sources: [shi-2026-ai-enzyme-engineering]
+sources: [shi-2026-ai-enzyme-engineering, chen-2020-terpenoid-flavor]
 created: 2026-10-25
-updated: 2026-10-25
+updated: 2026-10-27
 ---
 
 # Biofoundry
@@ -56,6 +56,16 @@ closed-loop 'Design-Build-Test-Learn' (DBTL) cycle with minimal human interventi
 - "Furthermore, scalability from single-enzyme optimization to multi-enzyme metabolic networks is often
   hindered by context-dependency and metabolic flux complexity."
 
+
+### In [[chen-2020-terpenoid-flavor]]
+
+- **A one-sentence mention, and a dated one**: "many laboratories are venturing into automated
+  biofounderies to assist strain constructions and screening" (§OUTLOOK, p. 8; "biofounderies" is the
+  source's spelling). No facility, platform or throughput figure is named (ingest observation).
+- **Its value is tied to the assay, not the robot.** The sentence immediately following makes screening
+  the limit: "very few flavor and fragrance terpenoids can be detected in a high-throughput manner"
+  (§OUTLOOK, p. 8). See [[high-throughput-screening]].
+
 ## Relationships
 
 - **uses** [[active-learning]] to choose which experiments to run
@@ -70,3 +80,4 @@ closed-loop 'Design-Build-Test-Learn' (DBTL) cycle with minimal human interventi
 
 - [[shi-2026-ai-enzyme-engineering]] (`09 structural to de novo.pdf`): §5.4, p. 12; §6.3, p. 12;
   §6.3.1, pp. 12–13; §6.3.2, p. 13
+- [[chen-2020-terpenoid-flavor]] (`12 terpenoid flavor and fragrance.pdf`): §OUTLOOK, p. 8
