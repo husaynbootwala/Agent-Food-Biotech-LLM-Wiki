@@ -50,10 +50,10 @@ automated liquid-handling systems" ([[ullah-2026-enzyme-engineering]] §2.4, p. 
   fragrance terpenoids can be detected in a high-throughput manner. As a result, most proof-of-concept
   HT strategies are limited to products such as colored carotenoids that can be easily screened"
   (§OUTLOOK, p. 8).
-- **That limit explains the shape of the review's own results**: the products with the most engineering
-  iterations behind them are the coloured ones — [[lycopene]] with five Table 2 rows and
-  [[beta-carotene]] with three — while the volatile monoterpenoids, which need chromatography to
-  measure, have fewer and smaller ones (ingest inference).
+- **Table 2 does not show that limit biting.** The colour-screenable [[lycopene]] has five rows and
+  [[beta-carotene]] three, but the volatile [[limonene]] also has five and [[geraniol]] three, so the
+  pattern the assay argument would predict is not visible in the table (count of Table 2 rows by
+  product; ingest observation).
 - **The proposed way out is a sensor, not a faster instrument**: "innovations such as
   compound-specific biosensors can address the challenge and enable metabolic engineers to embrace the
   full potential of HT strain engineering" (§OUTLOOK, p. 8).

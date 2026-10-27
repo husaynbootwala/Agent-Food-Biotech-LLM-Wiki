@@ -47,8 +47,9 @@ supply pathway" (§3.4, p. 8). The other two single repressions did help. So the
 not merely the flux through it — repressing a step that sits before the branch to L-serine moves carbon
 around without delivering more of it (ingest inference, from the paper's own stated explanation).
 
-All three together (SER-07) gave 6.73-fold, which is more than the sum of the two that worked alone
-would suggest, so the repressions interact (ingest observation).
+All three together (SER-07) gave 6.73-fold. The source reports no fold value for any single
+repression in this set, so whether the three interact cannot be read off its numbers (ingest
+observation).
 
 ### Growth cost: claimed absent, evidence not in `raw/`
 

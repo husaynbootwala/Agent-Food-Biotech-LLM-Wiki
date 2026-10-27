@@ -75,7 +75,7 @@ any strain makes (ingest observation;
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
-| Increase over the original strain, nine targets regulated | 27 | -fold | *C. glutamicum* ATCC 13032 SYY-17 | flask | 500 mL baffled flask, fermentation medium I, 120 g/L glucose, 30 °C, 200 rpm, 72 h, 1 mM IPTG; initial OD₅₆₂ 1.0 | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 8 |
+| Increase over the original strain, ten targets regulated | 27 | -fold | *C. glutamicum* ATCC 13032 SYY-17 | flask | 500 mL baffled flask, fermentation medium I, 120 g/L glucose, 30 °C, 200 rpm, 72 h, 1 mM IPTG; initial OD₅₆₂ 1.0 | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 8 |
 | Increase, four genes repressed | nearly 9 | -fold | *C. glutamicum* SYY-11 | flask | as above | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 7 |
 | Increase, *aroG* activated with plasmid *aroG*^S180^ | 12.33 | -fold | *C. glutamicum* SYY-14 | flask | as above | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 8 |
 | Increase, single repression of *aroK* | 4.75 | -fold | *C. glutamicum* SYY-02 | flask | as above; the best single target | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 7 |

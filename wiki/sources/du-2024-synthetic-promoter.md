@@ -57,8 +57,9 @@ checked ([[extracted/du-2024-synthetic-promoter/gaps.md|gaps]] item 1).
 - **MDM applied to promoter design**, with a 12-layer transformer denoiser over one-hot DNA and 100
   diffusion steps (§MDM training process, p. 12; Fig. 1, p. 3).
 - **A six-metric evaluation set for generative DNA models**, split into knowledge-based and
-  data-driven halves, with every metric defined operationally in STAR Methods (pp. 13–14) and three of
-  them given explicit formulas (equations E2, E11–E14).
+  data-driven halves, with every metric defined operationally in STAR Methods (pp. 13–14) and two of
+  them given explicit formulas ([[gc-content]], equations E11–E12; [[edit-distance]] diversity,
+  E13–E14).
 - **A robustness protocol:** sample 10,000 sequences at each of 60 training epochs and watch diversity,
   GC content and poly-A/T frequency, rather than judging a model by one checkpoint
   (§MDM ensures robustness, p. 6).
@@ -155,8 +156,10 @@ ratio to that one reference part.
 - **Knowledge-based metrics.** MDM-generated promoters reproduce the −10 (TATAAT) and −35
   conservation of natural sequences (Fig. 2A), peak at 16–18 bp inter-motif spacing against the ~17 bp
   optimum (Fig. 2B), and are as dissimilar from the genome as random sequences by BLAST E-value
-  (Fig. 2C) (p. 4). PromoDiff ranked last on these three and was dropped from the data-driven comparison, the paper's own
-  reason being that it "has shown relatively poor results under knowledge-driven metrics" (p. 4).
+  (Fig. 2C) (p. 4). PromoDiff appears in only one of the three panels, the inter-motif comparison, where its curve is the
+  lowest and broadest of the six plotted (comparison of the six legend entries of Fig. 2B; ingest
+  observation); it was dropped before the data-driven comparison, the paper's own reason being that it "has
+  shown relatively poor results under knowledge-driven metrics" (p. 4).
 - **Data-driven metrics.** MDM's GC-content divergence is the smallest of the four models at 50 and
   165 bp but is beaten by DDSM at 1,000 bp, and its 6-mer Pearson correlation bar is the tallest in
   every group (comparison of the bars within each group of Figs 2D and 2E, neither of which labels a
@@ -204,7 +207,7 @@ is not meaningful (§7.7).
 - **Fig. 2** (p. 5): the six evaluation metrics, panels A–F. Read via: `visual`.
   → [[extracted/du-2024-synthetic-promoter/figures/fig-2.md|description]]
 - **Fig. 3** (p. 7): robustness over 60 epochs (A), the simulation design (B), the comparison pipeline
-  and spacer distributions (C), and the MDM−DDSM heat map with every cell labelled (D). Read via:
+  and spacer distributions (C), and the MDM−DDSM heat map, 35 of whose 36 cells are drawn and labelled (D). Read via:
   `visual`. → [[extracted/du-2024-synthetic-promoter/figures/fig-3.md|description]]
 - **Fig. 4** (p. 8): the *in vivo* activities of 24 MDM promoters, BBa_J23119, four random controls and
   four low-prediction controls, as fold change to BBa_J23119. Read via: `visual`.

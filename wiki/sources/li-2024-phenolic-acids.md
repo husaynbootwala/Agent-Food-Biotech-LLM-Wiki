@@ -313,11 +313,12 @@ indirubin, naringenin, resveratrol, terephthalic acid, tannic acid, casamino aci
   recorded on the host page rather than in the register.
 - **No AI, by contrast with most of the wiki.** This review engineers organisms without a
   computational model: its optimisation is genetic and circuit-level, and the one gesture at
-  computation is "enzyme mining and in silico tools" in the outlook (§8, p. 11). It is **one of two**
-  such sources, with [[chen-2020-terpenoid-flavor]], which names only an unidentified "computer-aided
+  computation is "enzyme mining and in silico tools" in the outlook (§8, p. 11). It is **one of three**
+  such sources: with [[chen-2020-terpenoid-flavor]], which names only an unidentified "computer-aided
   predictive framework" for terpene synthases, a [[genome-scale-metabolic-model]] review cited rather
-  than used, and one [[principal-component-analysis]] of proteomics (scan of the twelve source pages;
-  ingest observation). Together the two are the wiki's baseline for what classical
+  than used, and one [[principal-component-analysis]] of proteomics; and with
+  [[yin-2024-dcpf1-glutamicum]], a wholly experimental CRISPR study whose own source page records
+  "Computational models: none" (scan of the sixteen source pages; ingest observation). Together the two are the wiki's baseline for what classical
   [[metabolic-engineering]] achieves, against which [[wu-2026-food-enzymes]]'s AI-designed enzymes and
   [[kim-2026-genai-synbio]]'s generative circuits can be read.
   *(Until 2026-10-27 this bullet claimed that no other ingested source was like it in this respect;

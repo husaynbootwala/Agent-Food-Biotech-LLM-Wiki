@@ -59,7 +59,7 @@ helps to select a smaller pool of promising candidates for validation, thus savi
 
 The diversity axis of Figure 2F runs 19.6 to 20.8 and of Figure 3A from below 18 to above 21, for 50 bp
 sequences — so every model plotted sits between roughly 35% and 43% of the maximum edit distance two
-50 bp sequences could have (axis ranges divided by the 50 bp sequence length; ingest arithmetic), and
+50 bp sequences could have (axis ranges divided by the 50 bp sequence length; ingest observation), and
 the whole MDM-versus-DDSM comparison happens inside the 19.6–20.8 window. **No value is labelled on
 either figure**, so the wiki records the axis ranges and the ordering, not the values
 ([[extracted/du-2024-synthetic-promoter/figures/fig-2.md|Fig. 2F]],

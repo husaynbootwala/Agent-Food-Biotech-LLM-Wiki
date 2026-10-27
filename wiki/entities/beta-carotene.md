@@ -41,7 +41,7 @@ updated: 2026-10-27
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
-| Titer, extracellular membrane engineering | 44.8 | mg/g DCW | [[escherichia-coli]] | not stated | glycerol | [[chen-2020-terpenoid-flavor]] Table 2, p. 3 |
+| Cellular content, extracellular membrane engineering | 44.8 | mg/g DCW | [[escherichia-coli]] | not stated | glycerol | [[chen-2020-terpenoid-flavor]] Table 2, p. 3 |
 | Titer, CRISPR-Cas9 genome editing | 2 | g/L | [[escherichia-coli]] | not stated | glucose; text says fed-batch | [[chen-2020-terpenoid-flavor]] Table 2, p. 3; §Genomic…, p. 7 |
 | Titer, sequential pathway control | 1.156 | g/L | [[saccharomyces-cerevisiae]] | not stated | glucose; upstream, downstream and competitive pathways | [[chen-2020-terpenoid-flavor]] Table 2, p. 3 |
 | Titer improvement by iterative CRISPR-Cas9 engineering | 7.5 → 212 | mg/L | [[escherichia-coli]] | not stated | batch; 33 genomic targets, >100 modification combinations | [[chen-2020-terpenoid-flavor]] §Genomic…, p. 7 |

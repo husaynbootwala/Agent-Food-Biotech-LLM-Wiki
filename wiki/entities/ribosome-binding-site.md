@@ -59,13 +59,16 @@ Register entries that involve this page:
 - **It can carry a result on its own.** Table 2's 1.12 g/L geraniol row in [[escherichia-coli]] records
   the whole strategy as "RBS tuning of GPPS" — no promoter change, no enzyme change (Table 2, p. 3).
   See [[prenyltransferase]] and [[geraniol]].
-- **The review reports a usable relationship rather than a rule of thumb**: a "near linear response
-  between RBS strength and pathway flux" (§Translational and Post-Translational Control…, p. 6), which
-  is what makes tuning at this level tractable where promoter combinations are not.
+- **The review reports that the relationship is not understood**, and says so against the intuition
+  that it should be simple: "the mechanistic details of this type of modification appear to be
+  incomplete as recent titration studies fail to detect a clear linear response between RBS strength
+  and pathway flux" (§Translational and Post-Translational Control…, p. 6). RBS tuning works in
+  practice without a usable dose-response rule, which is why the results on this page are reported as
+  outcomes rather than as settings.
 - **It is paired with transcriptional control, not substituted for it**: the strategies behind the
-  480 and 500 mg/L ionone rows, the 1500 mg/L lycopene row and the 320 mg/L astaxanthin row all read
-  "with transcription and translation control" (count of the four Table 2 rows carrying that phrase;
-  ingest observation) (Table 2, p. 3). See [[multidimensional-heuristic-process]].
+  480 and 500 mg/L ionone rows, the 25.7 g/L viridiflorol row and the 320 mg/L astaxanthin row all
+  read "with transcription and translation control" (count of the four Table 2 rows carrying that
+  phrase; ingest observation) (Table 2, p. 3). See [[multidimensional-heuristic-process]].
 
 ## Quantitative Data
 

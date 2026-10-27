@@ -23,13 +23,15 @@ change no wiki statement, such as a citation pointing at the wrong reference for
 are kept in the source's `gaps.md` and on its source page instead (`wiki-page-format` §7.4). Entries
 made before that date stay as they were.
 
-With eleven sources ingested, seven entries span sources, all tensions rather than contradictions
+With sixteen sources ingested, nine entries span sources
 (gan-limitations-versus-proteingan-success, alphafold2-docking-and-affinity-claim,
 bitter-peptide-classifier-accuracy, scope-of-generative-design-parts-versus-pathways,
 maturity-of-de-novo-protein-design, inverse-folding-redesign-versus-molecular-identity,
-c-glutamicum-maturity-milk-versus-globins); every other
-entry is within one source or an open question a source states. No cross-source contradiction has been
-found yet.
+c-glutamicum-maturity-milk-versus-globins, yeast-robustness-to-product-toxicity,
+arog-feedback-resistant-allele-designation); every other entry is within one source or an open
+question a source states. Eight of the nine are tensions; the ninth,
+arog-feedback-resistant-allele-designation, is the first cross-source **contradiction** — two sources
+give the same enzyme allele two different designations.
 
 ## gan-limitations-versus-proteingan-success
 
@@ -995,9 +997,10 @@ found yet.
   log₂ cross-entropy between the generated and original spacer-length distributions
   (§Simulations for decoupling mixed weak signals, p. 14; equation E2).
 - **Notes:** the text and the figure can both be right only if the undrawn cell is positive, which
-  would make 24 of 36. Nothing in the article states a value for that cell or says why it is blank; the
-  corresponding cell is also empty in the MDM and DDSM maps of Figure 3C, so it looks like a
-  systematic omission rather than a drawing error (ingest observation). The MDM-versus-WGAN figure of
+  would make 24 of 36. Nothing in the article states a value for that cell or says why it is blank; nothing
+  in the article accounts for the blank, and the figure description records no value for it
+  ([[extracted/du-2024-synthetic-promoter/figures/fig-3.md|the figure description]]; ingest
+  observation). The MDM-versus-WGAN figure of
   34/36 cannot be checked at all, because its panel is Figures S6 and S7, which are in the supplemental
   information and not in `raw/`.
 - **Why it is registered:** it changes what the wiki can state. 24/36 (66.7%) is the headline margin

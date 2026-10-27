@@ -2,7 +2,7 @@
 title: "Water kefir"
 type: entity
 category: food-product
-aliases: ["WK", "tibicos"]
+aliases: ["WK"]
 sources: [khan-2026-water-kefir]
 created: 2026-10-27
 updated: 2026-10-27
@@ -26,7 +26,7 @@ of a symbiotic microbial community residing within water kefir grains (WKGs)"
 - **Why this review picks it**: it is "an ideal paradigm for GSMM-guided SynCom development and
   analysis, due to its relatively simple community and substrates which nevertheless offer rich
   ecological interactions and recently established extensive multi-omics insights on WK microbial
-  community" (§Introduction, p. 2). The argument is tractability, not importance.
+  community" (§opening section, p. 2). The argument is tractability, not importance.
 - **Who lives in it.** The grains "host a diverse consortium of bacteria and yeasts, including lactic
   acid bacteria (LAB), acetic acid bacteria (AAB), various yeasts, and often *Bifidobacterium*
   species and *Zymomonas mobilis*" (p. 2). A pan study of 69 communities proposed a
@@ -46,7 +46,7 @@ of a symbiotic microbial community residing within water kefir grains (WKGs)"
 - **Why industry wants a defined version.** "Reproducible industrial scale production of these
   traditional fermented foods remains a challenge. The lack of defined starter cultures and optimised
   fermentation parameters often leads to inconsistent production across fermentation cycles"
-  (§Introduction, p. 2). See [[starter-culture]] and [[synthetic-microbial-community]].
+  (§opening section, p. 2). See [[starter-culture]] and [[synthetic-microbial-community]].
 - **Designed communities have so far done worse than the grains.** Of six two-species combinations,
   "all of them showed slower acidification and higher residual sugar levels compared to the
   fermentations using WKGs" (§Water kefir as a model system…, pp. 2–3).
@@ -80,6 +80,6 @@ of a symbiotic microbial community residing within water kefir grains (WKGs)"
 
 ## Sources
 
-- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Introduction, p. 2; §Introduction to
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §opening section, p. 2; §Introduction to
   water kefir, p. 2; §Insights from omics studies, pp. 2–3; §Water kefir as a model system…, pp. 2–3;
   §Limitations…, p. 4; §A roadmap…, p. 4; Table 1, p. 3; Figs. 1–3, pp. 5, 12, 13

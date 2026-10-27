@@ -6,7 +6,7 @@ aliases: ["pLM4Alg-2560", "pLM4Alg-1280", "pLM4Alg-640", "pLM4Alg-480", "pLM4Alg
 sources: [du-2024-plm4alg]
 model_class: [Deep Learning]
 validation: [computational only]
-code_or_weights_available: [web server or API only]
+code_or_weights_available: code and weights
 created: 2026-10-27
 updated: 2026-10-27
 ---

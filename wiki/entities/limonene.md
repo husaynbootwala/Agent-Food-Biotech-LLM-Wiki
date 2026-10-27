@@ -11,7 +11,9 @@ updated: 2026-10-27
 # Limonene
 
 **Definition:** A C10 monoterpene, "a citrus-flavored monoterpene" and the review's most-reported
-flavour terpenoid, with five whole-cell results and one cell-free result in Table 2
+flavour terpenoid, with four whole-cell results and one cell-free result among Table 2's five
+limonene rows — tied with [[lycopene]], which also has five (count of Table 2 rows by product; ingest
+observation)
 ([[chen-2020-terpenoid-flavor]] §Genomic and Strain Optimization, p. 7; Table 2, p. 3).
 
 ## Key Details
@@ -19,7 +21,7 @@ flavour terpenoid, with five whole-cell results and one cell-free result in Tabl
 ### In [[chen-2020-terpenoid-flavor]]
 
 - **It is the review's worked example of [[product-toxicity]].** It "inhibits *S. cerevisiae* growth at
-  60 mg/L" — two to three orders of magnitude below the 0.6–2.7 g/L whole-cell titers reported for it in the same table (comparison with the five limonene rows of Table 2; ingest observation) — which is why the review treats
+  60 mg/L" — below every whole-cell limonene titer in the same table, which run 166 mg/L, 600 mg/L, 0.9 g/L and 2.7 g/L, a factor of 2.8 to 45 above it (comparison with the four whole-cell limonene rows of Table 2; ingest observation) — which is why the review treats
   tolerance, not flux, as the limiting problem for monoterpenoids (§Genomic…, p. 7).
 - **Tolerance was engineered by evolution, then explained by sequencing.** After "200-generations of
   evolution, fitness of *S. cerevisiae* improved by 9-fold", and reverse engineering showed that

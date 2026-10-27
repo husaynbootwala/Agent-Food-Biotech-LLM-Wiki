@@ -35,7 +35,7 @@ models on for a like-for-like comparison (Table 2, p. 5; §Comparison…, p. 6).
 
 ### In [[du-2024-plm4alg]]
 
-- **It is one of the two comparators tested on equal terms.** pLM4Alg models re-fitted on its data
+- **It is one of the three comparators tested on equal terms.** pLM4Alg models re-fitted on its data
   set reached 91.2–92.8% accuracy against AllerTOPv2's own 88.7% (§Comparison…, p. 6) — the
   comparison that matters, since Table 2's grid otherwise puts different models on different data.
 - **Its data set is the smaller one**, which the paper names as part of the explanation: "our data set

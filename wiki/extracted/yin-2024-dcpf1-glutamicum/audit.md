@@ -15,7 +15,7 @@ references_extracted: 52
 headings_total: 21
 headings_in_fulltext: 21
 text_poor_pages: []
-open_gaps: 8
+open_gaps: 9
 ---
 
 # Extraction audit — yin-2024-dcpf1-glutamicum

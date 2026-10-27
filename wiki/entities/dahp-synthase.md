@@ -30,6 +30,7 @@ aromatic amino acid ([[li-2024-phenolic-acids]] §3.3, p. 5).
 | Approach combination | the variants relieve [[feedback-inhibition]]; they are deployed together with deletion of the TyrR and TrpR repressors and with precursor-supply engineering, so no single contribution is isolated (§3.3, p. 5). [[yin-2024-dcpf1-glutamicum]] combines two routes to the same enzyme in one strain: a feedback-resistant copy supplied on a plasmid under P~tac~, and the chromosomal gene transcriptionally activated by a dCpf1-SoxS fusion (§3.3, p. 7) |
 | Source wording | "AroF/G/H, which are enzymes in the shikimate biosynthesis module initiating the concentration reaction of PEP and E4P, are feedback inhibited by intermediate L-tyrosine, L-phenylalanine, and L-tryptophan, respectively. Some feedback-resistant AroG, including D146N, S180F, and P150L, are widely used" (§3.3, p. 5); "a feedback-resistant DAHP synthase encoded by the gene *aroG*^S180^ from *E. coli* was introduced to improve the yield of SA further" ([[yin-2024-dcpf1-glutamicum]] §3.3, p. 7) |
 | Classification rationale | `Rational design` (ingest inference): the review names defined point substitutions aimed at a feedback mechanism whose structure-function basis it says has been "elucidated", but it never states how the variants were obtained, so the label follows the target-directed character of the mutations rather than a stated method. [[yin-2024-dcpf1-glutamicum]] adds no new value: the allele it uses is a published feedback-resistant point mutant, which is `Rational design` on the same grounds (ingest inference) |
+| Sources reviewed | [[li-2024-phenolic-acids]], [[yin-2024-dcpf1-glutamicum]] |
 
 ## Key Details
 
@@ -64,7 +65,7 @@ observation).
 - **The result attributed to it:** the activation strain SYY-14, the one whose activated gene is
   *aroG*, gave 12.33-fold shikimate, and the paper reads that as the enzyme's doing — "gene *aroG*
   exhibits a pivotal function in the amalgamation of carbon flux from the pentose phosphate pathway and
-  glycolysis pathway into the biosynthetic pathway of SA" (§3.3, p. 8). **That number is not the
+  glycolysis pathway into the biosynthetic pathway of SA" (§3.3, p. 7). **That number is not the
   enzyme's alone:** every activation strain carries the plasmid *aroG*^S180^ as well, so 12.33-fold is
   CRISPRa plus heterologous expression, not either separately (ingest observation, from Table 1's
   pcrRNA-02-*aroG*^fbr^ backbone for pcrRNA-14 to 19).

@@ -26,7 +26,7 @@ mutualistic co-culture and, with [[brettanomyces-bruxellensis]], as a hard case 
 | Genetic modifications | none reported |
 | Products | not stated |
 | Approach combination | n/a; the review describes no engineering of this organism, only its presence and role in the community |
-| Source wording | see the rows above; the review names this organism only in running text and in its SynCom examples |
+| Source wording | see the rows above; the review names this organism only in running text — a co-culture pairing on p. 2 and the reconstruction-difficulty sentence on p. 13 |
 | Classification rationale | `Natural isolate`: the organism is described as a member of the traditional community or as a candidate drawn from it, with no mutation, construct or selection reported (ingest inference) |
 
 ## Key Details

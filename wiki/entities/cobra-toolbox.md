@@ -36,10 +36,12 @@ updated: 2026-10-27
 
 ### In [[khan-2026-water-kefir]]
 
-- **It anchors the constraint-based half of Table 4.** Four of the eight tools in that group are
-  described as plugins or extensions of it — SteadyCom ("Plugin for COBRA Toolbox; Generalisation of
-  FBA incorporating specific growth rates and their time-averaged equality"), Microbiome Modeling
-  Toolbox 2.0, DyMMM and, by lineage, d-OptCom (Table 4, p. 10).
+- **It anchors the constraint-based half of Table 4.** Three of the other seven tools in that group
+  have Implementation cells naming it — SteadyCom ("Plugin for COBRA Toolbox; Generalisation of FBA
+  incorporating growth rates and their time-averaged equality"), Microbiome Modeling Toolbox 2.0
+  ("Plugin for COBRA Toolbox") and DyMMM ("Plugin to COBRA Toolbox") (count of Implementation cells
+  naming the Toolbox; ingest observation) (Table 4, p. 10). d-OptCom is described only as "A dynamic
+  version of OptCom", and OptCom itself is not tied to the Toolbox anywhere in the table.
 - **Its limits are the limits the review puts on the whole approach**: highly accurate models, and no
   more than ten community members (§Step 3, p. 9). See [[flux-balance-analysis]].
 - The review names no version and reports no result obtained with it (ingest observation).

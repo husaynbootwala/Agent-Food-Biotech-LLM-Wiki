@@ -11,7 +11,8 @@ updated: 2026-10-27
 # Lycopene
 
 **Definition:** A C40 carotenoid made from [[geranylgeranyl-pyrophosphate]] by CrtE, CrtB and CrtI, and
-the review's most-engineered product: five Table 2 rows, each by a different strategy
+the product with the most Table 2 rows, five, each by a different strategy — tied with [[limonene]],
+which also has five (count of Table 2 rows by product; ingest observation)
 ([[chen-2020-terpenoid-flavor]] Table 2, p. 3; Fig. 2, p. 4).
 
 ## Key Details
@@ -45,7 +46,7 @@ the review's most-engineered product: five Table 2 rows, each by a different str
 | Titer, lipid body engineering | 2.37 | g/L | [[saccharomyces-cerevisiae]] | not stated | glucose; text gives ∼2.4 g/L in a 5-day fed-batch | [[chen-2020-terpenoid-flavor]] Table 2, p. 3; §Genomic…, p. 8 |
 | Titer, Idi and CrtE fused with peptide tags | 2.3 | g/L | [[saccharomyces-cerevisiae]] | not stated | glucose | [[chen-2020-terpenoid-flavor]] Table 2, p. 3 |
 | Titer, transcriptional control plus enzyme screening | 3.28 | g/L | [[saccharomyces-cerevisiae]] | not stated | glucose; CrtE, CrtB, CrtI from various hosts | [[chen-2020-terpenoid-flavor]] Table 2, p. 3 |
-| Titer, three-host enzyme combination | 118 | mg/L | [[escherichia-coli]] | not stated | batch; CrtE *P. ananatis*, CrtB *P. agglomerans*, CrtI *B. trispora* | [[chen-2020-terpenoid-flavor]] §Translational…, p. 6 |
+| Titer, three-host enzyme combination | 118 | mg/L | not stated (the review names no host; Table 2's reference-70 row is *S. cerevisiae*) | not stated | batch; CrtE *P. ananatis*, CrtB *P. agglomerans*, CrtI *B. trispora* | [[chen-2020-terpenoid-flavor]] §Translational…, p. 6 |
 | Specific yield, before and after lipid body engineering | 56.2 → 73.5 | mg/g dcw | [[saccharomyces-cerevisiae]] | not stated | lipid droplets created for storage | [[chen-2020-terpenoid-flavor]] §Genomic…, p. 8 |
 | Titer improvement from CrtE/CrtB/CrtI screening across three hosts | 22 | -fold | [[saccharomyces-cerevisiae]] | not stated | more active enzyme variants | [[chen-2020-terpenoid-flavor]] §Translational…, p. 6 |
 | Titer increase from Idi–CrtE peptide-tag fusion | 58 | % | [[saccharomyces-cerevisiae]] | not stated | 1:2 stoichiometry | [[chen-2020-terpenoid-flavor]] §Translational…, p. 7 |

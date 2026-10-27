@@ -111,7 +111,7 @@ effectors; ingest observation).
   RNase activities, allowing it to process pre-crRNA arrays into mature crRNAs independently and uses
   crRNA alone as a guide rather than tracrRNA", and "the direct repeat sequence of Cpf1 crRNA(∼20 nt)
   is much shorter than the handle sequence of Cas9 crRNA (∼60 nt), which makes synthesis and assembly
-  of the Cpf1 crRNA array cheaper and easier". For a paper that regulates nine genes at once from one
+  of the Cpf1 crRNA array cheaper and easier". For a paper that regulates ten genes at once from one
   array, that is the deciding property (ingest inference, from the array construction in Table 1 read
   against this passage).
 - See [[crispr-transcriptional-regulation]] for what the dead enzyme is then used to do.
@@ -122,7 +122,7 @@ Register entries that involve this page:
 
 - [[contradictions#guo-crispr-knockouts-cited-to-aspergillus-niger]]: contradiction (within one source); status open
 
-### In [[lu-2026-microbial-proteins]] (§3.3.2, pp. 15–16; §3.3.3, p. 16; §2.5.2, p. 11)
+### In [[lu-2026-microbial-proteins]] (§3.3.2, pp. 15–16; §3.3.3, p. 1; §2.5.2, p. 11)
 
 - **Four production strains in this review were built with it**, all on the
   [[heme-biosynthesis-pathway]]: KU70 deletion in [[komagataella-phaffii]] "substantially increased

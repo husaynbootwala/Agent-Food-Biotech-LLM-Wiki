@@ -21,12 +21,14 @@ resolution. The multidimensional heuristic process (MHP)" is the review's named 
 
 - **The problem it addresses is combinatorial.** Tuning "expression levels and balance the lengthy
   biosynthetic pathway requires simultaneous probing of all the synthetic genes at various continuous
-  levels of gene expression", across pathways of up to a dozen enzymatic steps (§Transcriptional
-  Control, pp. 5–6).
-- **It is the strategy behind four Table 2 rows**, more than any other named method there: α-ionone at
-  480 mg/L, β-ionone at 500 mg/L (as "modular metabolic engineering"), lycopene at 1500 mg/L and
-  astaxanthin at 320 mg/L, all in *E. coli*, three of them qualified as "with transcription and
-  translation control" (count of Table 2 rows naming the method, p. 3; ingest observation).
+  levels of genetic expressions", across pathways that "usually comprise[] more than 10 enzymatic
+  steps" (§Transcriptional Control, pp. 5–6).
+- **It is named in three Table 2 rows**: α-ionone at 480 mg/L, lycopene at 1500 mg/L and astaxanthin
+  at 320 mg/L, all in *E. coli*, two of them qualified as "with transcription and translation control"
+  (count of Table 2 rows naming the method, p. 3; ingest observation). Two further rows — β-ionone at
+  500 mg/L and viridiflorol at 25.7 g/L — read "modular metabolic engineering with transcription and
+  translation control" instead; the review never equates the two names, so they are not counted here
+  (ingest observation).
 - **It pairs transcriptional with translational control** rather than choosing between them, which is
   how the review's two middle tiers (Fig. 3, p. 4) are meant to be used together.
 - **The review gives it no procedure.** No number of rounds, no library size, no selection criterion

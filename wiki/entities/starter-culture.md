@@ -13,7 +13,7 @@ updated: 2026-10-27
 **Definition:** The defined inoculum an industrial fermentation needs in place of a traditional one.
 In [[khan-2026-water-kefir]] its absence is the stated problem: "the lack of defined starter cultures
 and optimised fermentation parameters often leads to inconsistent production across fermentation
-cycles in the industrial setting" (§Introduction, p. 2).
+cycles in the industrial setting" (§opening section, p. 2).
 
 ## Key Details
 
@@ -21,9 +21,9 @@ cycles in the industrial setting" (§Introduction, p. 2).
 
 - **The demand is commercial.** "To meet the growing consumer demand for healthy and sustainable
   fermented foods, industrial scale production and the development of defined starter cultures have
-  become increasingly attractive" (§Introduction, p. 2).
+  become increasingly attractive" (§opening section, p. 2).
 - **The proposed route is computational.** "GSMM has emerged as a promising approach to developing
-  defined starter cultures for traditional fermented foods" (§Introduction, p. 2) — the review's whole
+  defined starter cultures for traditional fermented foods" (§opening section, p. 2) — the review's whole
   argument is that a [[synthetic-microbial-community]] designed from
   [[genome-scale-metabolic-model]]s can be that starter.
 - **What a traditional inoculum gives up.** [[water-kefir-grains]] vary "based on their geographical
@@ -48,5 +48,5 @@ comparison between designed communities and the traditional grain inoculum is on
 
 ## Sources
 
-- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Introduction, p. 2; §A roadmap…,
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §opening section, p. 2; §A roadmap…,
   p. 4; §Regulatory and safety considerations…, pp. 14–15

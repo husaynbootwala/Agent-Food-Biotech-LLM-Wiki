@@ -126,7 +126,7 @@ Register entries that involve this page:
   representation is meant to close. See [[plm4alg]].
 - **The clinical definition the task rests on** is two-part: "for a substance to be allergenic, it
   must induce IgE production during sensitization, involving dendritic cells, T cells, and B cells,
-  and trigger clinical reactions upon subsequent exposures" (§INTRODUCTION, p. 2). No sequence
+  and trigger clinical reactions upon subsequent exposures" (§INTRODUCTION, p. 1). No sequence
   classifier observes either part; all of them predict a label, not a clinical outcome (ingest
   inference).
 - **The scale of the problem, as the paper gives it**: "over 30% of the U.S. population has been

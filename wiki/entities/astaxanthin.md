@@ -11,7 +11,7 @@ updated: 2026-10-27
 # Astaxanthin
 
 **Definition:** A C40 ketocarotenoid made from [[beta-carotene]] by the hydroxylase CrtZ and the
-ketolase CrtW, with three results in the review and the only one of its 15 tabulated products
+ketolase CrtW, with three results in Table 2 and one of the few of its 17 tabulated products
 whose strategy is a process variable rather than a genetic one (scan of the strategy column of all 34
 Table 2 rows; ingest observation) ([[chen-2020-terpenoid-flavor]] Fig. 2, p. 4; Table 2, p. 3).
 

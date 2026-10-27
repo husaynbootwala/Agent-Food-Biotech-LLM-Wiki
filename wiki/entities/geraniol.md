@@ -18,7 +18,7 @@ how much the choice of [[terpene-synthase]] alone can decide a titer
 
 ### In [[chen-2020-terpenoid-flavor]]
 
-- **Screening natural diversity beat engineering, by more than tenfold.** "More active geraniol
+- **Natural geraniol synthases differ from one another by more than tenfold.** "More active geraniol
   synthase (GES) from *Catharanthus roseus* was identified from 9 GESs from various hosts, among which
   the geraniol titers differ by more than 10-fold" (§Translational…, p. 7). The review offers this as
   evidence that "probing the natural diversity is another effective way to find a good starting

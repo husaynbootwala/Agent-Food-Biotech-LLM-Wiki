@@ -137,7 +137,7 @@ preserved as the vessel grows (§3, p. 5).
   evolve-then-sequence logic used for tolerance (§OUTLOOK, p. 8). See
   [[adaptive-laboratory-evolution]].
 - **What it asks of a strain is framed as a property to select for**: "fermentation friendly" strains
-  "able to better withstand the inherent stress of large-scale fermentation" (§OUTLOOK, p. 8).
+  "able to better withstand the inherent stress of large-scale fermentation" (§OUTLOOK, p. 9).
 - **One result in the review is at industrial scale**: >130 g/L [[beta-farnesene]] in 200 000 L
   bioreactors, after >30 strain improvement steps (§Genomic…, p. 7). Every other row of Table 2 states
   no vessel or volume (ingest observation).
@@ -161,7 +161,7 @@ preserved as the vessel grows (§3, p. 5).
 - **The proposed remedy is a designed community** rather than tighter process control: a
   [[synthetic-microbial-community]] built from [[genome-scale-metabolic-model]]s, giving "robust,
   substrate-specific defined communities with the potential to enhance industrial scalability"
-  (§Challenges…, p. 13).
+  (§Challenges…, p. 12).
 - **Ethanol is the regulatory variable at scale**: "another important regulatory consideration for
   most fermented beverages is ethanol content. Producers must comply with applicable national or
   regional legislation" (§Regulatory and safety considerations…, p. 15).

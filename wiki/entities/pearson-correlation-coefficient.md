@@ -23,7 +23,7 @@ one on [[k-mer-frequency]].
 - The two lists correlated are not predictions and labels but **frequency vectors**: "We measure this
   maintenance ability by comparing the Pearson correlation coefficient between two lists of k-mer
   frequencies from natural and model-designed sequences." With *k* = 6 there are 4⁶ = 4,096 entries in
-  each list (4 bases to the sixth power; ingest arithmetic).
+  each list (4 bases to the sixth power; ingest observation).
 - Scored this way, [[multinomial-diffusion-model]] is best on all four benchmarks and
   [[position-specific-scoring-matrix]] sampling is the negative control that fails
   ([[du-2024-synthetic-promoter]] p. 5; p. 14).

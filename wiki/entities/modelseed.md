@@ -36,12 +36,13 @@ updated: 2026-10-27
 
 ### In [[khan-2026-water-kefir]]
 
-- **It is the most-reused resource in Table 3**: its database appears in the Database column of five
+- **It is the most-reused resource in Table 3**: its database appears in the Database column of six
   of the nine reconstruction tools — ModelSEED, ModelSEED 2.0, gapseq, Merlin 4.0, Reconstructor and
   AuReMe (count of rows naming ModelSEED in that column; ingest observation) (Table 3, p. 9).
-- **It is one of only three tools that annotate the genome themselves**, through RAST, with Merlin
-  4.0 (via plugins) and AuReMe (via Pathway Tools outputs) (count of the Genome Annotation column;
-  ingest observation).
+- **It is one of four tools whose Genome Annotation cell reads `Yes`**, and the only approach named
+  twice: ModelSEED and ModelSEED 2.0 both annotate "via RAST214", while Merlin 4.0 does it "via
+  plugins" and AuReMe "via Pathway Tools outputs" — so of the four, only the two ModelSEED rows
+  annotate with a tool of their own (count of the Genome Annotation column; ingest observation).
 - **Neither version models communities directly**, which is the capability the review needs; both are
   recorded "Not directly" (Table 3, p. 9).
 
@@ -57,4 +58,4 @@ No quantitative value is reported for this tool in [[khan-2026-water-kefir]].
 
 ## Sources
 
-- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Step 2, pp. 7–8; Table 3, p. 9
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Genome annotation and GEM reconstruction, p. 8; Table 3, p. 9

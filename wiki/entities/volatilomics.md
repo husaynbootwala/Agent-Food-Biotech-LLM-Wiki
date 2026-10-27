@@ -22,8 +22,8 @@ a layer of its own alongside metabolomics and the one whose output is most speci
   redundancy for the major metabolites "whereas volatile compound production appeared to be more
   species-specific" (Table 1, p. 3) — which makes volatilomics the measurement that decides whether a
   designed community tastes like the original. See [[core-microbiome]].
-- **Three of the nine studies in Table 1 use it** (volatilomics alone; metagenetics plus
-  volatilomics; and the two metagenomics/metabolomics/volatilomics studies) (count of Table 1 rows
+- **Four of the nine studies in Table 1 use it** (volatilomics alone; metagenetics plus
+  volatilomics; and two metagenomics/metabolomics/volatilomics studies) (count of Table 1 rows
   naming it; ingest observation) (Table 1, p. 3).
 - **Its results are substrate-dependent**: one study "investigated the volatilome of WK fermentations
   using either white sugar or dried figs as substrates" and found "differences in volatile compound
@@ -35,7 +35,9 @@ a layer of its own alongside metabolomics and the one whose output is most speci
   volatilomics branch, though its metabolomics branch outputs "Metabolome & Volatilome data"
   ([[extracted/khan-2026-water-kefir/gaps.md|gaps]] item 1; ingest observation).
 - Methodologically it sits inside metabolomics: "Metabolomics, including volatilomics, identifies and
-  quantifies biochemical compounds using techniques, including HPLC, GC-MS, LC-MS and NMR"
+  quantifies biochemical compounds using techniques, including High-Performance Liquid Chromatography
+  (HPLC), Gas Chromatography-Mass Spectrometry (GC-MS), Liquid Chromatography-Mass Spectrometry
+  (LC-MS) and Nuclear Magnetic Resonance Spectroscopy (NMR)"
   (§Limitations…, p. 4).
 
 ## Quantitative Data

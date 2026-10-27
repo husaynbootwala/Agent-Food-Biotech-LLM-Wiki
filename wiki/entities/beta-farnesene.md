@@ -29,7 +29,9 @@ Optimization, p. 7).
   argument that C10 and C40 products are held back because GPP and GGPP "are not as readily available
   as FPP (C15)" (§OUTLOOK, p. 8).
 - **It is the one result in the source reported at industrial scale.** Every other one of the 34
-  Table 2 rows states no vessel, mode or volume (scan of all 34 rows and of the body text;
+  Table 2 rows states a vessel or a volume, though the body text supplies a process mode for several
+  of them — fed-batch for β-carotene at 2.0 g/L, lycopene at ~2.4 g/L and zeaxanthin at 722 mg/L,
+  batch for the 1,8-cineole and linalool results (scan of all 34 rows and of the body text;
   ingest observation), so this titer is not comparable with them (§7.7).
 
 ## Quantitative Data

@@ -72,16 +72,16 @@ specificity remains difficult due to the dynamic and transient nature of transit
   This renders functional assignment of terpene synthases, a daunting task and limiting the possibility
   of in silico screening to find the best enzymes until such time as the fine details of
   structure−function relationships have been clearly established" (§Diversification of Terpenoid
-  Structures, p. 3).
+  Structures, p. 4).
 - **The prediction attempt is reported with its limit**: "a computer-aided predictive framework has
   been established to predict the activity of terpene synthases, although the scope is limited to
-  several successful cases" (p. 3). No model is named, no benchmark given (ingest observation).
+  several successful cases" (p. 4). No model is named, no benchmark given (ingest observation).
 - **The workaround is experimental throughput, not better models.** Because function cannot be
   predicted, the review's answer is to build a precursor-rich host and screen candidates in it —
   which is how the [[beta-copaene]], [[cubebol]] and [[viridiflorol]] synthases were found
   (§Diversification…, pp. 3–4). See [[terpene-synthase]].
 - **It is the wiki's earliest source on this gap, and the one that answers it with screening rather
-  than with a model** (comparison over the twelve source pages; ingest observation). Its remedy is to
+  than with a model** (comparison over the sixteen source pages; ingest observation). Its remedy is to
   build a host rich in precursor and test candidate enzymes in it, where the later sources on this
   page answer the same problem with learned sequence representations.
 

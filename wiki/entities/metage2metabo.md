@@ -48,7 +48,7 @@ composition of the user-defined growth medium, also known as seeds" (§Step 3, p
   applied — at the cost of flux accuracy (ingest inference). See [[metagenome-assembled-genome]].
 - **It is the community step of AuReMe** in Table 3 ("Yes, via Metage2Metabo126"), which is how a
   bottom-up reconstruction tool acquires community modelling it does not have itself (Table 3, p. 9).
-- **Key-species identification is its downstream use**, with CoMiDA, which "can identify a minimum
+- **Key-species identification is the step it feeds**, though the review names only CoMiDA and MiSCoTo there and does not tie Metage2Metabo to it (ingest inference). CoMiDA, which "can identify a minimum
   set of species that can collectively produce a set of desired target metabolites from a
   user-defined set of available substrates" (§Step 4, p. 9).
 

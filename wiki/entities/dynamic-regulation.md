@@ -62,14 +62,14 @@ pp. 9–10).
   "identified FPP-responsive promoters, PrstA and PgadE, that would enhance or suppress gene expressions
   with FPP accumulation, respectively. When the upstream mevalonate pathway enzymes are controlled by
   PgadE and the downstream sesquiterpene synthase is controlled by PrstA, the biosynthetic pathway was
-  seen to be well balanced with no FPP detected" (§Transcriptional Control, p. 5). See
+  seen to be well balanced with no FPP detected" (§Transcriptional Control, p. 6). See
   [[farnesyl-pyrophosphate]].
 - **The transferred result**: "by using a similar strategy, [[zeaxanthin]] concentration produced by
   *E. coli* was increased 2-fold" (p. 5), and Table 2 credits its 722.46 mg/L zeaxanthin row to
   "dynamic promoter control" (p. 3).
 - **A second dynamic mechanism is named**: ergosterol-repressed promoters in
   [[saccharomyces-cerevisiae]] that "repress gene expression when ergosterol accumulates. It creates a
-  feed-back control loop at transcriptional level" (p. 5). See [[feedback-inhibition]].
+  feed-back control loop at transcriptional level" (p. 6). See [[feedback-inhibition]].
 - **And a light-driven one**: the blue-light transcription factor EL222, drawn in Fig. 3 switching
   between a dark and a blue-light state on DNA (Fig. 3, p. 4).
 - The absence of detected FPP is the review's criterion for a balanced pathway — a negative measurement

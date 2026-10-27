@@ -18,7 +18,7 @@ updated: 2026-10-27
 
 **One-line summary:** A catalytically dead [[cas12a]] fused to the *E. coli* transcription activator
 [[soxs]] both represses and activates genes in [[corynebacterium-glutamicum]] depending only on where
-its crRNA binds, and the resulting system — nine regulated targets in one strain — raised
+its crRNA binds, and the resulting system — ten regulated targets in one strain — raised
 [[shikimic-acid]] 27-fold and [[l-serine]] 10-fold over the parent (Abstract, p. 1; §3.3–3.4,
 pp. 7–9).
 
@@ -60,7 +60,7 @@ trace, transcription-level panel and byproduct measurement the Results rely on
   that gap, and does it with a single fusion rather than two orthogonal machines.
 - **A mapped binding-site dependence:** six crRNA positions tested across 61–132 bp upstream, with −91
   best and −72 indistinguishable from the control, which the authors read as periodicity (§3.1, p. 5).
-- **Nine-target regulation in one strain** (SYY-17: four genes repressed, five activated), and
+- **Ten-target regulation in one strain** (SYY-17: four genes repressed, six activated), and
   six-target regulation in another (SER-12), using Cpf1's native ability to process a crRNA array
   (§3.3–3.4, pp. 7–9).
 - **27-fold and 10-fold product increases** without a knockout, and — for L-serine — explicitly without
@@ -149,7 +149,7 @@ has to be read off Table 1's plasmid list together with the gene matrices under 
 
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
-| SA increase over the original strain, nine targets regulated | 27 | -fold | *C. glutamicum* ATCC 13032 SYY-17 (repressed *aroK*, *pyk*, *ptsH*, *hdpA*; activated *iolP*, *tkt*, *aroG*, *aroB*, *aroD*, *aroE*; plasmid *aroG*^S180^) | flask | 500 mL baffled flask, fermentation medium I, 120 g/L glucose, 30 °C, 200 rpm, 72 h, 1 mM IPTG | Abstract, p. 1; §3.3, p. 8 |
+| SA increase over the original strain, ten targets regulated | 27 | -fold | *C. glutamicum* ATCC 13032 SYY-17 (repressed *aroK*, *pyk*, *ptsH*, *hdpA*; activated *iolP*, *tkt*, *aroG*, *aroB*, *aroD*, *aroE*; plasmid *aroG*^S180^) | flask | 500 mL baffled flask, fermentation medium I, 120 g/L glucose, 30 °C, 200 rpm, 72 h, 1 mM IPTG | Abstract, p. 1; §3.3, p. 8 |
 | L-serine increase over the control strain, six targets regulated | 10 | -fold | *C. glutamicum* ATCC 13032 SER-12, a Δ*sdaA* chassis (repressed *glyA*, *pyk*, *gnd*; activated *serA*, *serB*, *serC*; plasmid *serA*^fbr^) | flask | 500 mL baffled flask, fermentation medium II, 100 g/L glucose, 30 °C, 200 rpm, 72 h, 1 mM IPTG | Abstract, p. 1; §3.4, p. 9 |
 | SA increase, all four genes repressed | nearly 9 | -fold | *C. glutamicum* SYY-11 (*pyk*, *aroK*, *ptsH*, *hdpA* repressed) | flask | as for SA above | §3.3, p. 7 |
 | SA increase, *aroG* activated | 12.33 | -fold | *C. glutamicum* SYY-14 | flask | as for SA above; the strain also carries plasmid *aroG*^S180^ | §3.3, p. 8 |
@@ -182,7 +182,7 @@ beside these (§7.7).
   → [[extracted/yin-2024-dcpf1-glutamicum/tables/table-1.md|table]]
 - **Table 2** (p. 3): the eight strain rows, given as ranges. Read via: `layout-tool`, `visual`.
   → [[extracted/yin-2024-dcpf1-glutamicum/tables/table-2.md|table]]
-- **Fig. 1** (p. 5): the fusion cloning scheme, the activation mechanism, the five fusions compared,
+- **Fig. 1** (p. 4): the fusion cloning scheme, the activation mechanism, the five fusions compared,
   and the six crRNA positions. Read via: `visual`.
   → [[extracted/yin-2024-dcpf1-glutamicum/figures/fig-1.md|description]]
 - **Fig. 2** (p. 5): repression by each fusion, simultaneous GFP activation and RFP repression, and the
@@ -248,6 +248,10 @@ there:
   against *aroK* everywhere else (gaps item 6). All transcribed as printed.
 - **Table 2 gives strain ranges, not genotypes** (item 7), which is why the mapping above had to be
   reconstructed.
+- ***ptsH* appears on both sides of the same section.** §3.3 first says the system was used "to
+  activate the expression of genes ptsH, iolP, and tkt" (p. 7), then twice lists *ptsH* among the
+  repressed genes on the same page. Table 1 and the Figure 3b matrix both put it with the repressed
+  genes, so the wiki follows them (ingest inference) (gaps item 9).
 
 ## Entities
 

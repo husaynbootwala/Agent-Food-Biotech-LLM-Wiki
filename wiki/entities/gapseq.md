@@ -43,7 +43,7 @@ reference database and proprietary Linear Programming-based algorithm" (Table 3,
   Tools), which matters because the review's whole target is a community rather than a single
   organism (count of the Community modelling column of Table 3; ingest observation).
 - **Its database is its own, assembled from others** — [[uniprot]], TCDB and the ModelSEED database —
-  which is the only one of the nine Database cells that names an assembly of other resources rather than a single external one (scan of the Database column of Table 3; ingest observation)
+  which is the only one of the nine Database cells that names a database of the tool's own rather than only external ones — three others name several external resources, but none names its own (scan of the Database column of Table 3; ingest observation)
   (Table 3, p. 9).
 
 ## Quantitative Data
@@ -59,4 +59,4 @@ No quantitative value is reported for this tool in [[khan-2026-water-kefir]].
 
 ## Sources
 
-- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Step 2, pp. 7–8; Table 3, p. 9
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Genome annotation and GEM reconstruction, p. 8; Table 3, p. 9

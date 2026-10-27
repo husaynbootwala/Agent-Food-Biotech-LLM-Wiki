@@ -24,7 +24,7 @@ Structures, p. 3; §OUTLOOK, p. 8).
   [[beta-farnesene]] and 25.7 g/L [[viridiflorol]] — are both C15 (Table 2, p. 3).
 - **It is the signal as well as the substrate.** FPP-responsive promoters PrstA and PgadE were found by
   whole-genome transcript assay and used to balance a pathway so that "no FPP detected" remained,
-  enhancing or suppressing expression with FPP accumulation (§Transcriptional Control, p. 5). See
+  enhancing or suppressing expression with FPP accumulation (§Transcriptional Control, p. 6). See
   [[dynamic-regulation]].
 - **It feeds back on its own supply.** MK from [[saccharomyces-cerevisiae]] "is subjected to feedback
   inhibition by DAMPP, GPP and FPP" (§Pathway Design, p. 2). See [[feedback-inhibition]]. *(The source

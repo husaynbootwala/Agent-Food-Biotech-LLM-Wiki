@@ -27,7 +27,7 @@ updated: 2026-10-27
   metabolic engineering with transcription and translation control", and 183 mg/L in
   *S. cerevisiae* by "enzyme engineering to increase CCD activity" (Table 2, p. 3).
 - **A second route to it goes through carbon loss rather than through CCD activity.** In *E. coli*
-  "screening for a more active CCD enzyme … led to an improved production of β-ionone by significantly
+  "to screen for a more active CCD enzyme … led to an improved production of β-ionone by significantly
   diminishing carbon loss into secondary reactions" (§Translational…, p. 6).
 
 ## Quantitative Data

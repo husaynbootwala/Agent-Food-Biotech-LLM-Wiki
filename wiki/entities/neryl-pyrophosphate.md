@@ -19,7 +19,8 @@ used to build monoterpenoid routes that do not compete with the host's own preny
 ### In [[chen-2020-terpenoid-flavor]]
 
 - **It was found in plants, not designed.** "cis-prenyltransferases that synthesize NPP, Z,E-FPP, or
-  Z,Z-FPP were discovered in the trichome of tomatoes, providing additional sources to diversify the
+  Z,Z-FPP were discovered in the trichrome of tomatoes" — printed "trichrome" for "trichome"
+  ([[extracted/chen-2020-terpenoid-flavor/gaps.md|gaps]] item 12) — ", providing additional sources to diversify the
   terpenoid backbones" (§Diversification…, p. 3).
 - **Its value is orthogonality.** "Since the endogenous yeast FPP synthase cannot metabolize NPP,
   incorporating the orthogonal pathway reduced carbon loss by avoiding the competition from FPP

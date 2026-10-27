@@ -29,7 +29,7 @@ novo*.
 | Inputs | for generation, random sequences drawn from a 0-order Markov chain as x̂_T, plus a seed; for training, one-hot encoded natural sequences as a tensor of shape (N × L × 4) ([[du-2024-synthetic-promoter]] pp. 12–13) |
 | Outputs | denoised sequences x̂₀, "the required novel samples" ([[du-2024-synthetic-promoter]] p. 13). The architecture is a classifier over the four bases at every position, so the output is a sequence, not a score |
 | Training data | four benchmarks: 14,098 *E. coli* K12 MG1655 50 bp σ70 promoters (Thomason et al.), 13,972 *E. coli* 165 bp regions (Johns et al.), 102,954 *S. cerevisiae* 80 bp core promoters (Vaishnav et al.) and 4,238 *S. cerevisiae* 1,000 bp regulatory sequences (Zrimec et al.); 90% used for training and 10% held out ([[du-2024-synthetic-promoter]] pp. 3–4, 12) |
-| Performance | best of four generative models on five of six criteria — lowest GC-content JS divergence at 50 and 165 bp (beaten by [[dirichlet-diffusion-score-model]] at 1,000 bp), highest 6-mer [[pearson-correlation-coefficient]] on all four benchmarks, highest intra-sample [[edit-distance]] across 100 seeds (p = 1.7 × 10⁻¹⁶ against DDSM), highest inter-motif enrichment at 16–18 bp, and signal decoupling better than [[generative-adversarial-network|WGAN]] on 34/36 motif pairs and than DDSM on 24/36. *In vivo*, 24 of 24 designs functional, best at 119% of [[bba-j23119]] ([[du-2024-synthetic-promoter]] pp. 4–7) |
+| Performance | leads the four generative models on the criteria that rank them — lowest GC-content JS divergence at 50 and 165 bp (beaten by [[dirichlet-diffusion-score-model]] at 1,000 bp), highest 6-mer [[pearson-correlation-coefficient]] on all four benchmarks, highest intra-sample [[edit-distance]] across 100 seeds (p = 1.7 × 10⁻¹⁶ against DDSM), highest inter-motif enrichment at 16–18 bp, and signal decoupling better than [[generative-adversarial-network|WGAN]] on 34/36 motif pairs and than DDSM on 24/36. *In vivo*, 24 of 24 designs functional, best at 119% of [[bba-j23119]] ([[du-2024-synthetic-promoter]] pp. 4–7) |
 | Validation details | both. Computational: the six-metric criteria set plus a 60-epoch robustness sweep and a 36-pair signal-decoupling simulation ([[du-2024-synthetic-promoter]] pp. 4–6). Experimental: 24 designs cloned into pMDM-P15A-DT5-RiboJ-B0034-SFGFP-B0015 and measured as sfGFP fluorescence per OD₆₀₀ in *E. coli* NEB 5-alpha, in triplicate (p. 7; §Intensity measurement, p. 15). **The designs built were chosen by a [[convolutional-neural-network]] predictor from MDM output, and no competitor's designs were built**, so the *in vivo* result validates the MDM-plus-predictor pipeline, not MDM against DDSM or WGAN (ingest inference, from the absence of any other designed construct in Fig. 4 and in §Construction of recombinant plasmid) |
 | Code or weights | code only, in two places: a dedicated repository, https://github.com/WangLabTHU/MDM, "including all codes needed for replication", and inside the [[gpro]] package, https://github.com/WangLabTHU/GPro. Processed benchmarks are at https://doi.org/10.5281/zenodo.13847934. No trained weights are offered; the raw data for the robustness and decoupling analyses "cannot be deposited in a public repository due to its large size" ([[du-2024-synthetic-promoter]] key resources table, p. 11; §Data and code availability, p. 9) |
 | Source wording | "we introduce the multinomial diffusion model (MDM) for promoter sequence design"; "Multinomial diffusion model is a type of generative model that reconstructs samples from completely random initial sequence" ([[du-2024-synthetic-promoter]] Abstract, p. 2; §MDM training process, p. 12) |
@@ -74,7 +74,7 @@ novo*.
   computational resources and time", and the cost is in sampling, not training: "the major
   computational bottleneck lies in the sampling process rather than in training." On one GeForce RTX
   3090 the maximum sampling batch is 10,000 at 50 bp and 8 at 1,000 bp — a drop by a factor of 1,250
-  in batch size for a twentyfold increase in length (10,000 ÷ 8 against 1,000 ÷ 50; ingest arithmetic).
+  in batch size for a twentyfold increase in length (10,000 ÷ 8 against 1,000 ÷ 50; ingest observation).
 - **It loses at 1,000 bp.** GC-content divergence is the one metric where DDSM is better, and it is
   better exactly on the longest benchmark (Fig. 2D, p. 5).
 - **Why it works is not established.** "the key model structures or data features fundamentally
@@ -119,7 +119,7 @@ Register entries that involve this page:
 - **contrasts-with** [[generative-adversarial-network|WGAN]] (the baseline it replaces; same research group)
 - **contrasts-with** [[dirichlet-diffusion-score-model]] (the closest competitor, and the one that beats it at 1,000 bp)
 - **contrasts-with** [[promodiff]] (continuous diffusion transferred to discrete data)
-- **introduced-in** [[du-2024-synthetic-promoter]]
+- **introduced-in** [[du-2024-synthetic-promoter]] as a promoter-design method; the multinomial diffusion formulation itself is credited there to Hoogeboom et al. (reference 22)
 - **used-by** [[gpro]] (the package that ships it)
 - **produces** [[promoter]] sequences for [[escherichia-coli]] and [[saccharomyces-cerevisiae]]
 - **validated-by** [[convolutional-neural-network]] (the predictor that ranked its output before building)

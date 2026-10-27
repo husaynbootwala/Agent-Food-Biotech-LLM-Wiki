@@ -62,8 +62,9 @@ the yellow ends of a linear gene model, labelled "5′UTR" and "3′UTR", inside
   secondary structure around the 5′ UTR regions in *S. cerevisiae* is effective to reduce protein
   translation" (§Translational…, p. 6) — used here to turn expression down rather than up, which is
   what pathway balancing needs.
-- The review gives no sequence, no measured expression range and no tool for designing these regions
-  (ingest observation).
+- **It does give one measured result**: "The 5′ UTR regions of Dxs, Idi, and β-carotene biosynthetic
+  enzymes were systematically optimized, resulting in 13-fold increase in β-carotene yield"
+  (§Translational…, p. 6). No sequence and no design tool is given anywhere (ingest observation).
 
 ## Quantitative Data
 

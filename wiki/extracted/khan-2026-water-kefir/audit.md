@@ -15,7 +15,7 @@ references_extracted: 236
 headings_total: 19
 headings_in_fulltext: 19
 text_poor_pages: []
-open_gaps: 6
+open_gaps: 7
 ---
 
 # Extraction audit — khan-2026-water-kefir

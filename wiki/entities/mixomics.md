@@ -39,9 +39,10 @@ second of the two integration tools named on [[khan-2026-water-kefir]]'s concept
 - **Its limitation is the review's standing theme**: it "requires preprocessing of input data (e.g.,
   data normalisation)" (Table 2, p. 6), and normalisation is one of the four preprocessing steps drawn
   on Figure 1, alongside quality control, transformation and missing-data imputation (Fig. 1, p. 5).
-- **It shares the widest input range in Table 2 with [[mofa]]** — five omics types each — where most
-  of the twelve tools accept two or three (comparison across the Omics Data Integrated column of
-  Table 2; ingest observation).
+- **It names five omics types, more than any other tool in Table 2 except [[mofa]], which also names
+  five**, where seven of the twelve accept two or three (comparison across the Omics Data Integrated
+  column; ingest observation). OmicsAnalyst is outside that comparison: its cell reads "Any
+  normalised meta-omics data" rather than a list.
 - Being an R package is itself the stated advantage of mCIA as well ("available as an R package"),
   so the review treats ecosystem fit as a selection criterion (Table 2, p. 6).
 

@@ -48,7 +48,7 @@ framework governs food enzyme safety assessment, and as the authority behind the
   QPS list and novel-food regulation, which the review describes in more detail.
 - **For engineered organisms the FDA does not act alone**: it "works with the Environmental
   Protection Agency and the U.S. Department of Agriculture to ensure genetically modified microbes
-  used in food are safe for people and the environment" (p. 15).
+  used in food are safe for people and the environment" (p. 14).
 - The review gives no GRAS notice, dossier or timeline for any water-kefir organism
   (§Regulatory and safety considerations…, pp. 14–15; ingest observation).
 

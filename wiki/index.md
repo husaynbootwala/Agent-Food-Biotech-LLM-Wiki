@@ -21,7 +21,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   and Fragrance Synthesis* (2020). Review of how E. coli and S. cerevisiae are engineered to make
   flavour and fragrance terpenoids: four routes to the C5 precursors compared on energetics, then
   transcriptional, translational and genomic tools, then 34 published titers. The wiki's earliest
-  source, and its second without a computational model.
+  source, and one of three that engineer organisms without a computational model.
 - [[xiao-2025-ml-omics]]: *Recent Advances in Integrating Machine Learning with Omics Approaches in Food
   Science and Nutrition Research* (2025). Review of classical and deep ML on omics data for food composition,
   quality, safety, flavour and personalised nutrition, with a guide to data-quality and interpretability problems.
@@ -50,7 +50,7 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
 - [[khan-2026-water-kefir]]: *Water kefir as a paradigm for multi-omics and genome-scale metabolic
   modelling in fermented food* (2026). Review arguing that water kefir is simple enough to model and
   rich enough to be worth modelling: a census of its omics studies, a roadmap for an integrated
-  multi-omics study, and a five-step workflow for designing a minimal synthetic community to replace
+  multi-omics study, and a six-step workflow for designing a minimal synthetic community to replace
   the grain inoculum. The wiki's second traditional-fermentation source, and the first to treat a
   microbial community as the thing being designed and regulated.
 - [[li-2026-baijiu-yeasts]]: *Screening and Identification of Ester-Producing Strains From Fengxiang
@@ -65,18 +65,20 @@ Extraction folders (`extracted/`) are not pages and are not listed; each source 
   what a larger protein language model is worth on a downstream task.
 - [[yin-2024-dcpf1-glutamicum]]: *Rewiring Metabolic Flux in Corynebacterium glutamicum Using a
   CRISPR/dCpf1-Based Bifunctional Regulation System* (2024). A dead Cpf1 fused to the *E. coli*
-  activator SoxS represses or activates a gene depending only on where its crRNA binds; nine targets
-  regulated in one strain raised shikimic acid 27-fold and L-serine 10-fold. The wiki's first source
+  activator SoxS represses or activates a gene depending only on where its crRNA binds; ten targets
+  regulated in one strain raised shikimic acid 27-fold, and a six-target strain raised L-serine
+  10-fold. The wiki's first source
   that rewires a pathway without touching the genome — and it reports no titer.
 - [[du-2024-synthetic-promoter]]: *Synthetic promoter design in Escherichia coli based on
   multinomial diffusion model* (2024). A discrete diffusion model generates 50 bp *E. coli*
   promoters and is benchmarked against two other diffusion models and a WGAN on six criteria; 24
-  designs were built and all 24 worked, the best at 119% of BBa_J23119. The wiki's first primary
-  study of generative sequence design, and its first *in vivo* test of fully *de novo* DNA.
+  designs were built and all 24 worked, the best at 119% of BBa_J23119. The wiki's first primary study of
+  generative **DNA** design — [[steuer-2026-bitter-peptides]] and [[ren-2026-protein-generation]] came
+  first for peptides and proteins — and its first *in vivo* test of fully *de novo* DNA.
 - [[li-2024-phenolic-acids]]: *Recent Advances in Microbial Metabolic Engineering for Production of
   Natural Phenolic Acids* (2024). Review of microbial cell factories for the fourteen phenolic acids:
   precursor supply into the shikimate pathway, one engineered branch per acid, and dynamic regulation
-  against product toxicity. The wiki's first source on small-molecule production, and one of two that
+  against product toxicity. The wiki's first source on small-molecule production, and one of three that
   engineer organisms without a computational model.
 - [[shi-2026-ai-enzyme-engineering]]: *Artificial Intelligence-Driven Enzyme Engineering from Structural
   Prediction to De Novo Design* (2026). Review of AI across prediction, redesign and de novo design of

@@ -92,7 +92,7 @@ here only as the paper states them ([[extracted/du-2024-plm4alg/gaps.md|gaps]] i
   then the higher-performing combinations re-checked by 5-fold cross-validation. "Due to limited computation
   resources, random data set divisions were not performed during the grid search" (§Performance of
   pLMs-Based Models, p. 6).
-- **Hardware ceiling, stated as a limit on use:** sequences above 900 residues were excluded because
+- **Hardware ceiling, stated as a limit on use:** sequences above 900 residues were excluded "due to the limited sequence availability"; separately,
   "the computational requirements for embeddings become enormous, surpassing the capabilities of our
   test setup with 80 GB RAM and 40 GB GPU memory" (§Comparison with Existing Methods, pp. 6–7).
 - **Sequence length range covered:** 0 to 900 residues, most below 400 (Fig. 2, p. 3).
@@ -120,7 +120,7 @@ here only as the paper states them ([[extracted/du-2024-plm4alg/gaps.md|gaps]] i
 - **Accuracy rises with embedding width, monotonically across all five models** (Table 2, p. 5), and
   the paper attributes this to information retained by the encoder: "a higher output dimension means
   that the encoder preserved more information after the encoding process" (§Performance…, p. 6).
-- **All five beat every comparator in the table on the metrics reported** — but the paper says
+- **All five beat every comparator on accuracy, though not on every metric — AlgPred 2.0's sensitivity of 94.04% exceeds four of the five, and "not specified-3" has a higher specificity than pLM4Alg-320 (comparison across the rows of Table 2; ingest observation)** — but the paper says
   plainly why that is not a fair contest: "Considering the different data sets used in the listed
   models, it would be unfair to simply state that one performs better than others" (§Comparison…,
   p. 6).
@@ -157,7 +157,7 @@ here only as the paper states them ([[extracted/du-2024-plm4alg/gaps.md|gaps]] i
 | Accuracy range across the five models | 93.4–95.1 | % | n/a | in silico | the full spread from 320 to 2560 dimensions | Table 2, p. 5 |
 | MCC range across the five models | 0.869–0.902 | dimensionless | n/a | in silico | as above | Table 2, p. 5 |
 | AUC range across the five models | 0.981–0.990 | dimensionless | n/a | in silico | as above | Table 2, p. 5 |
-| Accuracy, AlgPred 2.0 (best comparator by ACC) | 92.7 | % | n/a | in silico | 20 150-sequence set; hybrid model with BLAST and MERCI epitope mapping; no SD reported | Table 2, p. 5 |
+| Accuracy, AlgPred 2.0 (the comparator the paper discusses most) | 92.7 | % | n/a | in silico | 20 150-sequence set; hybrid model with BLAST and MERCI epitope mapping; no SD reported | Table 2, p. 5 |
 | Accuracy, AllerTOPv2 | 88.7 | % | n/a | in silico | 4854-sequence set; no SD reported | Table 2, p. 5 |
 | Accuracy, AllergenFP | 87.9 | % | n/a | in silico | 4854-sequence set; no SD reported | Table 2, p. 5 |
 | AUC, AllerStat | 0.878 | dimensionless | n/a | in silico | 21 154-sequence imbalanced set (2248 allergenic) | Table 2, p. 5 |
@@ -181,7 +181,7 @@ here only as the paper states them ([[extracted/du-2024-plm4alg/gaps.md|gaps]] i
 - **Table 1** (p. 4): the six public ESM-2 pretrained models by layers, parameters and output
   dimension, with a footnote on the one excluded. Read via: layout-tool, visual.
   → [[extracted/du-2024-plm4alg/tables/table-1.md|Table 1]]
-- **Table 2** (p. 5): the five pLM4Alg models and nine comparators on ACC, Sn, Sp, MCC, AUC, web
+- **Table 2** (p. 5): the five pLM4Alg models and ten comparators on ACC, Sn, Sp, MCC, AUC, web
   server availability, year and reference. Read via: layout-tool, visual.
   → [[extracted/du-2024-plm4alg/tables/table-2.md|Table 2]]
 - **Fig. 1** (p. 2): (a) the three-stage pipeline from database retrieval to evaluation; (b) the

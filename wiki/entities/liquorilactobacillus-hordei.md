@@ -12,7 +12,7 @@ updated: 2026-10-27
 # Liquorilactobacillus hordei
 
 **Definition:** A lactic acid bacterium of the [[water-kefir]] community, used as a member in two of the
-SynCom studies [[khan-2026-water-kefir]] reports and the one species whose removal visibly changed the product
+SynCom studies [[khan-2026-water-kefir]] reports and the species whose removal visibly changed the product in the one removal experiment the review reports (ingest observation)
 (§Water kefir as a model system…, pp. 2–3).
 
 ## Profile

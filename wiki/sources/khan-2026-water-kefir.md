@@ -30,14 +30,14 @@ the undefined grain inoculum with a defined [[starter-culture]] (Abstract, p. 1)
 The review's problem is industrial reproducibility: "reproducible industrial scale production of
 these traditional fermented foods remains a challenge. The lack of defined starter cultures and
 optimised fermentation parameters often leads to inconsistent production across fermentation cycles
-in the industrial setting" (§Introduction, p. 2). Its proposed answer is to replace the traditional
+in the industrial setting" (§opening section, p. 2). Its proposed answer is to replace the traditional
 inoculum with a designed community, and its claim is that water kefir is the place to try it first, in the review's own words:
 "due to its relatively simple community and substrates which nevertheless offer rich ecological
 interactions and recently established extensive multi-omics insights" (p. 2).
 
 The article then does four things: summarizes what omics studies have found about water kefir
 (Table 1), gives a roadmap and a tool survey for an integrated multi-omics study (Fig. 1, Table 2),
-sets out a five-step [[genome-scale-metabolic-model]] workflow for designing a minimal community
+sets out a six-step [[genome-scale-metabolic-model]] workflow for designing a minimal community
 (Fig. 2, Tables 3–4), and closes on regulation and consumer acceptance.
 
 It is a review and **reports no experiment and no result of its own**; every number in it belongs to
@@ -58,7 +58,7 @@ datasets were generated or analysed during the current study" (p. 15).
   co-extraction through preprocessing to integration, with the three integration strategies named and
   a survey of 12 integration tools (Fig. 1, p. 5;
   [[extracted/khan-2026-water-kefir/tables/table-2.md|Table 2]], p. 6).
-- **A five-step GSMM workflow** for designing a minimal community, with 9 reconstruction tools and 11
+- **A six-step GSMM workflow** for designing a minimal community, with 9 reconstruction tools and 11
   analysis tools tabulated ([[extracted/khan-2026-water-kefir/tables/table-3.md|Table 3]], p. 9;
   [[extracted/khan-2026-water-kefir/tables/table-4.md|Table 4]], p. 10; Fig. 2, p. 12).
 - **A regulatory section**, which is rare in this wiki's sources: EU and US routes, antimicrobial

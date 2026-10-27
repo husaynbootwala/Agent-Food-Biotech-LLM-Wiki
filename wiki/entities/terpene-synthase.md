@@ -43,7 +43,7 @@ Structures, p. 3).
   minor mutation near the active site can result in a totally different product being formed. This
   renders functional assignment of terpene synthases, a daunting task and limiting the possibility of
   in silico screening to find the best enzymes until such time as the fine details of
-  structure−function relationships have been clearly established" (§Diversification…, p. 3). A
+  structure−function relationships have been clearly established" (§Diversification…, p. 4). A
   "computer-aided predictive framework has been established to predict the activity of terpene
   synthases, although the scope is limited to several successful cases". See [[sequence-function-gap]].
 - **The way round the prediction problem is a better screening host.** "Platform organisms with

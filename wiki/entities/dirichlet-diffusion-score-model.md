@@ -61,7 +61,7 @@ DNA design before this work (§INTRODUCTION, p. 2).
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
 | Rank on GC-content JS divergence, 1,000 bp benchmark | best of four | rank | *Saccharomyces cerevisiae*; 1,000 bp regulatory sequences | in silico | 10,000 sequences sampled; divergence averaged over three random seeds; bar values are not labelled on the figure | [[du-2024-synthetic-promoter]] p. 4; Fig. 2D, p. 5 |
-| Motif pairs where DDSM beats MDM on spacer distribution | 12 of 36 | pairs | n/a (simulated JASPAR fungal-motif sequences) | in silico | complement of the stated 24/36 (36 − 24; ingest arithmetic); 36,000 sequences of 50 bp, 13 bp spacer, DDSM 100 epochs | [[du-2024-synthetic-promoter]] p. 6 |
+| Motif pairs where DDSM beats MDM on spacer distribution | 12 of 36 | pairs | n/a (simulated JASPAR fungal-motif sequences) | in silico | complement of the stated 24/36 (36 − 24; ingest observation); 36,000 sequences of 50 bp, 13 bp spacer, DDSM 100 epochs | [[du-2024-synthetic-promoter]] p. 6 |
 | Significance of MDM's higher diversity over DDSM | 1.7 × 10⁻¹⁶ | p value | *Escherichia coli* K12 MG1655; 50 bp σ70 promoter benchmark | in silico | Wilcoxon signed-rank, 100 seeds, 10,000 sequences per seed | [[du-2024-synthetic-promoter]] Fig. 2F, p. 5 |
 | Training epochs used here | 100 | epochs | all four promoter benchmarks | in silico | default learning rate; per-benchmark parameters "vary slightly differently" | [[du-2024-synthetic-promoter]] p. 4 |
 

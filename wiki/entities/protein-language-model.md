@@ -6,7 +6,7 @@ aliases: ["PLM", "PLMs"]
 sources: [wu-2026-food-enzymes, steuer-2026-bitter-peptides, kim-2026-genai-synbio, shi-2026-ai-enzyme-engineering, ren-2026-protein-generation, du-2024-plm4alg]
 model_class: [Deep Learning, GenAI]
 validation: both
-code_or_weights_available: Not stated
+code_or_weights_available: code and weights
 created: 2026-10-16
 updated: 2026-10-27
 ---
@@ -30,7 +30,7 @@ physicochemical patterns from large sequence databases by self-supervised learni
 | Validation details | both. [[du-2024-plm4alg]] is computational only — ten random 8:2 splits, no laboratory test of any prediction (§Performance…, p. 6). [[wu-2026-food-enzymes]]: classifier metrics are computational, while [[maltogenic-amylase]] V296F/K418I ([[pro-prime]]) and [[esm-ezy]]-discovered asparaginases were tested experimentally (Table 1, p. 2; Table 2, p. 5). [[steuer-2026-bitter-peptides]]: generated peptides were synthesized and assessed by an expert human sensory panel (§Results and discussion, p. 2). [[kim-2026-genai-synbio]]: [[progen2]] fine-tuned on CRISPR operons generated Cas9-like effectors that "functioned effectively in human cells" (p. 8), while it also states that PLM "application to synthetic biological systems remains limited" (p. 4) |
 | Code or weights | not stated in any of the six sources; [[du-2024-plm4alg]] releases its own pLM-based models as a web server only (§Web Server Development, p. 4) |
 | Source wording | "the field has increasingly adopted PLMs based on transformer architecture … PLMs capture implicit evolutionary constraints and physicochemical patterns through self-supervised learning on large-scale databases such as UniRef50" ([[wu-2026-food-enzymes]] §2.3.2, p. 6). "Through pretraining on massive unlabeled datasets, PLMs capture physicochemical, structural, functional, and evolutionary information encoded in amino acid sequences" ([[kim-2026-genai-synbio]] p. 3). "ZymCTRL enables the generation of peptides that follow a learned probability distribution that reflects the desired properties present in a given dataset" ([[steuer-2026-bitter-peptides]] §Results and discussion, p. 2) |
-| Classification rationale | `Deep Learning` for the representation-learning role that dominates [[wu-2026-food-enzymes]] §2.3 (pp. 5–6), and `GenAI` because [[wu-2026-food-enzymes]] counts PLMs among the generative tools of de novo design (§1, p. 2; Fig. 1, p. 3), [[steuer-2026-bitter-peptides]] uses one to sample de novo sequences (§Methods, p. 5) and [[kim-2026-genai-synbio]] devotes its PLM section to generation (pp. 3–4) (ingest inference). `validation: both` because sensory, expression and human-cell results exist alongside purely computational classifier metrics (ingest inference). `code_or_weights_available: Not stated` because no source mentions code, weights or a server (synthesis of the citations above) |
+| Classification rationale | `Deep Learning` for the representation-learning role that dominates [[wu-2026-food-enzymes]] §2.3 (pp. 5–6), and `GenAI` because [[wu-2026-food-enzymes]] counts PLMs among the generative tools of de novo design (§1, p. 2; Fig. 1, p. 3), [[steuer-2026-bitter-peptides]] uses one to sample de novo sequences (§Methods, p. 5) and [[kim-2026-genai-synbio]] devotes its PLM section to generation (pp. 3–4) (ingest inference). `validation: both` because sensory, expression and human-cell results exist alongside purely computational classifier metrics (ingest inference). `code_or_weights_available: code and weights` since [[du-2024-plm4alg]] gives both — "The detailed scripts and the deployed models for web server development are provided and available at https://github.com/dzjxzyd/pLM4Alg" and a Google Drive folder (§Web Server Development, p. 4); the five earlier sources mention none (synthesis of the citations above) |
 | Sources reviewed | [[wu-2026-food-enzymes]], [[steuer-2026-bitter-peptides]], [[kim-2026-genai-synbio]], [[shi-2026-ai-enzyme-engineering]], [[ren-2026-protein-generation]], [[du-2024-plm4alg]] |
 
 ## Key Details
@@ -172,7 +172,7 @@ physicochemical patterns from large sequence databases by self-supervised learni
 - **The head on top was chosen against the pLM papers' own recommendation**: "in the original pLM
   papers, a multilayer perceptron (MLP) was suggested and used in downstream tasks. In this study, we
   introduced a convolutional layer before the dense layers by employing CNN, which allows to extract
-  more patterns from the embeddings" (§Comparison…, p. 7). See [[convolutional-neural-network]].
+  more patterns from the embeddings" (§Comparison…, p. 6). See [[convolutional-neural-network]].
 - Three families are named — ProtTrans, [[esm]] and UniRep — of which only ESM-2 is used
   (§INTRODUCTION, p. 2).
 

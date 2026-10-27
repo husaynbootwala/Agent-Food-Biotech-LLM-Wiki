@@ -23,7 +23,7 @@ sensitivity, specificity and AUC (§Model Evaluation, p. 4;
   correlation coefficient, and area under the curve scoring 93.4−95.1%, 0.869−0.902, and
   0.981−0.990, respectively" (Abstract, p. 1).
 - **Why it earns that place on this task**: unlike accuracy it does not flatter a classifier on an
-  imbalanced set, and four of the nine comparators in Table 2 used imbalanced data (footnote c,
+  imbalanced set, and four of the ten comparators in Table 2 used imbalanced data (footnote c,
   p. 5) — [[allerstat]], for one, has 2248 allergenic against 18 906 non-allergenic sequences and an
   MCC of 0.4495 despite a respectable AUC of 0.878 (Table 2, p. 5; ingest inference).
 - **Its printed formula in this source is wrong in one factor.** The denominator reads

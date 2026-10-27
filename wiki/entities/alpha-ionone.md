@@ -29,12 +29,13 @@ plant extraction cannot meet demand ([[chen-2020-terpenoid-flavor]] §INTRODUCTI
   cites one reference per compound.
 - **Both its Table 2 results are in *E. coli*** — 480 mg/L from a multidimensional heuristic process
   and 400 mg/L from "downstream development", the latter being the only one of Table 2's 34 rows
-  whose strategy lies outside the cell (scan of the strategy column of all 34 rows; ingest
+  whose strategy is a downstream one, alongside the bisabolol row's in-situ recovery into vegetable
+  oil and the two cell-free rows (scan of the strategy column of all 34 rows; ingest
   observation) (Table 2, p. 3). See [[multidimensional-heuristic-process]] and
   [[downstream-processing]].
 - The review also notes that the bacillus CYP450 BM3 "has been modified to hydroxylate α- and
   β-ionone, providing an alternative synthetic route to produce hydroxy-ionones" (§Diversification…,
-  p. 4). See [[cytochrome-p450]].
+  p. 5). See [[cytochrome-p450]].
 
 ## Quantitative Data
 

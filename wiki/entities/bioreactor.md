@@ -100,7 +100,7 @@ is recorded here rather than as a register entry.
   (§OUTLOOK, p. 8). See [[fermentation-scale-up]].
 - **Cell-free systems are offered as the alternative to a reactor full of cells**: 27 purified enzymes
   producing >15 g/L monoterpenes in 5 days, which "completely decouple[s] cell growth from production"
-  (§Genomic…, p. 8).
+  (§Genomic…, p. 7).
 
 ## Quantitative Data
 

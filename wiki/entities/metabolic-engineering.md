@@ -29,7 +29,7 @@ p. 1).
    that compete, and delete the enzymes that degrade the product — vanAB for [[vanillic-acid]], pobA
    for [[4-hydroxybenzoic-acid]], pcaGH for the lignin route (§4–§6, pp. 5–9; Table 2, p. 3).
 4. **Cofactor engineering.** Raise [[s-adenosylmethionine]] for the methylated products, NADPH and
-   FADH₂ for [[caffeic-acid]] (§5.3–5.4, p. 8).
+   FADH₂ for [[caffeic-acid]] (§5.3–5.4, p. 7).
 5. **[[dynamic-regulation]].** Put the branch under a biosensor or [[quorum-sensing]] circuit so growth
    and production are separated in time (§7, pp. 9–10).
 6. **Non-rational methods**, when the rational ones run out: error-prone PCR, atmospheric and room
@@ -71,7 +71,7 @@ observation).
 - **Its declared limits.** "Media optimization and bioprocess optimization, which are complementary to
   the genetic engineering effort, are not the focus of this review" (p. 2) — which is why none of the
   review's 34 tabulated titers carries a temperature, pH, medium or mode (ingest observation).
-- **What it says is still missing** (§OUTLOOK, p. 8): screening throughput for non-coloured products,
+- **What it says is still missing** (§OUTLOOK, p. 7): screening throughput for non-coloured products,
   yields near theoretical for anything but C15 sesquiterpenoids, and strain stability at scale, where
   "strain stability and heterogeneity often leads to significantly reduced productivity".
 
@@ -85,14 +85,14 @@ field's two standard verbs — knock out and overexpress — with a third**.
   detrimentally impacting the growth of strains and the conversion of fermentation substrates"
   (§3.3, p. 8). A deleted gene cannot be turned down by 60%.
 - **The charge against overexpression** is practical: "overexpression using high-copy plasmids or
-  stronger promoters still dominates most efforts to enhance gene expression" (§1, p. 2) — a separate
+  stronger promoters still dominates most efforts to enhance gene expression" (§1, p. 1) — a separate
   construct per gene, with copy number and promoter strength as the dials the source names.
 - **The alternative offered** is [[crispr-transcriptional-regulation]]: one protein, one plasmid, a
-  crRNA per target, and the direction set by where each guide binds. Nine targets were regulated in one
+  crRNA per target, and the direction set by where each guide binds. Ten targets were regulated in one
   strain (§3.3, p. 8).
 - **The evidence that it costs less** is one comparison: the three-gene repression that raised
   [[l-serine]] 6.73-fold "did not significantly affect the growth and glucose consumption of the
-  strain" (§3.4, p. 9). The panels behind that claim are in the Supporting Information and not in
+  strain" (§3.4, p. 8). The panels behind that claim are in the Supporting Information and not in
   `raw/` ([[extracted/yin-2024-dcpf1-glutamicum/gaps.md|gaps]] item 1), so the wiki records the claim
   as made and unverified.
 - **The paper does not claim a replacement**, and proposes a combination: "the integration of this

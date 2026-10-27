@@ -1,6 +1,6 @@
 # Gaps — yin-2024-dcpf1-glutamicum
 
-Eight items. Everything the text layer flattened — superscripts, subscripts and five line-break
+Nine items. Everything the text layer flattened — superscripts, subscripts and five line-break
 hyphens — was restored from page renders and is **not** listed here; see `audit.md`. What follows is
 what the article itself leaves missing or inconsistent, and what could not be recovered from `raw/`.
 
@@ -46,3 +46,10 @@ what the article itself leaves missing or inconsistent, and what could not be re
   Figures 3 and 4 — which carry every fold change the paper claims — say only "All data were the
   average of three independent studies with standard deviations", with no significance marks and no
   test at all.
+
+- 9. ***ptsH* is named as activated and as repressed in the same section.** §3.3 first says the
+  system was used "to activate the expression of genes ptsH, iolP, and tkt" (p. 7), then twice places
+  *ptsH* among the repressed genes — "the genes aroK, pyk, ptsH, and hdpA were individually inhibited"
+  and "SYY-17, which involved the repression of arok, pyk, ptsH, and hdpA" (p. 7). Table 1
+  (pcrRNA-03 to 06, pcrRNA-19) and the gene matrix of Figure 3b both put *ptsH* with the repressed
+  genes, so the wiki follows them; the first sentence appears to be a slip.

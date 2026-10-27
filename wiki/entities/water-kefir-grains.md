@@ -33,7 +33,7 @@ bacteria and yeasts" ([[khan-2026-water-kefir]] §Introduction to water kefir, p
   WKGs" (§Water kefir as a model system…, pp. 2–3).
 - **Sampling them for omics needs care**: "it is important to analyse multiple WKGs across the
   fermentation timepoints to capture representative community dynamics and metabolic outputs"
-  (§A roadmap…, p. 4).
+  (§A roadmap…, p. 2).
 - One cited study used the grain community on a different substrate entirely — soy whey — producing a
   novel beverage with raised angiotensin-converting-enzyme inhibitory activity (Table 1, p. 3).
 
@@ -48,7 +48,7 @@ bacteria and yeasts" ([[khan-2026-water-kefir]] §Introduction to water kefir, p
 - **used-in-process** [[water-kefir]] fermentation
 - **produced-by** the grain consortium ([[liquorilactobacillus-hordei]], [[zymomonas-mobilis]],
   [[saccharomyces-cerevisiae]] and others)
-- **part-of** [[dextran]] (the matrix they are built from)
+- **produced-by** the grains' own bacteria: [[dextran]] is the matrix they are built from
 - **contrasts-with** [[synthetic-microbial-community]] (the defined replacement)
 - **contrasts-with** [[daqu]] (the solid starter of [[baijiu]]: also an undefined traditional
   inoculum, also the target of a defined replacement)

@@ -40,7 +40,9 @@ members via interaction scores for metabolic exchanges" ([[khan-2026-water-kefir
   individual and collective metabolic potential of species and gain insights into the complementarity
   of metabolic pathways within the community, which ultimately aids the SynCom design" (§Step 3,
   p. 9); SMETANA's interaction scores are that complementarity made numeric. See [[cross-feeding]].
-- **It inherits the ten-member ceiling** that the review puts on all COBRA-based methods (§Step 3,
+- **The ten-member ceiling applies to it by class.** The review puts that limit on COBRA-based
+  methods without naming SMETANA in the sentence, so the page carries it as a class property (ingest
+  inference) (§Step 3,
   p. 9).
 - It is one of eight constraint-based tools in Table 4, against three graph-based ones (count of the
   Approach column; ingest observation).

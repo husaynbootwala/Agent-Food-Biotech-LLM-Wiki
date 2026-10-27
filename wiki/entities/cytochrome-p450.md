@@ -42,11 +42,11 @@ activate the inert structure and provide a handle for further structural diversi
   difficult, because these enzymes are membrane-bound; significant engineering has been put forth to
   overcome the short-comings. Instead of *E. coli*, *S. cerevisiae* would be a preferred host to
   overexpress CYPs, although a great deal of optimization of the redox partners is still required"
-  (§Diversification…, p. 4). *("short-comings" is as printed, within one line.)*
+  (§Diversification…, p. 5). *("short-comings" is as printed, within one line.)*
 - **The review's one co-culture proposal is built around it.** "An interesting approach is to coculture
   *E. coli* and *S. cerevisiae* and to take advantage of unique properties and functions of both
   microorganisms. The division-of-labor method has led to successful production of dioxygenated taxol
-  precursor and nootkatone" (§Diversification…, p. 4) — the only place the review steps outside a
+  precursor and nootkatone" (§Diversification…, p. 5) — one of the two places the review steps outside a
   single-organism factory (scan of the thirteen-page article; ingest observation).
 
 ## Quantitative Data

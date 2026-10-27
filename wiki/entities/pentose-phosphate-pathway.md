@@ -48,7 +48,7 @@ illustration on this page of why it is a branch point rather than a route.
   p. 9; Fig. 4a).
 - **And the closing did nothing.** SER-03, repressing *gnd* alone, "did not manifest any discernible
   impact on the increase of L-ser production, which could be attributed to the positioning of the *gnd*
-  gene upstream of the precursor supply pathway" (§3.4, p. 9). It is the only single-gene intervention
+  gene upstream of the precursor supply pathway" (§3.4, p. 8). It is the only single-gene intervention
   in the paper with no effect, and the explanation offered is topological: *gnd* sits before the branch
   that matters (ingest observation).
 

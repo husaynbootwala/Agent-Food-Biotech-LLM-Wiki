@@ -11,7 +11,8 @@ updated: 2026-10-27
 # Viridiflorol
 
 **Definition:** A C15 sesquiterpene alcohol produced in engineered [[escherichia-coli]], and the
-review's one example of a terpenoid taken close to its theoretical carbon yield
+one of the review's two examples of a terpenoid taken close to its theoretical carbon yield, with
+amorphadiene
 ([[chen-2020-terpenoid-flavor]] §OUTLOOK, p. 8; Table 2, p. 3).
 
 ## Key Details

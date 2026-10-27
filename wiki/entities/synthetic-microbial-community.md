@@ -12,7 +12,7 @@ updated: 2026-10-27
 
 **Definition:** "SynComs are deliberately constructed communities of multiple well-characterized
 microbes that are less complex than their natural counterparts but retain their key functional
-features" ([[khan-2026-water-kefir]] §Introduction, p. 2).
+features" ([[khan-2026-water-kefir]] §opening section, p. 2).
 
 ## Key Details
 
@@ -20,9 +20,9 @@ features" ([[khan-2026-water-kefir]] §Introduction, p. 2).
 
 - **What they are for, in food.** The problem is reproducibility: "the lack of defined starter
   cultures and optimised fermentation parameters often leads to inconsistent production across
-  fermentation cycles in the industrial setting" (§Introduction, p. 2). A SynCom is the defined
+  fermentation cycles in the industrial setting" (§opening section, p. 2). A SynCom is the defined
   inoculum that would replace [[water-kefir-grains]]. See [[starter-culture]].
-- **How the review proposes to design one** (Fig. 2, p. 12; §§Steps 1–5, pp. 7–10): define the
+- **How the review proposes to design one** (Fig. 2, p. 12; pp. 7–10): define the
   desired and undesired metabolites; isolate and sequence candidate strains from the traditional
   grains; annotate and reconstruct a [[genome-scale-metabolic-model]] for each; compute individual
   and collective metabolic capabilities and cooperation potential; then identify the minimal
@@ -36,7 +36,7 @@ features" ([[khan-2026-water-kefir]] §Introduction, p. 2).
   and do not scale linearly, making them only suitable for communities with up to ten members"
   (§Step 3, p. 9) — so minimality is a computational requirement before it is a design preference.
 - **The attempts so far have underperformed the traditional inoculum.** Six two-species LAB-plus-yeast
-  combinations "all showed slower acidification and higher residual sugar levels compared to the
+  combinations "all of them showed slower acidification and higher residual sugar levels compared to the
   fermentations using WKGs"; a second study built nine SynComs of three to four species on
   [[zymomonas-mobilis]], where "a SynCom lacking L. hordei exhibited markedly increased gluconic acid
   production, showing the ability to alter organic acid profiles to modify taste profiles"
@@ -73,6 +73,6 @@ features" ([[khan-2026-water-kefir]] §Introduction, p. 2).
 
 ## Sources
 
-- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §Introduction, p. 2; §Water kefir as a
+- [[khan-2026-water-kefir]] (`13 water kefir multi omics.pdf`): §opening section, p. 2; §Water kefir as a
   model system…, p. 3; §Steps 1–5, pp. 7–10; §Challenges…, pp. 13–14; §Regulatory and safety
   considerations…, pp. 14–15; Figs. 2–3, pp. 12, 13

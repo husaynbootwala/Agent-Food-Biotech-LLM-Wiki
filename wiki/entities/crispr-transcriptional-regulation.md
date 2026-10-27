@@ -47,7 +47,7 @@ group; it is plausible that the binding site efficiency of CRISPRa exhibits peri
 - Activation tops out at **1.41-fold** on a reporter and repression at **0.08×** natural expression
   (the extremes of the five fusions tested; ingest observation) (§3.1, p. 4; §3.2, p. 7). Stated as fold
   changes those are 1.41× up against 12.5× down, so repression is roughly ten times the larger effect
-  (1 ÷ 0.08 against 1.41; ingest arithmetic).
+  (1 ÷ 0.08 against 1.41; ingest observation).
 - "due to the selection of transcriptional activators and the limited adaptability of targeted binding
   sites, the enhancement of transcriptional activation can be further optimized" (§3.1, p. 5). Two
   alternatives are named but not tried: recruiting activators "through molecular linkage mechanisms,
@@ -88,7 +88,7 @@ knockout" (§3.3, p. 7).
 
 ### What it achieved on a pathway
 
-Nine targets regulated in one strain for [[shikimic-acid]] (27-fold) and six for [[l-serine]]
+Ten targets regulated in one strain for [[shikimic-acid]] (27-fold) and six for [[l-serine]]
 (10-fold) ([[yin-2024-dcpf1-glutamicum]] §3.3, p. 7; §3.4, p. 8), with the strain genotypes on
 [[yin-2024-dcpf1-glutamicum]] and [[corynebacterium-glutamicum]]. **No absolute titer is reported for either**
 ([[extracted/yin-2024-dcpf1-glutamicum/gaps.md|gaps]] item 2), so the method's effect on this page is
@@ -102,7 +102,7 @@ recorded as fold change only.
 | Window over which activation is reported to work | 61–132 | bp upstream of the TSS | as above | microplate | as printed in the text and the Fig. 1 caption; the axis of Fig. 1d reads −66 as its shortest | [[yin-2024-dcpf1-glutamicum]] §3.2, p. 7 |
 | Strongest activation achieved | 1.41 | -fold vs control | as above | microplate | dCpf1-SoxS, GFP per OD₅₆₂ | [[yin-2024-dcpf1-glutamicum]] §3.1, p. 4 |
 | Strongest repression achieved | 0.08 | × natural expression | as above, with pcrRNA-*rfp* | in vitro | dCpf1-Omega, *rfp* transcript by RT-qPCR | [[yin-2024-dcpf1-glutamicum]] §3.2, p. 7 |
-| Targets regulated simultaneously in one strain | 9 | genes (4 repressed, 5 activated) | *C. glutamicum* SYY-17 | flask | one crRNA array plus plasmid-borne *aroG*^S180^ | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 8 |
+| Targets regulated simultaneously in one strain | 10 | genes (4 repressed, 6 activated) | *C. glutamicum* SYY-17 | flask | one crRNA array plus plasmid-borne *aroG*^S180^ | [[yin-2024-dcpf1-glutamicum]] §3.3, p. 8 |
 
 ## Relationships
 

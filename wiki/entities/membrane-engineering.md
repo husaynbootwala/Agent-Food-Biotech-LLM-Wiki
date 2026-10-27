@@ -47,7 +47,7 @@ capacity to capture carotenoids" (§Genomic and Strain Optimization, p. 8).
 | Quantity | Value | Unit | Organism / strain | Scale | Conditions | Source |
 |---|---|---|---|---|---|---|
 | β-Carotene content increase from Almgs plus membrane lipid pathways | 2.7 | -fold | [[escherichia-coli]] | not stated | intracellular membrane vesicles induced | [[chen-2020-terpenoid-flavor]] §Genomic…, p. 8 |
-| β-Carotene titer, extracellular membrane engineering | 44.8 | mg/g DCW | [[escherichia-coli]] | not stated | glycerol | [[chen-2020-terpenoid-flavor]] Table 2, p. 3 |
+| β-Carotene cellular content, extracellular membrane engineering | 44.8 | mg/g DCW | [[escherichia-coli]] | not stated | glycerol | [[chen-2020-terpenoid-flavor]] Table 2, p. 3 |
 
 ## Relationships
 

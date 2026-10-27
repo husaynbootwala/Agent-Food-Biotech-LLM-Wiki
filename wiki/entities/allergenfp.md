@@ -14,7 +14,7 @@ updated: 2026-10-27
 # AllergenFP
 
 **Definition:** A 2014 allergenicity predictor sharing its data set size with [[allertop]], and the second of
-the two models [[du-2024-plm4alg]] re-fitted its own models against (Table 2, p. 5; §Comparison…, p. 6).
+the three models [[du-2024-plm4alg]] re-fitted its own models against (Table 2, p. 5; §Comparison…, p. 6).
 
 ## Profile
 
@@ -38,7 +38,7 @@ the two models [[du-2024-plm4alg]] re-fitted its own models against (Table 2, p.
 - **It is the lowest-scoring of the comparators with a full metric row**: ACC 87.9%, against
   AllerTOPv2's 88.7% and AlgPred 2.0's 92.7% (comparison over the rows of Table 2 that report ACC;
   ingest observation) (Table 2, p. 5).
-- **It was one of the two like-for-like tests**: pLM4Alg re-fitted on its data set reached
+- **It was one of the three like-for-like tests**: pLM4Alg re-fitted on its data set reached
   91.2–92.8% accuracy (§Comparison…, p. 6).
 - Its data set, shared in size with AllerTOPv2 at 4854 sequences, "was only two-thirds of ours"
   (§Comparison…, pp. 6–7).

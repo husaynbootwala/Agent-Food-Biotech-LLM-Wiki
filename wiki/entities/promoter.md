@@ -102,13 +102,13 @@ Further points the article makes about promoters specifically:
 - **The case against static libraries is combinatorial.** They "often require constructing many
   combinations of gene constructs to identify the optimal transcription levels", and the pathways here
   run to a dozen enzymatic steps, so "it is nearly impossible to fine-tune all the genes
-  simultaneously with high resolution" (§Transcriptional Control, p. 5). See
+  simultaneously with high resolution" (§Transcriptional Control, p. 6). See
   [[multidimensional-heuristic-process]].
 - **The dynamic answer, with its numbers**: the FPP-responsive PrstA and PgadE pair, which balanced a
   sesquiterpene pathway until "no FPP detected" and raised [[zeaxanthin]] 2-fold
-  (§Transcriptional Control, p. 5). See [[dynamic-regulation]].
+  (§Transcriptional Control, p. 6). See [[dynamic-regulation]].
 - **Ergosterol-repressed promoters** are the yeast example of the same idea, creating "a feed-back
-  control loop at transcriptional level" (p. 5).
+  control loop at transcriptional level" (p. 6).
 - Table 2 attributes three results to promoter-level control: 722.46 mg/L zeaxanthin by "dynamic
   promoter control", and the two *S. cerevisiae* rows combining an orthogonal NPP pathway with a
   "dynamic promoter" (Table 2, p. 3).
@@ -166,7 +166,7 @@ pioneering study" (p. 6).
   between promoter and ribosome binding site "to ensure that 5′ end of every transcript are identical
   regardless the nature and effect of synthetic promoter", and a DT5 terminator upstream "to prevent
   the influence of upstream components"; the vector is low-copy (p15A) "to ensure that the expression
-  level of the reporter gene is not masked by the effect of gene copy numbers" (p. 7). Promoter
+  level of the reporter gene is not masked by the effect of gene copy numbers" (p. 6). Promoter
   strength measured without those controls is partly a property of the context, not the promoter
   (ingest inference, from the three stated reasons).
 

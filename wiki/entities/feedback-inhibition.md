@@ -50,7 +50,7 @@ objective of [[metabolic-engineering]] ([[li-2024-phenolic-acids]] §3.3, p. 5).
 - **It can also be installed deliberately.** Ergosterol-repressed promoters in yeast "repress gene
   expression when ergosterol accumulates. It creates a feed-back control loop at transcriptional
   level" — the same mechanism used as a design tool rather than suffered as a constraint
-  (§Transcriptional Control, p. 5). See [[dynamic-regulation]].
+  (§Transcriptional Control, p. 6). See [[dynamic-regulation]].
 - Note that the inhibitors here are the pathway's own prenyl precursors
   ([[dimethylallyl-pyrophosphate]], [[geranyl-pyrophosphate]], [[farnesyl-pyrophosphate]]), so the
   constraint tightens exactly when precursor engineering succeeds (ingest inference).

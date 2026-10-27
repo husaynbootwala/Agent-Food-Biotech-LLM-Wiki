@@ -43,7 +43,7 @@ sequences and 524 072 nonallergenic sequences for the Not specified-2).
 <sup>d</sup>This model is for classifying plant and animal allergens.
 
 **Notes on reading**
-- 14 data rows: the five pLM4Alg variants, then nine published comparators.
+- 15 data rows: the five pLM4Alg variants, then ten published comparators.
 - The five pLM4Alg rows carry a standard deviation (± over the 10 random data-set divisions); most
   comparator rows give a single figure with no spread, and `N/A` is used where a metric was not
   reported. The two kinds of value are therefore not directly comparable.

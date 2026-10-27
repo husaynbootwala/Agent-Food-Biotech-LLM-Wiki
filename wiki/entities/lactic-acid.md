@@ -25,7 +25,7 @@ pan study found functional redundancy across the community ([[khan-2026-water-ke
   "Correlation analyses suggested functional redundancy for major WK metabolites (e.g., lactic acid,
   acetic acid, sugars, and ethanol), whereas volatile compound production appeared to be more
   species-specific" (Table 1, p. 3). See [[core-microbiome]].
-- **Acidification is the measurable the SynComs failed on.** Six two-species combinations "all showed
+- **Acidification is the measurable the SynComs failed on.** Six two-species combinations "all of them showed
   slower acidification and higher residual sugar levels compared to the fermentations using WKGs"
   (§Water kefir as a model system…, pp. 2–3) — acidification being the direct consequence of lactic and
   acetic acid production (ingest inference).

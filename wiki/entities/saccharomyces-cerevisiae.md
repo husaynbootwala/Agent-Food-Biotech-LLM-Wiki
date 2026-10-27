@@ -151,7 +151,7 @@ for metabolite production ([[chen-2020-terpenoid-flavor]] Abstract, p. 1).
 - **It is the preferred host for [[cytochrome-p450]] work**, which agrees with
   [[li-2024-phenolic-acids]]: "Instead of *E. coli*, *S. cerevisiae* would be a preferred host to
   overexpress CYPs, although a great deal of optimization of the redox partners is still required"
-  (§Diversification…, p. 4), against that review's "superior expression of membrane-bound cytochrome
+  (§Diversification…, p. 5), against that review's "superior expression of membrane-bound cytochrome
   P450 oxidases" (§5.2, p. 8). Two reviews of different product classes give the same reason for
   choosing this host.
 - **But its tolerance is not unqualified.** [[limonene]] "inhibits *S. cerevisiae* growth at 60 mg/L",
@@ -179,15 +179,16 @@ two of the four benchmarks a generative DNA model is measured on.
   than 30 million random sequences assayed in YPD medium by a "gigantic parallel reporter assay"
   (GPRA) and trimmed from 110 bp by removing 30 bp flanks; and 4,238 sequences of 1,000 bp
   "encompassing promoters, coding regions, terminators, and untranslated regions", with expression
-  measured by RNA-seq (p. 4).
+  measured by RNA-seq (p. 3).
 - **Why they are there:** to test whether a model trained on bacterial promoters generalises across
   "DNA sequences of different species, lengths, and functional regions" (p. 4). Yeast supplies the
   species change and, at 1,000 bp, the length change.
 - **The yeast benchmarks are where the paper's model is weakest.** On the 1,000 bp set
   [[multinomial-diffusion-model]] loses the [[gc-content]] comparison to
-  [[dirichlet-diffusion-score-model]] — the one metric and benchmark pairing where it is beaten, across the six criteria and four benchmarks of that source (ingest observation) — and the
-  stated reason is scale: at that length the sampling batch on one GPU falls to 8, against 10,000 at
-  50 bp (p. 4; p. 13). See [[multinomial-diffusion-model]].
+  [[dirichlet-diffusion-score-model]] — the one place in that source where a competitor is reported to beat it (ingest observation; the three knowledge-based criteria were run on the 50 bp *E. coli* set only, so most criterion-benchmark pairings were never compared) — and the
+  source gives no reason for that one loss. It does state separately that sampling cost rises steeply
+  with length — the batch on one GPU falls to 8 at 1,000 bp against 10,000 at 50 bp (p. 13) — but never
+  connects the two (ingest observation). See [[multinomial-diffusion-model]].
 - **No yeast sequence was built or expressed**, so nothing here bears on *S. cerevisiae* as a
   production host; the designed-and-tested promoters are all *E. coli* (ingest observation).
 

@@ -2,7 +2,7 @@
 title: "Liquorilactobacillus hilgardii"
 type: entity
 category: organism-strain
-aliases: ["L. hilgardii"]
+aliases: ["L. hilgardii", "Lentilactobacillus hilgardii"]
 sources: [khan-2026-water-kefir]
 engineering_approach: [Natural isolate]
 created: 2026-10-27
@@ -25,7 +25,7 @@ three species whose metagenomic signal was linked to the conversion of fructose 
 | Genetic modifications | none reported |
 | Products | [[mannitol]], from fructose, as one of three species the signal was linked to (p. 2) |
 | Approach combination | n/a; the review describes no engineering of this organism, only its presence and role in the community |
-| Source wording | see the rows above; the review names this organism only in running text and in its SynCom examples |
+| Source wording | see the rows above; the review names this organism only in running text — the mannitol link on p. 2 and the Zanirati cultivation note on p. 13 — and never in a SynCom example |
 | Classification rationale | `Natural isolate`: the organism is described as a member of the traditional community or as a candidate drawn from it, with no mutation, construct or selection reported (ingest inference) |
 
 ## Key Details
@@ -46,6 +46,16 @@ three species whose metagenomic signal was linked to the conversion of fructose 
 
 No quantitative value is reported for this organism in [[khan-2026-water-kefir]]; the review reports no result of its
 own and gives no titer, rate or abundance for any single species.
+
+## Naming
+
+**The source gives this organism two different genus names.** It writes *Liquorilactobacillus
+hilgardii* where it links the species to mannitol production (p. 2) and "L. hilgardii" on p. 13, but
+*Lentilactobacillus hilgardii* in the EFSA QPS list on p. 14. Both are carried as the page's names
+here, and the wiki's [[efsa]] page lists the QPS form as plain text. Which is the organism's current
+valid name is not something this source settles, and no other ingested source names it, so the page
+keeps the form the source uses first and records the other as an alias (§7.1; ingest observation).
+Recorded in [[extracted/khan-2026-water-kefir/gaps.md|gaps]] item 7.
 
 ## Relationships
 

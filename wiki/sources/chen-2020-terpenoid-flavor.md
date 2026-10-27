@@ -40,7 +40,7 @@ The body then follows the carbon: the four routes to the C5 building blocks (§P
 their condensation and diversification into products (§Diversification of Terpenoid Structures, p. 3),
 and three tiers of optimization — transcriptional (§Transcriptional Control, p. 5), translational and
 post-translational (§, p. 6), and genomic and strain-level (§Genomic and Strain Optimization, p. 7).
-Table 2 (p. 3) collects 34 published titers for 15 products in the two hosts. The review is explicit
+Table 2 (p. 3) collects 34 published titers for 17 distinct products in the two hosts and cell-free (count of distinct product names in `table-2.csv`; ingest observation). The review is explicit
 that it leaves out media and bioprocess optimization, "which are complementary to the genetic
 engineering effort" (p. 2).
 
@@ -92,7 +92,7 @@ A review: it reports others' results and runs no experiments of its own. What it
   ([[principal-component-analysis]], p. 4). Nothing is given a name, an architecture or a performance
   figure (ingest observation).
 - **Substrates and products:** glucose, glycerol and LB medium as carbon sources, with isopentenol and
-  dimethylallyl alcohol as fed precursors for the artificial routes; the products are the 15 terpenoids
+  dimethylallyl alcohol as fed precursors for the artificial routes; the products are the 17 terpenoids
   of Table 2 (§Table 2, p. 3).
 
 ## Conditions & Scale
@@ -217,7 +217,7 @@ conditions, so those rows carry the carbon source and `not stated` for everythin
 | Lycopene specific yield, before and after lipid body engineering | 56.2 → 73.5 | mg/g dcw | [[saccharomyces-cerevisiae]] | not stated | lipid droplets created for storage | §Genomic…, p. 8 |
 | Lycopene titer improvement from CrtE/CrtB/CrtI screening across three hosts | 22 | -fold | [[saccharomyces-cerevisiae]] | not stated | more active enzyme variants identified | §Translational…, p. 6 |
 | Lycopene titer increase from Idi–CrtE peptide-tag fusion (1:2 stoichiometry) | 58 | % | [[saccharomyces-cerevisiae]] | not stated | substrate transfer to CrtE | §Translational…, p. 7 |
-| Titer of lycopene from a three-host enzyme combination | 118 | mg/L | [[escherichia-coli]] | not stated | batch; CrtE *P. ananatis*, CrtB *P. agglomerans*, CrtI *B. trispora* | §Translational…, p. 6 |
+| Titer of lycopene from a three-host enzyme combination | 118 | mg/L | not stated; the next sentence contrasts it with "another similar example in *E. coli*", and Table 2's reference-70 row is *S. cerevisiae* | not stated | batch; CrtE *P. ananatis*, CrtB *P. agglomerans*, CrtI *B. trispora* | §Translational…, p. 6 |
 | Titer of β-carotene | 44.8 | mg/g DCW | [[escherichia-coli]] | not stated | glycerol; extracellular membrane engineering | Table 2, p. 3 |
 | Titer of β-carotene | 2 | g/L | [[escherichia-coli]] | not stated | glucose; CRISPR-Cas9 genome editing; text says fed-batch | Table 2, p. 3; §Genomic…, p. 7 |
 | Titer of β-carotene | 1.156 | g/L | [[saccharomyces-cerevisiae]] | not stated | glucose; sequential control of upstream, downstream and competing pathways | Table 2, p. 3 |
@@ -248,7 +248,7 @@ conditions, and the two cell-free rows are not whole-cell results at all (§7.7)
 - **Table 1** (p. 2): the four routes to IPP and DMAPP compared on steps, carbon efficiency, ATP and
   redox balance and cofactor need. Read via: layout-tool, visual.
   → [[extracted/chen-2020-terpenoid-flavor/tables/table-1.md|Table 1]]
-- **Table 2** (p. 3): 34 published titers for 15 terpenoids in *E. coli*, *S. cerevisiae* or cell-free
+- **Table 2** (p. 3): 34 published titers for 17 terpenoids in *E. coli*, *S. cerevisiae* or cell-free
   systems, with carbon source and strategy. Read via: layout-tool, visual.
   → [[extracted/chen-2020-terpenoid-flavor/tables/table-2.md|Table 2]]
 - **Fig. 1** (p. 2): the two natural and two artificial routes to IPP and DMAPP, with rate-limiting
@@ -362,9 +362,10 @@ lignocellulose revalorization, compound-specific biosensors, outer membrane vesi
   (§Diversification of Terpenoid Structures, p. 4; [[li-2024-phenolic-acids]] §5.2, p. 8).
 - **It corrects a uniqueness claim made on [[li-2024-phenolic-acids]]'s page.** That page stated
   (before this ingest) that it was "the only ingested source that engineers organisms without a
-  computational model". That is no longer true: this review also names no model, so the wiki now has
-  two classical [[metabolic-engineering]] sources. The claim has been rewritten there to name both
-  (scan of the twelve source pages; ingest observation).
+  computational model". That is no longer true: this review also names no model, and
+  [[yin-2024-dcpf1-glutamicum]], ingested in the same batch, names none either, so the wiki now has
+  three classical [[metabolic-engineering]] sources. The claim has been rewritten there to name all
+  three (scan of the sixteen source pages; ingest observation).
 - **Shared hosts with every protein source.** [[escherichia-coli]] and [[saccharomyces-cerevisiae]]
   arrive here as metabolite factories rather than protein factories, so the engineering targets differ
   — flux balance and precursor supply rather than secretion, folding and glycosylation

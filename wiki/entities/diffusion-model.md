@@ -6,7 +6,7 @@ aliases: ["diffusion models", "denoising diffusion", "discrete diffusion"]
 sources: [kim-2026-genai-synbio, wu-2026-food-enzymes, shi-2026-ai-enzyme-engineering, du-2024-synthetic-promoter]
 model_class: [GenAI, Deep Learning]
 validation: both
-code_or_weights_available: Not stated
+code_or_weights_available: code only
 created: 2026-10-22
 updated: 2026-10-27
 ---
