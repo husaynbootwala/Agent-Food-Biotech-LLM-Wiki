@@ -88,9 +88,14 @@ Some categories carry required fields, set in the §0 **Category fields** table,
 - **`Sources reviewed` row (pages with two or more sources):** the last Profile row lists every source
   whose content was weighed when the Profile and the classification were last re-derived, e.g.
   `| Sources reviewed | [[wu-2026-food-enzymes]], [[guo-2026-milk-proteins]] |`. A source that adds
-  nothing to the Profile still goes here, so the row shows the Profile is current. Lint's
-  `profile-sources` check counts a source as covered when it is cited anywhere in the Profile, this row
-  included.
+  nothing to the Profile still goes here, so the row shows the Profile is current.
+  **Adding a slug to this row is not a substitute for re-deriving the rows, and lint no longer accepts
+  it as one:** `profile-sources` counts a source as covered only when a *descriptive* row cites it.
+  Writing the slug here while leaving the rows as they were is the single most common way a Profile goes
+  stale — it happened on 28 pages before 2026-10-26, and the check passed on every one of them because
+  it used to count this row. If a source genuinely adds nothing to any descriptive row, say so in the
+  row it would most plausibly have touched (e.g. `| Code or weights | not stated in any of the three
+  sources; [[slug]] describes no implementation |`), so the reasoning is visible rather than absent.
 - **Source wording:** if the source uses its own term (e.g. "AI-assisted semi-rational design"), quote it
   in the `Source wording` row.
 - **Classification rationale:** when the class is not obvious (e.g. a transformer used as a feature
@@ -477,6 +482,29 @@ Use these exact labels in parentheses whenever text is not a direct statement of
 - `(ingest observation)`: something the agent noticed, e.g. an inconsistency between a table and the text.
 - `(ingest inference)`: a conclusion the agent drew that no source states.
 - `(synthesis of the citations above)` or `(synthesis; <locators>)`: a cross-source summary.
+
+**Derived claims: counts, rankings and uniqueness.** A statement the agent *computed* over the corpus —
+"17 of the 29 Table 2 rows", "the highest titer in the review", "the only row whose strategy is not
+AI-driven", "an order of magnitude above", "fourth of five" — is the most error-prone kind of text in the
+wiki, and nothing in the extraction layer can confirm it. Such a claim must carry **both** a §7.5 label
+**and** the basis it was derived from, in the same sentence:
+
+```markdown
+It carries 17 of the 29 tabulated results, for 12 of the fourteen phenolic acids
+(count of Table 2 rows naming the organism, including one co-culture; ingest observation).
+```
+
+- State what was counted, not just that something was counted: "rows naming the organism" is checkable,
+  "17 of 29" alone is not. A number whose basis is unstated cannot be re-verified by the next session,
+  and several such numbers in this wiki were wrong for exactly that reason.
+- **A superlative needs the comparison set and the runner-up**, or it is not worth stating:
+  "13,600 mg/L — the highest titer of any protein in the review (next is protease at 12,870 mg/L;
+  count over Table 1, ingest observation)". A bare "the highest" hides whether anything was compared.
+- Prefer not stating a ranking at all over stating one you have not checked against the whole set. The
+  review of 2026-10-26 found false superlatives whose comparison set had never been enumerated.
+- A superlative **inside a quotation** is the source's claim and needs no label; keep it in the quote.
+- Lint's `derived` check flags a ranking, uniqueness claim or count with neither a label nor a basis.
+  Where a count is over a named table, `counts` also verifies the denominator mechanically.
 
 ### 7.6 Dates
 - Use the **current date at the time of the operation** (ISO `YYYY-MM-DD`), read from the system

@@ -1070,6 +1070,60 @@ def check_organism_column(w):
     return out
 
 
+def check_gaps_coverage(w):
+    """Every numbered item in a source's `gaps.md` is referenced **by its number** from somewhere in
+    the wiki — normally the source page's Limitations & Open Questions, or a register entry, or an
+    entity page (§7.4). An item recorded in the extraction and never carried onto a page is a known
+    problem with the source that no reader of the pages can see.
+
+    Item numbers are collected across the whole paragraph that links to the gaps file, because pages
+    cite a run of them after one link ("in [[…/gaps.md|gaps]]: … (item 1); … (item 2)"), and ranges
+    ("items 1-3") are expanded. Describing an item without its number does not count: the number is
+    what makes the mapping checkable, so add it to the existing mention.
+
+    Both numbering styles in use are recognised (`- **(1)** …` and `- 1. **…`). A gaps.md with
+    findings but no numbering at all is reported, rather than skipped: an unnumbered file cannot be
+    checked, and silently passing it is how the blind checks of 2026-10-26 came about."""
+    if not w.extract:
+        return []
+    out = []
+    paras = []
+    for t in w.text.values():
+        paras += re.split(r"\n\s*\n", t)
+    for slug in sorted(w.sources):
+        gaps = w.extract / slug / "gaps.md"
+        if not gaps.is_file():
+            continue
+        text = gaps.read_text(encoding="utf-8-sig")
+        # No "none" shortcut here: the word turns up inside findings (wu's data-availability note
+        # begins "None. The article states …"), and matching it skipped that entire file in silence.
+        # A file with no findings simply yields no items and no numbered bullets, which is handled below.
+        items = {int(n) for n in re.findall(r"^\s*[-*]\s*\*\*\((\d+)\)", text, re.M)}
+        items |= {int(n) for n in re.findall(r"^\s*[-*]\s*(\d+)\.\s*\*\*", text, re.M)}
+        if not items:
+            bullets = len(re.findall(r"^\s*[-*]\s*\*\*", text, re.M))
+            if bullets:
+                out.append(f"{slug}: gaps.md lists {bullets} finding(s) but numbers none of them, so "
+                           f"coverage cannot be checked — number them `- 1. **…` and cite each by "
+                           f"number from the page that carries it")
+            continue
+        cited = set()
+        for para in paras:
+            if f"{slug}/gaps.md" not in para:
+                continue
+            flat = re.sub(r"\s+", " ", para)
+            for m in re.finditer(r"\bitems?\s+([\d]+(?:\s*(?:,|and|[–-])\s*\d+)*)", flat):
+                for a, b in re.findall(r"(\d+)(?:\s*[–-]\s*(\d+))?", m.group(1)):
+                    cited.update(range(int(a), int(b or a) + 1))
+        missing = sorted(items - cited)
+        if missing:
+            out.append(f"{slug}: gaps.md item(s) {', '.join(map(str, missing))} of {len(items)} are "
+                       f"not referenced by number from any page (carry each into the source page's "
+                       f"Limitations & Open Questions, or the register if it changes a wiki statement; "
+                       f"if a page already describes one, add its item number)")
+    return out
+
+
 def _norm_text(s):
     """Normalize for quotation matching: typography, comments, wikilinks, emphasis, case, whitespace."""
     import unicodedata
@@ -1200,6 +1254,7 @@ CHECKS = {
     "rationale-values": (check_rationale_values, "warning"),
     "register-upkeep": (check_register_upkeep, "warning"),
     "organism-column": (check_organism_column, "warning"),
+    "gaps-coverage": (check_gaps_coverage, "warning"),
 }
 
 # Checks that exist but do not run by default, because their false-positive rate is high enough that

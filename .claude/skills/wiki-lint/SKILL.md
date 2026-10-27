@@ -122,6 +122,14 @@ with the results and anything left unfixed (with reasons).
     the number refers to. Run it with `--only units` if that specific question is ever worth asking.
   - `extracted-orphan`: an extraction folder with no source page yet (normal between the extract and
     ingest steps; a problem if it persists).
+  - `gaps-coverage`: every numbered item in a source's `gaps.md` is referenced **by its number** from a
+    page — the source page's Limitations, a register entry or an entity page (§7.4). Item numbers are
+    collected across the whole paragraph holding the gaps link, so the usual style of one link followed
+    by a run of `(item N)` references works, and ranges are expanded. Describing an item without its
+    number does not count: the number is what makes the mapping checkable, so add it to the mention
+    that already exists. Both numbering styles in use are recognised (`- **(1)** …` and `- 1. **…`),
+    and a `gaps.md` with findings but **no** numbering is reported rather than skipped — an unnumbered
+    file cannot be checked, and passing it quietly is how this wiki's blind checks came about.
   - `profile-sources`: an entity page with a required Profile and two or more sources whose Profile
     never cites one of them by `[[slug]]` in a **descriptive** row (§5.5). It means a
     later source was merged into Key Details without updating the Profile rows and the classification

@@ -52,9 +52,33 @@ lives" in CLAUDE.md §8 says which file holds a section. The hard rules in CLAUD
      theme (§6.3, hub pages). Check that each existing alias still names exactly this page's subject.
      Compare the new claims with the existing ones, taking conditions and scale into account (§7.7). If
      they conflict, add a callout and, per the register rule in §7.4, a register entry (§6.4).
+
+     > **This is the step most often skipped, and the skip is invisible without looking.** Of the ~125
+     > defects found on 2026-10-26, 28 were Profiles left stale by exactly this shortcut: the slug went
+     > into `sources` and `Sources reviewed`, a Key Details subsection was appended, and no descriptive
+     > row was touched. The instruction above already said to re-derive the rows; it was not followed,
+     > and the check that should have caught it counted the `Sources reviewed` row and passed. When
+     > merging, open the Profile and read each row against the new source **before** writing the Key
+     > Details subsection, so the row work cannot be left until after the interesting part is done.
+     > The symptoms to look for afterwards: a row saying "either source" on a page with three sources,
+     > a `not stated` that the new source actually states, and a `Scale` or `Source organism` the new
+     > source supplies.
    - **If it is new:** create it from §6.3.
 5. **Compare with earlier sources:** fill in "Relation to Other Sources". Re-examine open register
    entries for which the new source provides evidence, and append an `Update ([[slug]])` line.
+
+   Do this **page by page, not only source by source**: for every existing page the new source was
+   merged into, decide explicitly between three outcomes — the sources agree (say so, or say nothing),
+   they are in tension or conflict (callout plus register entry, §7.4), or the comparison is not
+   meaningful because organism, scale or conditions differ (say that next to the numbers, §7.7). Writing
+   nothing is only correct for the first case, and it is the default outcome when this step is done from
+   the source page alone. The 2026-10-26 review found four between-source tensions that no page or
+   register entry mentioned, each one visible on a page both sources touch: a regulatory status one
+   source calls unauthorized and another calls approved, a Tm claim no reported value supports, two
+   titres for one protein from different primary studies, and a four-source divergence on one remedy.
+   A new source that contradicts a *review's own cited reference* counts too (§7.4): the ESM-Ezy case,
+   where a review's text and its reference list name different enzyme classes, decided what the wiki
+   states on two pages and had no entry.
 6. **Link:** the source page links to all its entities and to its extraction files. Entities link back
    and to each other via Relationships.
 7. **Update the index:** add or refresh entries for every page created or changed (§6.4).
@@ -301,6 +325,18 @@ An ingest is complete only when all of these hold:
   in the register and called out on pages; minor within-source slips are in `gaps.md` and the source
   page's Limitations,
   with conditions noted for numeric claims.
+- **Every numbered `gaps.md` item is referenced by its number from a page** — the source page's
+  Limitations, a register entry or an entity page (lint `gaps-coverage`). Writing an item into the
+  extraction and never carrying it onto a page leaves a known problem with the source invisible to
+  every reader of the pages; 31 items were in that state on 2026-10-26. Number the items when writing
+  `gaps.md`, so the mapping can be checked at all.
+- **Every count, ranking and uniqueness claim written in the wiki's own voice carries a §7.5 label and
+  the basis it was derived from** (lint `derived`, `counts`). These are the statements the extraction
+  layer cannot confirm, and they were the largest single defect class found on 2026-10-26.
+- **A clean check counts as evidence only for a check that has been shown to fire.** `profile-sources`
+  and `locators` were both listed as gates here and both passed on a tree holding 28 stale Profiles and
+  22 wrong locators, because each tested a proxy. Before trusting a check you have not seen fail, run
+  it against the known-bad corpus named in `wiki-lint` (maintaining the script).
 - The index, the Agreements & Contradictions sections and the log (`extract` and `ingest` entries) are
   updated.
 - Lint passes, or the remaining issues are logged with reasons.
