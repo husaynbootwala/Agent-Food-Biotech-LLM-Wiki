@@ -15,7 +15,7 @@ references_extracted: 37
 headings_total: 40
 headings_in_fulltext: 40
 text_poor_pages: []
-open_gaps: 11
+open_gaps: 13
 ---
 
 # Extraction audit — du-2024-synthetic-promoter
@@ -85,7 +85,9 @@ that change what the source says**, and the losses are invisible to a character 
    `fulltext.md` as `$$` blocks tagged `read_via: visual`, and in `equations.md` with their symbol
    definitions. The prime-as-zero mapping also hit ordinary prose: "5′ end" printed as "50 end",
    "3′ end" as "30 end", and all six primer sequences (`5′-…-3′`) as `50-…-30`; "200 μl" came out as
-   "200 ml". Each was fixed against the render of p. 15.
+   "200 ml". Each was fixed against the render of p. 15. Two more of the same kind outside the maths:
+   "4⁵⁰" printed as "450" (p. 2, the size of the 50 bp sequence space) and "σ70 promoters" as "s70 promoters"
+   (p. 3).
 3. **Cell order.** The key resources table's cells come out of the text layer interleaved with the
    wrong resource names. It was transcribed from the render instead and is not re-typed in
    `fulltext.md` (`tables/table-1.md`, `tables/table-1.csv`).
@@ -212,6 +214,10 @@ Neither tool was allowed to arbitrate a hyphen (§8.1.4).
 - **taxid, p. 4 vs. p. 14.** The Results give the BLAST organism as *E. coli* K12 MG1655
   (taxid:83333); STAR Methods give *Escherichia coli* MG1655 (taxid:511145). Both transcribed as
   printed; recorded.
+- **Epoch count, p. 4 vs. p. 4.** MDM and DDSM are said to be trained for 100 epochs and, two
+  paragraphs later, for 200. Recorded.
+- **A sentence printed twice on p. 6**, in two versions, both saying the same thing. Verified against
+  the render as a printing in the published text, not an extraction artefact. Recorded.
 - **Two printed typos kept verbatim:** "Dirichlet diffusion **sore** model" (key resources table) and
   the Figure 2 panel title "**Seuqence** logos".
 

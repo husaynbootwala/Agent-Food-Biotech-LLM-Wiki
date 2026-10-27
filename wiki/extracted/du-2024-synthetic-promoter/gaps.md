@@ -1,6 +1,6 @@
 # Gaps — du-2024-synthetic-promoter
 
-Eleven items. Everything the text layer lost was recovered from page renders and is **not** listed
+Thirteen items. Everything the text layer lost was recovered from page renders and is **not** listed
 here; see `audit.md`. What follows is what the article itself leaves missing, truncated or
 inconsistent, and what could not be recovered from `raw/`.
 
@@ -60,3 +60,18 @@ inconsistent, and what could not be recovered from `raw/`.
 11. **Two printed misspellings, kept verbatim and not corrected anywhere:** "Dirichlet diffusion
     **sore** model (DDSM)" in the key resources table (p. 11), and the panel title "**Seuqence**
     logos" in Figure 2 (p. 5).
+
+12. **The training length of MDM and DDSM is given as both 100 and 200 epochs.** "Both MDM and DDSM
+    are set with the default learning rate, their training epochs are both set to 100" (p. 4); two
+    paragraphs later, "for the MDM and DDSM, we selected the last outcome after 200 training epochs"
+    (p. 4). STAR Methods give 100 for both ("with training durations of 100, 100, and 12 epochs",
+    p. 14), as does the weak-signal section ("The training epochs for both MDM and DDSM are set to
+    100", p. 6). Which figure the GC-content and 6-mer results in Figures 2D and 2E rest on is not
+    decidable from the article.
+
+13. **A sentence is printed twice, in two versions, on p. 6.** "Here, we trained WGAN, DDSM, and our
+    MDM on the E. coli dataset26 for 60 epochs, each epoch sample 10,000 sequences, and evaluate the
+    outputs. Here, we trained WGAN, DDSM, and our MDM on the E. coli dataset26 for 60 epochs. At each
+    epoch, we separately sample 10,000 sequences from each model for evaluation." Verified against the
+    render; this is in the published text, not an extraction artefact. The two versions agree on the
+    numbers (60 epochs, 10,000 sequences per epoch).
