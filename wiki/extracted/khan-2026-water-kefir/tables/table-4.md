@@ -19,7 +19,7 @@
 | *(printed empty)* | *(printed empty)* | SMETANA | Mixed-integer linear programming; Evaluates possible interspecies interactions between community members via interaction scores for metabolic exchanges. | 234 |
 | Graph-based approach | This approach represents GSMNs as graphs, where nodes are metabolites or reactions and edges are their relationships. Two main methods are used under the graph-based approach. Network expansion algorithms determine producible metabolites from a deﬁned set of nutrients, while the network topology methods explore metabolic complementarities. This approach is more robust to incomplete/inaccurate GSMNs and can be applied to complex communities. | MeneTools | Network Expansion tools that predict producible metabolites by a microbial community from a set of compounds, given as growth medium or seeds. Implemented in Metage2Metabo. | 226 |
 | *(printed empty)* | *(printed empty)* | NetSeed | Network Topology; A web-based tool also available as open-source Perl module that can identify minimal set of seed compounds required to activate a speciﬁc metabolic pathway. | 235 |
-| *(printed empty)* | *(printed empty)* | NetCooperate | Network Topology; A web-based tool designed to predict microbe- microbe and microbe-host interactions and provide insight into their cooperative potential. It can be used for both small and large communities. | 236 |
+| *(printed empty)* | *(printed empty)* | NetCooperate | Network Topology; A web-based tool designed to predict microbe-microbe and microbe-host interactions and provide insight into their cooperative potential. It can be used for both small and large communities. | 236 |
 
 **Footnotes:** none printed.
 
